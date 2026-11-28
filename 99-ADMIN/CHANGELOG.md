@@ -252,3 +252,11 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Rekaman dan perangkat di titik utama tidak menangkap pintu atau suara tersebut. LEAX tidak dapat mereplikasi pengamatan itu dalam pemeriksaan tambahan.
 - Pengirim anonim mengetahui laporan langkah yang tidak terekam dan memperingatkan agar pintu tidak dibuka. Tidak ada upaya membuka atau memasuki pintu.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 19 draft
+- Membuat `03-STORY/CHAPTER-19-THE-INFORMATION-NOBODY-SENT.md` sebagai DRAFT / PROPOSAL.
+- LEAX dan Rina memetakan jalur informasi setelah pengirim anonim mengetahui laporan langkah yang hanya didengar sabit.
+- Uji terbatas dengan tiga label administratif menghasilkan petunjuk: pesan anonim menyebut PAPERCLIP, label yang hanya dibagikan kepada Kelompok B.
+- Menjaga hasil sebagai petunjuk jalur informasi, bukan bukti identitas pengirim atau bukti bahwa klaim pengirim tentang pengetahuan sebelumnya benar.
+- Mempertahankan larangan membuka pintu CAM-02 dan memperbarui PROJECT-STATUS. Semua adegan, label, dan tokoh pendukung tetap DRAFT / PROPOSAL.
