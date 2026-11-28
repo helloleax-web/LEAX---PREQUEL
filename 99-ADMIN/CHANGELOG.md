@@ -305,3 +305,11 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Tim tidak membuka pintu atau panel servis. Fenomena tetap UNVERIFIED; file mentah diamankan.
 - Pengirim anonim menyebut "bayangan yang kedua" sebelum hasil pemeriksaan dipublikasikan, menambah pertanyaan tentang sumber pengetahuannya tanpa mengungkap identitasnya.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+## 2026-11-29 — Chapter 25 draft
+- Membuat `03-STORY/CHAPTER-25-DIRECTION-IS-NOT-ORIGIN.md` sebagai DRAFT / PROPOSAL.
+- Memetakan distribusi frame mentah: lima penerima tercatat, dengan kemungkinan informasi juga berpindah melalui percakapan langsung. Tidak ada penerima yang ditetapkan sebagai pengirim anonim.
+- Pengirim anonim mengirim koreksi tentang cara membaca orientasi bayangan setelah tim melakukan pengukuran ulang. Jalur pengetahuannya tetap belum diketahui.
+- Pengukuran menunjukkan pangkal dan ujung bentuk gelap belum dapat dipastikan; perspektif kamera dapat memengaruhi arah yang terlihat.
+- Foto arsip pemeliharaan lama memperlihatkan penanda posisi teknisi untuk memeriksa pintu ruang pemeliharaan dari dua sisi sebelum insiden bayangan. Tujuan dan konteks pemeriksaan lama belum diketahui.
+- Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
