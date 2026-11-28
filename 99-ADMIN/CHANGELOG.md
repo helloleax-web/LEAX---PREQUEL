@@ -37,3 +37,8 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - LEAX menyukai teleportasi dan manipulasi ruang; ia menyimpan barang termasuk jajanan di ruang dimensinya.
 - Detail ukuran, kapasitas, aturan akses/waktu, dan mekanisme teleportasi/manipulasi ruang tetap OPEN QUESTION.
 - Memperbarui profil karakter dan status proyek.
+
+
+## 2026-11-29 — Food preservation in personal dimension
+- Menetapkan berdasarkan keterangan kreator bahwa jajanan yang disimpan LEAX di ruang dimensinya tidak akan basi.
+- Memperbarui profil karakter dan status proyek.
