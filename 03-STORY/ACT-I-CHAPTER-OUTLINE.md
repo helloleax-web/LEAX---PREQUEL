@@ -120,4 +120,4 @@ Tujuan: menutup act pertama dan membuka cerita lebih luas.
 - Bab 8–10: LEAX mulai mengambil posisi di dunia baru.
 - Jangan terburu-buru menjelaskan asal dungeon.
 - Jangan membuat LEAX sengaja menyembunyikan seluruh kekuatannya hanya demi kejutan; perilakunya harus konsisten dengan karakter.
-- Sabit hidup dapat diperkenalkan pada bab berikutnya setelah konsep relasi dan asal-usulnya dikembangkan. Jangan menempatkannya dalam adegan pembuka tanpa alasan.
+- Sabit hidup diperkenalkan pada Chapter 10 melalui interaksi keseharian dengan LEAX. Chemistry mereka menjadi fondasi duo komedi; nama, asal-usul, desain final, dan detail kemampuan sabit tetap belum ditetapkan.
