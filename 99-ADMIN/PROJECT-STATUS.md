@@ -24,14 +24,14 @@
 - Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
 - Konsep channel YouTube LEAX.
 - Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
-- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01, Chapter 02, Chapter 03, Chapter 04, Chapter 05, dan Chapter 06.
+- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 07.
 - Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
 ## Next Action
-1. Lanjutkan Chapter 07 — Number Six: bawa LEAX masuk ke rangkaian peristiwa awakened.
-2. Perlihatkan tanda di telapak tangannya dan kemampuan IMAGINATION tanpa membatasi kekuatan kreator dengan nerf buatan.
-3. Jaga kontras antara skala kemampuan LEAX dan sikap santainya.
-4. Tentukan pemicu pertemuan LEAX dengan krisis dungeon secara organik, tanpa memaksakan ia menjadi anggota tim atau tunduk pada struktur resmi.
+1. Lanjutkan Chapter 08 — Not a Government Asset: pihak berwenang mulai mencari identitas LEAX dan mencoba menghubunginya.
+2. Bangun benturan komedi antara kebebasan LEAX dan prosedur institusi, tanpa menjadikannya bodoh atau jahat.
+3. Mulai arahkan cerita menuju peran LEAX sebagai sumber informasi dungeon melalui channel YouTube.
+4. Pertimbangkan pengenalan sabit hidup secara organik setelah relasi dan konteks kemunculannya siap.
 
 ## Continuity Watch
 - Kehancuran peradaban Bumi tidak berarti seluruh kehidupan musnah.
@@ -46,11 +46,10 @@
 - Judul favorit, karakter favorit, dan kebiasaan spesifik belum ditentukan.
 
 ## Writing Progress
-- `03-STORY/CHAPTER-01-NIGHT-PERSON.md` dibuat sebagai DRAFT / PROPOSAL.
-- Bab pembuka memperlihatkan rutinitas malam LEAX, efek matahari pada vampir, hip-hop, anime, game HoYoverse, dan kebiasaan internet.
-- Sabit hidup belum dimunculkan agar waktu dan alasan perkenalannya tidak diasumsikan sebelum dikembangkan.
+- `03-STORY/CHAPTER-01-NIGHT-PERSON.md` dibuat sebagai DRAFT / PROPOSAL. Bab pembuka memperlihatkan rutinitas malam LEAX, efek matahari pada vampir, hip-hop, anime, game HoYoverse, dan kebiasaan internet.
 - `03-STORY/CHAPTER-02-THE-DOOR-THAT-WASNT-THERE.md` dibuat sebagai DRAFT / PROPOSAL; LEAX menyaksikan perkembangan Threshold melalui siaran internet.
-- `03-STORY/CHAPTER-03-CONVENTIONAL-RESPONSE.md` dibuat sebagai DRAFT / PROPOSAL; aparat dan militer berusaha merespons makhluk yang tidak dapat dihentikan secara efektif oleh persenjataan modern, sementara LEAX mengamati rekaman dan muncul laporan Threshold lain.
-- `03-STORY/CHAPTER-04-NO-RELIABLE-FOOTAGE.md` dibuat sebagai DRAFT / PROPOSAL; krisis informasi berkembang melalui rekaman palsu, penipuan, klaim tanpa bukti, dan upaya pengarsipan bukti. LEAX mulai mengelompokkan rekaman berdasarkan status sumber tanpa mengklaim memahami fenomena.
-- `03-STORY/CHAPTER-05-THE-FIRST-MARK.md` dibuat sebagai DRAFT / PROPOSAL; Mara Voss menunjukkan kemampuan penghalang dan tanda fisik saat menyelamatkan warga. LEAX mengarsipkan rekaman kejadian, sementara asal tanda dan mekanisme kekuatan tetap misteri.
-- `03-STORY/CHAPTER-06-FIVE-BEFORE-HIM.md` dibuat sebagai DRAFT / PROPOSAL; laporan empat awakened lain diperkenalkan melalui arsip kasus. Urutan lima kasus dijelaskan sebagai urutan dokumentasi, bukan peringkat kekuatan atau jumlah total awakened.
+- `03-STORY/CHAPTER-03-CONVENTIONAL-RESPONSE.md` dibuat sebagai DRAFT / PROPOSAL; aparat dan militer berusaha merespons makhluk yang tidak dapat dihentikan secara efektif oleh persenjataan modern.
+- `03-STORY/CHAPTER-04-NO-RELIABLE-FOOTAGE.md` dibuat sebagai DRAFT / PROPOSAL; krisis informasi berkembang melalui rekaman palsu, penipuan, klaim tanpa bukti, dan upaya pengarsipan bukti.
+- `03-STORY/CHAPTER-05-THE-FIRST-MARK.md` dibuat sebagai DRAFT / PROPOSAL; Mara Voss menunjukkan kemampuan penghalang dan tanda fisik saat melindungi warga dari makhluk dungeon.
+- `03-STORY/CHAPTER-06-FIVE-BEFORE-HIM.md` dibuat sebagai DRAFT / PROPOSAL; laporan empat awakened lain diperkenalkan melalui arsip kasus. Urutan lima kasus dijelaskan sebagai urutan dokumentasi, bukan peringkat atau jumlah total awakened.
+- `03-STORY/CHAPTER-07-NUMBER-SIX.md` dibuat sebagai DRAFT / PROPOSAL; LEAX turun tangan dalam insiden Threshold, memperlihatkan tanda di telapak tangan, manifestasi IMAGINATION, manipulasi ruang, teleportasi, dan sifat untouchable. Ia tercatat sebagai Case 06 berdasarkan urutan arsip, bukan jumlah total awakened. Asal tanda dan dungeon tetap misteri.
