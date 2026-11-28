@@ -50,3 +50,11 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Membuat `03-STORY/ACT-STRUCTURE.md` sebagai kerangka PROPOSAL empat act prekuel.
 - Memperbarui PROJECT-STATUS dan memverifikasi ketiga dokumen baru.
 - Seluruh detail ciptaan asisten tetap PROPOSAL, bukan canon.
+
+
+## 2026-11-29 — Dungeon field archive and LEAX channel
+- Membuat `02-WORLD/MONSTER-ENCYCLOPEDIA.md` berisi enam spesies monster rancangan dengan klasifikasi, perilaku, respons, dan status bukti.
+- Membuat `02-WORLD/DUNGEON-CASEFILE-001.md` sebagai rancangan insiden Threshold awal.
+- Membuat `01-CHARACTERS/LEAX-YOUTUBE-CHANNEL.md` untuk konsep channel, format video, standar bukti, evolusi audiens, dan konflik.
+- Memperbarui status proyek dan memverifikasi ketiga dokumen.
+- Seluruh monster, nama, lokasi, perilaku, dan detail insiden tetap PROPOSAL.
