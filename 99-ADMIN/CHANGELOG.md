@@ -120,3 +120,13 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - LEAX mulai menyusun arsip dengan pemisahan sumber jelas, repost, rekaman palsu/menyesatkan, dan materi belum terverifikasi.
 - Mengakhiri bab dengan rekaman calon Threshold kedua yang belum dapat dipastikan.
 - Memperbarui PROJECT-STATUS. Semua adegan, akun, kelompok, dan detail peristiwa tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 05 draft
+- Membuat `03-STORY/CHAPTER-05-THE-FIRST-MARK.md` sebagai draft prosa lanjutan Act I.
+- Menggunakan Mara Voss dan kemampuan Bastion dari roster The First Six sebagai rancangan karakter, bukan canon.
+- Memperlihatkan seorang individu menghasilkan penghalang saat melindungi warga dari makhluk dungeon; tanda fisik bercahaya terlihat di area dada.
+- Memperkenalkan istilah "Awakened" sebagai istilah yang mulai digunakan publik dalam cerita, masih berstatus PROPOSAL.
+- Tidak menetapkan bahwa Mara adalah orang pertama di dunia yang mengalami kebangkitan; hanya salah satu kasus awal yang terdokumentasi.
+- LEAX tetap menjadi pengamat dan pengarsip. Asal tanda, mekanisme kekuatan, dan hubungannya dengan Threshold tidak dijelaskan.
+- Memperbarui PROJECT-STATUS. Semua adegan dan detail karakter tetap DRAFT / PROPOSAL.
