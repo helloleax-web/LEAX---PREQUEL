@@ -24,14 +24,14 @@
 - Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
 - Konsep channel YouTube LEAX.
 - Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
-- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 15.
+- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 16.
 - Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
 ## Next Action
-1. Lanjutkan Chapter 16 dengan mencari sumber penamaan awal CAM-02, bukan sekadar petugas yang mencatatnya.
-2. Lacak asal label melalui arsip dan rantai dokumentasi tanpa langsung membuka identitas pengirim anonim.
-3. Pertahankan batas bukti: CAM-02 masih berupa entri sumber yang tidak teridentifikasi, bukan kamera atau entitas yang sudah terbukti.
-4. Pertahankan chemistry komedi LEAX dan sabit, serta kerja sama independen dengan tim koordinasi.
+1. Lanjutkan Chapter 17 dengan menyelidiki alasan posisi CAM-02 ditempatkan di area tanpa garis pandang langsung ke Threshold.
+2. Cari lampiran sketsa manual awal dan rekonstruksi metode pengamatan tanpa menganggap posisi itu pernah ditempati seseorang.
+3. Telusuri bagaimana penanda sudut masuk ke log digital sebagai entri sumber.
+4. Pertahankan misteri berbasis bukti, chemistry komedi duo, dan status LEAX sebagai pengamat independen.
 
 ## Continuity Watch
 - Kehancuran peradaban Bumi tidak berarti seluruh kehidupan musnah.
