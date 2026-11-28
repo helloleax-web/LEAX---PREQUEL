@@ -198,3 +198,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - DUNGEON FILES menerbitkan analisis dengan label CONFIRMED, OBSERVED, THEORY, dan UNVERIFIED; klaim sensasional yang memotong konteks dikoreksi.
 - Dua kiriman rekaman baru masuk sebagai UNVERIFIED. Pesan anonim di akhir bab memberi petunjuk baru tentang sudut pengamatan Threshold, tanpa menjelaskan maksudnya.
 - Memperbarui PROJECT-STATUS. Semua rekaman, pengirim, dialog, dan peristiwa baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 13 draft
+- Membuat `03-STORY/CHAPTER-13-DONT-LOOK-AT-THE-DOOR.md` sebagai DRAFT / PROPOSAL.
+- LEAX dan sabitnya memeriksa tiga file anonim dan membandingkannya dengan rekaman Threshold lain.
+- Menemukan pantulan yang tidak biasa pada beberapa rekaman, tanpa menganggapnya sebagai bukti pasti ruang atau entitas lain.
+- LEAX berkoordinasi dengan Rina; pusat koordinasi mempertimbangkan prosedur dokumentasi multi-sudut.
+- Satu frame memperlihatkan bentuk menyerupai kamera kedua dari posisi yang tidak cocok dengan kamera perekam. Pengirim anonim memperingatkan bahwa mereka sudah terlalu dekat.
+- Memperbarui PROJECT-STATUS. Identitas pengirim, lokasi, dan mekanisme fenomena tetap belum diketahui; semua detail baru berstatus DRAFT / PROPOSAL.
