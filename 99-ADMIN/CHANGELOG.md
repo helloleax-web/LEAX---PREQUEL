@@ -243,3 +243,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Threshold menunjukkan perubahan selama pemeriksaan. LEAX mengevakuasi petugas pemeliharaan yang terjebak oleh pintu servis tanpa mengubah konflik menjadi ancaman fisik bagi LEAX.
 - Pengirim anonim memperingatkan agar manusia tidak dikirim ke titik CAM-02 dan menyarankan penggunaan sesuatu yang bukan manusia.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 18 draft
+- Membuat `03-STORY/CHAPTER-18-THE-ONE-WHO-LOOKS-BACK.md` sebagai DRAFT / PROPOSAL.
+- Uji terbatas dilakukan pada Threshold aktif dengan koordinasi Rina dan Naufal; tidak ada manusia ditempatkan di titik CAM-02.
+- Sabit hidup LEAX menjadi pengamat non-manusia. Ia melaporkan melihat pintu biasa dari titik CAM-02, termasuk saat membelakangi Threshold, serta mendengar langkah dari balik pintu.
+- Rekaman dan perangkat di titik utama tidak menangkap pintu atau suara tersebut. LEAX tidak dapat mereplikasi pengamatan itu dalam pemeriksaan tambahan.
+- Pengirim anonim mengetahui laporan langkah yang tidak terekam dan memperingatkan agar pintu tidak dibuka. Tidak ada upaya membuka atau memasuki pintu.
+- Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
