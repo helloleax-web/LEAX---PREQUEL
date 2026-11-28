@@ -77,3 +77,10 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Membuat `02-WORLD/ICONIC-DUNGEON-001.md` untuk rancangan The Sunken Station.
 - Membuat `03-STORY/ACT-I-CHAPTER-OUTLINE.md` berisi outline rinci 10 bab Act I.
 - Memperbarui status proyek dan memverifikasi ketiga dokumen.
+
+
+## 2026-11-29 — Comedy tone and scythe personality clarification
+- Kreator menetapkan bahwa kepribadian sabit hidup kurang lebih sebelas-dua belas dengan LEAX; mereka sefrekuensi dan sama-sama cocok untuk humor.
+- Merevisi konsep sabit agar tidak menjadi karakter dingin/sinis yang berlawanan dengan LEAX.
+- Memperjelas genre komedi dalam struktur cerita dan dinamika duo LEAX-sabit.
+- Memperbarui PROJECT-STATUS.
