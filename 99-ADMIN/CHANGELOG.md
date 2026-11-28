@@ -10,3 +10,11 @@
 
 ## Aturan changelog
 Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOSAL/CANON), dan keputusan kreator yang menjadi dasar pengesahan.
+
+
+## 2026-11-29 — Dungeon framework and LEAX's YouTube channel
+- Memasukkan informasi kreator bahwa LEAX memiliki channel YouTube untuk membahas dungeon, jenis monster, kelemahan, dan temuan di dalam dungeon.
+- Membuat `02-WORLD/DUNGEON-SYSTEM.md` sebagai kerangka PROPOSAL untuk Threshold, ruang dungeon, ekologi monster, tingkat ancaman, respons manusia, dan dokumentasi lapangan.
+- Menambahkan channel kerja `DUNGEON FILES` sebagai placeholder, bukan nama final.
+- Memperbarui profil LEAX dan status proyek.
+- Tidak menetapkan asal dungeon atau menghubungkannya dengan Abstract Existence.
