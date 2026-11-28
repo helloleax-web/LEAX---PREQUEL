@@ -71,3 +71,13 @@ Pembagian ini alat kerja, bukan kronologi canon final.
 Jangan mengunci jarak waktu menuju era fantasi, mekanisme terbentuknya dunia sekarang, pola penyintas, hubungan kehancuran Bumi dengan Great War, asal-usul NVR AGAIN/Resonansi Hitam/13 Prasasti, atau keadaan LEAX setelah Great War.
 
 Semua rincian baru berstatus PROPOSAL atau DRAFT sampai disahkan kreator.
+
+## Tambahan karakter: minat bersama LEAX dan sabit
+**Fakta kreator:** LEAX dan sabit hidupnya sama-sama sangat menyukai internet, anime, dan game dari HoYoverse.
+
+Implikasi penulisan:
+- Minat digital dan pop culture menjadi bagian rutin dari keseharian duo ini.
+- Mereka dapat membahas anime, bermain game, mengikuti hal-hal di internet, atau berdebat soal karakter dan cerita.
+- Kesamaan minat memperkuat chemistry mereka dan memberi sumber komedi yang tidak selalu berkaitan dengan dungeon atau pertarungan.
+- Referensi karya nyata dapat digunakan secara natural sebagai bagian dari latar Bumi modern. Jangan mengubah karakter fiksi atau lore game menjadi fakta dunia cerita tanpa alasan naratif.
+- Judul favorit, karakter favorit, dan kebiasaan spesifik mereka belum ditetapkan.
