@@ -102,3 +102,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - LEAX menyaksikan kejadian melalui internet; ia belum turun tangan dan belum memperlihatkan kekuatannya.
 - Lokasi, tanggal, saksi, dan identitas makhluk tetap tidak ditetapkan. Insiden ini tidak diklaim sebagai Threshold pertama di seluruh dunia.
 - Memperbarui PROJECT-STATUS. Seluruh adegan dan dialog baru berstatus DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 03 draft
+- Membuat `03-STORY/CHAPTER-03-CONVENTIONAL-RESPONSE.md` sebagai draft prosa lanjutan Act I.
+- Memperlihatkan respons polisi, tim medis, unit bersenjata, tank, dan dukungan udara terhadap makhluk dari Threshold.
+- Mengikuti fakta kreator bahwa senjata modern seperti tank dan pesawat tidak efektif terhadap sebagian besar monster; penyebabnya tidak dijelaskan atau dikunci.
+- LEAX tetap mengamati melalui internet dan mulai mengarsipkan rekaman insiden.
+- Mengakhiri bab dengan laporan visual Threshold lain, tanpa menetapkan pola atau jumlah kemunculannya.
+- Memperbarui PROJECT-STATUS. Semua adegan dan detail insiden tetap DRAFT / PROPOSAL.
