@@ -64,3 +64,9 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Menambahkan fakta kreator bahwa senjata favorit LEAX adalah sabit besar (great scythe).
 - Desain, nama, material, dan detail khusus senjata diserahkan untuk dikembangkan sebagai PROPOSAL.
 - Memperbarui profil karakter dan status proyek.
+
+
+## 2026-11-29 — Living scythe clarification
+- Kreator menetapkan bahwa sabit besar favorit LEAX adalah senjata hidup.
+- Bentuk kehidupan/kesadaran, kepribadian, komunikasi, asal-usul, dan kemampuan khusus masih OPEN QUESTION.
+- Memperbarui profil karakter dan status proyek.
