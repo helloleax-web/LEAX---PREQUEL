@@ -207,3 +207,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - LEAX berkoordinasi dengan Rina; pusat koordinasi mempertimbangkan prosedur dokumentasi multi-sudut.
 - Satu frame memperlihatkan bentuk menyerupai kamera kedua dari posisi yang tidak cocok dengan kamera perekam. Pengirim anonim memperingatkan bahwa mereka sudah terlalu dekat.
 - Memperbarui PROJECT-STATUS. Identitas pengirim, lokasi, dan mekanisme fenomena tetap belum diketahui; semua detail baru berstatus DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 14 draft
+- Membuat `03-STORY/CHAPTER-14-THE-CAMERA-THAT-WASNT-THERE.md` sebagai DRAFT / PROPOSAL.
+- LEAX menindaklanjuti petunjuk anonim melalui Rina dan berbicara dengan Damar, mantan petugas pencatat perangkat.
+- Memverifikasi bahwa label CAM-02 muncul dalam dua catatan sesi berbeda, sementara inventaris tidak mencatat kamera kedua dan tidak ada video CAM-02 yang dapat dibuka.
+- Menegaskan Damar bukan pengirim anonim. Pesan baru ke alamat pribadi LEAX menyatakan CAM-02 bukan kamera.
+- Tidak menetapkan makna CAM-02, identitas pengirim, atau hubungan antara catatan dan pantulan sebagai fakta. Semua perkembangan tetap DRAFT / PROPOSAL.
+- Memperbarui PROJECT-STATUS.
