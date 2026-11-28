@@ -10,6 +10,7 @@
 - Fondasi awal proyek sudah tersedia.
 - Profil inti LEAX kini telah diisi berdasarkan keterangan langsung kreator.
 - Kemampuan LEAX memanipulasi internet telah dicatat, termasuk memunculkan teks pada layar publik seperti billboard elektronik/videotron; detail cakupan dan mekanisme masih OPEN QUESTION.
+- LEAX memiliki ruang dimensi pribadi untuk menyimpan barang, termasuk jajanan. Teleportasi dan manipulasi ruang adalah kemampuan favoritnya; rincian ruang dan mekanismenya masih OPEN QUESTION.
 - Peran LEAX sebagai kreator channel YouTube yang membahas dungeon, monster, kelemahan, dan temuan lapangan telah dicatat.
 - Dokumen desain awal sistem dungeon telah dibuat sebagai PROPOSAL.
 - Konsep multiverse dan LEAX alternatif disimpan sebagai konsep parkir di `99-ADMIN/OPEN-QUESTIONS.md`; bukan canon dan bukan fokus pengerjaan saat ini.
