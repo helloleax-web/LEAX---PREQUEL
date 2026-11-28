@@ -92,7 +92,9 @@ Nama final kekuatan, mekanisme manifestasi, jangkauan, biaya penggunaan, aturan 
 
 ## 6C. Senjata favorit
 - Senjata favorit LEAX adalah sabit besar (great scythe).
-- Desain visual, nama, material, ukuran, dan detail khusus senjata belum ditentukan; pengembangan desain diserahkan kepada asisten sebagai proposal.
+- Sabit tersebut hidup; ini merupakan fakta dari kreator.
+- Desain visual, nama, material, ukuran, bentuk kehidupan/kesadaran, kepribadian, cara berkomunikasi, asal-usul, dan kemampuan khususnya belum ditentukan.
+- Pengembangan detail sabit diserahkan kepada asisten sebagai proposal, tetapi sifatnya sebagai senjata hidup tidak boleh diubah.
 - Sabit ini dapat dikembangkan sebagai senjata ikonik yang sering ia pilih, tanpa menyiratkan bahwa ia membutuhkan senjata tersebut untuk menggunakan IMAGINATION.
 
 ## 7. Pertahanan dan sifat untouchable
@@ -135,7 +137,7 @@ Prekuel tidak boleh mengarang jarak waktu, mekanisme perpindahan, proses terbent
 - Nama dan identitas lima awakened pertama sebelum LEAX.
 - Sebutan untuk kelompok awakened generasi pertama.
 - Nama resmi kekuatan imajinasi dan aturan rinci manifestasinya.
-- Nama, desain final, material, dan kemampuan khusus sabit favorit LEAX.
+- Nama, desain final, material, bentuk kehidupan/kesadaran, kepribadian, cara berkomunikasi, asal-usul, dan kemampuan khusus sabit hidup favorit LEAX.
 - Bentuk, ukuran, kapasitas, aturan waktu, akses, dan karakteristik ruang dimensi pribadi LEAX.
 - Rincian mekanisme teleportasi dan manipulasi ruang.
 - Cakupan, mekanisme, jangkauan, dan batas manipulasi internet.
