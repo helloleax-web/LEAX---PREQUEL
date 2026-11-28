@@ -10,6 +10,7 @@
 - Fondasi awal proyek sudah tersedia.
 - Profil inti LEAX kini telah diisi berdasarkan keterangan langsung kreator.
 - Dokumen proposal roster The First Six, respons global terhadap dungeon, dan struktur empat act cerita telah dibuat.
+- Database enam monster awal, case file Threshold pertama, dan konsep channel YouTube LEAX telah ditambahkan sebagai PROPOSAL.
 - Kemampuan LEAX memanipulasi internet telah dicatat, termasuk memunculkan teks pada layar publik seperti billboard elektronik/videotron; detail cakupan dan mekanisme masih OPEN QUESTION.
 - LEAX memiliki ruang dimensi pribadi untuk menyimpan barang, termasuk jajanan. Teleportasi dan manipulasi ruang adalah kemampuan favoritnya; rincian ruang dan mekanismenya masih OPEN QUESTION.
 - Peran LEAX sebagai kreator channel YouTube yang membahas dungeon, monster, kelemahan, dan temuan lapangan telah dicatat.
@@ -34,16 +35,18 @@
 
 ## Pending
 - [x] Susun kerangka awal struktur dungeon, lingkungan, perilaku monster, tingkat ancaman, dan respons manusia sebagai PROPOSAL.
-- [ ] Kembangkan beberapa hipotesis asal dungeon sebagai PROPOSAL dan tentukan strategi pengungkapan misterinya.
+- [x] Membuat case file insiden Threshold pertama sebagai PROPOSAL.
+- [x] Membuat enam entri awal monster sebagai PROPOSAL; kelemahan dan perilaku belum canon.
+- [ ] Kembangkan hipotesis asal dungeon sebagai PROPOSAL dan strategi pengungkapan misterinya.
 - [x] Membuat roster proposal The First Six, termasuk lima karakter rancangan dan posisi LEAX sebagai nomor enam.
-- [ ] Kembangkan channel YouTube LEAX sebagai arsip informasi dungeon dan bagian dari perkembangan reputasinya.
+- [x] Membuat konsep channel YouTube LEAX, format konten, standar bukti, dan potensi konflik sebagai PROPOSAL.
 - [x] Menyusun rancangan respons global, lembaga koordinasi, dan unit respons lokal sebagai PROPOSAL.
 - [ ] Lengkapi kehidupan personal LEAX dan tokoh pendukung.
 - [x] Membuat struktur empat act awal sebagai PROPOSAL; outline bab/episode masih perlu dikembangkan.
 - [ ] Tulis ulang prolog setelah fondasi pembuka disepakati.
 
 ## Next Action
-**Langkah berikutnya:** kembangkan asal-usul dungeon sebagai misteri bertahap, desain dungeon dan monster ikonik, lalu buat arc awal secara rinci. Jaga semua tambahan baru tetap berstatus PROPOSAL sampai disahkan kreator.
+**Langkah berikutnya:** kembangkan dungeon ikonik pertama secara rinci, rancang asal-usul Threshold sebagai misteri bertahap, lalu pecah Act I menjadi bab/episode. Jaga semua tambahan baru tetap berstatus PROPOSAL sampai disahkan kreator.
 
 ## Handoff Notes
 Baca `START-HERE.md`, dokumen status ini, dan profil `01-CHARACTERS/LEAX.md`. Keterangan kreator tentang LEAX harus dipertahankan. Detail yang belum diberikan jangan diperlakukan sebagai fakta. Konsep multiverse/LEAX alternatif tetap diparkir.
