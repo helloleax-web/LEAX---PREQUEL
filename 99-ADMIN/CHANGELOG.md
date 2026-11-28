@@ -260,3 +260,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Uji terbatas dengan tiga label administratif menghasilkan petunjuk: pesan anonim menyebut PAPERCLIP, label yang hanya dibagikan kepada Kelompok B.
 - Menjaga hasil sebagai petunjuk jalur informasi, bukan bukti identitas pengirim atau bukti bahwa klaim pengirim tentang pengetahuan sebelumnya benar.
 - Mempertahankan larangan membuka pintu CAM-02 dan memperbarui PROJECT-STATUS. Semua adegan, label, dan tokoh pendukung tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 20 draft
+- Membuat `03-STORY/CHAPTER-20-BEFORE-THE-COPY.md` sebagai DRAFT / PROPOSAL.
+- Menelusuri dokumen induk yang memuat label PAPERCLIP; label sudah tercantum sebelum salinan Kelompok B dibagikan.
+- Menemukan akun layanan ARCHIVE-SYNC memproses dokumen induk dan membuat indeks teks sebelum distribusi.
+- Menjaga temuan sebagai kemungkinan jalur akses, bukan bukti bahwa akun layanan atau pengelolanya adalah pengirim anonim.
+- Melanjutkan dokumentasi DUNGEON FILES melalui rekaman fasilitas logistik yang masih UNVERIFIED.
+- Memperbarui PROJECT-STATUS. Semua tokoh, sistem, dan kejadian tambahan tetap DRAFT / PROPOSAL.
