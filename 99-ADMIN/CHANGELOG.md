@@ -42,3 +42,11 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 ## 2026-11-29 — Food preservation in personal dimension
 - Menetapkan berdasarkan keterangan kreator bahwa jajanan yang disimpan LEAX di ruang dimensinya tidak akan basi.
 - Memperbarui profil karakter dan status proyek.
+
+
+## 2026-11-29 — First worldbuilding expansion
+- Membuat `01-CHARACTERS/FIRST-SIX.md` sebagai roster PROPOSAL enam awakened awal; lima karakter pertama masih rancangan, sedangkan posisi dan tanda LEAX mengikuti fakta kreator.
+- Membuat `02-WORLD/GLOBAL-RESPONSE.md` untuk merancang respons masyarakat, pemerintah, ilmuwan, dan koordinasi internasional terhadap dungeon.
+- Membuat `03-STORY/ACT-STRUCTURE.md` sebagai kerangka PROPOSAL empat act prekuel.
+- Memperbarui PROJECT-STATUS dan memverifikasi ketiga dokumen baru.
+- Seluruh detail ciptaan asisten tetap PROPOSAL, bukan canon.
