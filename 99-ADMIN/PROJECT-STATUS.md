@@ -24,13 +24,13 @@
 - Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
 - Konsep channel YouTube LEAX.
 - Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
-- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 27.
+- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 28.
 - Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
 ## Next Action
-1. Lanjutkan Chapter 28 dengan menelusuri dokumen atau versi prosedur yang mendahului lampiran MNT-04; pesan anonim menyatakan lampiran tersebut bukan laporan pertama.
-2. Telusuri arti “Third position not used” melalui revisi prosedur dan katalog arsip, bukan dengan menempatkan orang di titik yang belum dipahami.
-3. Verifikasi tanggal, penulis, sumber cahaya, serta konteks sketsa dua garis bayangan sebelum menghubungkannya dengan fenomena masa kini.
+1. Lanjutkan Chapter 29 dengan menelusuri apakah ada laporan, keluhan shift, atau catatan pemeliharaan yang lebih tua daripada MNT-04 / PRELIMINARY OBSERVATION / 00.
+2. Periksa catatan penggantian lampu dan konfigurasi pencahayaan sebelum/sesudah pengamatan awal; jangan menganggap penggantian lampu sebagai penyebab atau awal fenomena.
+3. Verifikasi konteks historis laporan awal melalui sumber independen dan jaga identitas teknisi sesuai kebutuhan arsip.
 4. Jangan membuka pintu ruang pemeliharaan atau mengirim orang ke sisi dalam untuk menguji hipotesis.
 5. Teruskan DUNGEON FILES dan chemistry komedi LEAX-sabit tanpa mengorbankan ketelitian dokumentasi.
 
@@ -79,3 +79,4 @@
 - `03-STORY/CHAPTER-25-DIRECTION-IS-NOT-ORIGIN.md` dibuat sebagai DRAFT / PROPOSAL; pemeriksaan distribusi menunjukkan lima penerima tercatat memperoleh frame mentah, tetapi informasi juga mungkin berpindah lewat percakapan langsung. Pengirim anonim mengirim koreksi setelah tim membahas orientasi bayangan, tanpa membuktikan bagaimana ia mengetahui analisis tersebut. Pengukuran ulang menunjukkan pangkal dan ujung bentuk belum dapat dipastikan karena perspektif. Foto arsip pemeliharaan memperlihatkan penanda posisi teknisi untuk pemeriksaan pintu dari dua sisi sebelum insiden bayangan; tujuan pemeriksaan lama belum diketahui.
 - `03-STORY/CHAPTER-26-THE-INSPECTION-FROM-BOTH-SIDES.md` dibuat sebagai DRAFT / PROPOSAL; arsip lama mengungkap prosedur pemeriksaan pintu dari dua sisi setelah dua teknisi mencatat kondisi berbeda pada pintu tertutup. Setelah teknisi bertukar posisi, perbedaan tetap mengikuti sisi pengamatan. Catatan tangan meminta pemeriksaan dihentikan dan melarang pintu dibuka. Daftar pemindahan arsip menunjukkan lampiran fisik MNT-04 / INCIDENT NOTE / 03 belum dipindai. Pengirim anonim memperingatkan agar jawaban tidak dicari dari sisi dalam.
 - `03-STORY/CHAPTER-27-THE-ENVELOPE-THAT-WASNT-SCANNED.md` dibuat sebagai DRAFT / PROPOSAL; lampiran fisik MNT-04 ditemukan dan didokumentasikan melalui prosedur arsip. Sketsa serta catatan menyebut dua garis bayangan pada kedua sisi pintu dalam satu sesi, meskipun hanya satu sumber cahaya tercatat. Dokumen utama menyebut pemeriksaan dipicu ketidaksesuaian indikator pintu dan pengamatan visual. Kolom “Third position not used” tercatat tanpa penjelasan; pesan anonim menyatakan lampiran tersebut bukan laporan pertama. Penyebab fenomena dan hubungannya dengan insiden masa kini belum terbukti.
+- `03-STORY/CHAPTER-28-THE-FIRST-REPORT.md` dibuat sebagai DRAFT / PROPOSAL; dokumen PRELIMINARY OBSERVATION / 00 mencatat satu garis tambahan dari sisi koridor selama sekitar sebelas detik. Sketsa menjelaskan posisi C sebagai titik observasi yang tidak digunakan karena garis pandangnya terhalang, bukan bukti adanya pengamat ketiga. Revisi prosedur menambahkan pencatatan terpisah, dokumentasi cahaya, dan larangan membuka pintu selama perbedaan visual tercatat. Lampu koridor tercatat diganti beberapa jam sebelum pengamatan, tetapi pesan anonim memperingatkan agar hal itu tidak dianggap sebagai awal kejadian.
