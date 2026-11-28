@@ -86,3 +86,11 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Menambahkan minat tersebut ke profil masing-masing karakter dan Story Bible sebagai fakta kreator.
 - Menetapkan minat bersama ini sebagai sumber chemistry, obrolan, referensi pop culture, dan komedi keseharian.
 - Judul favorit, karakter favorit, dan kebiasaan spesifik tetap OPEN QUESTION.
+
+
+## 2026-11-29 — Chapter 01 draft
+- Membuat `03-STORY/CHAPTER-01-NIGHT-PERSON.md` sebagai draft prosa pembuka Act I.
+- Bab memperkenalkan rutinitas malam LEAX, efek matahari pada vampir, hip-hop, anime, game HoYoverse, dan kebiasaan internet.
+- Menggunakan video pintu misterius sebagai hook menuju Chapter 02.
+- Sabit hidup belum dimunculkan agar waktu dan alasan perkenalannya tidak diasumsikan sebelum dikembangkan.
+- Memperbarui PROJECT-STATUS. Seluruh adegan dan dialog baru berstatus DRAFT / PROPOSAL.
