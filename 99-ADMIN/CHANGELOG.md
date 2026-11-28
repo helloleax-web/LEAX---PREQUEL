@@ -30,3 +30,10 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Memperjelas kemampuan manipulasi internet LEAX: ia dapat memunculkan teks pada layar digital publik seperti billboard elektronik dan videotron.
 - Gaya kemunculannya dapat terlihat seperti peretasan layar; skala, jangkauan, dan mekanisme teknis tetap OPEN QUESTION.
 - Memperbarui profil karakter dan status proyek.
+
+
+## 2026-11-29 — Personal dimension and spatial abilities
+- Menambahkan informasi kreator bahwa LEAX memiliki ruang dimensi pribadi.
+- LEAX menyukai teleportasi dan manipulasi ruang; ia menyimpan barang termasuk jajanan di ruang dimensinya.
+- Detail ukuran, kapasitas, aturan akses/waktu, dan mekanisme teleportasi/manipulasi ruang tetap OPEN QUESTION.
+- Memperbarui profil karakter dan status proyek.
