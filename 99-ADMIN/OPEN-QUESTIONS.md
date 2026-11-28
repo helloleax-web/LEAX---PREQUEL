@@ -41,6 +41,18 @@ Daftar ini mencatat keputusan yang belum ditetapkan. Tidak ada jawaban yang menj
 - [ ] Bagaimana menjaga jarak waktu tetap UNKNOWN?
 - [ ] Misteri apa yang harus tetap terbuka?
 
+## Multiverse dan LEAX alternatif — KONSEP PARKIR
+Bagian ini adalah gagasan pengembangan, bukan canon dan belum menjadi komitmen untuk membuat saga atau cerita tersendiri.
+
+- [ ] Entitas yang menghancurkan peradaban Bumi dalam *The Dancing Demon* mungkin merupakan versi LEAX dari universe lain.
+- [ ] LEAX alternatif tersebut dibayangkan tidak memiliki moral seperti LEAX utama.
+- [ ] Dua kemungkinan karakterisasi masih terbuka: (B) awalnya mirip LEAX utama lalu berubah akibat suatu peristiwa; atau (C) berkembang menjadi eksistensi yang jauh melampaui manusia. Kemungkinan B dan C juga dapat menjadi tahapan dalam satu perjalanan.
+- [ ] Judul kerja untuk kemungkinan cerita khusus: *The Other LEAX*.
+- [ ] Belum diputuskan apakah konsep ini akan menjadi spin-off, bagian dari saga multiverse, atau hanya menjadi misteri dalam *The Dancing Demon*.
+- [ ] Belum ditentukan hubungan sebenarnya antara LEAX alternatif dan Abstract Existence dalam canon utama.
+- [ ] Jangan menganggap identitas entitas, motivasi, asal universe, mekanisme kehancuran, atau hubungan kedua LEAX sudah terkonfirmasi.
+- [ ] Jika dikembangkan, konsep multiverse harus menjaga misteri dan kontinuitas canon utama. Jangan menjadikannya jawaban instan untuk semua misteri.
+
 ## Format
 - [ ] Novel, serial bab, atau format lain?
 - [ ] Sudut pandang orang pertama atau ketiga?
