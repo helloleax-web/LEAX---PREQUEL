@@ -24,3 +24,9 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Menambahkan kemampuan manipulasi internet berdasarkan informasi langsung kreator.
 - Mekanisme, cakupan, jangkauan, dan batasnya tetap OPEN QUESTION; tidak disamakan otomatis dengan kendali atas seluruh teknologi atau sistem offline.
 - Memperbarui profil karakter LEAX.
+
+
+## 2026-11-29 — Public display manifestation
+- Memperjelas kemampuan manipulasi internet LEAX: ia dapat memunculkan teks pada layar digital publik seperti billboard elektronik dan videotron.
+- Gaya kemunculannya dapat terlihat seperti peretasan layar; skala, jangkauan, dan mekanisme teknis tetap OPEN QUESTION.
+- Memperbarui profil karakter dan status proyek.
