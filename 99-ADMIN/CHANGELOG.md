@@ -70,3 +70,10 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Kreator menetapkan bahwa sabit besar favorit LEAX adalah senjata hidup.
 - Bentuk kehidupan/kesadaran, kepribadian, komunikasi, asal-usul, dan kemampuan khusus masih OPEN QUESTION.
 - Memperbarui profil karakter dan status proyek.
+
+
+## 2026-11-29 — Living scythe, iconic dungeon, and Act I outline
+- Membuat `01-CHARACTERS/LIVING-SCYTHE.md` sebagai konsep PROPOSAL untuk sabit hidup favorit LEAX. Nama kerja Vesper, desain, kepribadian, komunikasi, dan kemampuan belum canon.
+- Membuat `02-WORLD/ICONIC-DUNGEON-001.md` untuk rancangan The Sunken Station.
+- Membuat `03-STORY/ACT-I-CHAPTER-OUTLINE.md` berisi outline rinci 10 bab Act I.
+- Memperbarui status proyek dan memverifikasi ketiga dokumen.
