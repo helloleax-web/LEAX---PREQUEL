@@ -40,6 +40,7 @@ Belum ditentukan apakah ia terlahir sebagai vampir, berubah menjadi vampir, atau
 - Tidak terlalu patuh pada aturan.
 - Cenderung bertindak sesuka hati dan tidak suka dikekang.
 - Suka berjoget ketika mendengar musik hip-hop.
+- Memiliki channel YouTube yang membahas dungeon secara informatif: jenis dungeon, monster, kelemahan, dan berbagai hal yang ditemukan di dalam dungeon.
 - Saat berjoget, ia melakukan gestur tangan/gang sign khas ciptaannya sendiri.
 - Bentuk gestur tersebut belum diberikan kreator dan tidak boleh dirancang seolah-olah sudah final.
 
@@ -97,6 +98,12 @@ Nama organisasi, istilah resmi untuk hero, sistem peringkat, gelar, reputasi pub
 - Perjalanan dari kehidupan Bumi modern dalam prekuel menuju kemunculan LEAX pada era Great War belum dijelaskan.
 
 Prekuel tidak boleh mengarang jarak waktu, mekanisme perpindahan, proses terbentuknya dunia fantasi, jumlah penyintas, atau hubungan kehancuran Bumi dengan Great War. Semua itu tetap UNKNOWN sampai ditetapkan kreator.
+
+## 10A. Channel YouTube — dokumentasi dungeon
+- LEAX membagikan informasi seputar dungeon melalui channel YouTube miliknya.
+- Topik yang dibahas mencakup jenis dungeon, monster, kelemahan monster, dan hal-hal lain yang ditemukan di dalam dungeon.
+- Channel ini menjadi salah satu cara LEAX menyebarkan pengetahuan dungeon kepada publik.
+- Nama channel, gaya penyampaian, format video, kapan channel dimulai, dan skala audiens masih OPEN QUESTION. Nama kerja sementara dalam dokumen dunia adalah DUNGEON FILES, bukan nama final.
 
 ## 11. OPEN QUESTIONS
 - Nama lengkap, tanggal lahir, tempat tinggal, kewarganegaraan, keluarga, pendidikan, dan pekerjaan.
