@@ -189,3 +189,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Sabit ikut dalam observasi; interaksi dengan petugas memperkuat dinamika komedi duo tanpa menetapkan nama atau asal-usulnya.
 - Observasi awal menemukan ketidaksesuaian antara pergerakan perangkat dan orientasi ruang di dalam Threshold. Tim menghentikan kegiatan sebelum memasukkan personel; fenomena tetap belum terjelaskan.
 - Memperbarui PROJECT-STATUS. Seluruh tokoh, lokasi, prosedur, dan kejadian baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 12 draft
+- Membuat `03-STORY/CHAPTER-12-FRAME-BY-FRAME.md` sebagai DRAFT / PROPOSAL.
+- LEAX dan sabitnya meninjau rekaman mentah observasi Threshold dan membahas beberapa kemungkinan tanpa mengunci penjelasan.
+- LEAX berkoordinasi dengan Rina untuk memastikan batas publikasi dan melindungi data operasional/personel.
+- DUNGEON FILES menerbitkan analisis dengan label CONFIRMED, OBSERVED, THEORY, dan UNVERIFIED; klaim sensasional yang memotong konteks dikoreksi.
+- Dua kiriman rekaman baru masuk sebagai UNVERIFIED. Pesan anonim di akhir bab memberi petunjuk baru tentang sudut pengamatan Threshold, tanpa menjelaskan maksudnya.
+- Memperbarui PROJECT-STATUS. Semua rekaman, pengirim, dialog, dan peristiwa baru tetap DRAFT / PROPOSAL.
