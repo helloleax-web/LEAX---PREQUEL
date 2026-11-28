@@ -24,14 +24,14 @@
 - Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
 - Konsep channel YouTube LEAX.
 - Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
-- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 21.
+- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 22.
 - Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
 ## Next Action
-1. Lanjutkan Chapter 22 dengan mengaudit konfigurasi lama LEGACY-REVIEW dan jalur akses panel pratinjau.
-2. Jangan menyimpulkan bahwa akun layanan lama atau pembaca cache adalah pengirim anonim; log historis tidak mencatat siapa yang melihat cache.
-3. Selidiki bagaimana pengirim mengetahui pembahasan pratinjau dalam rapat tertutup tanpa menganggap satu kemungkinan sebagai jawaban.
-4. Pertahankan larangan membuka pintu CAM-02 dan teruskan dokumentasi dungeon lain melalui DUNGEON FILES.
+1. Lanjutkan Chapter 23 dengan menelusuri permintaan akses transkrip pukul 03.11, penggunaan terminal bersama, dan kemungkinan ekspor atau penerusan file.
+2. Jangan menyimpulkan bahwa pemegang akun notulensi atau pengguna terminal adalah pengirim anonim; akses tercatat belum membuktikan pembacaan atau pengiriman.
+3. Pertahankan larangan membuka pintu CAM-02 dan jangan menganggap jalur kebocoran rapat berkaitan dengan fenomena pintu.
+4. Teruskan dokumentasi dungeon lain melalui DUNGEON FILES dan pertahankan chemistry komedi duo.
 
 ## Continuity Watch
 - Kehancuran peradaban Bumi tidak berarti seluruh kehidupan musnah.
@@ -70,3 +70,5 @@
 - `03-STORY/CHAPTER-20-BEFORE-THE-COPY.md` dibuat sebagai DRAFT / PROPOSAL; riwayat dokumen menunjukkan label PAPERCLIP sudah ada di dokumen induk sebelum salinan Kelompok B dibagikan. Akun layanan ARCHIVE-SYNC memproses dokumen dan membuat indeks teks. Belum ada bukti siapa yang mengakses indeks atau apakah jalur ini berkaitan dengan pengirim anonim. Chapter juga melanjutkan dokumentasi DUNGEON FILES melalui rekaman fasilitas logistik yang belum terverifikasi.
 
 - `03-STORY/CHAPTER-21-THE-ACCOUNT-NOBODY-OWNS.md` dibuat sebagai DRAFT / PROPOSAL; audit menemukan akun layanan lama LEGACY-REVIEW masih tercantum dalam izin panel pratinjau. Cache PAPERCLIP dibuat sebelum distribusi, tetapi log historis tidak mencatat siapa yang membacanya. Pengirim anonim kemudian mengetahui pembahasan pratinjau dalam rapat tertutup; sumber informasinya tetap belum diketahui.
+
+- `03-STORY/CHAPTER-22-THE-ROOM-WASNT-CLOSED.md` dibuat sebagai DRAFT / PROPOSAL; audit memastikan LEGACY-REVIEW tidak memiliki akses aktif. Pemeriksaan menemukan transkrip otomatis dari rapat tertutup yang membahas cache, serta satu permintaan akses melalui akun petugas notulensi dan terminal bersama. Ini membuka jalur kebocoran yang masuk akal, tetapi belum membuktikan siapa yang membaca atau mengirim informasi. Transkripsi otomatis dinonaktifkan sementara.
