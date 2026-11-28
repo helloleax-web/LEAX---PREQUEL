@@ -1,54 +1,50 @@
 # Project Status — PREQUEL LEAX
 
 **Last updated:** 2026-11-29  
-**Project phase:** Foundation / setup  
+**Project phase:** Character foundation / early development  
 **Status:** Active
 
 ## Current State
-
-- Repository PREQUEL telah dibuat dengan nama GitHub `LEAX---PREQUEL`.
-- Repository bersifat **Public** dan menggunakan branch `main`.
+- Repository PREQUEL: `LEAX---PREQUEL`, public, branch `main`.
 - Repository utama untuk referensi canon: [The Dancing Demon](https://github.com/helloleax-web/The-Dancing-Demon).
-- Dokumen fondasi awal PREQUEL sedang dibangun.
-- Belum ada pengesahan canon baru untuk prekuel.
+- Fondasi awal proyek sudah tersedia.
+- Profil inti LEAX kini telah diisi berdasarkan keterangan langsung kreator.
+- Konsep multiverse dan LEAX alternatif disimpan sebagai konsep parkir di `99-ADMIN/OPEN-QUESTIONS.md`; bukan canon dan bukan fokus pengerjaan saat ini.
 
 ## Completed
-
 - [x] Memastikan repository PREQUEL dapat diakses melalui integrasi GitHub.
-- [x] Memastikan repository bersifat public.
-- [x] Menetapkan GitHub sebagai sumber dokumentasi lintas sesi.
-- [x] Membuat panduan START HERE untuk memulai chat baru.
-- [x] Menetapkan prosedur handoff antarsesi.
-- [x] Menetapkan prinsip pemisahan canon utama dan proposal prekuel.
+- [x] Membuat panduan START HERE dan prosedur handoff antarsesi.
+- [x] Menetapkan pemisahan canon utama dan proposal prekuel.
+- [x] Mencatat profil inti LEAX: identitas dasar, vampir, penampilan, kebiasaan, kebangkitan keenam, tanda di telapak tangan, kekuatan imajinasi, pertahanan untouchable, pembatasan penyalahgunaan, dan julukan The Dancing Demon.
+- [x] Menyimpan konsep multiverse/LEAX alternatif sebagai konsep parkir, bukan canon.
 
 ## Current Decisions
-
-- Nama repository dipertahankan sebagai `LEAX---PREQUEL`; kreator menyetujui nama tersebut.
-- Proyek prekuel berdiri terpisah dari seri utama, tetapi wajib menjaga kontinuitas.
-- Asisten bertindak sebagai lead writer, worldbuilder, dan creative director.
-- Asisten diharapkan mengambil inisiatif dan tidak meminta persetujuan untuk setiap detail kecil.
-- Semua ide baru tetap PROPOSAL/DRAFT sampai disahkan kreator.
-- Cerita nyata dan naskah lengkap menjadi prioritas, bukan sekadar worldbuilding.
+- Nama repository tetap `LEAX---PREQUEL`.
+- Prekuel berdiri terpisah dari seri utama, tetapi wajib menjaga kontinuitas.
+- Asisten bertindak sebagai lead writer, worldbuilder, dan creative director serta mengambil inisiatif untuk detail kecil.
+- Keterangan langsung kreator menjadi dasar profil LEAX.
+- Ide pengembangan baru yang belum disahkan diberi status PROPOSAL/DRAFT.
+- Fokus saat ini adalah PREQUEL LEAX; konsep multiverse tidak dikembangkan dulu.
+- Kekuatan LEAX memang dirancang sangat fleksibel dan absurd. Jangan menciptakan batas palsu hanya untuk menyeimbangkan pertarungan.
 
 ## Pending
-
-- [ ] Lengkapi dokumen Story Bible, canon boundaries, timeline, karakter, dunia, dan entitas.
-- [ ] Susun outline naratif yang lebih rinci.
-- [ ] Kembangkan identitas dan kehidupan personal LEAX sebelum krisis.
-- [ ] Tentukan tokoh pendukung dan konflik emosional utama.
-- [ ] Revisi prolog setelah karakter LEAX lebih jelas.
+- [ ] Kembangkan struktur dunia modern setelah dungeon muncul.
+- [ ] Rancang asal dungeon sebagai proposal, tanpa mengunci canon sebelum kreator memilih.
+- [ ] Rancang sistem awakened, kelompok generasi pertama, tanda, dan urutan enam orang pertama.
+- [ ] Kembangkan organisasi hero dan sistem ranking.
+- [ ] Lengkapi kehidupan personal LEAX dan tokoh pendukung.
+- [ ] Bangun outline baru yang berpusat pada dungeon, awakened, dan perjalanan LEAX.
+- [ ] Tulis ulang prolog setelah fondasi pembuka disepakati.
 
 ## Next Action
-
-**Langkah berikutnya:** bangun fondasi karakter LEAX di Bumi modern—identitas sipil, rutinitas, kebutuhan personal, kelemahan, dan hubungan yang penting baginya. Buat opsi kreatif yang kuat sebagai PROPOSAL, lalu minta keputusan kreator hanya pada titik yang menentukan arah karakter.
+**Langkah berikutnya:** rancang kerangka kejadian awal dungeon muncul di Bumi modern. Buat beberapa penjelasan asal dungeon sebagai PROPOSAL, lalu pilih pendekatan yang paling cocok dengan misteri kosmik seri utama. Setelah itu susun kronologi kemunculan dungeon dan kebangkitan enam awakened pertama.
 
 ## Handoff Notes
-
-Saat sesi baru dimulai, baca `START-HERE.md` dan dokumen yang ditautkan. Jangan menganggap prolog atau struktur tiga bagian sebagai canon. Jangan menetapkan jarak waktu Bumi ke era fantasi, mekanisme kehancuran, jumlah penyintas, proses pembentukan dunia, atau hubungan kehancuran Bumi dengan Great War.
+Baca `START-HERE.md`, dokumen status ini, dan profil `01-CHARACTERS/LEAX.md`. Keterangan kreator tentang LEAX harus dipertahankan. Detail yang belum diberikan jangan diperlakukan sebagai fakta. Konsep multiverse/LEAX alternatif tetap diparkir.
 
 ## Risks / Continuity Watch
-
 - Kehancuran peradaban Bumi tidak berarti seluruh kehidupan musnah.
-- Entitas kosmik adalah Abstract Existence; bentuk, motif, kesadaran, metode, dan batas kemampuannya tetap misterius.
+- Entitas kosmik dalam canon utama adalah Abstract Existence; bentuk, motif, kesadaran, metode, dan batas kemampuannya tetap misterius.
 - Great War berbeda dari kehancuran Bumi; hubungan keduanya belum diketahui.
-- Asal-usul NVR AGAIN, Resonansi Hitam, 13 Prasasti, dan keadaan LEAX setelah Great War tidak boleh diputuskan sepihak.
+- Jangan menyamakan dungeon dengan entitas kosmik atau menghubungkan keduanya tanpa keputusan kreator.
+- Jangan menetapkan jarak waktu Bumi ke era fantasi, proses pembentukan dunia, pola penyintas, asal-usul NVR AGAIN/Resonansi Hitam/13 Prasasti, atau keadaan LEAX setelah Great War.
