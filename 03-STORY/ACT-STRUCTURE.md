@@ -1,93 +1,100 @@
 # PREQUEL LEAX — Story Act Structure
 
-**Status: PROPOSAL / DRAFT.** Ini rancangan struktur naratif awal. Belum mengubah canon seri utama dan belum mengunci detail yang belum diberikan kreator.
+**Status: PROPOSAL / DRAFT.** Rancangan struktur naratif. Belum mengubah canon seri utama dan belum mengunci detail yang belum diberikan kreator.
 
 ## Premis kerja
 
-Dunia modern runtuh perlahan ketika dungeon misterius muncul dan monster di dalamnya tidak dapat ditangani dengan persenjataan konvensional. Di tengah kepanikan, manusia mulai membangkitkan kemampuan yang tidak masuk akal. LEAX—seorang vampir berusia 24 tahun yang awalnya bukan siapa-siapa—tercatat sebagai awakened keenam. Dengan kekuatan imajinasi yang absurd, ia menjadi salah satu figur paling penting dalam era dungeon, tetapi ia tetap menjalani hidup dengan caranya sendiri.
+Dunia modern berubah ketika dungeon misterius muncul dan monster di dalamnya tidak dapat ditangani dengan persenjataan konvensional. Manusia mulai membangkitkan kekuatan aneh. LEAX—vampir 24 tahun yang suka hip-hop, aktif malam hari, usil, dan tidak terlalu peduli aturan—tercatat sebagai awakened keenam. Dengan kekuatan imajinasi yang absurd, ia menjadi salah satu figur paling penting dalam era dungeon, tetapi tetap menjalani hidup dengan caranya sendiri.
 
-## Nada dan identitas cerita
+## Identitas dan nada cerita
 
-- Genre: urban fantasy, action, supernatural, mystery, comedy, dark comedy, adventure.
-- Komedi berasal dari karakter dan interaksi, terutama dinamika LEAX dengan sabit hidupnya; humor tidak menghapus konsekuensi serius dari bencana dungeon.
-- Dunia: modern, dekat dengan realitas pembaca, lalu berubah akibat dungeon.
-- Kontras utama: bencana global yang mengerikan berhadapan dengan LEAX yang santai, usil, suka hip-hop, dan bisa saja lebih tertarik mencari jajanan daripada mengikuti rapat darurat.
-- Cerita tidak boleh hanya menjadi rangkaian pertarungan. Fokus juga pada perubahan masyarakat, pengetahuan yang berkembang, hubungan antar-karakter, dan misteri dunia.
-- LEAX sangat kuat. Ketegangan tidak boleh bergantung pada musuh yang tiba-tiba lebih kuat atau kelemahan baru yang dibuat-buat.
+- **Genre dominan:** comedy, action-comedy, supernatural adventure, urban fantasy.
+- **Genre pendukung:** mystery, dark comedy, horror, drama, post-apocalyptic.
+- Komedi harus sering hadir dan menjadi salah satu alasan utama pembaca mengikuti cerita. Bukan sekadar selingan setelah pertarungan.
+- Duo LEAX dan sabit hidupnya adalah pusat komedi: kepribadian mereka sebelas-dua belas, sama-sama spontan, usil, suka bercanda, dan saling memancing kekacauan.
+- Humor juga datang dari benturan LEAX dengan pemerintah, media, peneliti, awakened lain, masyarakat, dan ekspektasi heroisme.
+- Kekuatan IMAGINATION membuka kemungkinan komedi visual dan solusi absurd. Jangan membuat setiap adegan menjadi pamer kekuatan.
+- Dunia dan ancaman dungeon tetap punya konsekuensi. Jangan membuat semua tokoh bodoh hanya agar LEAX terlihat lucu.
+- Jangan memaksakan lelucon pada adegan kehilangan atau tragedi yang membutuhkan ruang emosional.
+
+## Pola komedi yang perlu sering dipakai
+
+1. **Banter duo:** LEAX dan sabit saling menimpali, saling mengejek, atau kompak melakukan hal konyol.
+2. **Kontras situasi:** rapat darurat yang formal berubah kacau karena komentar atau tindakan LEAX.
+3. **Solusi tidak masuk akal:** masalah serius diselesaikan dengan cara yang tidak pernah diprediksi orang lain.
+4. **Prioritas receh:** di tengah keadaan genting, LEAX masih punya urusan jajanan, musik, tidur, atau hal remeh.
+5. **Reaksi publik:** saksi, petugas, wartawan, dan internet mencoba memahami kelakuan LEAX.
+6. **Callback:** lelucon atau kebiasaan dari bab sebelumnya muncul lagi dengan konteks baru.
+
+Jangan memakai satu jenis humor terus-menerus. Variasikan dialog, komedi fisik, timing, ironi, absurditas, dan situasi.
 
 ## ACT I — The Threshold
 
-**Fungsi:** memperkenalkan kehidupan normal, kemunculan dungeon, dan runtuhnya asumsi manusia.
+**Fungsi:** memperkenalkan LEAX, kehidupan normal yang kocak, lalu mengubah dunia lewat kemunculan dungeon.
 
-1. Pembuka memperlihatkan kehidupan sehari-hari LEAX sebelum krisis. Sifat vampir, kebiasaan malam, humor, dan kecintaannya pada hip-hop diperkenalkan secara natural.
-2. Dungeon muncul. Rekaman pertama monster menyebar dan pemerintah merespons dengan prosedur biasa.
-3. Serangan senjata modern gagal menghasilkan dampak yang diharapkan. Kepanikan meluas.
-4. Masyarakat mulai membentuk zona aman, jalur evakuasi, dan jaringan informasi informal.
-5. Orang-orang pertama memperlihatkan kekuatan awakened.
-6. Lima awakened pertama tercatat dalam rangkaian insiden yang berbeda.
-7. LEAX muncul sebagai nomor enam—bukan karena ia sedang mencari takdir heroik, melainkan karena ia terseret atau memilih turun tangan dalam insiden yang memperlihatkan kekuatannya.
+1. Buka dengan rutinitas malam LEAX: kebiasaan vampir, musik hip-hop, humor, dan prioritas pribadinya.
+2. Perkenalkan sabit hidup dan chemistry mereka melalui interaksi, bukan penjelasan panjang.
+3. Dungeon pertama muncul dan rekaman monster menyebar.
+4. Pemerintah merespons dengan prosedur biasa; senjata modern gagal memberi hasil yang diharapkan.
+5. LEAX dan orang-orang di sekitarnya bereaksi dengan cara berbeda. Komedi lahir dari kontras, bukan mengecilkan korban.
+6. Orang-orang pertama memperlihatkan kekuatan awakened.
+7. Lima awakened pertama tercatat dalam rangkaian insiden berbeda.
+8. LEAX muncul sebagai nomor enam—bukan karena mengejar takdir heroik, melainkan karena alasan yang sesuai karakter dan situasi.
 
-**Akhir Act I:** dunia menyadari bahwa ancaman dungeon tidak dapat diselesaikan dengan cara lama, dan LEAX bukan awakened biasa.
+**Akhir Act I:** dunia menyadari ancaman dungeon tidak bisa ditangani dengan cara lama, dan LEAX adalah variabel yang sama sekali tidak sesuai perkiraan.
 
 ## ACT II — The Unreasonable Variable
 
-**Fungsi:** memperlihatkan bagaimana dunia bereaksi terhadap LEAX dan bagaimana ia mulai membangun identitas publik.
+**Fungsi:** menjadikan LEAX figur publik dan membangun petualangan dungeon sebagai mesin cerita komedi-aksi.
 
-1. Pemerintah, media, ilmuwan, dan kelompok awakened berusaha memahami kemampuan LEAX.
-2. LEAX tidak nyaman diperlakukan sebagai aset atau simbol nasional.
-3. Ia mulai mendokumentasikan dungeon melalui YouTube. Format channel berkembang dari rekaman sederhana menjadi sumber pengetahuan publik.
-4. Informasi yang ia sampaikan dibedakan antara CONFIRMED, OBSERVED, dan THEORY.
-5. Kemampuan manipulasi internet dan pesan di billboard/videotron menjadi bagian dari reputasi uniknya.
-6. Ruang dimensi pribadi, teleportasi, dan manipulasi ruang memberi LEAX cara bergerak dan menyimpan barang yang sesuai dengan kebiasaannya.
-7. Kelima awakened lain menghadapi dilema berbeda: tanggung jawab, ketakutan, kontrol negara, dan batas kemanusiaan.
-8. Muncul dungeon yang tidak cukup dipahami hanya dengan mengalahkan monster di dalamnya.
+1. Pemerintah, media, ilmuwan, dan kelompok awakened berusaha memahami LEAX.
+2. LEAX menolak diperlakukan seperti aset atau simbol nasional; interaksi formal sering berakhir absurd.
+3. LEAX mulai mendokumentasikan dungeon melalui YouTube.
+4. Channel berkembang menjadi sumber informasi publik, dengan format CONFIRMED, OBSERVED, dan THEORY.
+5. Manipulasi internet dan pesan di billboard/videotron menjadi bagian dari reputasi uniknya.
+6. Teleportasi, manipulasi ruang, dan ruang dimensi pribadi memberi ruang untuk kejadian komedi sekaligus eksplorasi.
+7. Duo LEAX-sabit menjalani ekspedisi, bertemu monster, dan berinteraksi dengan tokoh-tokoh yang punya cara pandang berbeda.
+8. Lima awakened lain berkembang sebagai karakter mandiri, bukan sekadar penonton kekuatan LEAX.
+9. Dungeon-dungeon dengan fenomena unik memperluas misteri dan variasi petualangan.
 
-**Akhir Act II:** LEAX mulai dikenal luas, tetapi pengetahuan manusia tentang dungeon justru membuka pertanyaan yang lebih besar.
+**Akhir Act II:** LEAX terkenal dan dunia mulai mengandalkannya, sementara misteri dungeon justru makin rumit.
 
 ## ACT III — The World Learns to Enter
 
-**Fungsi:** mengubah respons darurat menjadi peradaban yang beradaptasi.
+**Fungsi:** memperluas dunia, petualangan, komedi sosial, dan konflik kepentingan.
 
 1. Protokol ekspedisi dan organisasi lintas negara mulai terbentuk.
-2. Dungeon tidak lagi hanya dianggap lubang bencana, tetapi wilayah anomali yang perlu dipetakan dan dipelajari.
+2. Dungeon menjadi wilayah anomali yang dipetakan dan dipelajari.
 3. Muncul ekonomi baru: material dungeon, jasa ekspedisi, perlindungan wilayah, penelitian, dan perdagangan informasi.
-4. Konflik kepentingan meningkat. Sebagian pihak ingin pengetahuan dibuka, sebagian ingin memonopolinya.
+4. LEAX dan sabitnya terlibat dalam kejadian yang mengganggu prosedur resmi—kadang membantu, kadang membuat petugas kehilangan kesabaran.
 5. Channel LEAX menjadi rujukan publik sekaligus sasaran kritik, manipulasi, dan kontroversi.
-6. Kelompok awakened pertama tidak selalu sepakat tentang cara membantu dunia.
-7. LEAX menghadapi konsekuensi dari ketenaran dan kebebasannya, bukan ancaman fisik yang secara ajaib bisa melukainya.
+6. Tokoh-tokoh awakened menghadapi perbedaan nilai dan pilihan; hubungan mereka bisa lucu, rumit, dan sesekali menyakitkan.
+7. Misteri dungeon mulai memberi petunjuk yang tidak bisa dijelaskan hanya dengan mengalahkan monster.
 
-**Akhir Act III:** dunia mulai beradaptasi, tetapi muncul bukti bahwa dungeon memiliki lapisan misteri yang belum disentuh manusia.
+**Akhir Act III:** dunia mulai beradaptasi, tetapi fondasi pemahaman manusia tentang dungeon ternyata belum lengkap.
 
 ## ACT IV — Beyond the Dungeon
 
-**Fungsi:** menggeser cerita dari krisis monster menuju misteri yang lebih luas tanpa buru-buru menjawab asal-usulnya.
+**Fungsi:** memperluas misteri dan secara bertahap menggeser nada menuju kehancuran dunia.
 
 1. Ekspedisi menemukan anomali yang tidak sesuai dengan model dungeon sebelumnya.
-2. Bukti saling bertentangan; beberapa teori populer terbukti salah.
+2. Bukti saling bertentangan; teori populer terbukti salah.
 3. LEAX dan tokoh lain memiliki alasan berbeda untuk terus menyelidiki.
-4. Konflik antarnegara dan kelompok awakened semakin kompleks.
-5. Cerita mulai menanam petunjuk tentang peristiwa besar yang kelak menghubungkan prekuel dengan sejarah *The Dancing Demon*, tetapi tidak menjelaskan hubungan itu secara prematur.
+4. Humor tetap ada melalui karakter dan hubungan mereka, tetapi tidak dipaksakan ketika situasi menuntut keseriusan.
+5. Konflik dan ancaman meningkat menuju peristiwa kehancuran dunia yang telah disebut kreator.
+6. Cerita menanam petunjuk tentang hubungan prekuel dengan sejarah *The Dancing Demon*, tanpa menjelaskan hubungan itu secara prematur.
 
-**Akhir Act IV:** dunia menyadari bahwa dungeon hanyalah bagian dari sesuatu yang jauh lebih besar—tetapi belum mengetahui apa.
+**Akhir Act IV:** kehidupan yang sudah dikenal para tokoh mencapai titik perubahan besar. Detail kehancuran dan transisi tetap dikembangkan tanpa melanggar batas canon seri utama.
 
-## Arah jangka panjang
+## Prinsip menjaga cerita dengan LEAX yang sangat kuat
 
-Prekuel pada akhirnya perlu bergerak menuju peristiwa kehancuran dunia yang sudah disebut kreator. Namun, identitas, asal, motif, mekanisme, dan hubungan entitas tersebut dengan Abstract Existence dalam seri utama harus ditangani hati-hati. Jangan menggabungkan dua misteri itu hanya karena tampak cocok.
-
-Transisi dari Bumi modern menuju dunia dan era seri utama tetap menjadi misteri sampai ada dasar canon yang cukup.
-
-## Prinsip menjaga ketegangan dengan LEAX
-
-Karena LEAX tidak dapat diserang secara fisik maupun mental dan kekuatannya sangat fleksibel, konflik utama sebaiknya bersumber dari:
-- informasi yang belum diketahui;
-- pilihan yang berdampak pada orang lain;
-- konsekuensi sosial dari tindakan yang sangat besar;
-- konflik nilai antar-manusia;
-- tujuan yang tidak bisa dicapai hanya dengan memenangkan pertarungan;
-- misteri yang membutuhkan pengamatan, bukan sekadar daya hancur.
-
-Jangan membuat musuh mendadak kebal terhadap semua kemampuan LEAX tanpa dasar. Jangan pula melemahkan teleportasi, ruang dimensi, manipulasi internet, atau IMAGINATION demi plot.
+LEAX tidak dapat diserang secara fisik maupun mental dan kekuatannya sangat fleksibel. Karena itu:
+- Jangan membuat musuh mendadak kebal atau memberi LEAX kelemahan palsu hanya untuk menciptakan pertarungan.
+- Ketegangan dapat datang dari informasi, pilihan, konsekuensi sosial, hubungan, dan misteri.
+- Aksi tetap penting, tetapi bukan satu-satunya sumber hiburan.
+- Kemenangan LEAX bisa cepat; yang menarik adalah apa yang terjadi sebelum, selama, dan setelah ia bertindak.
+- Jangan menjadikan LEAX selalu benar atau semua orang lain selalu salah. Karakter pendukung harus kompeten dan punya agensi.
 
 ## Catatan revisi
 
-Struktur ini adalah kerangka awal, bukan outline bab final. Setelah dunia, tokoh pendukung, sistem dungeon, dan misteri utama lebih matang, tiap act dapat dipecah menjadi arc dan episode/bab.
+Struktur ini adalah kerangka PROPOSAL. Prioritas revisi sekarang adalah membuat pembuka yang memperlihatkan komedi LEAX dan sabitnya sejak awal, lalu mengembangkan bab-bab dungeon dengan variasi humor, aksi, dan misteri.
