@@ -8,7 +8,8 @@ Dunia modern runtuh perlahan ketika dungeon misterius muncul dan monster di dala
 
 ## Nada dan identitas cerita
 
-- Genre: urban fantasy, action, supernatural, mystery, dark comedy, adventure.
+- Genre: urban fantasy, action, supernatural, mystery, comedy, dark comedy, adventure.
+- Komedi berasal dari karakter dan interaksi, terutama dinamika LEAX dengan sabit hidupnya; humor tidak menghapus konsekuensi serius dari bencana dungeon.
 - Dunia: modern, dekat dengan realitas pembaca, lalu berubah akibat dungeon.
 - Kontras utama: bencana global yang mengerikan berhadapan dengan LEAX yang santai, usil, suka hip-hop, dan bisa saja lebih tertarik mencari jajanan daripada mengikuti rapat darurat.
 - Cerita tidak boleh hanya menjadi rangkaian pertarungan. Fokus juga pada perubahan masyarakat, pengetahuan yang berkembang, hubungan antar-karakter, dan misteri dunia.
