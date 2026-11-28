@@ -322,3 +322,11 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Daftar pemindahan arsip menunjukkan satu lampiran fisik MNT-04 / INCIDENT NOTE / 03 belum dipindai dan berada dalam penyimpanan eksternal.
 - Pengirim anonim memperingatkan agar jawaban tidak dicari dari sisi dalam; identitas dan sumber pengetahuannya tetap belum diketahui.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+## 2026-11-29 — Chapter 27 draft
+- Membuat `03-STORY/CHAPTER-27-THE-ENVELOPE-THAT-WASNT-SCANNED.md` sebagai DRAFT / PROPOSAL.
+- Lampiran fisik MNT-04 ditemukan dan didokumentasikan melalui prosedur arsip dengan saksi dan pencatatan kondisi.
+- Sketsa dan catatan historis menyebut dua garis bayangan pada kedua sisi pintu dalam satu sesi, sementara hanya satu sumber cahaya tercatat pada sketsa. Kelengkapan catatan pencahayaan belum diketahui.
+- Dokumen utama menyebut pemeriksaan awal dipicu ketidaksesuaian indikator pintu dan pengamatan visual.
+- Kolom “Third position not used” ditemukan tanpa konteks yang cukup. Pesan anonim menyatakan lampiran bukan laporan pertama.
+- Fenomena tetap belum terjelaskan dan hubungannya dengan kejadian masa kini belum terbukti. PROJECT-STATUS diperbarui.
