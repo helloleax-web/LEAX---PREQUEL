@@ -24,14 +24,14 @@
 - Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
 - Konsep channel YouTube LEAX.
 - Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
-- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 — Night Person dan Chapter 02 — The Door That Wasn't There.
+- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01, Chapter 02, dan Chapter 03.
 - Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
 ## Next Action
-1. Lanjutkan Chapter 03 — Conventional Response: respons aparat dan kegagalan senjata modern terhadap monster.
-2. Kembangkan kejadian setelah sosok di balik Threshold mulai terlihat.
-3. Tentukan waktu dan alasan perkenalan sabit hidup tanpa mengunci asal-usulnya terlalu cepat.
-4. Jaga keseimbangan komedi keseharian, petualangan dungeon, dan konsekuensi krisis.
+1. Lanjutkan Chapter 04 — No Reliable Footage: krisis informasi, rekaman yang saling bertentangan, rumor, dan penipuan.
+2. Perlihatkan bagaimana masyarakat mulai mengumpulkan bukti dan membedakan laporan terverifikasi dari spekulasi.
+3. Jaga agar LEAX tetap mengamati dan mengarsipkan informasi sebelum perkenalan langsungnya dalam rangkaian awakened.
+4. Pertahankan keseimbangan komedi internet, respons institusi, dan konsekuensi nyata krisis.
 
 ## Continuity Watch
 - Kehancuran peradaban Bumi tidak berarti seluruh kehidupan musnah.
@@ -45,10 +45,9 @@
 - Minat ini menjadi bagian dari chemistry duo dan sumber komedi keseharian.
 - Judul favorit, karakter favorit, dan kebiasaan spesifik belum ditentukan.
 
-
 ## Writing Progress
 - `03-STORY/CHAPTER-01-NIGHT-PERSON.md` dibuat sebagai DRAFT / PROPOSAL.
-- Bab pembuka memperlihatkan kebiasaan malam LEAX, sifat vampir, hip-hop, anime, game HoYoverse, dan kegemarannya menjelajahi internet.
-- Sabit hidup belum dimunculkan dalam bab ini; perkenalannya ditunda agar tidak mengasumsikan kapan atau bagaimana LEAX mendapatkannya.
-
+- Bab pembuka memperlihatkan rutinitas malam LEAX, efek matahari pada vampir, hip-hop, anime, game HoYoverse, dan kebiasaan internet.
+- Sabit hidup belum dimunculkan agar waktu dan alasan perkenalannya tidak diasumsikan sebelum dikembangkan.
 - `03-STORY/CHAPTER-02-THE-DOOR-THAT-WASNT-THERE.md` dibuat sebagai DRAFT / PROPOSAL; LEAX menyaksikan perkembangan Threshold melalui siaran internet.
+- `03-STORY/CHAPTER-03-CONVENTIONAL-RESPONSE.md` dibuat sebagai DRAFT / PROPOSAL; aparat dan militer berusaha merespons makhluk yang tidak dapat dihentikan secara efektif oleh persenjataan modern, sementara LEAX mengamati rekaman dan muncul laporan Threshold lain.
