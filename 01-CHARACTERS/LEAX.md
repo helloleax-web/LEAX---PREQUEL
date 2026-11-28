@@ -85,8 +85,9 @@ Nama final kekuatan, mekanisme manifestasi, jangkauan, biaya penggunaan, aturan 
 - LEAX memiliki ruang dimensi pribadi.
 - Ia menyukai kemampuan teleportasi dan manipulasi ruang; keduanya termasuk kemampuan favoritnya.
 - Ia menggunakan ruang dimensinya untuk menyimpan barang, termasuk jajanan atau camilan.
+- Jajanan yang disimpan di dalam ruang dimensi tidak akan basi.
 - Ruang dimensi ini bukan sekadar metafora atau tempat penyimpanan biasa; keberadaannya sebagai ruang dimensi merupakan informasi dari kreator.
-- Bentuk ruang, ukuran, kapasitas, aturan waktu, cara membuka akses, apakah orang lain dapat masuk, serta apakah benda yang disimpan tetap terjaga belum ditentukan.
+- Bentuk ruang, ukuran, kapasitas, aturan waktu, cara membuka akses, dan apakah orang lain dapat masuk belum ditentukan. Ketahanan jajanan dari basi sudah ditetapkan kreator dan tidak boleh diperlakukan sebagai pertanyaan terbuka.
 - Mekanisme teleportasi dan manipulasi ruang secara rinci juga masih OPEN QUESTION. Jangan menetapkan jarak maksimum, biaya, cooldown, atau batas lain tanpa dasar dari kreator.
 
 ## 7. Pertahanan dan sifat untouchable
