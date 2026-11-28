@@ -39,3 +39,8 @@
 - Great War berbeda dari kehancuran Bumi; hubungan keduanya belum diketahui.
 - Jangan menyamakan dungeon dengan entitas kosmik tanpa dasar.
 - Jangan menetapkan jarak waktu Bumi ke era fantasi, proses pembentukan dunia, pola penyintas, asal-usul NVR AGAIN/Resonansi Hitam/13 Prasasti, atau keadaan LEAX setelah Great War.
+
+## Character Interests — Update Kreator
+- LEAX dan sabit hidupnya sama-sama sangat menyukai internet, anime, dan game dari HoYoverse.
+- Minat ini menjadi bagian dari chemistry duo dan sumber komedi keseharian.
+- Judul favorit, karakter favorit, dan kebiasaan spesifik belum ditentukan.
