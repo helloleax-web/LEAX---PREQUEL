@@ -24,14 +24,14 @@
 - Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
 - Konsep channel YouTube LEAX.
 - Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
-- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 11.
+- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 12.
 - Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
 ## Next Action
-1. Lanjutkan Chapter 12 dengan tindak lanjut rekaman observasi dan perkembangan hubungan LEAX dengan tim koordinasi.
-2. Perlihatkan bagaimana data lapangan diolah menjadi episode DUNGEON FILES tanpa melampaui bukti.
-3. Bangun petualangan dungeon berikutnya dengan variasi fenomena, bukan sekadar pertarungan.
-4. Pertahankan duo LEAX-sabit sebagai pusat komedi sambil menjaga risiko dan karakter pendukung tetap kompeten.
+1. Lanjutkan Chapter 13 dengan menindaklanjuti pesan anonim tentang rekaman Threshold yang tidak boleh dilihat dari sudut depan.
+2. Verifikasi sumber rekaman tambahan sebelum menarik kesimpulan atau mempublikasikannya.
+3. Kembangkan dinamika LEAX, sabit, dan tim koordinasi sambil menjaga independensi DUNGEON FILES.
+4. Pertahankan komedi duo, variasi petualangan, dan standar bukti.
 
 ## Continuity Watch
 - Kehancuran peradaban Bumi tidak berarti seluruh kehidupan musnah.
@@ -57,3 +57,4 @@
 - `03-STORY/CHAPTER-09-THE-FIRST-EXPLANATION.md` dibuat sebagai DRAFT / PROPOSAL; video dokumentasi pertama LEAX tayang, lalu klaim viral yang tidak terbukti memicu tindakan peniruan berbahaya. LEAX turun tangan menyelamatkan korban, menerbitkan koreksi, dan memperkuat standar bukti channel.
 - `03-STORY/CHAPTER-10-THE-WORLD-HAS-CHANGED.md` dibuat sebagai DRAFT / PROPOSAL; Act I ditutup dengan respons permanen masyarakat, persiapan ekspedisi, perdebatan sosial tentang Awakened, dan petunjuk bahwa pola Threshold beragam. Sabit hidup diperkenalkan sebagai partner LEAX yang sudah akrab dan memiliki chemistry komedi; asal-usul serta nama sabit tetap belum ditetapkan.
 - `03-STORY/CHAPTER-11-TERMS-AND-CONDITIONS-APPLY.md` dibuat sebagai DRAFT / PROPOSAL; LEAX menerima undangan sebagai pengamat independen dalam observasi Threshold, tetap di luar rantai komando pemerintah. Sabit ikut serta dan langsung berinteraksi dengan petugas. Pengamatan jarak jauh menunjukkan ketidaksesuaian orientasi ruang, tetapi tim membatalkan langkah lebih jauh dan belum menyimpulkan mekanismenya.
+- `03-STORY/CHAPTER-12-FRAME-BY-FRAME.md` dibuat sebagai DRAFT / PROPOSAL; LEAX menganalisis rekaman mentah, menerbitkan video dengan pemisahan CONFIRMED / OBSERVED / THEORY / UNVERIFIED, dan mengoreksi unggahan sensasional. Dua rekaman tambahan masuk ke arsip tanpa langsung dianggap bukti final. Bab ditutup dengan pesan anonim yang memperingatkan agar Threshold tertentu tidak dilihat dari sudut depan.
