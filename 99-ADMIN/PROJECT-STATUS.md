@@ -1,62 +1,41 @@
 # Project Status — PREQUEL LEAX
 
 **Last updated:** 2026-11-29  
-**Project phase:** World system and character development  
+**Project phase:** Tone refinement and story development  
 **Status:** Active
 
-## Current State
+## Current Direction
+- Identitas utama cerita diarahkan menjadi **action-comedy supernatural dengan petualangan dungeon**.
+- Komedi bukan sekadar selingan; harus sering hadir dan menjadi daya tarik utama pembaca.
+- Duo LEAX dan sabit hidupnya menjadi pusat komedi karena kepribadian mereka sebelas-dua belas dan saling memancing kekacauan.
+- Sumber humor lain: kontras LEAX dengan institusi formal, prioritas receh di tengah krisis, kekuatan absurd, kebiasaan vampir, channel YouTube, dan reaksi publik.
+- Aksi, misteri, horor, dan drama tetap penting. Komedi tidak boleh menghapus konsekuensi tragedi atau membuat dunia terasa bodoh.
+- LEAX tetap sangat kuat; konflik tidak boleh bergantung pada kelemahan palsu atau musuh yang tiba-tiba kebal.
+
+## Repository and Continuity
 - Repository PREQUEL: `LEAX---PREQUEL`, public, branch `main`.
 - Repository utama untuk referensi canon: [The Dancing Demon](https://github.com/helloleax-web/The-Dancing-Demon).
-- Fondasi awal proyek sudah tersedia.
-- Profil inti LEAX kini telah diisi berdasarkan keterangan langsung kreator, termasuk senjata favoritnya: sabit besar yang hidup.
-- Dokumen proposal roster The First Six, respons global terhadap dungeon, dan struktur empat act cerita telah dibuat.
-- Database enam monster awal, case file Threshold pertama, konsep channel YouTube LEAX, desain dungeon ikonik pertama, dan outline rinci Act I telah ditambahkan sebagai PROPOSAL.
-- Kemampuan LEAX memanipulasi internet telah dicatat, termasuk memunculkan teks pada layar publik seperti billboard elektronik/videotron; detail cakupan dan mekanisme masih OPEN QUESTION.
-- LEAX memiliki ruang dimensi pribadi untuk menyimpan barang, termasuk jajanan. Teleportasi dan manipulasi ruang adalah kemampuan favoritnya; rincian ruang dan mekanismenya masih OPEN QUESTION.
-- Peran LEAX sebagai kreator channel YouTube yang membahas dungeon, monster, kelemahan, dan temuan lapangan telah dicatat.
-- Dokumen desain awal sistem dungeon telah dibuat sebagai PROPOSAL.
-- Konsep multiverse dan LEAX alternatif disimpan sebagai konsep parkir di `99-ADMIN/OPEN-QUESTIONS.md`; bukan canon dan bukan fokus pengerjaan saat ini.
-
-## Completed
-- [x] Memastikan repository PREQUEL dapat diakses melalui integrasi GitHub.
-- [x] Membuat panduan START HERE dan prosedur handoff antarsesi.
-- [x] Menetapkan pemisahan canon utama dan proposal prekuel.
-- [x] Mencatat profil inti LEAX: identitas dasar, vampir, penampilan, kebiasaan, kebangkitan keenam, tanda di telapak tangan, kekuatan imajinasi, pertahanan untouchable, pembatasan penyalahgunaan, dan julukan The Dancing Demon.
-- [x] Menyimpan konsep multiverse/LEAX alternatif sebagai konsep parkir, bukan canon.
-
-## Current Decisions
-- Nama repository tetap `LEAX---PREQUEL`.
 - Prekuel berdiri terpisah dari seri utama, tetapi wajib menjaga kontinuitas.
-- Asisten bertindak sebagai lead writer, worldbuilder, dan creative director serta mengambil inisiatif untuk detail kecil.
-- Keterangan langsung kreator menjadi dasar profil LEAX.
-- Ide pengembangan baru yang belum disahkan diberi status PROPOSAL/DRAFT.
-- Fokus saat ini adalah PREQUEL LEAX; konsep multiverse tidak dikembangkan dulu.
-- Kekuatan LEAX memang dirancang sangat fleksibel dan absurd. Jangan menciptakan batas palsu hanya untuk menyeimbangkan pertarungan.
+- Semua detail ciptaan asisten tetap PROPOSAL/DRAFT sampai disahkan kreator.
+- Konsep multiverse dan LEAX alternatif tetap disimpan sebagai konsep parkir, bukan fokus pengerjaan.
 
-## Pending
-- [x] Susun kerangka awal struktur dungeon, lingkungan, perilaku monster, tingkat ancaman, dan respons manusia sebagai PROPOSAL.
-- [x] Membuat case file insiden Threshold pertama sebagai PROPOSAL.
-- [x] Membuat desain dungeon ikonik pertama, The Sunken Station, sebagai PROPOSAL.
-- [x] Membuat enam entri awal monster sebagai PROPOSAL; kelemahan dan perilaku belum canon.
-- [ ] Kembangkan hipotesis asal dungeon sebagai PROPOSAL dan strategi pengungkapan misterinya.
-- [x] Membuat roster proposal The First Six, termasuk lima karakter rancangan dan posisi LEAX sebagai nomor enam.
-- [x] Membuat konsep channel YouTube LEAX, format konten, standar bukti, dan potensi konflik sebagai PROPOSAL.
-- [x] Menyusun rancangan respons global, lembaga koordinasi, dan unit respons lokal sebagai PROPOSAL.
-- [x] Membuat konsep proposal sabit hidup sebagai karakter/partner LEAX; nama kerja dan seluruh detailnya belum canon.
-- [ ] Lengkapi kehidupan personal LEAX dan tokoh pendukung.
-- [x] Membuat struktur empat act awal sebagai PROPOSAL; outline bab/episode masih perlu dikembangkan.
-- [x] Membuat outline rinci 10 bab untuk Act I sebagai PROPOSAL.
-- [ ] Tulis ulang prolog setelah fondasi pembuka disepakati.
+## Established Work
+- Fondasi proyek, START-HERE, Story Bible, Canon Boundaries, Timeline, profil LEAX, Earth, Cosmic Entity, Outline, Prologue, dan Open Questions.
+- Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
+- Konsep channel YouTube LEAX.
+- Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
+- Struktur empat act dan outline sepuluh bab Act I.
+- Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
 ## Next Action
-**Langkah berikutnya:** kembangkan asal-usul Threshold sebagai misteri bertahap, rancang relasi LEAX dengan sabit hidupnya, lalu mulai menulis bab pembuka berdasarkan outline Act I. Jaga semua tambahan baru tetap berstatus PROPOSAL sampai disahkan kreator.
+1. Tulis ulang arah pembuka agar komedi LEAX dan chemistry dengan sabit muncul sejak halaman pertama.
+2. Kembangkan bab/episode sebagai petualangan dungeon action-comedy dengan karakter pendukung yang kompeten.
+3. Buat contoh adegan dialog LEAX-sabit untuk mengunci suara dan timing komedi.
+4. Jaga transisi dari komedi keseharian menuju krisis besar secara bertahap.
 
-## Handoff Notes
-Baca `START-HERE.md`, dokumen status ini, dan profil `01-CHARACTERS/LEAX.md`. Keterangan kreator tentang LEAX harus dipertahankan. Detail yang belum diberikan jangan diperlakukan sebagai fakta. Konsep multiverse/LEAX alternatif tetap diparkir.
-
-## Risks / Continuity Watch
+## Continuity Watch
 - Kehancuran peradaban Bumi tidak berarti seluruh kehidupan musnah.
-- Entitas kosmik dalam canon utama adalah Abstract Existence; bentuk, motif, kesadaran, metode, dan batas kemampuannya tetap misterius.
+- Abstract Existence dalam canon utama tetap misterius.
 - Great War berbeda dari kehancuran Bumi; hubungan keduanya belum diketahui.
-- Jangan menyamakan dungeon dengan entitas kosmik atau menghubungkan keduanya tanpa keputusan kreator.
+- Jangan menyamakan dungeon dengan entitas kosmik tanpa dasar.
 - Jangan menetapkan jarak waktu Bumi ke era fantasi, proses pembentukan dunia, pola penyintas, asal-usul NVR AGAIN/Resonansi Hitam/13 Prasasti, atau keadaan LEAX setelah Great War.
