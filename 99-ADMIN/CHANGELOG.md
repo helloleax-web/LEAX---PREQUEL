@@ -225,3 +225,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Pemeriksaan lapangan menghasilkan pantulan yang tidak sepenuhnya cocok dengan lingkungan, tetapi hasilnya tidak konsisten.
 - Pengirim anonim memberi petunjuk berikutnya: cari siapa yang pertama kali memberi nama CAM-02, bukan siapa yang mencatatnya.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 16 draft
+- Membuat `03-STORY/CHAPTER-16-THE-NAME-CAME-FIRST.md` sebagai DRAFT / PROPOSAL.
+- LEAX dan tim dokumentasi menelusuri dokumen perencanaan awal, bukan hanya catatan log.
+- Dr. Satria Wibowo diperkenalkan sebagai penyusun istilah CAM: Comparative Angle Marker, penanda sudut pembanding. CAM-02 bukan kamera.
+- Diagram awal menempatkan CAM-02 di area tanpa garis pandang langsung ke Threshold. Alasan penempatan, penggunaan aktual, dan hubungan dengan entri sumber log digital belum diketahui.
+- Pengirim anonim memberi petunjuk lanjutan untuk menyelidiki mengapa posisi kedua dirancang di tempat yang tidak dapat dilihat operator.
+- Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
