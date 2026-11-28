@@ -287,3 +287,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Satu permintaan akses antrean transkrip tercatat melalui akun petugas notulensi dan terminal bersama. Belum ada bukti siapa yang membaca atau meneruskan isi transkrip.
 - Menonaktifkan transkripsi otomatis sementara dan mempertahankan status identitas pengirim anonim sebagai belum diketahui.
 - Memperbarui PROJECT-STATUS. Semua tokoh, sistem, dan kejadian tambahan tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 23 draft
+- Membuat `03-STORY/CHAPTER-23-THE-PART-THAT-APPEARED-ON-SCREEN.md` sebagai DRAFT / PROPOSAL.
+- Audit lanjutan menemukan bahwa transkrip rapat MEETING-ROOM-03 menghasilkan pratinjau 180 karakter yang diarahkan ke layar pemantauan bersama di ruang operasi.
+- Potongan pratinjau memuat kalimat tentang cache. Jadwal menunjukkan beberapa petugas mungkin berada di area itu, tetapi tidak ada bukti siapa yang membaca atau meneruskan informasi.
+- Memperjelas jalur paparan informasi tanpa mengidentifikasi pengirim anonim atau menghubungkannya dengan pintu CAM-02.
+- Melanjutkan DUNGEON FILES: gangguan lampu darurat di fasilitas logistik terkonfirmasi, sedangkan fenomena bayangan yang tidak muncul pada rekaman kamera kedua tetap UNVERIFIED. Kunjungan lapangan menjadi arah Chapter 24.
+- Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
