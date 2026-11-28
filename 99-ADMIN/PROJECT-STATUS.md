@@ -24,14 +24,14 @@
 - Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
 - Konsep channel YouTube LEAX.
 - Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
-- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 26.
+- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 27.
 - Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
 ## Next Action
-1. Lanjutkan Chapter 27 dengan memeriksa lampiran fisik MNT-04 / INCIDENT NOTE / 03 melalui prosedur arsip dan saksi resmi.
-2. Catat apa yang benar-benar ada di dalam amplop, asal dokumen, tanggal, penulis, dan rantai penyimpanannya sebelum menafsirkan isi.
-3. Jangan mencari jawaban dengan membuka pintu ruang pemeliharaan atau mengirim orang ke sisi dalam; peringatan anonim belum membuktikan mekanismenya, tetapi patut dicatat.
-4. Pertahankan perbedaan pengamatan sisi luar/dalam sebagai temuan historis, bukan bukti bahwa ruang di balik pintu berubah.
+1. Lanjutkan Chapter 28 dengan menelusuri dokumen atau versi prosedur yang mendahului lampiran MNT-04; pesan anonim menyatakan lampiran tersebut bukan laporan pertama.
+2. Telusuri arti “Third position not used” melalui revisi prosedur dan katalog arsip, bukan dengan menempatkan orang di titik yang belum dipahami.
+3. Verifikasi tanggal, penulis, sumber cahaya, serta konteks sketsa dua garis bayangan sebelum menghubungkannya dengan fenomena masa kini.
+4. Jangan membuka pintu ruang pemeliharaan atau mengirim orang ke sisi dalam untuk menguji hipotesis.
 5. Teruskan DUNGEON FILES dan chemistry komedi LEAX-sabit tanpa mengorbankan ketelitian dokumentasi.
 
 ## Continuity Watch
@@ -78,3 +78,4 @@
 - `03-STORY/CHAPTER-24-THE-SHADOW-IN-THE-MAINTENANCE-ROOM.md` dibuat sebagai DRAFT / PROPOSAL; kunjungan terkoordinasi ke fasilitas logistik menghasilkan satu frame mentah yang menangkap bentuk gelap dekat pintu ruang pemeliharaan selama kurang dari satu detik, tanpa petugas di dekatnya. Bentuk tersebut tidak cocok dengan arah sumber cahaya yang tersedia. Tim tidak membuka pintu. Perbandingan rekaman menunjukkan ujung dua bentuk bayangan mengarah ke kamera pertama, tetapi belum membuktikan keduanya satu fenomena. Pengirim anonim kemudian menyebut "bayangan yang kedua" sebelum hasil pemeriksaan dipublikasikan.
 - `03-STORY/CHAPTER-25-DIRECTION-IS-NOT-ORIGIN.md` dibuat sebagai DRAFT / PROPOSAL; pemeriksaan distribusi menunjukkan lima penerima tercatat memperoleh frame mentah, tetapi informasi juga mungkin berpindah lewat percakapan langsung. Pengirim anonim mengirim koreksi setelah tim membahas orientasi bayangan, tanpa membuktikan bagaimana ia mengetahui analisis tersebut. Pengukuran ulang menunjukkan pangkal dan ujung bentuk belum dapat dipastikan karena perspektif. Foto arsip pemeliharaan memperlihatkan penanda posisi teknisi untuk pemeriksaan pintu dari dua sisi sebelum insiden bayangan; tujuan pemeriksaan lama belum diketahui.
 - `03-STORY/CHAPTER-26-THE-INSPECTION-FROM-BOTH-SIDES.md` dibuat sebagai DRAFT / PROPOSAL; arsip lama mengungkap prosedur pemeriksaan pintu dari dua sisi setelah dua teknisi mencatat kondisi berbeda pada pintu tertutup. Setelah teknisi bertukar posisi, perbedaan tetap mengikuti sisi pengamatan. Catatan tangan meminta pemeriksaan dihentikan dan melarang pintu dibuka. Daftar pemindahan arsip menunjukkan lampiran fisik MNT-04 / INCIDENT NOTE / 03 belum dipindai. Pengirim anonim memperingatkan agar jawaban tidak dicari dari sisi dalam.
+- `03-STORY/CHAPTER-27-THE-ENVELOPE-THAT-WASNT-SCANNED.md` dibuat sebagai DRAFT / PROPOSAL; lampiran fisik MNT-04 ditemukan dan didokumentasikan melalui prosedur arsip. Sketsa serta catatan menyebut dua garis bayangan pada kedua sisi pintu dalam satu sesi, meskipun hanya satu sumber cahaya tercatat. Dokumen utama menyebut pemeriksaan dipicu ketidaksesuaian indikator pintu dan pengamatan visual. Kolom “Third position not used” tercatat tanpa penjelasan; pesan anonim menyatakan lampiran tersebut bukan laporan pertama. Penyebab fenomena dan hubungannya dengan insiden masa kini belum terbukti.
