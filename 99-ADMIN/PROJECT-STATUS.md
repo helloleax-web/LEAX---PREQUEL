@@ -24,14 +24,14 @@
 - Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
 - Konsep channel YouTube LEAX.
 - Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
-- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 18.
+- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 19.
 - Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
 ## Next Action
-1. Lanjutkan Chapter 19 dengan menyelidiki bagaimana pengirim anonim mengetahui laporan langkah yang hanya didengar sabit dan tidak terekam perangkat.
-2. Jangan membuka atau memasuki pintu yang dilihat sabit; fokus pada verifikasi sumber informasi dan keselamatan tim.
-3. Tentukan apakah pengamatan sabit dapat diulang dalam kondisi terkontrol tanpa memaksakan hasil.
-4. Pertahankan status semua temuan sebagai observasi sementara, chemistry komedi duo, dan peran LEAX sebagai pengamat independen.
+1. Lanjutkan Chapter 20 dengan memeriksa asal dan riwayat distribusi salinan ringkasan yang memuat label PAPERCLIP.
+2. Jangan menuduh penerima informasi atau menganggap pengirim anonim sudah teridentifikasi; uji kebocoran belum membuktikan sumbernya.
+3. Pertahankan larangan membuka atau memasuki pintu CAM-02 sampai ada dasar keselamatan dan bukti yang memadai.
+4. Jaga keseimbangan investigasi misteri, dokumentasi dungeon lain, chemistry komedi duo, dan status LEAX sebagai pengamat independen.
 
 ## Continuity Watch
 - Kehancuran peradaban Bumi tidak berarti seluruh kehidupan musnah.
@@ -60,3 +60,9 @@
 - `03-STORY/CHAPTER-12-FRAME-BY-FRAME.md` dibuat sebagai DRAFT / PROPOSAL; LEAX menganalisis rekaman mentah, menerbitkan video dengan pemisahan CONFIRMED / OBSERVED / THEORY / UNVERIFIED, dan mengoreksi unggahan sensasional. Dua rekaman tambahan masuk ke arsip tanpa langsung dianggap bukti final. Bab ditutup dengan pesan anonim yang memperingatkan agar Threshold tertentu tidak dilihat dari sudut depan.
 - `03-STORY/CHAPTER-13-DONT-LOOK-AT-THE-DOOR.md` dibuat sebagai DRAFT / PROPOSAL; LEAX dan sabitnya meninjau rekaman anonim, menemukan pantulan yang tidak biasa dari beberapa sudut, dan mengusulkan dokumentasi multi-sudut. Satu frame memperlihatkan bentuk menyerupai kamera kedua pada posisi yang tidak dapat dijelaskan. Pengirim anonim memperingatkan bahwa mereka sudah terlalu dekat.
 - `03-STORY/CHAPTER-14-THE-CAMERA-THAT-WASNT-THERE.md` dibuat sebagai DRAFT / PROPOSAL; LEAX memverifikasi dua catatan berbeda yang mencantumkan label CAM-02 meskipun tidak ada kamera kedua atau video yang bisa dibuka. Mantan petugas pencatat bernama Damar membantu menjelaskan riwayat log, tetapi bukan pengirim anonim. Pesan baru menyatakan CAM-02 bukan kamera, tanpa menjelaskan artinya.
+
+- `03-STORY/CHAPTER-15-A-VIEW-WITHOUT-A-CAMERA.md` dibuat sebagai DRAFT / PROPOSAL; CAM-02 tercatat sebagai entri sumber tanpa perangkat atau video yang dapat diverifikasi. Pemeriksaan lapangan menghasilkan pantulan yang tidak konsisten, dan pengirim anonim meminta tim menelusuri pemberi nama CAM-02.
+- `03-STORY/CHAPTER-16-THE-NAME-CAME-FIRST.md` dibuat sebagai DRAFT / PROPOSAL; istilah CAM dijelaskan dalam dokumen rancangan sebagai Comparative Angle Marker. Dr. Satria Wibowo menjadi pencipta istilah dalam rancangan, sementara alasan penempatan dan anomali log tetap belum diketahui.
+- `03-STORY/CHAPTER-17-THE-POSITION-BEHIND-THE-WALL.md` dibuat sebagai DRAFT / PROPOSAL; tim menemukan rongga di balik dinding dan indikasi irisan geometris dengan ruang Threshold. LEAX mengevakuasi petugas pemeliharaan, lalu menerima peringatan agar manusia tidak ditempatkan di CAM-02.
+- `03-STORY/CHAPTER-18-THE-ONE-WHO-LOOKS-BACK.md` dibuat sebagai DRAFT / PROPOSAL; sabit hidup ditempatkan di titik CAM-02 dan melaporkan pintu biasa serta langkah dari baliknya. Perangkat tidak merekam pengalaman itu, LEAX tidak dapat mereplikasinya, dan tim tidak membuka pintu.
+- `03-STORY/CHAPTER-19-THE-INFORMATION-NOBODY-SENT.md` dibuat sebagai DRAFT / PROPOSAL; LEAX, Rina, dan Naufal memetakan distribusi informasi menggunakan tiga label administratif. Pesan anonim menyebut PAPERCLIP, label yang hanya dibagikan kepada Kelompok B. Petunjuk ini mengarah pada jalur informasi, tetapi belum mengidentifikasi pengirim atau membuktikan klaim bahwa ia mengetahui label sebelum distribusi.
