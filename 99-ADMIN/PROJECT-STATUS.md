@@ -24,13 +24,13 @@
 - Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
 - Konsep channel YouTube LEAX.
 - Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
-- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 13.
+- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 14.
 - Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
 ## Next Action
-1. Lanjutkan Chapter 14 dengan menindaklanjuti identitas atau maksud pengirim anonim dan fenomena kamera kedua.
-2. Jaga agar misteri tetap berbasis petunjuk teramati; jangan buru-buru mengungkap mekanisme Threshold.
-3. Kembangkan kerja sama LEAX dengan tim koordinasi tanpa mengubah statusnya sebagai pihak independen.
+1. Lanjutkan Chapter 15 dengan menyelidiki pernyataan bahwa CAM-02 bukan kamera dan pesan yang kini masuk ke alamat pribadi LEAX.
+2. Jangan mengunci arti CAM-02 atau identitas pengirim sebelum ada bukti baru.
+3. Kembangkan dampak temuan ini pada protokol dokumentasi dan kerja sama LEAX dengan tim koordinasi.
 4. Pertahankan komedi duo dan variasi konflik selain pertarungan.
 
 ## Continuity Watch
@@ -59,3 +59,4 @@
 - `03-STORY/CHAPTER-11-TERMS-AND-CONDITIONS-APPLY.md` dibuat sebagai DRAFT / PROPOSAL; LEAX menerima undangan sebagai pengamat independen dalam observasi Threshold, tetap di luar rantai komando pemerintah. Sabit ikut serta dan langsung berinteraksi dengan petugas. Pengamatan jarak jauh menunjukkan ketidaksesuaian orientasi ruang, tetapi tim membatalkan langkah lebih jauh dan belum menyimpulkan mekanismenya.
 - `03-STORY/CHAPTER-12-FRAME-BY-FRAME.md` dibuat sebagai DRAFT / PROPOSAL; LEAX menganalisis rekaman mentah, menerbitkan video dengan pemisahan CONFIRMED / OBSERVED / THEORY / UNVERIFIED, dan mengoreksi unggahan sensasional. Dua rekaman tambahan masuk ke arsip tanpa langsung dianggap bukti final. Bab ditutup dengan pesan anonim yang memperingatkan agar Threshold tertentu tidak dilihat dari sudut depan.
 - `03-STORY/CHAPTER-13-DONT-LOOK-AT-THE-DOOR.md` dibuat sebagai DRAFT / PROPOSAL; LEAX dan sabitnya meninjau rekaman anonim, menemukan pantulan yang tidak biasa dari beberapa sudut, dan mengusulkan dokumentasi multi-sudut. Satu frame memperlihatkan bentuk menyerupai kamera kedua pada posisi yang tidak dapat dijelaskan. Pengirim anonim memperingatkan bahwa mereka sudah terlalu dekat.
+- `03-STORY/CHAPTER-14-THE-CAMERA-THAT-WASNT-THERE.md` dibuat sebagai DRAFT / PROPOSAL; LEAX memverifikasi dua catatan berbeda yang mencantumkan label CAM-02 meskipun tidak ada kamera kedua atau video yang bisa dibuka. Mantan petugas pencatat bernama Damar membantu menjelaskan riwayat log, tetapi bukan pengirim anonim. Pesan baru menyatakan CAM-02 bukan kamera, tanpa menjelaskan artinya.
