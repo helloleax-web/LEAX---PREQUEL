@@ -24,14 +24,14 @@
 - Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
 - Konsep channel YouTube LEAX.
 - Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
-- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01, Chapter 02, Chapter 03, dan Chapter 04.
+- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01, Chapter 02, Chapter 03, Chapter 04, dan Chapter 05.
 - Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
 ## Next Action
-1. Lanjutkan Chapter 05 — The First Mark: perlihatkan kebangkitan kemampuan pertama yang tercatat dalam rangkaian cerita.
-2. Perkenalkan tanda fisik awakened tanpa langsung menjelaskan asal-usul atau mekanismenya.
-3. Tunjukkan respons publik dan pihak berwenang terhadap seseorang yang memperlihatkan kemampuan aneh.
-4. Jaga agar LEAX belum mengambil panggung terlalu cepat; posisinya sebagai nomor enam tetap perlu dibangun bertahap.
+1. Lanjutkan Chapter 06 — Five Before Him: mulai memperlihatkan laporan awakened awal lain dan bagaimana urutan pencatatan terbentuk.
+2. Kembangkan perbedaan sikap dan kemampuan lima individu dalam roster, tanpa menganggap mereka satu tim permanen.
+3. Tunjukkan bahwa istilah dan sistem klasifikasi masih diperdebatkan.
+4. Jaga posisi LEAX sebagai individu keenam dalam urutan pencatatan yang dirancang, bukan berarti ia orang keenam yang ada di seluruh dunia.
 
 ## Continuity Watch
 - Kehancuran peradaban Bumi tidak berarti seluruh kehidupan musnah.
@@ -52,3 +52,4 @@
 - `03-STORY/CHAPTER-02-THE-DOOR-THAT-WASNT-THERE.md` dibuat sebagai DRAFT / PROPOSAL; LEAX menyaksikan perkembangan Threshold melalui siaran internet.
 - `03-STORY/CHAPTER-03-CONVENTIONAL-RESPONSE.md` dibuat sebagai DRAFT / PROPOSAL; aparat dan militer berusaha merespons makhluk yang tidak dapat dihentikan secara efektif oleh persenjataan modern, sementara LEAX mengamati rekaman dan muncul laporan Threshold lain.
 - `03-STORY/CHAPTER-04-NO-RELIABLE-FOOTAGE.md` dibuat sebagai DRAFT / PROPOSAL; krisis informasi berkembang melalui rekaman palsu, penipuan, klaim tanpa bukti, dan upaya pengarsipan bukti. LEAX mulai mengelompokkan rekaman berdasarkan status sumber tanpa mengklaim memahami fenomena.
+- `03-STORY/CHAPTER-05-THE-FIRST-MARK.md` dibuat sebagai DRAFT / PROPOSAL; Mara Voss menunjukkan kemampuan penghalang dan tanda fisik saat menyelamatkan warga. LEAX mengarsipkan rekaman kejadian, sementara asal tanda dan mekanisme kekuatan tetap misteri.
