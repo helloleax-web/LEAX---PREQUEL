@@ -9,6 +9,7 @@
 - Repository utama untuk referensi canon: [The Dancing Demon](https://github.com/helloleax-web/The-Dancing-Demon).
 - Fondasi awal proyek sudah tersedia.
 - Profil inti LEAX kini telah diisi berdasarkan keterangan langsung kreator.
+- Kemampuan LEAX memanipulasi internet telah dicatat; detail mekanismenya masih OPEN QUESTION.
 - Peran LEAX sebagai kreator channel YouTube yang membahas dungeon, monster, kelemahan, dan temuan lapangan telah dicatat.
 - Dokumen desain awal sistem dungeon telah dibuat sebagai PROPOSAL.
 - Konsep multiverse dan LEAX alternatif disimpan sebagai konsep parkir di `99-ADMIN/OPEN-QUESTIONS.md`; bukan canon dan bukan fokus pengerjaan saat ini.
