@@ -269,3 +269,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Menjaga temuan sebagai kemungkinan jalur akses, bukan bukti bahwa akun layanan atau pengelolanya adalah pengirim anonim.
 - Melanjutkan dokumentasi DUNGEON FILES melalui rekaman fasilitas logistik yang masih UNVERIFIED.
 - Memperbarui PROJECT-STATUS. Semua tokoh, sistem, dan kejadian tambahan tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 21 draft
+- Membuat `03-STORY/CHAPTER-21-THE-ACCOUNT-NOBODY-OWNS.md` sebagai DRAFT / PROPOSAL.
+- Audit izin ARCHIVE-SYNC menemukan akun layanan lama LEGACY-REVIEW yang masih tercantum pada izin panel pratinjau.
+- Cache dokumen PAPERCLIP dibuat sebelum distribusi, tetapi sistem lama tidak mencatat siapa yang membacanya.
+- Pengirim anonim mengirim pesan yang menanggapi pembahasan pratinjau dalam rapat tertutup. Sumber pengetahuannya belum diketahui.
+- Tidak mengidentifikasi pengirim atau menghubungkan akun arsip dengan fenomena CAM-02. Pintu tetap tidak dibuka.
+- Memperbarui PROJECT-STATUS. Semua tokoh, akun, dan kejadian tambahan tetap DRAFT / PROPOSAL.
