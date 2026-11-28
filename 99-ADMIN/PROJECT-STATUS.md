@@ -1,7 +1,7 @@
 # Project Status — PREQUEL LEAX
 
 **Last updated:** 2026-11-29  
-**Project phase:** Tone refinement and story development  
+**Project phase:** Chapter drafting — Act I  
 **Status:** Active
 
 ## Current Direction
@@ -24,14 +24,14 @@
 - Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
 - Konsep channel YouTube LEAX.
 - Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
-- Struktur empat act dan outline sepuluh bab Act I.
+- Struktur empat act, outline sepuluh bab Act I, dan draft penuh Chapter 01 — Night Person.
 - Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
 ## Next Action
-1. Tulis ulang arah pembuka agar komedi LEAX dan chemistry dengan sabit muncul sejak halaman pertama.
-2. Kembangkan bab/episode sebagai petualangan dungeon action-comedy dengan karakter pendukung yang kompeten.
-3. Buat contoh adegan dialog LEAX-sabit untuk mengunci suara dan timing komedi.
-4. Jaga transisi dari komedi keseharian menuju krisis besar secara bertahap.
+1. Lanjutkan Chapter 02 — The Door That Wasn't There.
+2. Tentukan waktu dan alasan perkenalan sabit hidup tanpa mengunci asal-usulnya terlalu cepat.
+3. Bangun adegan interaksi LEAX-sabit setelah momen perkenalan mereka ditetapkan.
+4. Jaga keseimbangan komedi keseharian, petualangan dungeon, dan konsekuensi krisis.
 
 ## Continuity Watch
 - Kehancuran peradaban Bumi tidak berarti seluruh kehidupan musnah.
@@ -44,3 +44,9 @@
 - LEAX dan sabit hidupnya sama-sama sangat menyukai internet, anime, dan game dari HoYoverse.
 - Minat ini menjadi bagian dari chemistry duo dan sumber komedi keseharian.
 - Judul favorit, karakter favorit, dan kebiasaan spesifik belum ditentukan.
+
+
+## Writing Progress
+- `03-STORY/CHAPTER-01-NIGHT-PERSON.md` dibuat sebagai DRAFT / PROPOSAL.
+- Bab pembuka memperlihatkan kebiasaan malam LEAX, sifat vampir, hip-hop, anime, game HoYoverse, dan kegemarannya menjelajahi internet.
+- Sabit hidup belum dimunculkan dalam bab ini; perkenalannya ditunda agar tidak mengasumsikan kapan atau bagaimana LEAX mendapatkannya.
