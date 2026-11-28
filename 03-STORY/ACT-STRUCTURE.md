@@ -98,3 +98,12 @@ LEAX tidak dapat diserang secara fisik maupun mental dan kekuatannya sangat flek
 ## Catatan revisi
 
 Struktur ini adalah kerangka PROPOSAL. Prioritas revisi sekarang adalah membuat pembuka yang memperlihatkan komedi LEAX dan sabitnya sejak awal, lalu mengembangkan bab-bab dungeon dengan variasi humor, aksi, dan misteri.
+
+## Progress Act II — Chapter 11
+
+**Status: DRAFT / PROPOSAL.**
+- Chapter 11 memperlihatkan LEAX menerima peran sebagai pengamat independen, bukan personel pemerintah.
+- Sabit hidup ikut hadir dan mulai dikenal oleh petugas sebagai partner LEAX yang dapat berbicara.
+- Observasi awal Threshold memperlihatkan halaman terbuka di balik akses dan ketidaksesuaian orientasi perangkat pengamatan.
+- Tim memilih menghentikan observasi tanpa mengirim personel masuk. Temuan dicatat sebagai OBSERVED, bukan penjelasan final.
+- Tokoh Rina Wardani, Arman, dan Dimas adalah karakter pendukung rancangan dan belum canon.
