@@ -278,3 +278,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Pengirim anonim mengirim pesan yang menanggapi pembahasan pratinjau dalam rapat tertutup. Sumber pengetahuannya belum diketahui.
 - Tidak mengidentifikasi pengirim atau menghubungkan akun arsip dengan fenomena CAM-02. Pintu tetap tidak dibuka.
 - Memperbarui PROJECT-STATUS. Semua tokoh, akun, dan kejadian tambahan tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 22 draft
+- Membuat `03-STORY/CHAPTER-22-THE-ROOM-WASNT-CLOSED.md` sebagai DRAFT / PROPOSAL.
+- Audit memastikan LEGACY-REVIEW tidak memiliki akses aktif; izin yang tersisa merupakan metadata konfigurasi historis.
+- Menemukan perangkat transkripsi otomatis membuat transkrip sementara dari rapat tertutup yang membahas cache.
+- Satu permintaan akses antrean transkrip tercatat melalui akun petugas notulensi dan terminal bersama. Belum ada bukti siapa yang membaca atau meneruskan isi transkrip.
+- Menonaktifkan transkripsi otomatis sementara dan mempertahankan status identitas pengirim anonim sebagai belum diketahui.
+- Memperbarui PROJECT-STATUS. Semua tokoh, sistem, dan kejadian tambahan tetap DRAFT / PROPOSAL.
