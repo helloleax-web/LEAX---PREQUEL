@@ -330,3 +330,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Dokumen utama menyebut pemeriksaan awal dipicu ketidaksesuaian indikator pintu dan pengamatan visual.
 - Kolom “Third position not used” ditemukan tanpa konteks yang cukup. Pesan anonim menyatakan lampiran bukan laporan pertama.
 - Fenomena tetap belum terjelaskan dan hubungannya dengan kejadian masa kini belum terbukti. PROJECT-STATUS diperbarui.
+
+## 2026-11-29 — Chapter 28 draft
+- Membuat `03-STORY/CHAPTER-28-THE-FIRST-REPORT.md` sebagai DRAFT / PROPOSAL.
+- Menemukan dokumen PRELIMINARY OBSERVATION / 00, dua hari sebelum prosedur formal MNT-04.
+- Laporan mencatat satu garis tambahan dari sisi koridor selama sekitar sebelas detik; tidak ada akses ke ruangan atau bukti pintu bergerak.
+- Sketsa menjelaskan posisi C sebagai titik observasi alternatif yang tidak digunakan karena pandangan terhalang.
+- Revisi prosedur menambahkan pencatatan terpisah, dokumentasi kondisi cahaya, dan larangan membuka pintu selama perbedaan visual tercatat.
+- Catatan pemeliharaan menunjukkan lampu koridor diganti beberapa jam sebelum pengamatan, tetapi hubungan sebab-akibat tidak terbukti.
+- Pesan anonim memperingatkan agar penggantian lampu tidak dianggap sebagai awal kejadian. PROJECT-STATUS diperbarui.
