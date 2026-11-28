@@ -296,3 +296,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Memperjelas jalur paparan informasi tanpa mengidentifikasi pengirim anonim atau menghubungkannya dengan pintu CAM-02.
 - Melanjutkan DUNGEON FILES: gangguan lampu darurat di fasilitas logistik terkonfirmasi, sedangkan fenomena bayangan yang tidak muncul pada rekaman kamera kedua tetap UNVERIFIED. Kunjungan lapangan menjadi arah Chapter 24.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+## 2026-11-29 — Chapter 24 draft
+- Membuat `03-STORY/CHAPTER-24-THE-SHADOW-IN-THE-MAINTENANCE-ROOM.md` sebagai DRAFT / PROPOSAL.
+- LEAX dan sabitnya melakukan kunjungan terkoordinasi ke fasilitas logistik bersama koordinator dan teknisi fasilitas.
+- Pengujian terkendali tidak mereproduksi fenomena awal. Satu frame kamera dokumentasi kemudian menangkap bentuk gelap dekat pintu ruang pemeliharaan selama kurang dari satu detik, tanpa petugas di dekatnya.
+- Bentuk gelap tidak cocok dengan arah sumber cahaya yang tersedia. Perbandingan rekaman menunjukkan ujung dua bentuk bayangan mengarah ke kamera pertama, tetapi hubungan keduanya belum terbukti.
+- Tim tidak membuka pintu atau panel servis. Fenomena tetap UNVERIFIED; file mentah diamankan.
+- Pengirim anonim menyebut "bayangan yang kedua" sebelum hasil pemeriksaan dipublikasikan, menambah pertanyaan tentang sumber pengetahuannya tanpa mengungkap identitasnya.
+- Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
