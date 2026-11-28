@@ -11,7 +11,6 @@
 ## Aturan changelog
 Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOSAL/CANON), dan keputusan kreator yang menjadi dasar pengesahan.
 
-
 ## 2026-11-29 — Dungeon framework and LEAX's YouTube channel
 - Memasukkan informasi kreator bahwa LEAX memiliki channel YouTube untuk membahas dungeon, jenis monster, kelemahan, dan temuan di dalam dungeon.
 - Membuat `02-WORLD/DUNGEON-SYSTEM.md` sebagai kerangka PROPOSAL untuk Threshold, ruang dungeon, ekologi monster, tingkat ancaman, respons manusia, dan dokumentasi lapangan.
@@ -19,18 +18,15 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Memperbarui profil LEAX dan status proyek.
 - Tidak menetapkan asal dungeon atau menghubungkannya dengan Abstract Existence.
 
-
 ## 2026-11-29 — Internet manipulation added to LEAX
 - Menambahkan kemampuan manipulasi internet berdasarkan informasi langsung kreator.
 - Mekanisme, cakupan, jangkauan, dan batasnya tetap OPEN QUESTION; tidak disamakan otomatis dengan kendali atas seluruh teknologi atau sistem offline.
 - Memperbarui profil karakter LEAX.
 
-
 ## 2026-11-29 — Public display manifestation
 - Memperjelas kemampuan manipulasi internet LEAX: ia dapat memunculkan teks pada layar digital publik seperti billboard elektronik dan videotron.
 - Gaya kemunculannya dapat terlihat seperti peretasan layar; skala, jangkauan, dan mekanisme teknis tetap OPEN QUESTION.
 - Memperbarui profil karakter dan status proyek.
-
 
 ## 2026-11-29 — Personal dimension and spatial abilities
 - Menambahkan informasi kreator bahwa LEAX memiliki ruang dimensi pribadi.
@@ -38,11 +34,9 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Detail ukuran, kapasitas, aturan akses/waktu, dan mekanisme teleportasi/manipulasi ruang tetap OPEN QUESTION.
 - Memperbarui profil karakter dan status proyek.
 
-
 ## 2026-11-29 — Food preservation in personal dimension
 - Menetapkan berdasarkan keterangan kreator bahwa jajanan yang disimpan LEAX di ruang dimensinya tidak akan basi.
 - Memperbarui profil karakter dan status proyek.
-
 
 ## 2026-11-29 — First worldbuilding expansion
 - Membuat `01-CHARACTERS/FIRST-SIX.md` sebagai roster PROPOSAL enam awakened awal; lima karakter pertama masih rancangan, sedangkan posisi dan tanda LEAX mengikuti fakta kreator.
@@ -51,7 +45,6 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Memperbarui PROJECT-STATUS dan memverifikasi ketiga dokumen baru.
 - Seluruh detail ciptaan asisten tetap PROPOSAL, bukan canon.
 
-
 ## 2026-11-29 — Dungeon field archive and LEAX channel
 - Membuat `02-WORLD/MONSTER-ENCYCLOPEDIA.md` berisi enam spesies monster rancangan dengan klasifikasi, perilaku, respons, dan status bukti.
 - Membuat `02-WORLD/DUNGEON-CASEFILE-001.md` sebagai rancangan insiden Threshold awal.
@@ -59,18 +52,15 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Memperbarui status proyek dan memverifikasi ketiga dokumen.
 - Seluruh monster, nama, lokasi, perilaku, dan detail insiden tetap PROPOSAL.
 
-
 ## 2026-11-29 — LEAX's favorite weapon
 - Menambahkan fakta kreator bahwa senjata favorit LEAX adalah sabit besar (great scythe).
 - Desain, nama, material, dan detail khusus senjata diserahkan untuk dikembangkan sebagai PROPOSAL.
 - Memperbarui profil karakter dan status proyek.
 
-
 ## 2026-11-29 — Living scythe clarification
 - Kreator menetapkan bahwa sabit besar favorit LEAX adalah senjata hidup.
 - Bentuk kehidupan/kesadaran, kepribadian, komunikasi, asal-usul, dan kemampuan khusus masih OPEN QUESTION.
 - Memperbarui profil karakter dan status proyek.
-
 
 ## 2026-11-29 — Living scythe, iconic dungeon, and Act I outline
 - Membuat `01-CHARACTERS/LIVING-SCYTHE.md` sebagai konsep PROPOSAL untuk sabit hidup favorit LEAX. Nama kerja Vesper, desain, kepribadian, komunikasi, dan kemampuan belum canon.
@@ -78,9 +68,15 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Membuat `03-STORY/ACT-I-CHAPTER-OUTLINE.md` berisi outline rinci 10 bab Act I.
 - Memperbarui status proyek dan memverifikasi ketiga dokumen.
 
-
 ## 2026-11-29 — Comedy tone and scythe personality clarification
 - Kreator menetapkan bahwa kepribadian sabit hidup kurang lebih sebelas-dua belas dengan LEAX; mereka sefrekuensi dan sama-sama cocok untuk humor.
 - Merevisi konsep sabit agar tidak menjadi karakter dingin/sinis yang berlawanan dengan LEAX.
 - Memperjelas genre komedi dalam struktur cerita dan dinamika duo LEAX-sabit.
 - Memperbarui PROJECT-STATUS.
+
+## 2026-11-29 — Comedy-forward direction
+- Kreator memperjelas bahwa PREQUEL LEAX harus lebih dominan komedi.
+- Mengubah identitas kerja cerita menjadi action-comedy supernatural dengan petualangan dungeon; komedi diposisikan sebagai daya tarik utama, bukan sekadar selingan.
+- Menambahkan mesin komedi: chemistry LEAX-sabit, benturan dengan institusi, prioritas receh, kekuatan absurd, kebiasaan vampir, dan humor publik/internet.
+- Menegaskan bahwa konsekuensi ancaman dan tragedi tetap dihormati; karakter pendukung tidak boleh dibuat bodoh demi humor.
+- Memperbarui Story Bible, struktur act, status proyek. Seluruh rincian kreatif tambahan tetap PROPOSAL.
