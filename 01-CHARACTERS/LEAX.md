@@ -67,10 +67,17 @@ Kemampuan yang telah disebutkan:
 - Memanggil konstruksi atau sosok berskala besar, termasuk Megazord.
 - Mengubah dirinya menjadi apa pun yang ia ketahui, termasuk bentuk atau karakter dari karya fiksi seperti Kamen Rider, Power Rangers, Naruto, Goku, dan karakter dari Bleach.
 - Mengambil wujud iblis sebagai penampilan khasnya.
+- Memanipulasi internet. Ini merupakan kemampuan tambahan yang disebutkan kreator; cakupan, cara kerja, batas, dan bentuk penerapannya belum dirinci.
 
 Kekuatan ini memang dimaksudkan sangat tidak masuk akal dan tidak boleh diam-diam dilemahkan hanya demi membuat konflik seimbang. Tantangan cerita perlu dicari melalui karakter, pilihan, konsekuensi, informasi, hubungan, dan skala konflik—bukan dengan menciptakan batas kemampuan yang bertentangan dengan konsep kreator.
 
 Nama final kekuatan, mekanisme manifestasi, jangkauan, biaya penggunaan, aturan pengetahuan/imajinasi, serta interaksi antar-manifestasi belum dirinci. Jangan menetapkan batas atau biaya baru tanpa dasar.
+
+## 6A. Manipulasi internet
+- LEAX dapat memanipulasi internet.
+- Kemampuan ini dicatat sebagai bagian dari kapabilitas LEAX, bukan sekadar keterampilan teknis atau akses ke perangkat.
+- Cakupan manipulasi (misalnya informasi, situs, akun, jaringan, layanan, atau infrastruktur), jarak, presisi, cara aktivasi, dan interaksi dengan sistem offline belum ditentukan.
+- Jangan menganggap kemampuan ini otomatis berarti ia dapat mengendalikan semua perangkat elektronik atau seluruh teknologi di luar internet.
 
 ## 7. Pertahanan dan sifat untouchable
 - LEAX tidak dapat diserang secara fisik maupun mental.
@@ -112,6 +119,7 @@ Prekuel tidak boleh mengarang jarak waktu, mekanisme perpindahan, proses terbent
 - Nama dan identitas lima awakened pertama sebelum LEAX.
 - Sebutan untuk kelompok awakened generasi pertama.
 - Nama resmi kekuatan imajinasi dan aturan rinci manifestasinya.
+- Cakupan, mekanisme, jangkauan, dan batas manipulasi internet.
 - Mekanisme larangan penggunaan kekuatan untuk kejahatan.
 - Sistem password dan teka-teki untuk pencuri kekuatan.
 - Nama organisasi hero, sistem ranking, dan gelar LEAX.
