@@ -80,3 +80,9 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Menambahkan mesin komedi: chemistry LEAX-sabit, benturan dengan institusi, prioritas receh, kekuatan absurd, kebiasaan vampir, dan humor publik/internet.
 - Menegaskan bahwa konsekuensi ancaman dan tragedi tetap dihormati; karakter pendukung tidak boleh dibuat bodoh demi humor.
 - Memperbarui Story Bible, struktur act, status proyek. Seluruh rincian kreatif tambahan tetap PROPOSAL.
+
+## 2026-11-29 — Shared interests of LEAX and the living scythe
+- Kreator menetapkan bahwa LEAX dan sabit hidupnya sama-sama sangat menyukai internet, anime, dan game dari HoYoverse.
+- Menambahkan minat tersebut ke profil masing-masing karakter dan Story Bible sebagai fakta kreator.
+- Menetapkan minat bersama ini sebagai sumber chemistry, obrolan, referensi pop culture, dan komedi keseharian.
+- Judul favorit, karakter favorit, dan kebiasaan spesifik tetap OPEN QUESTION.
