@@ -76,6 +76,8 @@ Nama final kekuatan, mekanisme manifestasi, jangkauan, biaya penggunaan, aturan 
 ## 6A. Manipulasi internet
 - LEAX dapat memanipulasi internet.
 - Kemampuan ini dicatat sebagai bagian dari kapabilitas LEAX, bukan sekadar keterampilan teknis atau akses ke perangkat.
+- LEAX dapat memunculkan teks pada layar digital publik berukuran besar, seperti billboard elektronik dan videotron.
+- Ia dapat membuat layar menampilkan pesan seolah-olah sistem sedang diretas. Contoh seperti mengambil alih banyak layar sekaligus, mengubah konten, atau menampilkan pesan tertentu merupakan kemungkinan pengembangan; skala dan mekanismenya belum ditetapkan.
 - Cakupan manipulasi (misalnya informasi, situs, akun, jaringan, layanan, atau infrastruktur), jarak, presisi, cara aktivasi, dan interaksi dengan sistem offline belum ditentukan.
 - Jangan menganggap kemampuan ini otomatis berarti ia dapat mengendalikan semua perangkat elektronik atau seluruh teknologi di luar internet.
 
