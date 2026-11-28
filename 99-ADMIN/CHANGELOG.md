@@ -111,3 +111,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - LEAX tetap mengamati melalui internet dan mulai mengarsipkan rekaman insiden.
 - Mengakhiri bab dengan laporan visual Threshold lain, tanpa menetapkan pola atau jumlah kemunculannya.
 - Memperbarui PROJECT-STATUS. Semua adegan dan detail insiden tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 04 draft
+- Membuat `03-STORY/CHAPTER-04-NO-RELIABLE-FOOTAGE.md` sebagai draft prosa lanjutan Act I.
+- Mengembangkan krisis informasi: video palsu, rekaman salah konteks, penipuan perlengkapan, klaim kelemahan monster tanpa bukti, dan kebingungan publik.
+- Memperkenalkan kelompok pengarsip bukti sebagai rancangan, bukan lembaga canon.
+- LEAX mulai menyusun arsip dengan pemisahan sumber jelas, repost, rekaman palsu/menyesatkan, dan materi belum terverifikasi.
+- Mengakhiri bab dengan rekaman calon Threshold kedua yang belum dapat dipastikan.
+- Memperbarui PROJECT-STATUS. Semua adegan, akun, kelompok, dan detail peristiwa tetap DRAFT / PROPOSAL.
