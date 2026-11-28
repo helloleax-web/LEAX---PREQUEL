@@ -1,40 +1,116 @@
 # LEAX — Character File
 
-**Status:** karakter pusat PREQUEL; detail biografi belum ditetapkan.
+**Status:** profil inti berdasarkan keterangan kreator; detail yang belum disebutkan tetap OPEN QUESTION.  
+**Peran:** protagonis utama PREQUEL LEAX.
 
-## Fungsi
-LEAX adalah pusat sudut pandang dan perjalanan emosional prekuel. Pembaca perlu mengenalnya sebagai individu yang hidup di dunia manusia, bukan hanya nama besar yang kemudian muncul dalam sejarah era fantasi.
+## 1. Identitas dasar
+- Nama yang digunakan: LEAX.
+- Laki-laki.
+- Usia: 24 tahun pada titik awal yang sedang direncanakan.
+- Tahun lahir: 2002.
+- Dunia asal: Bumi modern yang pada awalnya sama seperti dunia nyata saat ini.
+- Ras: vampir.
+- Status sebelum krisis dungeon: orang biasa; bukan pahlawan atau figur publik.
 
-## Fakta kontinuitas yang diketahui
-- LEAX dikenal dalam sejarah era fantasi.
-- LEAX memiliki sekutu dalam konteks Great War.
-- Sekutu LEAX menerima jubah mana hitam dalam peristiwa Resonansi Hitam.
-- LEAX menghilang secara misterius setelah Great War.
-- Asal-usul LEAX ditempatkan dalam proyek prekuel/prolog terpisah.
+Catatan: tanggal lahir lengkap, nama sipil, kewarganegaraan, kota tempat tinggal, keluarga, pendidikan, dan pekerjaan belum ditentukan. Usia 24 dan tahun lahir 2002 harus diselaraskan dengan tanggal adegan pembuka saat timeline disusun.
 
-Fakta tersebut tidak menjawab detail kehidupan LEAX di Bumi.
+## 2. Penampilan
+- Referensi bentuk fisik: Alice dari Mobile Legends, dengan siluet dan proporsi fisik yang dimaksud kreator dipertahankan dalam versi laki-laki.
+- Wujud khasnya biasanya menyerupai iblis.
+- Pakaian sehari-hari yang disukai:
+  - Hoodie hitam.
+  - Aksesori berupa kalung terbalik di sekitar area zipper hoodie.
+  - Baggy jeans berukuran besar.
+  - Sepatu boots hitam bergaya Rick Owens.
+- Detail wajah, rambut, tinggi badan, warna mata, warna kulit, ciri vampir, dan desain final wujud iblis masih perlu dirinci.
 
-## Profil OPEN QUESTION
-| Aspek | Status |
-|---|---|
-| Identitas sipil/nama lengkap | OPEN QUESTION |
-| Usia saat cerita dimulai | OPEN QUESTION |
-| Tempat tinggal/kewarganegaraan | OPEN QUESTION |
-| Keluarga dan hubungan personal | OPEN QUESTION |
-| Pekerjaan/kegiatan sehari-hari | OPEN QUESTION |
-| Kepribadian sebelum krisis | OPEN QUESTION |
-| Ketakutan, kelemahan, keinginan | OPEN QUESTION |
-| Kemampuan sebelum kehancuran | OPEN QUESTION |
-| Perubahan selama/setelah kehancuran | UNKNOWN |
-| Hubungan dengan kekuatan era fantasi | UNKNOWN |
-| Cara mencapai era Great War | UNKNOWN |
+Referensi fisik tidak otomatis menentukan pakaian atau detail desain lain yang tidak disebutkan.
 
-## Prinsip penulisan (PROPOSAL)
-- Beri LEAX kebutuhan dan konflik personal yang manusiawi.
-- Tunjukkan sifat melalui pilihan dan tindakan.
-- Biarkan LEAX memiliki kekurangan, kesalahan, dan konsekuensi.
-- Jangan menjadikan tokoh lain sekadar alat untuk mengagungkan LEAX.
-- Setiap kemampuan harus punya konteks, batas, dan fungsi dramatik.
+## 3. Ras dan ritme hidup
+- LEAX adalah vampir.
+- Ia cenderung mengantuk dari pagi hingga sore.
+- Ia lebih bersemangat dan aktif pada malam hari.
+- Sinar matahari melemahkannya, tetapi tidak membakarnya menjadi debu atau langsung membunuhnya.
+- Karena efek tersebut, ia tidak suka keluar pada siang hari.
 
-## Pertanyaan pengembangan
-Siapa LEAX sebelum dunia berubah? Apa yang paling penting baginya? Apa yang ia hindari? Siapa yang membuatnya tetap terikat pada kehidupan normal? Pilihan apa yang menguji nilai-nilainya? Apa yang hilang atau tetap ia pertahankan setelah kehancuran?
+Belum ditentukan apakah ia terlahir sebagai vampir, berubah menjadi vampir, atau memperoleh sifat vampir melalui mekanisme lain. Asal-usul ras dan rincian biologinya tetap OPEN QUESTION.
+
+## 4. Kepribadian dan kebiasaan
+- Konyol dan suka bercanda.
+- Tidak terlalu patuh pada aturan.
+- Cenderung bertindak sesuka hati dan tidak suka dikekang.
+- Suka berjoget ketika mendengar musik hip-hop.
+- Saat berjoget, ia melakukan gestur tangan/gang sign khas ciptaannya sendiri.
+- Bentuk gestur tersebut belum diberikan kreator dan tidak boleh dirancang seolah-olah sudah final.
+
+Julukan **The Dancing Demon** berasal dari kebiasaannya berjoget mengikuti hip-hop sambil melakukan gestur khas tersebut. Rincian adegan atau peristiwa yang membuat julukan itu dikenal luas belum ditentukan.
+
+## 5. Kebangkitan kekuatan
+- Dungeon misterius muncul di dunia modern dan membawa monster.
+- Persenjataan modern seperti tank dan pesawat tidak efektif menghadapi monster-monster dungeon.
+- Setelah kemunculan dungeon, sejumlah kecil manusia mulai membangkitkan kekuatan.
+- Orang-orang yang pertama kali membangkitkan kekuatan memiliki sebutan khusus yang belum ditentukan.
+- Para awakened awal memiliki tanda fisik pada bagian tubuh yang berbeda-beda. Tanda dapat muncul di tangan, wajah, atau bagian tubuh lain yang tidak vulgar.
+- LEAX adalah orang **keenam** dalam urutan kelompok awakened pertama.
+- Tanda kebangkitan LEAX muncul di telapak tangannya.
+
+Istilah kelompok, identitas lima awakened sebelum LEAX, bentuk tanda LEAX, aturan urutan, dan kronologi kebangkitan masih OPEN QUESTION.
+
+## 6. Kekuatan utama — IMAGINATION (nama kerja)
+**Konsep yang ditetapkan kreator:** kekuatan imajinasi dengan fleksibilitas ekstrem. Selama LEAX mengetahui atau dapat membayangkan sesuatu, ia dapat memunculkannya atau menjadikan dirinya sebagai hal tersebut.
+
+Kemampuan yang telah disebutkan:
+- Memunculkan senjata, baik yang nyata maupun fiksi.
+- Memunculkan kendaraan nyata maupun fiksi.
+- Memanggil pasukan dalam jumlah dan jenis yang belum dibatasi; dapat berupa makhluk tidak berakal, makhluk berakal, hingga entitas dengan kecerdasan tinggi.
+- Memanggil konstruksi atau sosok berskala besar, termasuk Megazord.
+- Mengubah dirinya menjadi apa pun yang ia ketahui, termasuk bentuk atau karakter dari karya fiksi seperti Kamen Rider, Power Rangers, Naruto, Goku, dan karakter dari Bleach.
+- Mengambil wujud iblis sebagai penampilan khasnya.
+
+Kekuatan ini memang dimaksudkan sangat tidak masuk akal dan tidak boleh diam-diam dilemahkan hanya demi membuat konflik seimbang. Tantangan cerita perlu dicari melalui karakter, pilihan, konsekuensi, informasi, hubungan, dan skala konflik—bukan dengan menciptakan batas kemampuan yang bertentangan dengan konsep kreator.
+
+Nama final kekuatan, mekanisme manifestasi, jangkauan, biaya penggunaan, aturan pengetahuan/imajinasi, serta interaksi antar-manifestasi belum dirinci. Jangan menetapkan batas atau biaya baru tanpa dasar.
+
+## 7. Pertahanan dan sifat untouchable
+- LEAX tidak dapat diserang secara fisik maupun mental.
+- Serangan menembus tubuhnya seperti kemampuan intangibility Obito, tetapi menurut konsep kreator tidak memiliki batas waktu atau batas penggunaan seperti versi pembanding tersebut.
+- Ia pernah terkena bom nuklir dari Rusia dan tetap sehat tanpa cedera.
+
+Cara kerja pertahanan ini, apakah selalu aktif, bagaimana ia berinteraksi dengan lingkungan, serta apakah ada bentuk gangguan non-serangan yang masih dapat memengaruhinya belum dirinci. Jangan menciptakan pengecualian yang membatalkan sifat untouchable tanpa keputusan kreator.
+
+## 8. Larangan penyalahgunaan dan keamanan kekuatan
+- Kekuatan LEAX tidak dapat digunakan untuk kejahatan.
+- Jika ada pihak yang mencuri atau mengambil alih kekuatannya, pihak tersebut tidak dapat langsung menggunakannya.
+- Pengguna ilegal akan dihadapkan pada sistem password dan teka-teki aneh.
+
+Mekanisme, definisi tindakan yang dikategorikan sebagai kejahatan, identitas pembuat sistem, bentuk password, jenis teka-teki, dan konsekuensi kegagalan masih OPEN QUESTION. Rincian teka-teki dapat dikembangkan sebagai proposal kreatif.
+
+## 9. Posisi sosial
+- Dengan kekuatan yang sangat besar, LEAX masuk ke jajaran pahlawan papan atas atau kelompok sejenis.
+- Ia menjadi sosok yang sangat penting dalam respons dunia terhadap krisis dungeon.
+
+Nama organisasi, istilah resmi untuk hero, sistem peringkat, gelar, reputasi publik, dan hubungan LEAX dengan institusi belum ditentukan.
+
+## 10. Hubungan dengan seri utama — batas kontinuitas
+- Dalam sejarah *The Dancing Demon*, LEAX dikenal pada era fantasi dan memiliki sekutu dalam Great War.
+- LEAX menghilang setelah Great War.
+- Perjalanan dari kehidupan Bumi modern dalam prekuel menuju kemunculan LEAX pada era Great War belum dijelaskan.
+
+Prekuel tidak boleh mengarang jarak waktu, mekanisme perpindahan, proses terbentuknya dunia fantasi, jumlah penyintas, atau hubungan kehancuran Bumi dengan Great War. Semua itu tetap UNKNOWN sampai ditetapkan kreator.
+
+## 11. OPEN QUESTIONS
+- Nama lengkap, tanggal lahir, tempat tinggal, kewarganegaraan, keluarga, pendidikan, dan pekerjaan.
+- Apakah LEAX sudah vampir sejak lahir atau menjadi vampir melalui peristiwa tertentu.
+- Desain detail tanda di telapak tangan.
+- Nama dan identitas lima awakened pertama sebelum LEAX.
+- Sebutan untuk kelompok awakened generasi pertama.
+- Nama resmi kekuatan imajinasi dan aturan rinci manifestasinya.
+- Mekanisme larangan penggunaan kekuatan untuk kejahatan.
+- Sistem password dan teka-teki untuk pencuri kekuatan.
+- Nama organisasi hero, sistem ranking, dan gelar LEAX.
+- Bagaimana julukan The Dancing Demon menyebar dari kebiasaan pribadinya menjadi nama yang dikenal publik.
+- Identitas orang-orang penting dalam kehidupan LEAX dan konflik personalnya.
+- Bagaimana kekuatan serta identitas vampir LEAX berhubungan dengan peristiwa kehancuran Bumi.
+
+## Prinsip penulisan
+LEAX boleh sangat kuat, absurd, dan tidak patuh aturan. Jangan memaksakan karakter ini menjadi protagonis heroik konvensional. Namun, kekuatan yang nyaris tanpa batas tidak boleh membuat cerita kehilangan ketegangan: fokus dramatik harus datang dari apa yang ia pedulikan, apa yang ia pilih, bagaimana orang lain meresponsnya, dan konsekuensi yang tidak bisa diselesaikan hanya dengan memunculkan objek yang lebih besar.
