@@ -180,3 +180,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Menegaskan bahwa beberapa Threshold menunjukkan pola berbeda, tetapi asal-usul dan mekanismenya tetap belum diketahui.
 - Memperkenalkan sabit hidup LEAX melalui interaksi keseharian dan chemistry komedi mereka. Asal-usul, nama, serta detail kemampuan sabit tidak ditetapkan.
 - Memperbarui PROJECT-STATUS dan outline Act I. Seluruh adegan, dialog, lembaga, dan detail tambahan tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 11 draft opens Act II
+- Membuat `03-STORY/CHAPTER-11-TERMS-AND-CONDITIONS-APPLY.md` sebagai DRAFT / PROPOSAL pembuka Act II.
+- LEAX menerima undangan sebagai pengamat independen, dengan syarat tetap bukan personel atau aset pemerintah.
+- Memperkenalkan Rina Wardani, Arman, dan Dimas sebagai tokoh pendukung PROPOSAL dalam pusat koordinasi regional.
+- Sabit ikut dalam observasi; interaksi dengan petugas memperkuat dinamika komedi duo tanpa menetapkan nama atau asal-usulnya.
+- Observasi awal menemukan ketidaksesuaian antara pergerakan perangkat dan orientasi ruang di dalam Threshold. Tim menghentikan kegiatan sebelum memasukkan personel; fenomena tetap belum terjelaskan.
+- Memperbarui PROJECT-STATUS. Seluruh tokoh, lokasi, prosedur, dan kejadian baru tetap DRAFT / PROPOSAL.
