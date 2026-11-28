@@ -234,3 +234,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Diagram awal menempatkan CAM-02 di area tanpa garis pandang langsung ke Threshold. Alasan penempatan, penggunaan aktual, dan hubungan dengan entri sumber log digital belum diketahui.
 - Pengirim anonim memberi petunjuk lanjutan untuk menyelidiki mengapa posisi kedua dirancang di tempat yang tidak dapat dilihat operator.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 17 draft
+- Membuat `03-STORY/CHAPTER-17-THE-POSITION-BEHIND-THE-WALL.md` sebagai DRAFT / PROPOSAL.
+- Sketsa manual awal memperlihatkan catatan larangan menempatkan operator di titik CAM-02.
+- Pemeriksaan lokasi lama menemukan rongga sempit di balik dinding; perbandingan denah menunjukkan indikasi bahwa titik CAM-02 beririsan secara geometris dengan sebagian ruang Threshold saat aktif. Hubungan ini belum dijelaskan.
+- Threshold menunjukkan perubahan selama pemeriksaan. LEAX mengevakuasi petugas pemeliharaan yang terjebak oleh pintu servis tanpa mengubah konflik menjadi ancaman fisik bagi LEAX.
+- Pengirim anonim memperingatkan agar manusia tidak dikirim ke titik CAM-02 dan menyarankan penggunaan sesuatu yang bukan manusia.
+- Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
