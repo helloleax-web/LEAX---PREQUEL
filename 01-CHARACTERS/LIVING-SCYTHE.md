@@ -1,6 +1,6 @@
 # Living Scythe — Character Concept
 
-**Status: PROPOSAL / DRAFT.** Fakta kreator: senjata favorit LEAX adalah sabit besar dan sabit itu hidup. Semua rincian identitas, desain, kepribadian, komunikasi, asal-usul, dan kemampuan di bawah ini adalah rancangan yang belum menjadi canon.
+**Status: MIXED — fakta kreator dan PROPOSAL.** Fakta kreator: senjata favorit LEAX adalah sabit besar, sabit itu hidup, dan kepribadiannya kurang lebih sebelas-dua belas dengan LEAX. Nama, desain, komunikasi, asal-usul, dan kemampuan khusus masih PROPOSAL.
 
 ## 1. Konsep inti
 
@@ -25,17 +25,18 @@ Nama ini dipilih karena memberi kesan malam, elegan, dan sedikit gothic tanpa te
 
 Semua warna, bentuk, material, dan ornamen di atas adalah arahan desain sementara.
 
-## 4. Kepribadian — rancangan
+## 4. Kepribadian — fakta kreator dan pengembangan
 
-Kepribadian yang disarankan:
-- Cerdas dan punya pendapat sendiri.
-- Sarkastik, tenang, dan sedikit sinis.
-- Tidak mudah terkesan oleh kekuatan lawan.
-- Dapat menggoda LEAX, terutama ketika LEAX bertingkah konyol.
-- Tidak selalu setuju dengan keputusan LEAX.
-- Sangat protektif terhadap LEAX, tetapi bukan berarti selalu menuruti semua perintahnya.
+**Fakta kreator:** kepribadian sabit ini kurang lebih sebelas-dua belas dengan LEAX. Mereka punya frekuensi yang sama, bukan pasangan serius-dingin yang menjadi penyeimbang LEAX.
 
-Kontras utama: LEAX spontan dan suka bercanda; Vesper lebih tajam, observatif, dan sering menjadi suara komentar yang datar.
+Arah penulisan yang mengikuti fakta tersebut:
+- Sama-sama konyol, suka bercanda, dan punya selera humor absurd.
+- Sama-sama spontan dan tidak terlalu suka formalitas atau aturan yang tidak perlu.
+- Bisa saling meledek, saling menyemangati ide konyol, atau malah membuat situasi makin kacau.
+- Sabit punya pendapat dan kehendak sendiri; ia bukan properti pasif yang hanya mengikuti perintah.
+- Keduanya bisa serius ketika situasi memang menuntut, tetapi tidak harus mempertahankan sikap serius terlalu lama.
+
+Dinamika komedi utama: LEAX dan sabit sering menjadi duo yang justru saling memperkuat kekonyolan satu sama lain. Jangan menulis sabit sebagai karakter dingin, sinis, dan selalu menjadi pengingat moral yang bertolak belakang dengan LEAX. Perbedaan kecil di antara mereka masih bisa dikembangkan, tetapi chemistry dasarnya harus terasa mirip dan sefrekuensi.
 
 ## 5. Komunikasi — rancangan
 
@@ -75,7 +76,7 @@ Sabit dapat berfungsi sebagai:
 - partner dialog LEAX;
 - saksi perjalanan LEAX dari era dungeon sampai peristiwa besar berikutnya, jika kontinuitas memungkinkan;
 - sudut pandang kedua yang dapat mengomentari tindakan LEAX;
-- sumber humor, konflik kecil, dan momen emosional;
+- sumber komedi, kekacauan, konflik kecil, dan momen emosional;
 - misteri tersendiri yang asal-usulnya dapat ditelusuri perlahan.
 
 Jangan langsung mengungkap asal-usul sabit. Ia dapat menjadi misteri independen dari dungeon sampai cerita memiliki alasan kuat untuk menghubungkannya.
