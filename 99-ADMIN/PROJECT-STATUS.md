@@ -8,7 +8,7 @@
 - Repository PREQUEL: `LEAX---PREQUEL`, public, branch `main`.
 - Repository utama untuk referensi canon: [The Dancing Demon](https://github.com/helloleax-web/The-Dancing-Demon).
 - Fondasi awal proyek sudah tersedia.
-- Profil inti LEAX kini telah diisi berdasarkan keterangan langsung kreator, termasuk senjata favoritnya: sabit besar.
+- Profil inti LEAX kini telah diisi berdasarkan keterangan langsung kreator, termasuk senjata favoritnya: sabit besar yang hidup.
 - Dokumen proposal roster The First Six, respons global terhadap dungeon, dan struktur empat act cerita telah dibuat.
 - Database enam monster awal, case file Threshold pertama, dan konsep channel YouTube LEAX telah ditambahkan sebagai PROPOSAL.
 - Kemampuan LEAX memanipulasi internet telah dicatat, termasuk memunculkan teks pada layar publik seperti billboard elektronik/videotron; detail cakupan dan mekanisme masih OPEN QUESTION.
