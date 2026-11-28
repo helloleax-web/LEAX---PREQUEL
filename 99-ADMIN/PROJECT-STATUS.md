@@ -24,14 +24,14 @@
 - Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
 - Konsep channel YouTube LEAX.
 - Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
-- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 24.
+- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 25.
 - Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
 ## Next Action
-1. Lanjutkan Chapter 25 dengan menindaklanjuti pesan anonim yang menyebut "bayangan yang kedua" sebelum hasil kunjungan fasilitas logistik dipublikasikan.
-2. Cari tahu bagaimana pengirim mengetahui hasil pemeriksaan terbatas; jangan langsung menganggap ia berada di fasilitas atau merupakan petugas.
-3. Pertahankan fenomena bayangan sebagai UNVERIFIED. Bukti saat ini hanya memastikan satu frame mentah menangkap bentuk gelap yang belum dapat dijelaskan.
-4. Jangan membuka panel servis di fasilitas logistik atau pintu CAM-02 tanpa dasar dan prosedur yang jelas.
+1. Lanjutkan Chapter 26 dengan menelusuri arsip pemeliharaan lama dan prosedur pemeriksaan pintu dari dua sisi.
+2. Cari tahu alasan penanda posisi teknisi dibuat, siapa yang menyusun prosedur, dan apakah ada laporan atau hasil inspeksi yang menyertainya.
+3. Jangan menyimpulkan bahwa pemeriksaan lama berkaitan dengan bayangan; cari bukti tertulis dan konteks sebelum menghubungkan keduanya.
+4. Pertahankan fenomena bayangan sebagai UNVERIFIED dan jangan membuka panel servis atau pintu tanpa prosedur yang jelas.
 5. Teruskan DUNGEON FILES dan chemistry komedi LEAX-sabit tanpa mengorbankan ketelitian dokumentasi.
 
 ## Continuity Watch
@@ -76,3 +76,4 @@
 
 - `03-STORY/CHAPTER-23-THE-PART-THAT-APPEARED-ON-SCREEN.md` dibuat sebagai DRAFT / PROPOSAL; audit menemukan pratinjau 180 karakter dari transkrip rapat tertutup pernah diarahkan ke layar pemantauan bersama di ruang operasi. Potongan tersebut memuat kalimat tentang cache, tetapi tidak membuktikan siapa yang membacanya atau apakah informasi diteruskan. Bab juga mengonfirmasi gangguan lampu darurat di fasilitas logistik, sementara fenomena bayangan yang tidak muncul pada kamera kedua tetap UNVERIFIED.
 - `03-STORY/CHAPTER-24-THE-SHADOW-IN-THE-MAINTENANCE-ROOM.md` dibuat sebagai DRAFT / PROPOSAL; kunjungan terkoordinasi ke fasilitas logistik menghasilkan satu frame mentah yang menangkap bentuk gelap dekat pintu ruang pemeliharaan selama kurang dari satu detik, tanpa petugas di dekatnya. Bentuk tersebut tidak cocok dengan arah sumber cahaya yang tersedia. Tim tidak membuka pintu. Perbandingan rekaman menunjukkan ujung dua bentuk bayangan mengarah ke kamera pertama, tetapi belum membuktikan keduanya satu fenomena. Pengirim anonim kemudian menyebut "bayangan yang kedua" sebelum hasil pemeriksaan dipublikasikan.
+- `03-STORY/CHAPTER-25-DIRECTION-IS-NOT-ORIGIN.md` dibuat sebagai DRAFT / PROPOSAL; pemeriksaan distribusi menunjukkan lima penerima tercatat memperoleh frame mentah, tetapi informasi juga mungkin berpindah lewat percakapan langsung. Pengirim anonim mengirim koreksi setelah tim membahas orientasi bayangan, tanpa membuktikan bagaimana ia mengetahui analisis tersebut. Pengukuran ulang menunjukkan pangkal dan ujung bentuk belum dapat dipastikan karena perspektif. Foto arsip pemeliharaan memperlihatkan penanda posisi teknisi untuk pemeriksaan pintu dari dua sisi sebelum insiden bayangan; tujuan pemeriksaan lama belum diketahui.
