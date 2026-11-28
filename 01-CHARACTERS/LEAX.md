@@ -81,6 +81,14 @@ Nama final kekuatan, mekanisme manifestasi, jangkauan, biaya penggunaan, aturan 
 - Cakupan manipulasi (misalnya informasi, situs, akun, jaringan, layanan, atau infrastruktur), jarak, presisi, cara aktivasi, dan interaksi dengan sistem offline belum ditentukan.
 - Jangan menganggap kemampuan ini otomatis berarti ia dapat mengendalikan semua perangkat elektronik atau seluruh teknologi di luar internet.
 
+## 6B. Ruang dimensi, teleportasi, dan manipulasi ruang
+- LEAX memiliki ruang dimensi pribadi.
+- Ia menyukai kemampuan teleportasi dan manipulasi ruang; keduanya termasuk kemampuan favoritnya.
+- Ia menggunakan ruang dimensinya untuk menyimpan barang, termasuk jajanan atau camilan.
+- Ruang dimensi ini bukan sekadar metafora atau tempat penyimpanan biasa; keberadaannya sebagai ruang dimensi merupakan informasi dari kreator.
+- Bentuk ruang, ukuran, kapasitas, aturan waktu, cara membuka akses, apakah orang lain dapat masuk, serta apakah benda yang disimpan tetap terjaga belum ditentukan.
+- Mekanisme teleportasi dan manipulasi ruang secara rinci juga masih OPEN QUESTION. Jangan menetapkan jarak maksimum, biaya, cooldown, atau batas lain tanpa dasar dari kreator.
+
 ## 7. Pertahanan dan sifat untouchable
 - LEAX tidak dapat diserang secara fisik maupun mental.
 - Serangan menembus tubuhnya seperti kemampuan intangibility Obito, tetapi menurut konsep kreator tidak memiliki batas waktu atau batas penggunaan seperti versi pembanding tersebut.
@@ -121,6 +129,8 @@ Prekuel tidak boleh mengarang jarak waktu, mekanisme perpindahan, proses terbent
 - Nama dan identitas lima awakened pertama sebelum LEAX.
 - Sebutan untuk kelompok awakened generasi pertama.
 - Nama resmi kekuatan imajinasi dan aturan rinci manifestasinya.
+- Bentuk, ukuran, kapasitas, aturan waktu, akses, dan karakteristik ruang dimensi pribadi LEAX.
+- Rincian mekanisme teleportasi dan manipulasi ruang.
 - Cakupan, mekanisme, jangkauan, dan batas manipulasi internet.
 - Mekanisme larangan penggunaan kekuatan untuk kejahatan.
 - Sistem password dan teka-teki untuk pencuri kekuatan.
