@@ -1,7 +1,7 @@
 # Project Status — PREQUEL LEAX
 
 **Last updated:** 2026-11-29  
-**Project phase:** Character foundation / early development  
+**Project phase:** World system and character development  
 **Status:** Active
 
 ## Current State
@@ -9,6 +9,8 @@
 - Repository utama untuk referensi canon: [The Dancing Demon](https://github.com/helloleax-web/The-Dancing-Demon).
 - Fondasi awal proyek sudah tersedia.
 - Profil inti LEAX kini telah diisi berdasarkan keterangan langsung kreator.
+- Peran LEAX sebagai kreator channel YouTube yang membahas dungeon, monster, kelemahan, dan temuan lapangan telah dicatat.
+- Dokumen desain awal sistem dungeon telah dibuat sebagai PROPOSAL.
 - Konsep multiverse dan LEAX alternatif disimpan sebagai konsep parkir di `99-ADMIN/OPEN-QUESTIONS.md`; bukan canon dan bukan fokus pengerjaan saat ini.
 
 ## Completed
@@ -28,16 +30,17 @@
 - Kekuatan LEAX memang dirancang sangat fleksibel dan absurd. Jangan menciptakan batas palsu hanya untuk menyeimbangkan pertarungan.
 
 ## Pending
-- [ ] Kembangkan struktur dunia modern setelah dungeon muncul.
-- [ ] Rancang asal dungeon sebagai proposal, tanpa mengunci canon sebelum kreator memilih.
+- [x] Susun kerangka awal struktur dungeon, lingkungan, perilaku monster, tingkat ancaman, dan respons manusia sebagai PROPOSAL.
+- [ ] Kembangkan beberapa hipotesis asal dungeon sebagai PROPOSAL dan tentukan strategi pengungkapan misterinya.
 - [ ] Rancang sistem awakened, kelompok generasi pertama, tanda, dan urutan enam orang pertama.
+- [ ] Kembangkan channel YouTube LEAX sebagai arsip informasi dungeon dan bagian dari perkembangan reputasinya.
 - [ ] Kembangkan organisasi hero dan sistem ranking.
 - [ ] Lengkapi kehidupan personal LEAX dan tokoh pendukung.
 - [ ] Bangun outline baru yang berpusat pada dungeon, awakened, dan perjalanan LEAX.
 - [ ] Tulis ulang prolog setelah fondasi pembuka disepakati.
 
 ## Next Action
-**Langkah berikutnya:** rancang kerangka kejadian awal dungeon muncul di Bumi modern. Buat beberapa penjelasan asal dungeon sebagai PROPOSAL, lalu pilih pendekatan yang paling cocok dengan misteri kosmik seri utama. Setelah itu susun kronologi kemunculan dungeon dan kebangkitan enam awakened pertama.
+**Langkah berikutnya:** kembangkan hipotesis asal dungeon dan kronologi kemunculan Threshold, lalu rancang enam awakened pertama serta bagaimana informasi lapangan mulai dikumpulkan. Integrasikan channel YouTube LEAX sebagai sumber pengetahuan publik yang berkembang seiring cerita.
 
 ## Handoff Notes
 Baca `START-HERE.md`, dokumen status ini, dan profil `01-CHARACTERS/LEAX.md`. Keterangan kreator tentang LEAX harus dipertahankan. Detail yang belum diberikan jangan diperlakukan sebagai fakta. Konsep multiverse/LEAX alternatif tetap diparkir.
