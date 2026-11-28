@@ -18,3 +18,9 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Menambahkan channel kerja `DUNGEON FILES` sebagai placeholder, bukan nama final.
 - Memperbarui profil LEAX dan status proyek.
 - Tidak menetapkan asal dungeon atau menghubungkannya dengan Abstract Existence.
+
+
+## 2026-11-29 — Internet manipulation added to LEAX
+- Menambahkan kemampuan manipulasi internet berdasarkan informasi langsung kreator.
+- Mekanisme, cakupan, jangkauan, dan batasnya tetap OPEN QUESTION; tidak disamakan otomatis dengan kendali atas seluruh teknologi atau sistem offline.
+- Memperbarui profil karakter LEAX.
