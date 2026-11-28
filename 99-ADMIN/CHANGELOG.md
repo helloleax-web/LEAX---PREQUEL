@@ -161,3 +161,13 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Memulai proses LEAX menyusun video dokumentasi dungeon pertama dengan nama kerja DUNGEON FILES.
 - Menggunakan label CONFIRMED, OBSERVED, dan THEORY sebagai standar dokumentasi proposal; tidak menyimpulkan lebih dari bukti yang tersedia.
 - Memperbarui PROJECT-STATUS. Semua tokoh, lembaga, adegan, dan detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 09 draft
+- Membuat `03-STORY/CHAPTER-09-THE-FIRST-EXPLANATION.md` sebagai draft prosa lanjutan Act I.
+- LEAX menyelesaikan dan mengunggah video dokumentasi pertama DUNGEON FILES, dengan pemisahan klaim OBSERVED, CONFIRMED, THEORY, dan UNVERIFIED.
+- Memperlihatkan bagaimana potongan video dapat dipelintir menjadi klaim yang lebih luas daripada pernyataan aslinya.
+- Mengembangkan insiden peniruan klaim kelemahan monster yang belum terbukti; LEAX menyelamatkan korban dan mengeluarkan koreksi publik.
+- Menegaskan tanggung jawab dokumentasi: tidak mengarang kelemahan, tidak menyatakan dungeon aman setelah satu ancaman ditangani, dan tidak mendorong penonton melakukan eksperimen berbahaya.
+- Mengakhiri bab dengan kiriman rekaman dungeon yang belum dapat diidentifikasi, sebagai petunjuk bahwa pola dungeon tidak selalu sama.
+- Memperbarui PROJECT-STATUS. Semua kejadian, lokasi, akun, dan detail baru tetap DRAFT / PROPOSAL.
