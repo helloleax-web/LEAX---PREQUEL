@@ -58,3 +58,9 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Membuat `01-CHARACTERS/LEAX-YOUTUBE-CHANNEL.md` untuk konsep channel, format video, standar bukti, evolusi audiens, dan konflik.
 - Memperbarui status proyek dan memverifikasi ketiga dokumen.
 - Seluruh monster, nama, lokasi, perilaku, dan detail insiden tetap PROPOSAL.
+
+
+## 2026-11-29 — LEAX's favorite weapon
+- Menambahkan fakta kreator bahwa senjata favorit LEAX adalah sabit besar (great scythe).
+- Desain, nama, material, dan detail khusus senjata diserahkan untuk dikembangkan sebagai PROPOSAL.
+- Memperbarui profil karakter dan status proyek.
