@@ -24,14 +24,14 @@
 - Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
 - Konsep channel YouTube LEAX.
 - Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
-- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 23.
+- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 24.
 - Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
 ## Next Action
-1. Lanjutkan Chapter 24 dengan kunjungan terkoordinasi ke fasilitas logistik, memeriksa perbedaan rekaman bayangan dari dua kamera dan gangguan lampu darurat.
-2. Pertahankan fenomena bayangan sebagai UNVERIFIED sampai pemeriksaan lapangan menghasilkan bukti yang cukup; gangguan lampu darurat saja sudah terkonfirmasi.
-3. Jalur pratinjau transkrip kini merupakan kemungkinan paparan informasi yang konkret, tetapi belum membuktikan siapa yang membaca, meneruskan, atau mengirim pesan anonim.
-4. Pertahankan larangan membuka pintu CAM-02. Jangan menghubungkan misteri pintu dengan jalur kebocoran rapat tanpa bukti baru.
+1. Lanjutkan Chapter 25 dengan menindaklanjuti pesan anonim yang menyebut "bayangan yang kedua" sebelum hasil kunjungan fasilitas logistik dipublikasikan.
+2. Cari tahu bagaimana pengirim mengetahui hasil pemeriksaan terbatas; jangan langsung menganggap ia berada di fasilitas atau merupakan petugas.
+3. Pertahankan fenomena bayangan sebagai UNVERIFIED. Bukti saat ini hanya memastikan satu frame mentah menangkap bentuk gelap yang belum dapat dijelaskan.
+4. Jangan membuka panel servis di fasilitas logistik atau pintu CAM-02 tanpa dasar dan prosedur yang jelas.
 5. Teruskan DUNGEON FILES dan chemistry komedi LEAX-sabit tanpa mengorbankan ketelitian dokumentasi.
 
 ## Continuity Watch
@@ -75,3 +75,4 @@
 - `03-STORY/CHAPTER-22-THE-ROOM-WASNT-CLOSED.md` dibuat sebagai DRAFT / PROPOSAL; audit memastikan LEGACY-REVIEW tidak memiliki akses aktif. Pemeriksaan menemukan transkrip otomatis dari rapat tertutup yang membahas cache, serta satu permintaan akses melalui akun petugas notulensi dan terminal bersama. Ini membuka jalur kebocoran yang masuk akal, tetapi belum membuktikan siapa yang membaca atau mengirim informasi. Transkripsi otomatis dinonaktifkan sementara.
 
 - `03-STORY/CHAPTER-23-THE-PART-THAT-APPEARED-ON-SCREEN.md` dibuat sebagai DRAFT / PROPOSAL; audit menemukan pratinjau 180 karakter dari transkrip rapat tertutup pernah diarahkan ke layar pemantauan bersama di ruang operasi. Potongan tersebut memuat kalimat tentang cache, tetapi tidak membuktikan siapa yang membacanya atau apakah informasi diteruskan. Bab juga mengonfirmasi gangguan lampu darurat di fasilitas logistik, sementara fenomena bayangan yang tidak muncul pada kamera kedua tetap UNVERIFIED.
+- `03-STORY/CHAPTER-24-THE-SHADOW-IN-THE-MAINTENANCE-ROOM.md` dibuat sebagai DRAFT / PROPOSAL; kunjungan terkoordinasi ke fasilitas logistik menghasilkan satu frame mentah yang menangkap bentuk gelap dekat pintu ruang pemeliharaan selama kurang dari satu detik, tanpa petugas di dekatnya. Bentuk tersebut tidak cocok dengan arah sumber cahaya yang tersedia. Tim tidak membuka pintu. Perbandingan rekaman menunjukkan ujung dua bentuk bayangan mengarah ke kamera pertama, tetapi belum membuktikan keduanya satu fenomena. Pengirim anonim kemudian menyebut "bayangan yang kedua" sebelum hasil pemeriksaan dipublikasikan.
