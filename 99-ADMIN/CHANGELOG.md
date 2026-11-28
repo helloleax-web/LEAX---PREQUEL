@@ -313,3 +313,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Pengukuran menunjukkan pangkal dan ujung bentuk gelap belum dapat dipastikan; perspektif kamera dapat memengaruhi arah yang terlihat.
 - Foto arsip pemeliharaan lama memperlihatkan penanda posisi teknisi untuk memeriksa pintu ruang pemeliharaan dari dua sisi sebelum insiden bayangan. Tujuan dan konteks pemeriksaan lama belum diketahui.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+## 2026-11-29 — Chapter 26 draft
+- Membuat `03-STORY/CHAPTER-26-THE-INSPECTION-FROM-BOTH-SIDES.md` sebagai DRAFT / PROPOSAL.
+- Arsip MNT-04 menunjukkan prosedur pemeriksaan pintu dari dua titik observasi karena dua teknisi mencatat kondisi berbeda pada pintu tertutup.
+- Setelah kedua teknisi bertukar posisi, perbedaan tetap mengikuti sisi pengamatan, bukan identitas pengamat. Penyebab perbedaan belum diketahui.
+- Catatan tangan meminta pemeriksaan dihentikan dan melarang pintu dibuka untuk memastikan perbedaan.
+- Daftar pemindahan arsip menunjukkan satu lampiran fisik MNT-04 / INCIDENT NOTE / 03 belum dipindai dan berada dalam penyimpanan eksternal.
+- Pengirim anonim memperingatkan agar jawaban tidak dicari dari sisi dalam; identitas dan sumber pengetahuannya tetap belum diketahui.
+- Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
