@@ -90,6 +90,11 @@ Nama final kekuatan, mekanisme manifestasi, jangkauan, biaya penggunaan, aturan 
 - Bentuk ruang, ukuran, kapasitas, aturan waktu, cara membuka akses, dan apakah orang lain dapat masuk belum ditentukan. Ketahanan jajanan dari basi sudah ditetapkan kreator dan tidak boleh diperlakukan sebagai pertanyaan terbuka.
 - Mekanisme teleportasi dan manipulasi ruang secara rinci juga masih OPEN QUESTION. Jangan menetapkan jarak maksimum, biaya, cooldown, atau batas lain tanpa dasar dari kreator.
 
+## 6C. Senjata favorit
+- Senjata favorit LEAX adalah sabit besar (great scythe).
+- Desain visual, nama, material, ukuran, dan detail khusus senjata belum ditentukan; pengembangan desain diserahkan kepada asisten sebagai proposal.
+- Sabit ini dapat dikembangkan sebagai senjata ikonik yang sering ia pilih, tanpa menyiratkan bahwa ia membutuhkan senjata tersebut untuk menggunakan IMAGINATION.
+
 ## 7. Pertahanan dan sifat untouchable
 - LEAX tidak dapat diserang secara fisik maupun mental.
 - Serangan menembus tubuhnya seperti kemampuan intangibility Obito, tetapi menurut konsep kreator tidak memiliki batas waktu atau batas penggunaan seperti versi pembanding tersebut.
@@ -130,6 +135,7 @@ Prekuel tidak boleh mengarang jarak waktu, mekanisme perpindahan, proses terbent
 - Nama dan identitas lima awakened pertama sebelum LEAX.
 - Sebutan untuk kelompok awakened generasi pertama.
 - Nama resmi kekuatan imajinasi dan aturan rinci manifestasinya.
+- Nama, desain final, material, dan kemampuan khusus sabit favorit LEAX.
 - Bentuk, ukuran, kapasitas, aturan waktu, akses, dan karakteristik ruang dimensi pribadi LEAX.
 - Rincian mekanisme teleportasi dan manipulasi ruang.
 - Cakupan, mekanisme, jangkauan, dan batas manipulasi internet.
