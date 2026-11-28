@@ -151,3 +151,13 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Menegaskan nomor enam sebagai urutan arsip, bukan bukti jumlah total awakened.
 - Asal-usul dungeon, tanda, dan IMAGINATION tetap tidak dijelaskan; tidak ada hubungan baru dengan Abstract Existence atau canon seri utama.
 - Memperbarui PROJECT-STATUS. Seluruh adegan dan detail tambahan tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 08 draft
+- Membuat `03-STORY/CHAPTER-08-NOT-A-GOVERNMENT-ASSET.md` sebagai draft prosa lanjutan Act I.
+- Memperlihatkan upaya lembaga koordinasi menghubungi dan menawarkan posisi khusus kepada LEAX setelah insiden Case 06.
+- LEAX menolak menjadi personel atau aset institusi, tetapi terbuka untuk koordinasi sukarela dan membantu warga saat diperlukan.
+- Menjaga lembaga pemerintah sebagai pihak yang memiliki kebutuhan koordinasi yang masuk akal, bukan antagonis satu dimensi.
+- Memulai proses LEAX menyusun video dokumentasi dungeon pertama dengan nama kerja DUNGEON FILES.
+- Menggunakan label CONFIRMED, OBSERVED, dan THEORY sebagai standar dokumentasi proposal; tidak menyimpulkan lebih dari bukti yang tersedia.
+- Memperbarui PROJECT-STATUS. Semua tokoh, lembaga, adegan, dan detail baru tetap DRAFT / PROPOSAL.
