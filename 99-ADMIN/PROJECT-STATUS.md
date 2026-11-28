@@ -24,13 +24,13 @@
 - Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
 - Konsep channel YouTube LEAX.
 - Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
-- Struktur empat act, outline sepuluh bab Act I, dan draft penuh Chapter 01 — Night Person.
+- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 — Night Person dan Chapter 02 — The Door That Wasn't There.
 - Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
 ## Next Action
-1. Lanjutkan Chapter 02 — The Door That Wasn't There.
-2. Tentukan waktu dan alasan perkenalan sabit hidup tanpa mengunci asal-usulnya terlalu cepat.
-3. Bangun adegan interaksi LEAX-sabit setelah momen perkenalan mereka ditetapkan.
+1. Lanjutkan Chapter 03 — Conventional Response: respons aparat dan kegagalan senjata modern terhadap monster.
+2. Kembangkan kejadian setelah sosok di balik Threshold mulai terlihat.
+3. Tentukan waktu dan alasan perkenalan sabit hidup tanpa mengunci asal-usulnya terlalu cepat.
 4. Jaga keseimbangan komedi keseharian, petualangan dungeon, dan konsekuensi krisis.
 
 ## Continuity Watch
@@ -50,3 +50,5 @@
 - `03-STORY/CHAPTER-01-NIGHT-PERSON.md` dibuat sebagai DRAFT / PROPOSAL.
 - Bab pembuka memperlihatkan kebiasaan malam LEAX, sifat vampir, hip-hop, anime, game HoYoverse, dan kegemarannya menjelajahi internet.
 - Sabit hidup belum dimunculkan dalam bab ini; perkenalannya ditunda agar tidak mengasumsikan kapan atau bagaimana LEAX mendapatkannya.
+
+- `03-STORY/CHAPTER-02-THE-DOOR-THAT-WASNT-THERE.md` dibuat sebagai DRAFT / PROPOSAL; LEAX menyaksikan perkembangan Threshold melalui siaran internet.
