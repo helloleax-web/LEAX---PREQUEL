@@ -171,3 +171,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Menegaskan tanggung jawab dokumentasi: tidak mengarang kelemahan, tidak menyatakan dungeon aman setelah satu ancaman ditangani, dan tidak mendorong penonton melakukan eksperimen berbahaya.
 - Mengakhiri bab dengan kiriman rekaman dungeon yang belum dapat diidentifikasi, sebagai petunjuk bahwa pola dungeon tidak selalu sama.
 - Memperbarui PROJECT-STATUS. Semua kejadian, lokasi, akun, dan detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 10 draft and Act I completed
+- Membuat `03-STORY/CHAPTER-10-THE-WORLD-HAS-CHANGED.md` sebagai draft penutup Act I.
+- Memperlihatkan masyarakat mulai membangun pusat koordinasi, prosedur respons, dan tim ekspedisi; Awakened berkembang menjadi isu sosial dan politik.
+- Memperlihatkan DUNGEON FILES mulai digunakan sebagai sumber dokumentasi independen tanpa menggantikan arahan resmi.
+- Menegaskan bahwa beberapa Threshold menunjukkan pola berbeda, tetapi asal-usul dan mekanismenya tetap belum diketahui.
+- Memperkenalkan sabit hidup LEAX melalui interaksi keseharian dan chemistry komedi mereka. Asal-usul, nama, serta detail kemampuan sabit tidak ditetapkan.
+- Memperbarui PROJECT-STATUS dan outline Act I. Seluruh adegan, dialog, lembaga, dan detail tambahan tetap DRAFT / PROPOSAL.
