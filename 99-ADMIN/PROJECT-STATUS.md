@@ -1,7 +1,7 @@
 # Project Status — PREQUEL LEAX
 
 **Last updated:** 2026-11-29  
-**Project phase:** Chapter drafting — Act I  
+**Project phase:** Act II planning and drafting  
 **Status:** Active
 
 ## Current Direction
@@ -24,14 +24,14 @@
 - Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
 - Konsep channel YouTube LEAX.
 - Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
-- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 09.
+- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 10.
 - Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
 ## Next Action
-1. Lanjutkan Chapter 10 — The World Has Changed: tutup Act I dengan perubahan sosial dan respons permanen terhadap dungeon.
-2. Perlihatkan bagaimana informasi LEAX mulai dipakai, diperdebatkan, dan dikirimkan kembali oleh publik.
-3. Perkenalkan tanda-tanda bahwa tidak semua dungeon mengikuti pola yang sama, tanpa mengunci asal-usul fenomena.
-4. Siapkan pengenalan sabit hidup dan pengembangan duo LEAX secara organik pada tahap cerita berikutnya.
+1. Mulai Act II dengan mengembangkan kehidupan LEAX dan sabit hidupnya sebagai duo utama action-comedy.
+2. Kembangkan konsekuensi sosial dari ekspedisi dungeon pertama dan penggunaan informasi publik.
+3. Tindak lanjuti rekaman Threshold yang menunjukkan pola berbeda tanpa mengunci asal-usul fenomena.
+4. Pertahankan keseimbangan komedi, aksi, risiko nyata, dan misteri.
 
 ## Continuity Watch
 - Kehancuran peradaban Bumi tidak berarti seluruh kehidupan musnah.
@@ -55,3 +55,4 @@
 - `03-STORY/CHAPTER-07-NUMBER-SIX.md` dibuat sebagai DRAFT / PROPOSAL; LEAX turun tangan dalam insiden Threshold, memperlihatkan tanda di telapak tangan, manifestasi IMAGINATION, manipulasi ruang, teleportasi, dan sifat untouchable. Ia tercatat sebagai Case 06 berdasarkan urutan arsip, bukan jumlah total awakened. Asal tanda dan dungeon tetap misteri.
 - `03-STORY/CHAPTER-08-NOT-A-GOVERNMENT-ASSET.md` dibuat sebagai DRAFT / PROPOSAL; lembaga koordinasi mencoba merekrut LEAX, tetapi ia memilih kerja sama sukarela tanpa status personel. LEAX mulai menyusun video dokumentasi dungeon pertama dengan nama kerja DUNGEON FILES dan standar bukti CONFIRMED / OBSERVED / THEORY.
 - `03-STORY/CHAPTER-09-THE-FIRST-EXPLANATION.md` dibuat sebagai DRAFT / PROPOSAL; video dokumentasi pertama LEAX tayang, lalu klaim viral yang tidak terbukti memicu tindakan peniruan berbahaya. LEAX turun tangan menyelamatkan korban, menerbitkan koreksi, dan memperkuat standar bukti channel.
+- `03-STORY/CHAPTER-10-THE-WORLD-HAS-CHANGED.md` dibuat sebagai DRAFT / PROPOSAL; Act I ditutup dengan respons permanen masyarakat, persiapan ekspedisi, perdebatan sosial tentang Awakened, dan petunjuk bahwa pola Threshold beragam. Sabit hidup diperkenalkan sebagai partner LEAX yang sudah akrab dan memiliki chemistry komedi; asal-usul serta nama sabit tetap belum ditetapkan.
