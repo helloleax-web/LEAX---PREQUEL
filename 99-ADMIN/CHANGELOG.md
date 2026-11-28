@@ -94,3 +94,11 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Menggunakan video pintu misterius sebagai hook menuju Chapter 02.
 - Sabit hidup belum dimunculkan agar waktu dan alasan perkenalannya tidak diasumsikan sebelum dikembangkan.
 - Memperbarui PROJECT-STATUS. Seluruh adegan dan dialog baru berstatus DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 02 draft
+- Membuat `03-STORY/CHAPTER-02-THE-DOOR-THAT-WASNT-THERE.md` sebagai draft prosa lanjutan Act I.
+- Insiden pintu misterius berkembang melalui rekaman warga, respons petugas, dan siaran langsung yang terputus setelah pintu terbuka.
+- LEAX menyaksikan kejadian melalui internet; ia belum turun tangan dan belum memperlihatkan kekuatannya.
+- Lokasi, tanggal, saksi, dan identitas makhluk tetap tidak ditetapkan. Insiden ini tidak diklaim sebagai Threshold pertama di seluruh dunia.
+- Memperbarui PROJECT-STATUS. Seluruh adegan dan dialog baru berstatus DRAFT / PROPOSAL.
