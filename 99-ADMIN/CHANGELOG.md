@@ -130,3 +130,13 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Tidak menetapkan bahwa Mara adalah orang pertama di dunia yang mengalami kebangkitan; hanya salah satu kasus awal yang terdokumentasi.
 - LEAX tetap menjadi pengamat dan pengarsip. Asal tanda, mekanisme kekuatan, dan hubungannya dengan Threshold tidak dijelaskan.
 - Memperbarui PROJECT-STATUS. Semua adegan dan detail karakter tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 06 draft
+- Membuat `03-STORY/CHAPTER-06-FIVE-BEFORE-HIM.md` sebagai draft prosa lanjutan Act I.
+- Memperkenalkan laporan Idris Vale, Hanae Kisaragi, Gabriel Okafor, dan Seo-jun Park, melengkapi Mara Voss dari Chapter 05.
+- Menggunakan kemampuan Trace, Vector Step, Mend, dan Lattice dari roster The First Six sebagai PROPOSAL.
+- Menyusun lima kasus awal dalam urutan pencatatan arsip, bukan peringkat kekuatan atau klaim bahwa hanya lima awakened yang ada.
+- Menegaskan bahwa para individu belum membentuk satu tim dan belum tentu berada di lokasi atau negara yang sama.
+- LEAX masih mengamati; nomor enam belum diisi dalam arsip publik cerita.
+- Memperbarui PROJECT-STATUS. Semua adegan, identitas, dan detail kemampuan tetap DRAFT / PROPOSAL.
