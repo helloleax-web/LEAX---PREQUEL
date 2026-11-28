@@ -216,3 +216,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Menegaskan Damar bukan pengirim anonim. Pesan baru ke alamat pribadi LEAX menyatakan CAM-02 bukan kamera.
 - Tidak menetapkan makna CAM-02, identitas pengirim, atau hubungan antara catatan dan pantulan sebagai fakta. Semua perkembangan tetap DRAFT / PROPOSAL.
 - Memperbarui PROJECT-STATUS.
+
+
+## 2026-11-29 — Chapter 15 draft
+- Membuat `03-STORY/CHAPTER-15-A-VIEW-WITHOUT-A-CAMERA.md` sebagai DRAFT / PROPOSAL.
+- LEAX, Rina, dan teknisi Naufal memeriksa salinan log secara resmi; LEAX tetap pengamat independen.
+- CAM-02 tercatat sebagai entri sumber tanpa perangkat fisik, data video, atau berkas yang dapat diverifikasi. Dalam satu sesi, waktunya berdekatan dengan perubahan sudut pengamatan, tetapi hubungan sebab-akibat tidak disimpulkan.
+- Pemeriksaan lapangan menghasilkan pantulan yang tidak sepenuhnya cocok dengan lingkungan, tetapi hasilnya tidak konsisten.
+- Pengirim anonim memberi petunjuk berikutnya: cari siapa yang pertama kali memberi nama CAM-02, bukan siapa yang mencatatnya.
+- Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
