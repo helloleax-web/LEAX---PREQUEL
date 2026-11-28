@@ -24,14 +24,14 @@
 - Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
 - Konsep channel YouTube LEAX.
 - Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
-- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 19.
+- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 20.
 - Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
 ## Next Action
-1. Lanjutkan Chapter 20 dengan memeriksa asal dan riwayat distribusi salinan ringkasan yang memuat label PAPERCLIP.
-2. Jangan menuduh penerima informasi atau menganggap pengirim anonim sudah teridentifikasi; uji kebocoran belum membuktikan sumbernya.
-3. Pertahankan larangan membuka atau memasuki pintu CAM-02 sampai ada dasar keselamatan dan bukti yang memadai.
-4. Jaga keseimbangan investigasi misteri, dokumentasi dungeon lain, chemistry komedi duo, dan status LEAX sebagai pengamat independen.
+1. Lanjutkan Chapter 21 dengan menelusuri izin akses dan riwayat pencarian pada indeks ARCHIVE-SYNC.
+2. Jangan menyimpulkan bahwa akun layanan, tim arsip, atau pengguna indeks adalah pengirim anonim tanpa bukti akses yang relevan.
+3. Pertahankan larangan membuka atau memasuki pintu CAM-02; misteri informasi dan observasi pintu tetap dua jalur yang belum terbukti saling terkait.
+4. Lanjutkan dokumentasi insiden dungeon lain melalui DUNGEON FILES, sambil menjaga chemistry komedi duo dan status LEAX sebagai pengamat independen.
 
 ## Continuity Watch
 - Kehancuran peradaban Bumi tidak berarti seluruh kehidupan musnah.
@@ -66,3 +66,5 @@
 - `03-STORY/CHAPTER-17-THE-POSITION-BEHIND-THE-WALL.md` dibuat sebagai DRAFT / PROPOSAL; tim menemukan rongga di balik dinding dan indikasi irisan geometris dengan ruang Threshold. LEAX mengevakuasi petugas pemeliharaan, lalu menerima peringatan agar manusia tidak ditempatkan di CAM-02.
 - `03-STORY/CHAPTER-18-THE-ONE-WHO-LOOKS-BACK.md` dibuat sebagai DRAFT / PROPOSAL; sabit hidup ditempatkan di titik CAM-02 dan melaporkan pintu biasa serta langkah dari baliknya. Perangkat tidak merekam pengalaman itu, LEAX tidak dapat mereplikasinya, dan tim tidak membuka pintu.
 - `03-STORY/CHAPTER-19-THE-INFORMATION-NOBODY-SENT.md` dibuat sebagai DRAFT / PROPOSAL; LEAX, Rina, dan Naufal memetakan distribusi informasi menggunakan tiga label administratif. Pesan anonim menyebut PAPERCLIP, label yang hanya dibagikan kepada Kelompok B. Petunjuk ini mengarah pada jalur informasi, tetapi belum mengidentifikasi pengirim atau membuktikan klaim bahwa ia mengetahui label sebelum distribusi.
+
+- `03-STORY/CHAPTER-20-BEFORE-THE-COPY.md` dibuat sebagai DRAFT / PROPOSAL; riwayat dokumen menunjukkan label PAPERCLIP sudah ada di dokumen induk sebelum salinan Kelompok B dibagikan. Akun layanan ARCHIVE-SYNC memproses dokumen dan membuat indeks teks. Belum ada bukti siapa yang mengakses indeks atau apakah jalur ini berkaitan dengan pengirim anonim. Chapter juga melanjutkan dokumentasi DUNGEON FILES melalui rekaman fasilitas logistik yang belum terverifikasi.
