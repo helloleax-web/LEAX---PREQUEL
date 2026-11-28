@@ -98,3 +98,12 @@ Jangan langsung mengungkap asal-usul sabit. Ia dapat menjadi misteri independen 
 ## Prinsip kontinuitas
 
 Satu-satunya hal yang sudah pasti: sabit favorit LEAX adalah senjata hidup. Jangan mengubahnya menjadi senjata biasa, jangan menetapkan nama kerja sebagai canon, dan jangan menyamakan asal-usulnya dengan dungeon atau entitas kosmik tanpa dasar.
+
+
+## 4A. Minat dan hiburan digital — tambahan dari kreator
+- Sabit hidup ini juga sangat menyukai internet.
+- Ia menyukai anime.
+- Ia juga sangat menyukai game dari HoYoverse.
+- Minat tersebut membuat kesamaan selera antara dirinya dan LEAX semakin kuat, selain kepribadian mereka yang sudah sebelas-dua belas.
+- Judul anime/game favorit, karakter favorit, kebiasaan bermain, dan tingkat pengetahuannya tentang pop culture masih belum ditentukan.
+- Minat bersama ini dapat menjadi sumber percakapan, candaan internal, debat receh, dan referensi yang hanya mereka berdua pahami.
