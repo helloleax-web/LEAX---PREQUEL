@@ -150,3 +150,12 @@ Prekuel tidak boleh mengarang jarak waktu, mekanisme perpindahan, proses terbent
 
 ## Prinsip penulisan
 LEAX boleh sangat kuat, absurd, dan tidak patuh aturan. Jangan memaksakan karakter ini menjadi protagonis heroik konvensional. Namun, kekuatan yang nyaris tanpa batas tidak boleh membuat cerita kehilangan ketegangan: fokus dramatik harus datang dari apa yang ia pedulikan, apa yang ia pilih, bagaimana orang lain meresponsnya, dan konsekuensi yang tidak bisa diselesaikan hanya dengan memunculkan objek yang lebih besar.
+
+
+## 4A. Minat dan hiburan digital — tambahan dari kreator
+- LEAX sangat menyukai internet.
+- LEAX menyukai anime.
+- LEAX juga sangat menyukai game dari HoYoverse.
+- Minat ini merupakan bagian dari kehidupan personal dan kebiasaan hiburannya, bukan sekadar referensi sesekali.
+- Judul anime dan game favorit, karakter favorit, genre favorit, kebiasaan bermain, serta seberapa aktif ia mengikuti komunitas belum ditentukan.
+- Kecintaannya pada internet, anime, dan game dapat menjadi sumber humor, referensi pop culture, obrolan santai, serta inspirasi spontan untuk penggunaan IMAGINATION. Jangan mengasumsikan ia otomatis mengetahui semua karya fiksi atau semua judul game.
