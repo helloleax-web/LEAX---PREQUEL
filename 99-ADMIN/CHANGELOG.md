@@ -347,3 +347,11 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Kode lokasi L-04B belum dipastikan merujuk tepat ke pintu MNT-04.
 - LEAX membantu evakuasi dalam insiden Threshold di gedung parkir dan mengamankan satu makhluk yang keluar; tidak ada korban jiwa, dua luka ringan saat evakuasi.
 - Pengirim anonim menyatakan Yuni bukan orang pertama yang melihat garis. Klaim belum diverifikasi. PROJECT-STATUS diperbarui.
+
+## 2026-11-29 — Chapter 30 draft
+- Membuat `03-STORY/CHAPTER-30-A-ROUTE-THAT-REFUSED-TO-END.md` sebagai DRAFT / PROPOSAL.
+- Peta area lama menunjukkan L-04B merupakan zona luas, bukan titik pintu MNT-04; tiket housekeeping Yuni belum tentu merujuk ke pintu tersebut.
+- Ditemukan catatan patroli tiga bulan lebih awal tentang garis terang di lantai zona L-04B. Lokasi tepat, kondisi pengamatan, dan hubungannya dengan laporan lain belum diketahui.
+- LEAX membantu evakuasi empat orang dari Threshold lorong bawah tanah dengan geometri berulang. Choir Mites ditemukan meniru pengumuman dan suara manusia; perilaku spesies masih perlu diteliti.
+- Pengirim anonim menyatakan catatan patroli bukan laporan yang dimaksud dan meminta pencarian “laporan yang tidak pernah masuk sebagai laporan”.
+- PROJECT-STATUS diperbarui; semua detail baru tetap DRAFT / PROPOSAL.
