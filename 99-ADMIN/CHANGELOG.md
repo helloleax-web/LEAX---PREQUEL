@@ -382,3 +382,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Jadwal kerja mendukung identitas Aini dan membuka jalur wawancara melalui pengelola fasilitas. Wawancara belum dilakukan.
 - Pengirim anonim menyatakan Aini bukan orang pertama yang memberi instruksi tersebut; sumber awal instruksi belum diketahui.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 34 draft
+- Membuat `03-STORY/CHAPTER-34-THE-VOICE-ON-CHANNEL-THREE.md` sebagai DRAFT / PROPOSAL.
+- Wawancara Nur Aini melalui jalur resmi: ia mengingat melihat garis dari bordes tangga servis dan tidak dapat menemukannya saat turun mendekat.
+- Aini mengingat instruksi datang melalui radio genggam pada kanal yang ia ingat sebagai kanal tiga. Menurut kesaksiannya, suara tersebut menyebut garis sebelum Aini melaporkan pengamatannya.
+- Inventaris fasilitas mengidentifikasi kelompok perangkat R-3, tetapi tidak menentukan siapa pembicara atau siapa yang mengatur kanal pada malam itu.
+- Pengirim anonim menyarankan penelusuran pengaturan kanal, bukan kepemilikan perangkat. Identitas suara dan sumber informasi awal belum diketahui.
+- Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
