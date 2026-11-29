@@ -96,3 +96,6 @@
 
 
 - `03-STORY/CHAPTER-41-THE-TEST-AFTER-THE-MOVE.md` dibuat sebagai DRAFT / PROPOSAL; paket MO-17 mengonfirmasi TP-04 dipindahkan secara fisik ke landing tangga servis bagian atas. Lembar pemeriksaan setelah pemindahan mencatat sinyal balik terdeteksi sebelum konfirmasi operator. Pengujian kedua tidak diselesaikan karena menunggu isolasi jalur. Dokumen lanjutan MO-17B untuk isolasi dan pengujian ulang belum ditemukan. Nadia Prameswari, teknisi lapangan yang terlibat, menyatakan masih memiliki catatan lapangan pribadi dan bersedia diwawancarai. Belum terbukti bahwa sinyal balik merupakan suara manusia atau berkaitan dengan suara yang didengar Aini.
+
+
+- `03-STORY/CHAPTER-42-THE-NOTE-SHE-KEPT.md` dibuat sebagai DRAFT / PROPOSAL; Nadia Prameswari memperlihatkan catatan lapangan pribadi dari pengujian MO-17. Catatan pukul 14:47 menyebut coupler telah dilepas dan test lead terbuka, tetapi indikator return aktif saat pemeriksaan ulang. Nadia mengingat indikator menyala singkat, tanpa mendengar kalimat atau suara manusia yang jelas. Sumber indikator belum diketahui; gangguan atau kerusakan alat masih merupakan kemungkinan. Kode alat uji yang tercatat adalah RT-6. Belum terbukti bahwa kejadian tersebut berkaitan dengan suara yang didengar Aini atau fenomena garis.
