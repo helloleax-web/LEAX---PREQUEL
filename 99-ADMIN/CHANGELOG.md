@@ -436,3 +436,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Pengujian yang menggunakan EXT-00 seharusnya memiliki lembar konfigurasi sementara. Lembar tersebut tidak tercatat di arsip hasil uji U-1 dan kemungkinan disimpan bersama dokumen pekerjaan instalasi.
 - Pengirim anonim mengarahkan pencarian ke folder pekerjaan instalasi. Hubungan EXT-00 dengan fenomena garis belum terbukti.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 40 draft
+- Membuat `03-STORY/CHAPTER-40-THE-POINT-THAT-WAS-NEVER-THERE.md` sebagai DRAFT / PROPOSAL.
+- Lampiran konfigurasi sementara EXT-00 ditemukan di folder pekerjaan instalasi. Dokumen mencatat TP-04 sebagai titik sambungan sementara melalui portable service coupler, tanpa tujuan perangkat tetap.
+- Denah INST-OLD / SHEET 7B versi revisi menunjukkan TP-04 dipindahkan ke landing tangga servis bagian atas melalui MOVE ORDER MO-17.
+- Kedekatan TP-04 dengan lokasi U-1 belum membuktikan keduanya titik yang sama; penggunaan TP-04 pada malam Aini menerima suara juga belum terbukti.
+- Pesan anonim menyatakan TP-04 telah dipindahkan sebelum renovasi, tetapi klaim tersebut belum diverifikasi secara independen.
+- Petunjuk berikutnya adalah paket dokumen MO-17. Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
