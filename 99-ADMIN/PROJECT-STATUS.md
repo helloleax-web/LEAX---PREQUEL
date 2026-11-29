@@ -111,3 +111,14 @@
 
 
 - `03-STORY/CHAPTER-46-THE-REVIEW-WITHOUT-A-RESULT.md` dibuat sebagai DRAFT / PROPOSAL; QA-RT6-09 mengonfirmasi RT-6 tetap HOLD setelah layanan eksternal SR-88 tidak terlaksana. Pemeriksaan visual tidak menemukan kerusakan fisik yang jelas, tetapi tidak mencakup uji fungsi. Internal functional retest tidak diizinkan karena sumber indikator return belum terisolasi dan metode uji belum memadai. Unit mutu meminta original field-test record dan operator statement; review tetap terbuka menunggu keduanya. Permintaan pernyataan operator memiliki referensi OPS-STAT-14, sedangkan arsip catatan lapangan berada di FIELD-LOG / MO SERIES. Belum diketahui apakah catatan pribadi Nadia merupakan dokumen yang diminta atau siapa operator yang dimaksud.
+
+
+## Latest Progress — 2026-11-29
+- Draft penuh Chapter 47 telah dibuat: `03-STORY/CHAPTER-47-THE-OPERATOR-WHO-WAS-REQUESTED.md`.
+- OPS-STAT-14 mengidentifikasi pihak yang diminta memberi pernyataan sebagai Primary Instrument Operator, bukan field technician.
+- Daftar penugasan MO-17 membedakan Nadia Prameswari sebagai field technician dan Rendra Aditya sebagai primary instrument operator.
+- Status OPS-STAT-14 menunjukkan permintaan telah diterima, tetapi pernyataan tidak terlampir pada berkas yang diperiksa. Ini tidak membuktikan operator menolak atau tidak pernah memberi pernyataan.
+- Indeks FIELD-LOG menunjukkan operation sheet asli disimpan dalam CONTROL PACKET, bukan pada salinan lapangan yang telah diperiksa.
+- Petunjuk berikutnya: periksa CONTROL PACKET MO-17, khususnya operation sheet asli dan formulir yang diminta untuk ditandatangani operator.
+- Fakta baru dari kreator: cara LEAX menggunakan sihir harus berangkat dari kesenangan. Ia menikmati prosesnya dengan santai, playful, spontan, dan humor. Mekanisme metafisik prinsip ini belum ditentukan. Kemungkinan LEAX jahat karena meninggalkan prinsip tersebut tetap teori/proposal, bukan canon final.
+- Draft saat ini mencapai 47 chapter. Jumlah akhir chapter belum ditetapkan.
