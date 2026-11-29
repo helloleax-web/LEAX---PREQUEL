@@ -409,3 +409,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Dokumen tidak membuktikan bahwa pesan yang didengar Aini melewati S-2 atau bahwa panel tersebut merupakan sumber suara.
 - Pengirim anonim menyatakan S-2 hanya titik masuk panggilan ke jaringan. Jalur asal sebelum S-2 belum ditemukan.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 37 draft
+- Membuat `03-STORY/CHAPTER-37-THE-LINE-BEFORE-THE-RELAY.md` sebagai DRAFT / PROPOSAL.
+- Pemetaan pemeliharaan menunjukkan interkom U-1 di landing atas terhubung ke jalur S-2. Arsip perubahan menyebut U-1 dinonaktifkan sebelum renovasi besar, tetapi tanggal tepatnya belum ditemukan.
+- Daftar pemeliharaan mencatat pengujian transmit/receive U-1 beberapa hari sebelum catatan awal garis; lampiran hasil uji belum ditemukan. Tidak ada bukti U-1 aktif pada malam kejadian.
+- Pengirim anonim menyatakan lampiran hasil uji U-1 lebih penting daripada diagram jalur.
+- Secara terpisah, LEAX menangani Threshold di pusat perbelanjaan dan menyelamatkan dua pekerja. Monster yang ditemukan belum diklasifikasikan.
+- Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
