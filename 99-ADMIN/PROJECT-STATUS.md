@@ -24,14 +24,14 @@
 - Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
 - Konsep channel YouTube LEAX.
 - Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
-- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 32.
+- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 33.
 - Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
 ## Next Action
-1. Lanjutkan Chapter 33 dengan mengidentifikasi petugas malam yang menyampaikan instruksi kepada S. Wicaksono; cocokkan paraf, tanggal, dan jadwal resmi sebelum menetapkan identitas.
-2. Telusuri asal instruksi “lihat dari atas”, “jangan turun”, dan “jangan nyalakan lampu tambahan”; jangan menganggap ketiganya berasal dari satu sumber tertulis.
-3. Pertahankan perbedaan antara catatan buku serah-terima, kartu rute pribadi, ingatan Pak Wicak, dan klaim pengirim anonim.
-4. Jangan merekayasa ulang kondisi pencahayaan atau mengklaim fenomena berhasil direproduksi; lokasi sudah direnovasi dan data kondisi lama belum cukup.
+1. Lanjutkan Chapter 34 dengan menindaklanjuti Nur Aini melalui jalur resmi dan persetujuannya; jangan mengasumsikan ia sumber pertama.
+2. Telusuri dari mana Aini menerima instruksi untuk mengamati dari bordes dan tidak menyalakan lampu portabel.
+3. Pertahankan pemisahan antara catatan tertulis Raka, ingatan Wicaksono, kesaksian Raka, dan pesan anonim.
+4. Jangan merekayasa ulang kondisi lama atau mengklaim garis berhasil direproduksi; lokasi telah direnovasi dan data historis terbatas.
 5. Jaga keseimbangan antara misteri, dungeon aktif, DUNGEON FILES, dan komedi LEAX-sabit.
 ## Continuity Watch
 - Kehancuran peradaban Bumi tidak berarti seluruh kehidupan musnah.
@@ -78,3 +78,4 @@
 - `03-STORY/CHAPTER-30-A-ROUTE-THAT-REFUSED-TO-END.md` dibuat sebagai DRAFT / PROPOSAL; peta lama menunjukkan L-04B adalah zona luas sehingga tiket Yuni belum tentu merujuk ke pintu MNT-04. Ditemukan catatan patroli tiga bulan lebih awal tentang garis terang di lantai zona yang sama, tetapi lokasi tepat dan hubungannya belum diketahui. LEAX membantu evakuasi empat orang dari Threshold lorong bawah tanah dengan geometri berulang dan Choir Mites yang meniru suara/pengumuman. Pengirim anonim menyatakan catatan patroli bukan laporan yang dimaksud dan meminta pencarian “laporan yang tidak pernah masuk sebagai laporan”.
 - `03-STORY/CHAPTER-31-THE-NOTE-THAT-NEVER-BECAME-A-REPORT.md` dibuat sebagai DRAFT / PROPOSAL; buku serah-terima shift memuat catatan lebih tua tentang garis di lantai yang terlihat dari tangga servis tetapi tidak terlihat saat didekati. Identitas penulis, titik persis, dan hubungannya dengan MNT-04 belum diketahui. Pengirim anonim mengonfirmasi catatan itu yang dimaksud dan meminta penelusuran penerima shift berikutnya. Uji terpisah menunjukkan Choir Mites dapat meniru sebagian suara dari lingkungan observasi, tetapi pemahaman bahasa dan jangkauannya belum diketahui.
 - `03-STORY/CHAPTER-32-THE-SHIFT-THAT-RECEIVED-NOTHING.md` dibuat sebagai DRAFT / PROPOSAL; penerima shift diidentifikasi sebagai S. Wicaksono. Ia tidak dapat memastikan melihat garis, tetapi menyimpan kartu rute pribadi dengan instruksi “Lihat dari atas. Jangan turun untuk mengejar garis.” Ia juga mengingat petugas malam meminta agar lampu tambahan tidak dinyalakan. Pemeriksaan lokasi tidak mereproduksi fenomena karena area telah direnovasi. Pengirim anonim menegaskan bahwa instruksi yang diterima Wicaksono lebih penting daripada apakah ia melihat garis.
+- `03-STORY/CHAPTER-33-THE-PERSON-BEHIND-THE-INSTRUCTION.md` dibuat sebagai DRAFT / PROPOSAL; pencocokan jadwal dan kode personel memastikan penulis catatan adalah Raka Kurniawan. Raka mengungkap bahwa ia menulis informasi lisan dari petugas kebersihan malam Nur Aini, bukan dari pengamatan sendiri. Ia mengingat Aini meminta agar lampu portabel tidak dinyalakan sebelum pengamatan dari bordes. Jadwal kerja mendukung identitas Aini, tetapi wawancara belum dilakukan. Pengirim anonim menyatakan Aini bukan sumber pertama instruksi.
