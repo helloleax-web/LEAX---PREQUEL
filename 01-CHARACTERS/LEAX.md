@@ -159,3 +159,24 @@ LEAX boleh sangat kuat, absurd, dan tidak patuh aturan. Jangan memaksakan karakt
 - Minat ini merupakan bagian dari kehidupan personal dan kebiasaan hiburannya, bukan sekadar referensi sesekali.
 - Judul anime dan game favorit, karakter favorit, genre favorit, kebiasaan bermain, serta seberapa aktif ia mengikuti komunitas belum ditentukan.
 - Kecintaannya pada internet, anime, dan game dapat menjadi sumber humor, referensi pop culture, obrolan santai, serta inspirasi spontan untuk penggunaan IMAGINATION. Jangan mengasumsikan ia otomatis mengetahui semua karya fiksi atau semua judul game.
+
+
+## 6D. Prinsip penggunaan sihir — kesenangan (fakta kreator)
+
+- Cara LEAX menggunakan sihir harus berangkat dari **kesenangan**.
+- Ia menggunakan sihir dengan menikmati prosesnya: santai, playful, spontan, dan sering kali penuh humor.
+- Prinsip ini bukan sekadar gaya bicara atau kebiasaan bercanda di luar pertarungan; kesenangan merupakan prinsip penting dalam cara LEAX menggunakan sihir.
+- LEAX tidak perlu selalu melucu setiap detik. Intinya, penggunaan sihirnya harus tetap berangkat dari rasa menikmati dan bukan berubah menjadi tindakan yang sepenuhnya bertentangan dengan prinsip tersebut.
+- Detail apakah prinsip ini merupakan hukum metafisik, filosofi pribadi, sifat bawaan kekuatannya, atau kombinasi beberapa hal masih OPEN QUESTION. Jangan menetapkan mekanisme teknisnya tanpa keputusan kreator.
+
+### Kemungkinan LEAX yang jahat — teori/proposal
+
+Kreator mengemukakan kemungkinan adanya versi atau sosok LEAX yang menjadi jahat karena tidak mengikuti prinsip kesenangan tersebut. Ini **belum canon final** dan masih perlu dikembangkan.
+
+Arah yang dapat dieksplorasi:
+- LEAX tersebut menggunakan sihir tanpa kesenangan, atau menolak prinsip playful yang menjadi cara penggunaan sihir LEAX.
+- Perubahan itu mungkin berkaitan dengan cara ia memandang kekuatan, tujuan, atau orang lain.
+- Jangan langsung menyimpulkan bahwa menjadi serius otomatis membuat LEAX jahat. Keseriusan dalam situasi tertentu tidak sama dengan meninggalkan prinsip dasarnya.
+- Jangan pula menetapkan bahwa hilangnya humor otomatis mengubah moralitas atau membuat sihir menjadi jahat. Hubungan sebab-akibatnya masih harus dirancang.
+- Identitas, asal-usul, motivasi, hubungan dengan LEAX utama, dan apakah ia benar-benar versi alternatif LEAX masih OPEN QUESTION.
+
