@@ -24,15 +24,15 @@
 - Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
 - Konsep channel YouTube LEAX.
 - Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
-- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 29.
+- Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 30.
 - Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
 ## Next Action
-1. Lanjutkan Chapter 30 dengan memverifikasi kode lokasi L-04B pada peta area lama dan menentukan apakah tiket housekeeping Yuni benar-benar merujuk ke pintu MNT-04.
-2. Telusuri catatan shift yang lebih tua daripada tiket Yuni; pesan anonim menyatakan Yuni bukan orang pertama yang melihat garis.
-3. Pisahkan laporan tertulis, kesaksian retrospektif, dan klaim anonim; jangan memperlakukan klaim pengirim sebagai fakta.
-4. Jangan membuka pintu ruang pemeliharaan atau mengirim orang ke sisi dalam untuk menguji hipotesis.
-5. Lanjutkan kasus dungeon aktif dan DUNGEON FILES agar cerita tidak terjebak dalam audit arsip terus-menerus.
+1. Lanjutkan Chapter 31 dengan mencari sumber pra-laporan yang tidak pernah dikategorikan sebagai laporan resmi: catatan pribadi, pesan operasional, buku serah-terima, atau komunikasi shift yang masih dapat diakses secara sah.
+2. Telusuri konteks catatan patroli tiga bulan sebelum tiket Yuni, tetapi jangan menganggap garis terang itu pasti fenomena yang sama dengan garis gelap atau pengamatan MNT-04.
+3. Pertahankan batas antara bukti arsip, ingatan saksi, dan klaim pengirim anonim.
+4. Lanjutkan tindak lanjut ilmiah Choir Mites dan geometri Threshold lorong bawah tanah; jangan menganggap satu insiden cukup untuk menetapkan seluruh perilaku spesies.
+5. Jaga keseimbangan antara misteri, dungeon aktif, DUNGEON FILES, dan komedi LEAX-sabit.
 
 ## Continuity Watch
 - Kehancuran peradaban Bumi tidak berarti seluruh kehidupan musnah.
@@ -81,3 +81,4 @@
 - `03-STORY/CHAPTER-27-THE-ENVELOPE-THAT-WASNT-SCANNED.md` dibuat sebagai DRAFT / PROPOSAL; lampiran fisik MNT-04 ditemukan dan didokumentasikan melalui prosedur arsip. Sketsa serta catatan menyebut dua garis bayangan pada kedua sisi pintu dalam satu sesi, meskipun hanya satu sumber cahaya tercatat. Dokumen utama menyebut pemeriksaan dipicu ketidaksesuaian indikator pintu dan pengamatan visual. Kolom “Third position not used” tercatat tanpa penjelasan; pesan anonim menyatakan lampiran tersebut bukan laporan pertama. Penyebab fenomena dan hubungannya dengan insiden masa kini belum terbukti.
 - `03-STORY/CHAPTER-28-THE-FIRST-REPORT.md` dibuat sebagai DRAFT / PROPOSAL; dokumen PRELIMINARY OBSERVATION / 00 mencatat satu garis tambahan dari sisi koridor selama sekitar sebelas detik. Sketsa menjelaskan posisi C sebagai titik observasi yang tidak digunakan karena garis pandangnya terhalang, bukan bukti adanya pengamat ketiga. Revisi prosedur menambahkan pencatatan terpisah, dokumentasi cahaya, dan larangan membuka pintu selama perbedaan visual tercatat. Lampu koridor tercatat diganti beberapa jam sebelum pengamatan, tetapi pesan anonim memperingatkan agar hal itu tidak dianggap sebagai awal kejadian.
 - `03-STORY/CHAPTER-29-BEFORE-THE-MAINTENANCE-LOG.md` dibuat sebagai DRAFT / PROPOSAL; tiket housekeeping sembilan belas hari sebelum PRELIMINARY OBSERVATION / 00 mencatat garis gelap yang tidak hilang setelah dipel. Pelapor Yuni mengingat garis tampak berbeda dari sudut lain, tetapi ingatan tersebut bukan bukti fenomena tertentu. Kode lokasi L-04B belum dipastikan merujuk tepat ke pintu MNT-04. LEAX juga membantu evakuasi saat Threshold muncul di gedung parkir dan mengamankan makhluk yang keluar. Pesan anonim menyatakan Yuni bukan orang pertama yang melihat garis.
+- `03-STORY/CHAPTER-30-A-ROUTE-THAT-REFUSED-TO-END.md` dibuat sebagai DRAFT / PROPOSAL; peta lama menunjukkan L-04B adalah zona luas sehingga tiket Yuni belum tentu merujuk ke pintu MNT-04. Ditemukan catatan patroli tiga bulan lebih awal tentang garis terang di lantai zona yang sama, tetapi lokasi tepat dan hubungannya belum diketahui. LEAX membantu evakuasi empat orang dari Threshold lorong bawah tanah dengan geometri berulang dan Choir Mites yang meniru suara/pengumuman. Pengirim anonim menyatakan catatan patroli bukan laporan yang dimaksud dan meminta pencarian “laporan yang tidak pernah masuk sebagai laporan”.
