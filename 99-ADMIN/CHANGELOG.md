@@ -470,3 +470,11 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Catatan kalibrasi CAL-RT6-221 mencatat indikator return aktif tanpa sinyal return yang diberikan pada dua pengujian. Unit ditarik dari penggunaan untuk pemeriksaan diagnostik.
 - Permintaan diagnostik SR-88 kepada Central Instrument Service tercatat dengan status PICKUP REQUESTED. Belum ada bukti alat benar-benar dijemput, dikirim, atau diperbaiki.
 - Belum diketahui apakah gangguan RT-6 sudah terjadi pada tanggal MO-17 atau menjelaskan catatan Nadia. Petunjuk berikutnya adalah arsip pengadaan dan tindak lanjut SR-88. Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 44 draft
+- Membuat `03-STORY/CHAPTER-44-THE-SERVICE-REQUEST.md` sebagai DRAFT / PROPOSAL.
+- Arsip pengadaan mengonfirmasi SR-88 diajukan untuk diagnostik RT-6 dengan deskripsi intermittent false return indication. Biaya pemeriksaan awal disetujui, tetapi biaya perbaikan belum disetujui.
+- Penjemputan dijadwalkan pada 18 September pukul 09:00–12:00 di Technical Warehouse, Bay 2, dengan konfirmasi vendor masih pending.
+- Vendor meminta jadwal alternatif dan pengadaan membalas meminta tanggal baru; tidak ditemukan jawaban lanjutan dalam indeks yang diperiksa.
+- Belum ada bukti RT-6 benar-benar dijemput atau diterima vendor. Petunjuk berikutnya adalah arsip korespondensi dan catatan serah-terima/perpindahan aset RT/06/118. Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
