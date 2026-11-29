@@ -99,3 +99,6 @@
 
 
 - `03-STORY/CHAPTER-42-THE-NOTE-SHE-KEPT.md` dibuat sebagai DRAFT / PROPOSAL; Nadia Prameswari memperlihatkan catatan lapangan pribadi dari pengujian MO-17. Catatan pukul 14:47 menyebut coupler telah dilepas dan test lead terbuka, tetapi indikator return aktif saat pemeriksaan ulang. Nadia mengingat indikator menyala singkat, tanpa mendengar kalimat atau suara manusia yang jelas. Sumber indikator belum diketahui; gangguan atau kerusakan alat masih merupakan kemungkinan. Kode alat uji yang tercatat adalah RT-6. Belum terbukti bahwa kejadian tersebut berkaitan dengan suara yang didengar Aini atau fenomena garis.
+
+
+- `03-STORY/CHAPTER-43-THE-UNIT-THAT-FAILED-TWICE.md` dibuat sebagai DRAFT / PROPOSAL; RT-6 ditemukan di gudang teknis dengan nomor aset RT/06/118 dan riwayat penggunaan pada MO-17. Catatan kalibrasi CAL-RT6-221 mencatat indikator return aktif tanpa sinyal return yang diberikan pada dua pengujian, sehingga unit ditarik dari penggunaan untuk pemeriksaan diagnostik. Permintaan diagnostik SR-88 kepada Central Instrument Service tercatat dengan status PICKUP REQUESTED, tetapi belum ada bukti alat benar-benar dijemput, dikirim, atau diperbaiki. Belum diketahui apakah gangguan RT-6 sudah terjadi pada tanggal MO-17 atau menjelaskan catatan Nadia.
