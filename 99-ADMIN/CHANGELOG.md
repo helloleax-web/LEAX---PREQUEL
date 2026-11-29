@@ -478,3 +478,11 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Penjemputan dijadwalkan pada 18 September pukul 09:00–12:00 di Technical Warehouse, Bay 2, dengan konfirmasi vendor masih pending.
 - Vendor meminta jadwal alternatif dan pengadaan membalas meminta tanggal baru; tidak ditemukan jawaban lanjutan dalam indeks yang diperiksa.
 - Belum ada bukti RT-6 benar-benar dijemput atau diterima vendor. Petunjuk berikutnya adalah arsip korespondensi dan catatan serah-terima/perpindahan aset RT/06/118. Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 45 draft
+- Membuat `03-STORY/CHAPTER-45-THE-ASSET-THAT-NEVER-LEFT.md` sebagai DRAFT / PROPOSAL.
+- Catatan logistik menunjukkan pelepasan RT-6 untuk SR-88 hanya berstatus PREPARED; release authorization tidak diterbitkan. Tidak ada tanda tangan pelepasan, identitas kurir, nomor kendaraan, atau bukti serah-terima.
+- RT-6 tetap tercatat di Technical Warehouse, Bay 2, lalu dipindahkan secara internal saat konsolidasi gudang.
+- Unit Quality Assurance teknis kemudian mencatat “External service not completed. Internal review requested.” Dokumen QA-RT6-09 belum ditemukan dan belum diketahui apakah berupa pemeriksaan teknis atau tinjauan administratif.
+- Pesan anonim mengarahkan perhatian pada pemeriksaan unit mutu, tetapi jalur informasinya tetap tidak terverifikasi. Petunjuk berikutnya adalah arsip mutu teknis QA-RT6-09. Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
