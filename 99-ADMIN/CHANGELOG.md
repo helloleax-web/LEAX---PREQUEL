@@ -372,3 +372,13 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Pemeriksaan lokasi saat ini tidak mereproduksi fenomena; area telah direnovasi dan denah lama tidak cukup presisi untuk memastikan titik pengamatan.
 - Pengirim anonim menegaskan bahwa instruksi yang diterima Wicaksono lebih penting daripada apakah ia melihat garis. Petugas malam yang menyampaikan instruksi belum teridentifikasi.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 33 draft
+- Membuat `03-STORY/CHAPTER-33-THE-PERSON-BEHIND-THE-INSTRUCTION.md` sebagai DRAFT / PROPOSAL.
+- Pencocokan jadwal resmi, kode personel, dan tanggal memastikan penulis catatan serah-terima adalah Raka Kurniawan, bukan kandidat lain dengan paraf mirip.
+- Raka mengungkap bahwa ia tidak melihat garis secara langsung; ia menuliskan informasi lisan dari petugas kebersihan malam bernama Nur Aini.
+- Raka mengingat Aini meminta agar lampu portabel tidak dinyalakan sebelum pengamatan dari bordes. Ini merupakan kesaksian, bukan bukti independen mengenai sifat garis.
+- Jadwal kerja mendukung identitas Aini dan membuka jalur wawancara melalui pengelola fasilitas. Wawancara belum dilakukan.
+- Pengirim anonim menyatakan Aini bukan orang pertama yang memberi instruksi tersebut; sumber awal instruksi belum diketahui.
+- Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
