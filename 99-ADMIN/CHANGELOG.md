@@ -505,3 +505,13 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Indeks FIELD-LOG menunjukkan operation sheet asli berada di CONTROL PACKET. Catatan pribadi Nadia bukan pengganti operation sheet asli.
 - Petunjuk berikutnya adalah memeriksa CONTROL PACKET MO-17, terutama operation sheet asli dan formulir yang diminta untuk ditandatangani operator.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 48 draft
+- Membuat `03-STORY/CHAPTER-48-THE-BOX-OF-ORIGINALS.md` sebagai DRAFT / PROPOSAL.
+- CONTROL PACKET MO-17 memuat operation sheet asli RT-6. Urutan mencatat return indicator active pada 14:47:02, sebelum test lead opened pada 14:47:09 dan coupler removed pada 14:47:12.
+- Operation sheet mencatat return source sebagai NOT ISOLATED. Paraf operator pada kolom review cocok dengan register tanda tangan Rendra Aditya, tetapi tidak membuktikan persetujuan atas penyebab indikator.
+- Ditemukan draf Operator Statement yang meminta Rendra mengonfirmasi bahwa return indication bukan berasal dari externally supplied return signal. Kolom tanda tangan kosong dan statusnya DRAFTED FOR OPERATOR REVIEW — SIGNATURE PENDING.
+- Dokumen menyatakan QA review tidak boleh ditutup sebelum source isolation didokumentasikan. Belum diketahui siapa yang menyusun draf atau apakah Rendra pernah melihatnya.
+- Petunjuk berikutnya adalah wawancara Rendra Aditya dengan pertanyaan terbuka, tanpa memberinya kesimpulan yang diminta dalam draf pernyataan.
+- Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
