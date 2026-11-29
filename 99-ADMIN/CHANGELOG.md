@@ -454,3 +454,11 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Dokumen lanjutan MO-17B untuk isolasi dan pengujian ulang belum ditemukan.
 - Nadia Prameswari, teknisi lapangan yang terlibat, menyatakan masih memiliki catatan lapangan pribadi dan bersedia diwawancarai.
 - Belum terbukti bahwa sinyal balik merupakan suara manusia atau berkaitan dengan suara yang didengar Aini. Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 42 draft
+- Membuat `03-STORY/CHAPTER-42-THE-NOTE-SHE-KEPT.md` sebagai DRAFT / PROPOSAL.
+- Nadia Prameswari memperlihatkan catatan lapangan pribadi dari pengujian MO-17. Catatan pukul 14:47 menyebut coupler telah dilepas dan test lead terbuka, tetapi indikator return aktif saat pemeriksaan ulang.
+- Nadia mengingat indikator menyala singkat, tanpa mendengar kalimat atau suara manusia yang jelas. Sumber indikator belum diketahui; gangguan atau kerusakan alat masih merupakan kemungkinan.
+- Kode alat uji yang tercatat adalah RT-6. Penelusuran berikutnya diarahkan pada inventaris, kalibrasi, dan riwayat pemakaian alat tersebut.
+- Belum terbukti bahwa kejadian tersebut berkaitan dengan suara yang didengar Aini atau fenomena garis. Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
