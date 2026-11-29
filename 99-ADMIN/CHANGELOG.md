@@ -495,3 +495,13 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Unit mutu meminta original field-test record dan operator statement; review tetap terbuka menunggu keduanya.
 - Permintaan pernyataan operator memiliki referensi OPS-STAT-14, sedangkan arsip catatan lapangan berada di FIELD-LOG / MO SERIES. Belum diketahui apakah catatan pribadi Nadia merupakan dokumen yang diminta atau siapa operator yang dimaksud.
 - Pesan anonim menyarankan mencari salinan yang diminta, bukan salinan yang diberikan; maknanya belum terverifikasi. Petunjuk berikutnya adalah OPS-STAT-14 dan arsip FIELD-LOG / MO SERIES. Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 47 draft
+- Membuat `03-STORY/CHAPTER-47-THE-OPERATOR-WHO-WAS-REQUESTED.md` sebagai DRAFT / PROPOSAL.
+- OPS-STAT-14 mengidentifikasi jabatan yang diminta memberi pernyataan sebagai Primary Instrument Operator, bukan field technician.
+- Daftar penugasan MO-17 membedakan Nadia Prameswari sebagai field technician dan Rendra Aditya sebagai primary instrument operator.
+- Status OPS-STAT-14 menunjukkan permintaan telah diterima, tetapi pernyataan tidak terlampir pada berkas yang diperiksa. Tidak disimpulkan bahwa operator menolak atau tidak pernah memberi pernyataan.
+- Indeks FIELD-LOG menunjukkan operation sheet asli berada di CONTROL PACKET. Catatan pribadi Nadia bukan pengganti operation sheet asli.
+- Petunjuk berikutnya adalah memeriksa CONTROL PACKET MO-17, terutama operation sheet asli dan formulir yang diminta untuk ditandatangani operator.
+- Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
