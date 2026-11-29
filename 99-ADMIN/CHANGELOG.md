@@ -515,3 +515,15 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Dokumen menyatakan QA review tidak boleh ditutup sebelum source isolation didokumentasikan. Belum diketahui siapa yang menyusun draf atau apakah Rendra pernah melihatnya.
 - Petunjuk berikutnya adalah wawancara Rendra Aditya dengan pertanyaan terbuka, tanpa memberinya kesimpulan yang diminta dalam draf pernyataan.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 49 draft
+- Membuat `03-STORY/CHAPTER-49-THE-ANSWER-HE-DID-NOT-SIGN.md` sebagai DRAFT / PROPOSAL.
+- Wawancara terbuka mengonfirmasi Rendra Aditya sebagai primary instrument operator MO-17. Ia mengingat return indicator aktif saat self-check sebelum test lead dibuka.
+- Rendra menyatakan ia tidak memberikan sinyal return eksternal melalui jalur uji, tetapi tidak dapat memastikan tidak ada sumber eksternal lain karena return source belum diisolasi.
+- Rendra mengonfirmasi paraf pada operation sheet sebagai pemeriksaan catatan operasi, bukan persetujuan atas penyebab indikator.
+- Rendra menunjukkan salinan karbon bertanda tangan OPERATOR RESPONSE — OPS-STAT-14. Jawabannya menyatakan ia tidak memberikan sinyal eksternal, tetapi tidak dapat mengesampingkan pengaruh eksternal tanpa uji isolasi yang disetujui.
+- Rendra mengatakan jawaban tertulis diserahkan melalui administrasi operasi. Ia tidak pernah melihat draf pernyataan yang meminta konfirmasi lebih luas tentang tidak adanya sinyal eksternal.
+- Belum diketahui apakah jawaban diterima unit mutu, siapa yang memprosesnya, atau mengapa salinan tidak ditemukan di CONTROL PACKET/QA-RT6-09.
+- Petunjuk berikutnya adalah memverifikasi nomor penerimaan internal dan menelusuri jalur dokumen menuju unit mutu.
+- Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
