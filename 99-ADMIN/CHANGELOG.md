@@ -391,3 +391,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Inventaris fasilitas mengidentifikasi kelompok perangkat R-3, tetapi tidak menentukan siapa pembicara atau siapa yang mengatur kanal pada malam itu.
 - Pengirim anonim menyarankan penelusuran pengaturan kanal, bukan kepemilikan perangkat. Identitas suara dan sumber informasi awal belum diketahui.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 35 draft
+- Membuat `03-STORY/CHAPTER-35-THE-CHANNEL-THAT-WASNT-ASSIGNED.md` sebagai DRAFT / PROPOSAL.
+- Arsip jadwal menunjukkan tiga petugas memiliki tanggung jawab komunikasi pada malam kejadian, tetapi tidak membuktikan siapa yang berbicara melalui kanal tiga.
+- Operator pos Dedi Prasetya mengingat komunikasi tentang koridor servis, namun tidak dapat memastikan bahwa ia mengirim instruksi kepada Aini.
+- Catatan operasional menunjukkan kanal tiga pernah dialihkan melalui meja teknisi internal sebelum waktu yang diingat Aini. Isi komunikasi tidak direkam dan hubungan pengalihan dengan pesan yang didengar Aini belum terbukti.
+- Bima Santoso tercatat bertugas di meja teknisi. Pengirim anonim memperingatkan bahwa meja teknisi hanya jalur pesan, bukan otomatis sumber suara.
+- Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
