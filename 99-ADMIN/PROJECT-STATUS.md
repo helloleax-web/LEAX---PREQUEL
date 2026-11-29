@@ -102,3 +102,6 @@
 
 
 - `03-STORY/CHAPTER-43-THE-UNIT-THAT-FAILED-TWICE.md` dibuat sebagai DRAFT / PROPOSAL; RT-6 ditemukan di gudang teknis dengan nomor aset RT/06/118 dan riwayat penggunaan pada MO-17. Catatan kalibrasi CAL-RT6-221 mencatat indikator return aktif tanpa sinyal return yang diberikan pada dua pengujian, sehingga unit ditarik dari penggunaan untuk pemeriksaan diagnostik. Permintaan diagnostik SR-88 kepada Central Instrument Service tercatat dengan status PICKUP REQUESTED, tetapi belum ada bukti alat benar-benar dijemput, dikirim, atau diperbaiki. Belum diketahui apakah gangguan RT-6 sudah terjadi pada tanggal MO-17 atau menjelaskan catatan Nadia.
+
+
+- `03-STORY/CHAPTER-44-THE-SERVICE-REQUEST.md` dibuat sebagai DRAFT / PROPOSAL; arsip pengadaan mengonfirmasi SR-88 diajukan untuk diagnostik RT-6 dengan deskripsi intermittent false return indication. Biaya pemeriksaan awal disetujui, tetapi biaya perbaikan belum disetujui. Penjemputan dijadwalkan pada 18 September pukul 09:00–12:00 di Technical Warehouse, Bay 2, dengan konfirmasi vendor masih pending. Vendor meminta jadwal alternatif dan pengadaan membalas meminta tanggal baru; tidak ditemukan jawaban lanjutan dalam indeks yang diperiksa. Belum ada bukti RT-6 benar-benar dijemput atau diterima vendor. Petunjuk berikutnya adalah arsip korespondensi dan catatan serah-terima/perpindahan aset RT/06/118.
