@@ -339,3 +339,11 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Revisi prosedur menambahkan pencatatan terpisah, dokumentasi kondisi cahaya, dan larangan membuka pintu selama perbedaan visual tercatat.
 - Catatan pemeliharaan menunjukkan lampu koridor diganti beberapa jam sebelum pengamatan, tetapi hubungan sebab-akibat tidak terbukti.
 - Pesan anonim memperingatkan agar penggantian lampu tidak dianggap sebagai awal kejadian. PROJECT-STATUS diperbarui.
+
+## 2026-11-29 — Chapter 29 draft
+- Membuat `03-STORY/CHAPTER-29-BEFORE-THE-MAINTENANCE-LOG.md` sebagai DRAFT / PROPOSAL.
+- Arsip housekeeping menemukan tiket sembilan belas hari sebelum PRELIMINARY OBSERVATION / 00 tentang garis gelap di lantai yang tidak hilang setelah dipel.
+- Pelapor Yuni mengingat garis tampak berbeda dari sudut pengamatan lain; kesaksian retrospektif dipisahkan dari bukti tertulis.
+- Kode lokasi L-04B belum dipastikan merujuk tepat ke pintu MNT-04.
+- LEAX membantu evakuasi dalam insiden Threshold di gedung parkir dan mengamankan satu makhluk yang keluar; tidak ada korban jiwa, dua luka ringan saat evakuasi.
+- Pengirim anonim menyatakan Yuni bukan orang pertama yang melihat garis. Klaim belum diverifikasi. PROJECT-STATUS diperbarui.
