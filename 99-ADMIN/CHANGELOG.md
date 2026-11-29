@@ -427,3 +427,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Sumber panggilan balik tercatat sebagai EXT-00. Inventaris lama menyebutnya “UNASSIGNED — LEGACY ROUTE”, bukan perangkat atau ekstensi aktif.
 - Pengirim anonim memperingatkan agar EXT-00 tidak dianggap sebagai perangkat. Hubungan pengujian dengan suara yang diterima Aini belum terbukti.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 39 draft
+- Membuat `03-STORY/CHAPTER-39-THE-ROUTE-THAT-HAD-NO-DESTINATION.md` sebagai DRAFT / PROPOSAL.
+- Arsip menunjukkan EXT-00 merupakan jalur uji komunikasi yang lebih tua daripada U-1 dan dinonaktifkan kemudian melalui konsolidasi jaringan.
+- Maya Aditya, teknisi yang menangani perubahan jaringan, mengonfirmasi bahwa EXT-00 dapat digunakan sebagai jalur uji tanpa tujuan perangkat tetap, tetapi tetap memerlukan titik sambungan atau konfigurasi.
+- Pengujian yang menggunakan EXT-00 seharusnya memiliki lembar konfigurasi sementara. Lembar tersebut tidak tercatat di arsip hasil uji U-1 dan kemungkinan disimpan bersama dokumen pekerjaan instalasi.
+- Pengirim anonim mengarahkan pencarian ke folder pekerjaan instalasi. Hubungan EXT-00 dengan fenomena garis belum terbukti.
+- Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
