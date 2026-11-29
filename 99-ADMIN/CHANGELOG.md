@@ -462,3 +462,11 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Nadia mengingat indikator menyala singkat, tanpa mendengar kalimat atau suara manusia yang jelas. Sumber indikator belum diketahui; gangguan atau kerusakan alat masih merupakan kemungkinan.
 - Kode alat uji yang tercatat adalah RT-6. Penelusuran berikutnya diarahkan pada inventaris, kalibrasi, dan riwayat pemakaian alat tersebut.
 - Belum terbukti bahwa kejadian tersebut berkaitan dengan suara yang didengar Aini atau fenomena garis. Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 43 draft
+- Membuat `03-STORY/CHAPTER-43-THE-UNIT-THAT-FAILED-TWICE.md` sebagai DRAFT / PROPOSAL.
+- RT-6 ditemukan di gudang teknis dengan nomor aset RT/06/118 dan riwayat penggunaan pada MO-17.
+- Catatan kalibrasi CAL-RT6-221 mencatat indikator return aktif tanpa sinyal return yang diberikan pada dua pengujian. Unit ditarik dari penggunaan untuk pemeriksaan diagnostik.
+- Permintaan diagnostik SR-88 kepada Central Instrument Service tercatat dengan status PICKUP REQUESTED. Belum ada bukti alat benar-benar dijemput, dikirim, atau diperbaiki.
+- Belum diketahui apakah gangguan RT-6 sudah terjadi pada tanggal MO-17 atau menjelaskan catatan Nadia. Petunjuk berikutnya adalah arsip pengadaan dan tindak lanjut SR-88. Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
