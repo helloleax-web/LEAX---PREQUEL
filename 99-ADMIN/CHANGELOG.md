@@ -445,3 +445,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Kedekatan TP-04 dengan lokasi U-1 belum membuktikan keduanya titik yang sama; penggunaan TP-04 pada malam Aini menerima suara juga belum terbukti.
 - Pesan anonim menyatakan TP-04 telah dipindahkan sebelum renovasi, tetapi klaim tersebut belum diverifikasi secara independen.
 - Petunjuk berikutnya adalah paket dokumen MO-17. Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 41 draft
+- Membuat `03-STORY/CHAPTER-41-THE-TEST-AFTER-THE-MOVE.md` sebagai DRAFT / PROPOSAL.
+- Paket MO-17 mengonfirmasi TP-04 dipindahkan secara fisik ke landing tangga servis bagian atas.
+- Lembar pemeriksaan setelah pemindahan mencatat sinyal balik terdeteksi sebelum konfirmasi operator. Pengujian kedua tidak diselesaikan karena menunggu isolasi jalur.
+- Dokumen lanjutan MO-17B untuk isolasi dan pengujian ulang belum ditemukan.
+- Nadia Prameswari, teknisi lapangan yang terlibat, menyatakan masih memiliki catatan lapangan pribadi dan bersedia diwawancarai.
+- Belum terbukti bahwa sinyal balik merupakan suara manusia atau berkaitan dengan suara yang didengar Aini. Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
