@@ -400,3 +400,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Catatan operasional menunjukkan kanal tiga pernah dialihkan melalui meja teknisi internal sebelum waktu yang diingat Aini. Isi komunikasi tidak direkam dan hubungan pengalihan dengan pesan yang didengar Aini belum terbukti.
 - Bima Santoso tercatat bertugas di meja teknisi. Pengirim anonim memperingatkan bahwa meja teknisi hanya jalur pesan, bukan otomatis sumber suara.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 36 draft
+- Membuat `03-STORY/CHAPTER-36-THE-RELAY-AT-THE-SERVICE-DESK.md` sebagai DRAFT / PROPOSAL.
+- Wawancara Bima Santoso menjelaskan bahwa meja teknisi dapat meneruskan komunikasi dari jalur lain tanpa selalu menyimpan identitas perangkat asal.
+- Catatan teknis malam kejadian menyebut jalur servis S-2 sebagai titik yang diperiksa. Pemetaan pemeliharaan menunjukkan S-2 terhubung ke panel panggil servis di landing tangga dan dapat menuju meja teknisi ketika sambungan dialihkan.
+- Dokumen tidak membuktikan bahwa pesan yang didengar Aini melewati S-2 atau bahwa panel tersebut merupakan sumber suara.
+- Pengirim anonim menyatakan S-2 hanya titik masuk panggilan ke jaringan. Jalur asal sebelum S-2 belum ditemukan.
+- Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
