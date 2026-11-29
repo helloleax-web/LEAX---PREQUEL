@@ -362,3 +362,13 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Pengirim anonim mengonfirmasi bahwa catatan itu yang dimaksud dan meminta penelusuran penerima shift berikutnya; identitas dan jalur pengetahuan pengirim tetap belum diketahui.
 - Uji terpisah menunjukkan Choir Mites dapat meniru sebagian suara dari lingkungan observasi, termasuk percakapan di luar ruang sampel. Pemahaman bahasa, jangkauan pendengaran, dan variasi antarindividu belum diketahui.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 32 draft
+- Membuat `03-STORY/CHAPTER-32-THE-SHIFT-THAT-RECEIVED-NOTHING.md` sebagai DRAFT / PROPOSAL.
+- Penerima shift setelah catatan awal diidentifikasi melalui daftar penugasan resmi sebagai S. Wicaksono. Ia mengingat menerima instruksi lisan dari petugas malam, tetapi tidak dapat memastikan melihat garis yang sama.
+- Kartu rute pribadi yang dibuat pada hari penerimaan shift memuat instruksi “Lihat dari atas. Jangan turun untuk mengejar garis.”
+- Wawancara menambahkan ingatan bahwa petugas malam meminta agar lampu tambahan tidak dinyalakan sebelum pengamatan dari bordes. Detail ini tetap berstatus kesaksian, bukan bukti arsip independen.
+- Pemeriksaan lokasi saat ini tidak mereproduksi fenomena; area telah direnovasi dan denah lama tidak cukup presisi untuk memastikan titik pengamatan.
+- Pengirim anonim menegaskan bahwa instruksi yang diterima Wicaksono lebih penting daripada apakah ia melihat garis. Petugas malam yang menyampaikan instruksi belum teridentifikasi.
+- Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
