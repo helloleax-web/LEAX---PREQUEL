@@ -418,3 +418,12 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Pengirim anonim menyatakan lampiran hasil uji U-1 lebih penting daripada diagram jalur.
 - Secara terpisah, LEAX menangani Threshold di pusat perbelanjaan dan menyelamatkan dua pekerja. Monster yang ditemukan belum diklasifikasikan.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-29 — Chapter 38 draft
+- Membuat `03-STORY/CHAPTER-38-THE-RESULT-ATTACHED.md` sebagai DRAFT / PROPOSAL.
+- Lampiran uji U-1 ditemukan. Formulir mencatat suara kembali sebelum respons operator pada uji receive dan meminta pengulangan; tidak ada rekaman atau hasil uji ulang.
+- Teknisi penandatangan diidentifikasi melalui jadwal tanggal pengujian sebagai Miko Rahardjo.
+- Sumber panggilan balik tercatat sebagai EXT-00. Inventaris lama menyebutnya “UNASSIGNED — LEGACY ROUTE”, bukan perangkat atau ekstensi aktif.
+- Pengirim anonim memperingatkan agar EXT-00 tidak dianggap sebagai perangkat. Hubungan pengujian dengan suara yang diterima Aini belum terbukti.
+- Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
