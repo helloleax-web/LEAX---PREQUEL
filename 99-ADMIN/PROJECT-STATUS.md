@@ -166,3 +166,12 @@
 - Petunjuk berikutnya: telusuri register penerimaan dan catatan kerja Instrument Bench 2, termasuk status akhir Attachment 04.
 - Sebuah klip suara Threshold stasiun lama diterima sebagai bahan pemeriksaan DUNGEON FILES; lokasi dan sumber suara belum terverifikasi, dan belum diklasifikasikan sebagai Choir Mites.
 - Draft saat ini mencapai 51 chapter. Jumlah akhir chapter belum ditetapkan.
+
+
+## Creator Update — LEAX's MMORPG and Avarra (2026-11-30)
+- Fakta kreator: LEAX membuat sebuah MMORPG dengan prinsip fair-play; tidak ada top-up/pay-to-win untuk membeli kekuatan atau keunggulan progresi.
+- Pemain harus menjadi lebih kuat melalui eksplorasi dan usaha bermain.
+- Fakta kreator: nama dunia game tersebut adalah Avarra, dan dunia game sama persis dengan dunia Avarra yang sebenarnya.
+- Alasan, mekanisme, kronologi, dan hubungan antara game dengan Avarra nyata belum ditetapkan.
+- Dokumen pengembangan dibuat: `02-WORLD/AVARRA-MMO-PROJECT.md`. Prinsip fair-play dicatat sebagai fakta; opsi resonansi lintas dunia, penciptaan melalui IMAGINATION, dan hubungan lintas waktu dicatat sebagai hipotesis/proposal, bukan canon.
+- Profil `01-CHARACTERS/LEAX.md` diperbarui dengan fakta MMORPG dan Avarra.
