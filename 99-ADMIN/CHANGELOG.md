@@ -547,3 +547,10 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Petunjuk berikutnya adalah memeriksa register penerimaan dan catatan kerja Instrument Bench 2 untuk menentukan status akhir Attachment 04.
 - Sebuah klip suara Threshold stasiun lama masuk sebagai bahan pemeriksaan DUNGEON FILES; belum ada klasifikasi atau atribusi sumber suara.
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
+
+
+## 2026-11-30 — Creator update: LEAX's MMORPG and Avarra
+- Memperbarui `01-CHARACTERS/LEAX.md` dengan fakta kreator bahwa LEAX membuat MMORPG fair-play tanpa top-up/pay-to-win; progresi kekuatan dicapai melalui eksplorasi dan usaha bermain.
+- Membuat `02-WORLD/AVARRA-MMO-PROJECT.md` untuk mencatat dunia game bernama Avarra yang sama persis dengan dunia Avarra sebenarnya.
+- Menyusun kerangka misteri. Resonansi lintas dunia direkomendasikan sebagai hipotesis awal, sedangkan penciptaan melalui IMAGINATION dan hubungan lintas waktu tetap alternatif proposal. Tidak ada hipotesis yang dinaikkan menjadi canon.
+- Memperbarui PROJECT-STATUS. Detail sistem MMORPG dan penyebab kesamaan Avarra tetap OPEN QUESTION.
