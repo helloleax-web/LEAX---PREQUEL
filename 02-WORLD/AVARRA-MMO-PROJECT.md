@@ -116,3 +116,9 @@ Setiap tahap harus memiliki bukti yang dapat diuji. Jangan membuat satu kemiripa
 - Apakah pemain dapat menemukan lokasi yang tidak diketahui LEAX sendiri?
 - Kapan dan bagaimana LEAX pertama kali mengetahui bahwa Avarra benar-benar ada?
 - Apakah game tetap berjalan setelah LEAX mengetahui kebenaran tersebut?
+## 8. Pemisahan dari model Bootstrap Paradox kekuatan LEAX
+
+- Model Bootstrap Paradox untuk eksistensi kekuatan LEAX dicatat terpisah dalam [LEAX — Power Bootstrap Loop](LEAX-POWER-BOOTSTRAP-LOOP.md).
+- Kesamaan MMORPG dengan dunia Avarra **tidak otomatis terlibat** dalam closed causal loop kekuatan LEAX.
+- Tidak ada keputusan bahwa game menyebabkan, merekam, memprediksi, mengirim, atau menjadi medium loop.
+- Hipotesis A, B, dan C pada dokumen ini tetap proposal lama tentang misteri kesamaan game–Avarra; tidak satu pun menjelaskan asal-usul kekuatan LEAX dan tidak satu pun disahkan melalui catatan loop.
