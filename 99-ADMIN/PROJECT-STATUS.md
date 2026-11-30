@@ -1,6 +1,6 @@
 # Project Status — PREQUEL LEAX
 
-**Last updated:** 2026-11-29  
+**Last updated:** 2026-11-30  
 **Project phase:** Act II planning and drafting  
 **Status:** Active
 
@@ -39,6 +39,14 @@
 - Great War berbeda dari kehancuran Bumi; hubungan keduanya belum diketahui.
 - Jangan menyamakan dungeon dengan entitas kosmik tanpa dasar.
 - Jangan menetapkan jarak waktu Bumi ke era fantasi, proses pembentukan dunia, pola penyintas, asal-usul NVR AGAIN/Resonansi Hitam/13 Prasasti, atau keadaan LEAX setelah Great War.
+
+
+## Cross-Project Development — Update 2026-11-30
+- Dicatat model **Bootstrap Paradox kekuatan LEAX** sebagai CATATAN PENGEMBANGAN / NON-CANON dalam `02-WORLD/LEAX-POWER-BOOTSTRAP-LOOP.md`.
+- Model menyatakan kekuatan LEAX adalah satu eksistensi yang sama sepanjang closed causal loop, tanpa titik penciptaan pertama; bukan salinan atau duplikasi. Kekuatan tersebut kembali ke Bumi sebagai bagian loop.
+- Mekanisme loop belum ditentukan. Jangan mengarang asal-usul atau mengubah CANON.
+- MMORPG buatan LEAX dan kesamaannya dengan Avarra tetap misteri terpisah; keterlibatannya dalam loop belum ditetapkan.
+- Catatan lintas proyek yang bersesuaian disimpan di repository *The Dancing Demon* dan berstatus NON-CANON.
 
 ## Character Interests — Update Kreator
 - LEAX dan sabit hidupnya sama-sama sangat menyukai internet, anime, dan game dari HoYoverse.
