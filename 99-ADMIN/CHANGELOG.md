@@ -554,3 +554,9 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Membuat `02-WORLD/AVARRA-MMO-PROJECT.md` untuk mencatat dunia game bernama Avarra yang sama persis dengan dunia Avarra sebenarnya.
 - Menyusun kerangka misteri. Resonansi lintas dunia direkomendasikan sebagai hipotesis awal, sedangkan penciptaan melalui IMAGINATION dan hubungan lintas waktu tetap alternatif proposal. Tidak ada hipotesis yang dinaikkan menjadi canon.
 - Memperbarui PROJECT-STATUS. Detail sistem MMORPG dan penyebab kesamaan Avarra tetap OPEN QUESTION.
+
+## 2026-11-30 — Model Bootstrap Paradox kekuatan LEAX (NON-CANON)
+- Menambahkan `02-WORLD/LEAX-POWER-BOOTSTRAP-LOOP.md` sebagai catatan pengembangan berdasarkan arahan kreator: kekuatan LEAX merupakan satu eksistensi yang sama dalam closed causal loop, tanpa titik penciptaan pertama, bukan duplikasi, dan kembali ke Bumi sebagai bagian loop.
+- Mekanisme lengkap tetap UNKNOWN. Tidak ada penjelasan asal-usul yang ditambahkan.
+- Memperjelas di `02-WORLD/AVARRA-MMO-PROJECT.md` bahwa MMORPG dan kesamaan Avarra tidak otomatis terlibat dalam loop.
+- Status seluruh materi: CATATAN PENGEMBANGAN / NON-CANON; tidak ada perubahan CANON.
