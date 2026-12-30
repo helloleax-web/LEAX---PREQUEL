@@ -1,38 +1,40 @@
 # Chapter 08 — Not a Government Asset
 
-Pukul 09.12.
+Besoknya gue tidur sampai siang.
 
-LEAX sedang tidur. Di luar matahari sudah naik, tirai kamarnya tertutup rapat, ponselnya dalam mode senyap, komputer masih menyala, dan sebuah video tentang dungeon terhenti di tengah layar. Di meja ada bungkus camilan kosong.
+HP gue mode senyap. Tirai ketutup. Komputer masih nyala, video dungeon berhenti di tengah layar. Di meja ada bungkus camilan kosong yang semalam lupa gue buang.
 
-Di layar ponsel ada dua puluh tiga panggilan tak terjawab. Sembilan dari nomor tidak dikenal, tujuh dari akun media, empat dari nomor yang sama, dua panggilan video, dan satu pesan yang hanya berisi:
+Waktu gue bangun sebentar, layar HP penuh panggilan tak terjawab. Dua puluh tiga. Nomor enggak dikenal, akun media, nomor yang sama nelpon berkali-kali.
 
-**MOHON HUBUNGI KAMI SEGERA. PENTING.**
+Ada satu pesan isinya cuma minta gue hubungi mereka segera. Penting, katanya. Pakai huruf gede semua.
 
-LEAX tidak melihat semuanya. Ia sedang berada di dunia yang jauh lebih penting: tidur.
+Gue tarik selimut lagi.
 
-Pukul 11.47, ponselnya bergetar lagi. LEAX membuka satu mata. Getaran berhenti. Ia menarik selimut. Ponsel bergetar lagi.
+HP gue getar lagi. Berhenti. Getar lagi.
 
-Ia mengulurkan tangan, meraba meja, menemukan ponsel, lalu menjawab tanpa melihat layar. "Kalau mau nawarin asuransi, gue belum meninggal."
+Gue raba meja, ambil HP, angkat tanpa lihat layar.
 
-Suara di seberang terdiam. "Selamat siang. Apakah saya berbicara dengan pria yang terlihat dalam rekaman insiden Threshold semalam?"
+"Kalau mau nawarin asuransi, gue belum meninggal."
 
-LEAX memejamkan mata lagi. "Enggak tahu. Banyak pria di dunia."
+Di seberang diam sebentar. "Selamat siang. Apakah saya berbicara dengan pria yang terlihat dalam rekaman insiden Threshold semalam?"
+
+"Enggak tahu. Banyak pria di dunia."
 
 "Kami dari—"
 
-"Kalau bank, gue nggak punya utang."
+"Kalau bank, gue enggak punya utang."
 
 "Bukan, Pak."
 
-"Kalau pinjol, nomor gue salah."
+"Kalau pinjol, salah nomor."
 
 "Bapak, kami dari unit koordinasi penanganan anomali."
 
-LEAX membuka mata. Ia duduk perlahan. "...Oh."
+Gue buka mata. Duduk pelan-pelan. "...Oh."
 
-Petugas di seberang terdengar menarik napas lega. "Jadi benar Anda orang yang kami cari?"
+Orang di seberang kedengaran lega. "Jadi benar Anda orang yang kami cari?"
 
-"Gue belum tahu. Lu mau nanya apa?"
+"Gue belum bilang gitu. Lu mau nanya apa?"
 
 "Kami ingin mengundang Anda untuk berbicara langsung mengenai kejadian semalam."
 
@@ -46,11 +48,9 @@ Petugas di seberang terdengar menarik napas lega. "Jadi benar Anda orang yang ka
 
 "Gue baru bangun."
 
-Hening.
+Dia diam. "Baik. Kami bisa menyesuaikan jadwal."
 
-"Baik. Kami bisa menyesuaikan jadwal."
-
-LEAX melihat jam. "Jam sembilan malam?"
+Gue lihat jam. "Jam sembilan malam?"
 
 "Kami akan mengupayakan."
 
@@ -60,127 +60,73 @@ LEAX melihat jam. "Jam sembilan malam?"
 
 "Enggak jadi. Bercanda."
 
-Ia menutup telepon, lalu kembali tidur.
+Gue tutup telepon. Tidur lagi.
 
----
+Malamnya gue baru bangun beneran. Mandi, ganti baju, duduk di depan komputer. Pesan yang masuk seharian gue buka satu-satu. Media minta wawancara. Akun enggak dikenal nawarin uang buat rekaman eksklusif. Ada yang bilang gue penyelamat umat manusia. Ada yang bilang gue monster nyamar.
 
-Pada waktu yang sama, sebuah ruang rapat dipenuhi rekaman insiden. Video LEAX muncul di layar besar: satu rekaman memperlihatkan ia menghilang dari lorong parkir, rekaman lain menunjukkan tangan raksasa yang menggenggam monster, rekaman ketiga memperlihatkan jalur ruang yang terlipat diikuti munculnya makhluk mekanis kecil. Para peserta rapat telah menonton video itu berkali-kali.
+Ada juga yang nanya naga mekanis kecil itu bisa dibeli atau enggak.
 
-Seorang analis menunjuk layar. "Kita belum bisa mengidentifikasi mekanisme kemampuannya."
+Gue baca pesan itu dua kali. "Dijual? Emang gue toko mainan?"
 
-"Apakah dia menggunakan alat?"
+Pesan dari nomor resmi yang nelpon siang tadi ada surat undangannya. Kop lembaga, tanda tangan, agenda pertemuan, daftar dokumen yang diminta dibawa. Agendanya panjang. Konfirmasi identitas, penjelasan kemampuan, evaluasi risiko, pembahasan kemungkinan kerja sama, pembentukan jalur koordinasi.
 
-"Tidak ada bukti."
+Gue baca sampai bawah. "Wah. Banyak banget."
 
-"Apakah ada kemungkinan itu teknologi eksperimental?"
+Lampiran berikutnya ada tulisan soal rancangan status kerja sama. Personel khusus.
 
-"Tidak ada bukti untuk kesimpulan tersebut."
+Gue buka kolom balasan, ketik pendek aja. Saya datang untuk ngobrol, bukan daftar kerja.
 
-Seorang pejabat membuka berkas Case 06. "Lima kasus sebelumnya memperlihatkan kemampuan yang relatif dapat dijelaskan dalam konteks tertentu. Penghalang, pengamatan anomali, perubahan momentum, pemulihan, dan konstruksi geometris."
+Balasannya cepat. Mereka bilang paham, pertemuan ini konsultatif, enggak mewajibkan gue bergabung.
 
-Ia mengganti slide. "Kasus keenam memperlihatkan manifestasi entitas, manipulasi ruang, perpindahan instan, dan ketidakmampuan serangan fisik untuk mengenainya."
+Gue angguk sendiri. "Bagus."
 
-"Jadi dia paling kuat?"
+Terus gue buka game. Daily kemarin belum beres, yang hari ini juga nunggu.
 
-"Data kita tidak cukup untuk membuat peringkat."
+Jam sepuluh malam gue berangkat. Tempatnya gedung administrasi yang dipakai jadi pusat koordinasi sementara. Di depan ada petugas periksa kendaraan sama daftar tamu.
 
-"Lalu apa yang bisa kita simpulkan?"
+Gue enggak datang pakai kendaraan. Gue muncul di ruang tunggu.
 
-Analis itu menatap layar. "Bahwa kita belum tahu apa yang bisa dia lakukan."
+Petugas yang jaga hampir jatuhkan tabletnya. "Dari mana Anda masuk?"
 
-Seorang pejabat lain menyandarkan tubuh. "Kalau begitu, kita harus memastikan dia berada di pihak kita."
-
-Tidak ada yang membantah. Namun seorang perempuan di ujung meja mengangkat tangan.
-
-"Dia menyelamatkan warga tanpa meminta instruksi. Kita belum punya alasan untuk menganggap dia ancaman."
-
-"Dan kita juga belum punya alasan untuk menganggap dia akan selalu membantu."
-
-"Benar. Karena itu kita perlu bicara dengannya. Bukan langsung memperlakukannya seperti personel."
-
-Kalimat itu dicatat. Tetapi di dokumen lain, sebuah istilah sudah muncul:
-
-**SUBJEK STRATEGIS — CASE 06.**
-
-Belum ada yang tahu apakah pria itu akan menyukai istilah tersebut.
-
----
-
-Pukul 21.03.
-
-LEAX akhirnya bangun sepenuhnya. Ia mandi, mengganti pakaian, lalu duduk di depan komputer dan membuka pesan yang masuk sepanjang hari. Media meminta wawancara. Akun anonim menawarkan uang untuk rekaman eksklusif. Seseorang mengirim pesan bahwa LEAX adalah penyelamat umat manusia; seseorang lain menuduhnya monster yang menyamar. Ada pula pesan yang bertanya apakah naga mekanis kecil itu bisa dibeli.
-
-LEAX membaca pesan terakhir dua kali. "Dijual? Emang gue toko mainan?"
-
-Ia membuka pesan dari nomor resmi yang menelepon siang tadi. Ada surat undangan digital, lengkap dengan kop lembaga, tanda tangan pejabat, agenda pertemuan, dan daftar dokumen yang diminta dibawa. Ia membaca bagian agenda: konfirmasi identitas, penjelasan kemampuan, evaluasi risiko, pembahasan kemungkinan kerja sama, pembentukan jalur koordinasi.
-
-LEAX mengangkat alis. "Wah. Banyak banget."
-
-Ia membuka lampiran berikutnya.
-
-**RANCANGAN STATUS KERJA SAMA: PERSONEL KHUSUS.**
-
-Ia membaca istilah itu, kemudian membuka kolom balasan dan mengetik: **Saya datang untuk ngobrol, bukan daftar kerja.**
-
-Ia menekan kirim. Beberapa detik kemudian balasan masuk: **Kami memahami. Pertemuan ini bersifat konsultatif dan tidak mewajibkan Anda bergabung.**
-
-LEAX mengangguk. "Bagus."
-
-Ia membuka game. "Sekarang baru bisa main."
-
----
-
-Pukul 22.00.
-
-Tempat pertemuan berada di gedung administrasi yang telah dijadikan pusat koordinasi sementara, dengan pengamanan lebih ketat daripada gedung perkantoran biasa. Petugas memeriksa kendaraan, identitas, dan daftar tamu.
-
-LEAX tidak datang menggunakan kendaraan. Ia muncul di ruang tunggu.
-
-Salah satu petugas yang berjaga hampir menjatuhkan tablet. "Dari mana Anda masuk?"
-
-LEAX melihat sekeliling. "Pintu."
+Gue lihat sekeliling. "Pintu."
 
 "Pintu yang mana?"
 
 "Yang tadi."
 
-Petugas itu menatap pintu utama, lalu menatap LEAX. "Mohon tunggu di sini. Kami akan menghubungi tim penerima."
+Dia lihat pintu utama, terus lihat gue lagi. "Mohon tunggu di sini. Kami akan menghubungi tim penerima."
 
 "Siap."
 
-LEAX duduk. Ia melihat mesin minuman otomatis di sudut ruangan, berdiri, mendekat, lalu memandangi pilihan minuman.
+Gue duduk. Di sudut ruangan ada mesin minuman. Gue berdiri, lihat pilihannya, masukkan uang. Minumannya jatuh. Gue ambil, lihat label harganya.
 
-"Hmm."
+"Buset." Gue lihat mesin itu. "Mahal amat."
 
-Ia memasukkan uang. Mesin berbunyi. Minuman jatuh. LEAX mengambilnya, kemudian melihat label harga.
+Petugas di dekat gue pura-pura enggak dengar.
 
-"Buset." Ia menatap mesin itu. "Di dungeon aja belum pernah semahal ini."
+Staf datang beberapa menit kemudian. "Pak LEAX?"
 
-Petugas di dekatnya berpura-pura tidak mendengar.
+Gue nengok. "Ya?"
 
-Seorang staf datang beberapa menit kemudian. "Pak LEAX?"
-
-LEAX menoleh. "Ya?"
-
-Staf itu berhenti. "Kami belum menerima nama lengkap Anda."
+Dia berhenti. "Kami belum menerima nama lengkap Anda."
 
 "LEAX aja."
 
 "Baik. Silakan ikut saya."
 
-Mereka berjalan melewati beberapa pintu pemeriksaan. Di ujung koridor terdapat ruang pertemuan dengan meja panjang, beberapa kursi, dan layar presentasi. Tiga orang sudah menunggu. Seorang perempuan yang memimpin rapat berdiri.
+Kami jalan lewat beberapa pintu pemeriksaan. Di ujung koridor ada ruang pertemuan, meja panjang, layar presentasi. Tiga orang sudah nunggu. Perempuan yang mimpin rapat berdiri.
 
 "Terima kasih sudah datang. Saya Rhea—"
 
-LEAX mengangkat tangan. "Boleh duduk dulu? Gue masih agak ngantuk."
+Gue angkat tangan. "Boleh duduk dulu? Gue masih agak ngantuk."
 
-Rhea berhenti, lalu menunjuk kursi. "Tentu."
+Rhea berhenti, nunjuk kursi. "Tentu."
 
-LEAX duduk dan meletakkan minumannya di atas meja. Rhea duduk di seberangnya.
+Gue duduk, taruh minuman di meja. Rhea duduk di seberang gue.
 
 "Pertama-tama, kami ingin mengucapkan terima kasih atas tindakan Anda dalam insiden semalam. Banyak warga berhasil diselamatkan."
 
-LEAX mengangguk. "Sama-sama."
+"Sama-sama."
 
 "Kami juga ingin memastikan kondisi Anda. Apakah ada luka atau dampak setelah menggunakan kemampuan tersebut?"
 
@@ -194,11 +140,11 @@ LEAX mengangguk. "Sama-sama."
 
 "Gue butuh tidur tadi siang."
 
-Salah satu pejabat menunduk, menyembunyikan senyum.
+Salah satu pejabat nunduk. Bahunya gerak dikit.
 
-Rhea membuka berkas. "Kami ingin memahami kemampuan Anda. Bisakah Anda menjelaskan apa yang terjadi semalam?"
+Rhea buka berkas. "Kami ingin memahami kemampuan Anda. Bisakah Anda menjelaskan apa yang terjadi semalam?"
 
-LEAX berpikir sebentar. "Gue bikin sesuatu."
+Gue mikir sebentar. "Gue bikin sesuatu."
 
 "Benda?"
 
@@ -214,9 +160,9 @@ LEAX berpikir sebentar. "Gue bikin sesuatu."
 
 "Apakah Anda dapat membuat apa pun?"
 
-LEAX mengangkat bahu. "Yang bisa gue bayangin dan gue tahu."
+Gue angkat bahu. "Yang bisa gue bayangin dan gue tahu."
 
-Para peserta rapat saling melihat.
+Mereka saling lihat.
 
 "Apakah ada batas ukuran atau jumlah?"
 
@@ -240,37 +186,37 @@ Para peserta rapat saling melihat.
 
 "Manusia?"
 
-LEAX memiringkan kepala. "Kenapa? Lu mau gue bikinin?"
+Gue miringkan kepala. "Kenapa? Lu mau gue bikinin?"
 
 Rhea diam sebentar. "Bukan itu maksud saya."
 
-"Ya, gue tahu." Ia menyesap minumannya. "Gue bisa bikin banyak hal. Tapi gue nggak punya daftar katalog."
+"Ya, gue tahu." Gue minum. "Gue bisa bikin banyak hal. Tapi gue enggak punya daftar katalog."
 
-Salah satu analis mencatat sesuatu. "Bagaimana dengan kemampuan berpindah tempat?"
+Analis di sebelah Rhea nulis sesuatu. "Bagaimana dengan kemampuan berpindah tempat?"
 
 "Teleport."
 
 "Jaraknya?"
 
-LEAX menatapnya. "Kenapa?"
+Gue lihat dia. "Kenapa?"
 
 "Kami ingin mengetahui jangkauannya."
 
-"Gue belum pernah menghitung."
+"Gue belum pernah ngitung."
 
 "Apakah ada batas?"
 
 "Belum tahu."
 
-Jawaban itu membuat analis kembali menulis.
+Dia nulis lagi.
 
-Rhea kemudian membuka rekaman ketika monster menyerang LEAX. "Kami melihat beberapa serangan melewati tubuh Anda. Apakah itu kemampuan pertahanan?"
+Rhea buka rekaman waktu makhluk nyerang gue. "Kami melihat beberapa serangan melewati tubuh Anda. Apakah itu kemampuan pertahanan?"
 
 "Kurang lebih."
 
 "Apakah Anda bisa terluka?"
 
-LEAX berpikir sebentar. "Belum ada yang berhasil."
+Gue mikir. "Belum ada yang berhasil."
 
 "Termasuk serangan fisik?"
 
@@ -284,9 +230,9 @@ LEAX berpikir sebentar. "Belum ada yang berhasil."
 
 "Enggak kena."
 
-Ruangan menjadi sunyi. Salah satu pejabat akhirnya bertanya, "Apakah Anda bersedia menjalani pengujian terkontrol?"
+Ruangan diam. Salah satu pejabat akhirnya nanya, "Apakah Anda bersedia menjalani pengujian terkontrol?"
 
-LEAX menatapnya. "Buat apa?"
+Gue lihat dia. "Buat apa?"
 
 "Untuk memahami kemampuan Anda."
 
@@ -296,21 +242,19 @@ LEAX menatapnya. "Buat apa?"
 
 "Itu masalah lu, bukan?"
 
-Pejabat tersebut terdiam. Rhea segera menyela. "Kami tidak bermaksud memaksa. Informasi ini penting untuk keselamatan masyarakat dan koordinasi jika terjadi insiden berikutnya."
+Dia diam. Rhea cepat-cepat nyela. "Kami tidak bermaksud memaksa. Informasi ini penting untuk keselamatan masyarakat dan koordinasi jika terjadi insiden berikutnya."
 
-LEAX menatapnya beberapa detik, lalu mengangguk. "Kalau ada informasi yang bisa bantu orang selamat, gue bisa kasih."
+Gue lihat Rhea beberapa detik, terus angguk. "Kalau ada informasi yang bisa bantu orang selamat, gue bisa kasih."
 
 "Artinya Anda bersedia bekerja sama?"
 
 "Jangan lompat kesimpulan."
 
----
-
-Rhea mengganti slide. Di layar muncul rancangan struktur koordinasi: unit respons, tim penelitian, tenaga medis, pengamanan, dan individu dengan kemampuan khusus. Di bagian paling atas terdapat satu kotak yang belum terisi.
+Rhea ganti slide. Di layar ada gambar struktur koordinasi. Unit respons, tim penelitian, tenaga medis, pengamanan, individu dengan kemampuan khusus. Di bagian atas ada satu kotak kosong.
 
 "Situasi ini membutuhkan koordinasi jangka panjang. Kami ingin menawarkan posisi khusus kepada Anda. Anda akan memiliki akses ke informasi insiden, fasilitas, dukungan logistik, dan jalur komunikasi langsung."
 
-LEAX melihat slide. "Terus?"
+Gue lihat slide itu. "Terus?"
 
 "Kami berharap Anda bersedia menjadi bagian dari struktur respons nasional."
 
@@ -320,11 +264,11 @@ LEAX melihat slide. "Terus?"
 
 "Digaji?"
 
-Rhea terdiam sebentar. "Kompensasi tentu dapat dibicarakan."
+Rhea diam sebentar. "Kompensasi tentu dapat dibicarakan."
 
-LEAX mengangguk. "Hmm."
+Gue angguk. "Hmm."
 
-Salah satu pejabat tampak mulai optimistis. Lalu LEAX bertanya: "Jam kerjanya?"
+Pejabat yang tadi mulai kelihatan optimistis. Gue nanya lagi. "Jam kerjanya?"
 
 "Untuk kondisi darurat, kami membutuhkan kesiapan—"
 
@@ -340,11 +284,11 @@ Salah satu pejabat tampak mulai optimistis. Lalu LEAX bertanya: "Jam kerjanya?"
 
 "Kami bisa menyediakan."
 
-LEAX mengangguk pelan. "Enggak."
+Gue angguk pelan. "Enggak."
 
-Rhea menghela napas. "Boleh saya tahu alasannya?"
+Rhea tarik napas. "Boleh saya tahu alasannya?"
 
-"Gue nggak mau jadi pegawai."
+"Gue enggak mau jadi pegawai."
 
 "Ini bukan pekerjaan biasa. Ini tanggung jawab besar."
 
@@ -356,9 +300,9 @@ Rhea menghela napas. "Boleh saya tahu alasannya?"
 
 "Namun, kami membutuhkan kepastian."
 
-LEAX menyandarkan tubuh. "Gue datang ke dungeon kemarin karena ada orang yang butuh bantuan. Bukan karena ada yang nyuruh. Kalau ada kejadian lagi dan gue bisa bantu, gue bantu."
+Gue sandarkan badan. "Gue datang ke gedung parkir kemarin karena ada orang yang butuh bantuan. Bukan karena ada yang nyuruh. Kalau ada kejadian lagi dan gue bisa bantu, gue bantu."
 
-Ia menunjuk slide. "Tapi gue nggak mau setiap hari harus lapor, minta izin, atau nunggu surat buat melakukan sesuatu."
+Gue tunjuk slide. "Tapi gue enggak mau setiap hari harus lapor, minta izin, atau nunggu surat buat ngelakuin sesuatu."
 
 "Tanpa koordinasi, tindakan Anda bisa mengganggu operasi."
 
@@ -366,7 +310,7 @@ Ia menunjuk slide. "Tapi gue nggak mau setiap hari harus lapor, minta izin, atau
 
 "Masalahnya bukan hanya itu. Kami perlu mengetahui keberadaan Anda."
 
-LEAX menatap Rhea. "Buat apa?"
+Gue lihat Rhea. "Buat apa?"
 
 "Untuk memastikan Anda dapat dihubungi saat keadaan darurat."
 
@@ -376,11 +320,11 @@ LEAX menatap Rhea. "Buat apa?"
 
 "Berarti gue tidur."
 
-Salah satu staf batuk kecil. Rhea menutup mata sebentar. "Bapak, ini situasi serius."
+Staf di ujung meja batuk kecil. Rhea tutup mata sebentar. "Bapak, ini situasi serius."
 
 "Gue juga serius."
 
-LEAX berdiri. "Gini aja. Kalau ada dungeon, kasih informasi yang udah kalian punya. Kalau ada warga yang butuh bantuan dan gue bisa bantu, gue turun tangan. Kalau kalian nemu sesuatu yang penting, kasih tahu gue juga."
+Gue berdiri. "Gini aja. Kalau ada dungeon, kasih informasi yang udah kalian punya. Kalau ada warga yang butuh bantuan dan gue bisa bantu, gue turun tangan. Kalau kalian nemu sesuatu yang penting, kasih tahu gue juga."
 
 "Dan status Anda?"
 
@@ -390,19 +334,17 @@ LEAX berdiri. "Gini aja. Kalau ada dungeon, kasih informasi yang udah kalian pun
 
 "Ya, itu urusan lain."
 
-Rhea melihat dokumen di depannya. "Jadi Anda menolak posisi yang kami tawarkan?"
+Rhea lihat dokumen di depannya. "Jadi Anda menolak posisi yang kami tawarkan?"
 
-"Iya." Ia mengambil minumannya. "Tapi bukan berarti gue nolak kerja sama."
+"Iya." Gue ambil minuman gue. "Tapi bukan berarti gue nolak kerja sama."
 
-Rhea akhirnya mengangguk. "Baik. Kami akan mencatat bahwa Anda bersedia berkoordinasi secara sukarela."
+Rhea akhirnya angguk. "Baik. Kami akan mencatat bahwa Anda bersedia berkoordinasi secara sukarela."
 
-LEAX menunjuknya. "Nah. Itu kalimat yang benar."
+Gue tunjuk dia. "Nah. Itu kalimat yang benar."
 
----
+Pertemuan hampir selesai waktu analis buka berkas lain. "Ada satu hal lagi."
 
-Pertemuan hampir selesai ketika salah satu analis membuka berkas lain. "Ada satu hal lagi."
-
-LEAX duduk kembali. "Apaan?"
+Gue duduk lagi. "Apaan?"
 
 "Kami menerima banyak pertanyaan dari masyarakat setelah video Anda tersebar. Banyak yang ingin mengetahui apa yang sebenarnya terjadi di dalam dungeon."
 
@@ -410,21 +352,21 @@ LEAX duduk kembali. "Apaan?"
 
 "Kami memiliki rekaman, tetapi sebagian besar tidak lengkap. Kami juga belum memiliki penjelasan yang dapat dipublikasikan."
 
-LEAX menatap layar yang menampilkan beberapa potongan video — rekaman monster yang sama dari sudut berbeda, video perubahan bentuk ruang, laporan yang saling bertentangan.
+Di layar ada potongan-potongan video. Makhluk yang sama dari sudut berbeda, ruangan berubah bentuk, laporan yang isinya enggak sama satu sama lain.
 
 "Ini berantakan."
 
 "Kami tahu."
 
-"Yang ini repost. Yang ini dipotong. Yang ini kemungkinan bukan lokasi yang sama."
+"Yang ini repost. Yang ini dipotong. Yang ini kayaknya bukan lokasi yang sama."
 
-Analis itu menoleh. "Anda bisa membedakannya?"
+Analis itu nengok. "Anda bisa membedakannya?"
 
 "Kelihatan."
 
-LEAX mendekat ke layar dan menunjuk salah satu rekaman. "Ini ada suara yang sama dengan video yang kemarin. Tapi waktunya beda. Mungkin rekaman ulang atau sumbernya sama."
+Gue dekatkan badan ke layar, tunjuk satu rekaman. "Ini suaranya sama kayak video yang kemarin. Tapi waktunya beda."
 
-Ia berpindah ke video lain. "Yang ini belum cukup buat nyimpulin apa-apa."
+Gue pindah ke video lain. "Yang ini belum cukup buat nyimpulin apa-apa."
 
 "Jadi Anda bisa membantu mengolah informasi?"
 
@@ -432,13 +374,13 @@ Ia berpindah ke video lain. "Yang ini belum cukup buat nyimpulin apa-apa."
 
 "Apakah Anda bersedia memberikan laporan resmi?"
 
-LEAX berpikir. "Gue punya ide lain."
+Gue mikir. "Gue punya ide lain."
 
 "Apa?"
 
 "Gue bikin video."
 
-Rhea mengerutkan kening. "Video?"
+Rhea kerutkan kening. "Video?"
 
 "Ya. Jelasin apa yang diketahui, apa yang belum diketahui, sama mana yang cuma teori."
 
@@ -448,78 +390,64 @@ Rhea mengerutkan kening. "Video?"
 
 "Di platform apa?"
 
-LEAX menatapnya. "Internet."
+Gue lihat dia. "Internet."
 
-Analis itu mengangguk perlahan. "Apakah Anda memiliki kanal komunikasi publik?"
+Analis itu angguk pelan. "Apakah Anda memiliki kanal komunikasi publik?"
 
 "Belum khusus."
 
 "Berarti Anda akan membuat kanal baru?"
 
-LEAX mengangkat bahu. "Mungkin."
+Gue angkat bahu. "Mungkin."
 
-Ia kembali melihat rekaman. "Daripada semua orang bikin teori ngawur."
+Gue lihat rekaman itu lagi. "Daripada semua orang bikin teori ngawur."
 
----
+Lewat tengah malam gue pulang. Komputer gue buka, bikin folder baru, masukkan rekaman yang sudah gue simpan. Nama foldernya gue ketik sederhana aja.
 
-Pukul 00.41.
+DUNGEON
 
-LEAX kembali ke rumah. Ia membuka komputer, membuat folder baru, lalu memasukkan beberapa rekaman yang sudah ia simpan. Nama foldernya sederhana:
+Aplikasi edit video gue buka. Proyek baru. Satu rekaman gue masukkan, terus gue hapus. Rekaman lain gue masukkan, hapus lagi.
 
-**DUNGEON**
+Gue sandarkan badan. "Gue enggak bisa bikin video yang isinya cuma orang teriak."
 
-Ia membuka aplikasi penyunting video, membuat proyek baru, menambahkan satu rekaman. Menghapusnya. Menambahkan rekaman lain. Menghapusnya lagi.
+Dokumen kosong gue buka, ketik judulnya.
 
-Ia bersandar. "Gue nggak bisa bikin video yang isinya cuma orang teriak."
+DUNGEON FILES
 
-Ia membuka dokumen kosong dan mengetik:
+Gue lihat tulisan itu. "Hmm."
 
-**DUNGEON FILES**
+Di bawahnya gue ketik: Apa yang kita tahu. Apa yang belum kita tahu.
 
-Ia memandangi tulisan itu. "Hmm."
+"Lumayan."
 
-Nama itu terdengar seperti arsip. Ia mengetik subjudul: **Apa yang kita tahu. Apa yang belum kita tahu.**
+Poin-poinnya mulai gue susun. Threshold itu apa, yang kelihatan dari rekaman apa, yang belum bisa dipastikan apa, warga harus ngapain kalau nemu lokasi kayak gitu, yang enggak boleh dilakukan apa.
 
-LEAX mengangguk. "Lumayan."
+Di poin terakhir gue berhenti, terus ketik gede-gede: JANGAN MASUK SENDIRIAN KARENA PENGEN VIRAL.
 
-Ia mulai menyusun poin: apa itu Threshold, apa yang terlihat dari rekaman, apa yang belum bisa dipastikan, apa yang harus dilakukan warga jika menemukan lokasi serupa, dan apa yang tidak boleh dilakukan. Ia berhenti pada poin terakhir, lalu mengetik:
+Gue ketawa sendiri. "Harusnya ini enggak perlu dijelasin."
 
-**JANGAN MASUK SENDIRIAN KARENA PENGEN VIRAL.**
+Rekaman gedung parkir gue buka. Frame waktu makhluk muncul gue bekukan, kasih teks: OBSERVED — Makhluk keluar dari Threshold.
 
-Ia tertawa. "Harusnya ini nggak perlu dijelasin."
+Rekaman lain gue kasih: CONFIRMED — Tembakan senjata konvensional tidak menghentikan makhluk pada kejadian ini.
 
-Ia membuka rekaman dari insiden parkir, membekukan frame saat makhluk muncul, lalu menambahkan teks: **OBSERVED — Makhluk keluar dari Threshold.**
+Gue berhenti. Kalimat itu gue ubah. OBSERVED — Dalam rekaman insiden ini, tembakan senjata konvensional tidak menghentikan makhluk. Belum cukup bukti untuk menyimpulkan semua jenis senjata selalu gagal terhadap semua monster.
 
-Pada rekaman lain: **CONFIRMED — Tembakan senjata konvensional tidak menghentikan makhluk pada kejadian ini.**
+Gue angguk. "Nah. Jangan asal ngomong."
 
-Ia berhenti. Mengubah kalimat itu menjadi: **OBSERVED — Dalam rekaman insiden ini, tembakan senjata konvensional tidak menghentikan makhluk. Belum cukup bukti untuk menyimpulkan semua jenis senjata selalu gagal terhadap semua monster.**
+Satu bagian lagi gue tambahin. THEORY — Belum ada penjelasan yang terverifikasi mengenai hubungan antara Threshold dan makhluk yang muncul darinya.
 
-LEAX mengangguk. "Nah. Jangan asal ngomong."
+Videonya belum selesai. Timeline editnya masih berantakan.
 
-Ia menambahkan satu bagian lagi: **THEORY — Belum ada penjelasan yang terverifikasi mengenai hubungan antara Threshold dan makhluk yang muncul darinya.**
+"Besok lanjut."
 
-Video itu belum selesai. Namun untuk pertama kalinya, LEAX mulai menyusun informasi bukan hanya untuk dirinya sendiri.
+Proyeknya gue simpan. Terus gue buka game. Daily masih nunggu.
 
-Ia menatap timeline penyuntingan. "Besok lanjut."
+Di HP, akun berita mulai bahas penolakan gue. Judulnya macem-macem. Awakened keenam menolak bergabung, sosok misterius ingin bebas bergerak, apakah Case 06 bisa dipercaya.
 
-Ia menyimpan proyek. Kemudian membuka game. Daily masih menunggu.
+Gue baca judul-judul itu sebentar, terus balik ke game.
 
----
+Di layar komputer proyek video pertama masih kebuka. Judulnya DUNGEON FILES — EPISODE 001. Di bawahnya gue ketik satu kalimat.
 
-Di luar rumah, beberapa akun berita mulai membahas penolakan Case 06 terhadap tawaran kerja sama resmi. Judul-judul bermunculan.
-
-**AWAKENED KEENAM MENOLAK BERGABUNG DENGAN PEMERINTAH?**
-
-**SOSOK MISTERIUS INGIN BEBAS BERGERAK**
-
-**APAKAH CASE 06 BISA DIPERCAYA?**
-
-Sementara itu, di layar komputer LEAX, proyek video pertama masih terbuka. Tidak ada logo lembaga, tidak ada lambang negara, tidak ada jabatan. Hanya sebuah judul sederhana:
-
-**DUNGEON FILES — EPISODE 001**
-
-Dan di bawahnya, satu kalimat:
-
-**Jangan percaya semua yang viral. Periksa buktinya.**
+Jangan percaya semua yang viral. Periksa buktinya.
 
 **Bersambung.**
