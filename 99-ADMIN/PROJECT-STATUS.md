@@ -17,7 +17,7 @@
 - Repository utama untuk referensi canon: [The Dancing Demon](https://github.com/helloleax-web/The-Dancing-Demon).
 - Prekuel berdiri terpisah dari seri utama, tetapi wajib menjaga kontinuitas.
 - Semua detail ciptaan asisten tetap PROPOSAL/DRAFT sampai disahkan kreator.
-- Konsep multiverse dan LEAX alternatif tetap disimpan sebagai konsep parkir, bukan fokus pengerjaan.
+- Konsep multiverse yang berputar (loop) telah diadopsi kreator (2026-12-30): cerita utama (sekuel) dan prekuel adalah satu cerita besar, dan asal-usul kekuatan LEAX sengaja tidak dijelaskan secara jelas.
 
 ## Established Work
 - Fondasi proyek, START-HERE, Story Bible, Canon Boundaries, Timeline, profil LEAX, Earth, Cosmic Entity, Outline, Prologue, dan Open Questions.
@@ -42,7 +42,7 @@
 
 
 ## Cross-Project Development — Update 2026-11-30
-- Dicatat model **Bootstrap Paradox kekuatan LEAX** sebagai CATATAN PENGEMBANGAN / NON-CANON dalam `02-WORLD/LEAX-POWER-BOOTSTRAP-LOOP.md`.
+- Dicatat model **Bootstrap Paradox kekuatan LEAX** sebagai KONSEP YANG DIADOPSI KREATOR (2026-12-30): cerita utama (sekuel) dan prekuel adalah satu cerita besar dengan konsep multiverse yang berputar (loop), dan asal-usul kekuatan LEAX sengaja tidak dijelaskan secara jelas; dicatat dalam `02-WORLD/LEAX-POWER-BOOTSTRAP-LOOP.md`.
 - Model menyatakan kekuatan LEAX adalah satu eksistensi yang sama sepanjang closed causal loop, tanpa titik penciptaan pertama; bukan salinan atau duplikasi. Kekuatan tersebut kembali ke Bumi sebagai bagian loop.
 - Mekanisme loop belum ditentukan. Jangan mengarang asal-usul atau mengubah CANON.
 - MMORPG buatan LEAX dan kesamaannya dengan Avarran tetap misteri terpisah; keterlibatannya dalam loop belum ditetapkan.
