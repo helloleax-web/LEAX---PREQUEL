@@ -1,6 +1,6 @@
 # Model Bootstrap Paradox Kekuatan LEAX
 
-**Status:** CATATAN PENGEMBANGAN / NON-CANON — keputusan pengembangan kreator, belum disahkan sebagai canon final.  
+**Status:** KONSEP YANG DIADOPSI KREATOR (2026-12-30) — cerita utama (sekuel) dan prekuel adalah satu cerita besar dengan konsep multiverse yang berputar (loop); asal-usul kekuatan LEAX sengaja tidak dijelaskan secara jelas. Rincian mekanismenya tetap belum ditentukan.  
 **Tanggal pencatatan:** 2026-11-30  
 **Ruang lingkup:** Referensi lintas proyek *The Dancing Demon* dan *LEAX - PREQUEL*.
 
@@ -21,7 +21,7 @@
 - Jangan menyimpulkan bahwa MMORPG yang dibuat LEAX terlibat, menjadi penyebab, menjadi media, atau menjadi bagian dari loop.
 - Kesamaan dunia MMORPG dengan Avarran adalah misteri terpisah sampai kreator secara eksplisit menghubungkannya.
 - Jangan mengubah CANON yang sudah ada tanpa persetujuan kreator.
-- Status catatan ini tetap NON-CANON sampai ada pengesahan lebih lanjut.
+- Konsep ini telah diadopsi kreator pada 2026-12-30; rincian mekanismenya tetap belum ditentukan.
 
 ## Pertanyaan yang sengaja dibiarkan terbuka
 
