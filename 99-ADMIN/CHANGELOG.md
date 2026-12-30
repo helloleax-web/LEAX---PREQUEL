@@ -583,3 +583,8 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Keputusan pemilik: nama sabit hidup LEAX adalah **Echo** (ditetapkan 2026-12-30).
 - File: `01-CHARACTERS/LEAX.md` dan `99-ADMIN/PROJECT-STATUS.md` diperbarui.
 - Chapter yang sudah ditulis tidak ditulis ulang.
+
+
+## 2026-12-30 — Judul resmi prekuel: The Last Human Era
+- Keputusan pemilik: judul prekuel dikunci sebagai *The Last Human Era* (2026-12-30).
+- File: `00-CORE/STORY-BIBLE.md` diperbarui dari judul kerja/proposal menjadi judul resmi.
