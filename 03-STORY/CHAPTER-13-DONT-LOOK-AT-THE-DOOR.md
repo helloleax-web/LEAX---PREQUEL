@@ -1,132 +1,92 @@
 # Chapter 13 — Don't Look at the Door
 
-**Status: DRAFT / PROPOSAL.** Bab lanjutan Act II. Rekaman anonim, pengirim, lokasi, dan fenomena yang ditemukan merupakan rancangan cerita. Temuan di bab ini dicatat sebagai observasi terbatas, bukan penjelasan final tentang Threshold.
+Pukul 04.11. LEAX membuka pesan terakhir yang masuk ke DUNGEON FILES.
 
----
-
-## 1. Jangan lihat dari depan
-
-Pukul 04.11.
-
-LEAX membuka pesan terakhir yang masuk ke DUNGEON FILES.
-
-Tidak ada nama lengkap. Tidak ada tanda pengenal. Tidak ada penjelasan panjang.
-
-Hanya satu kalimat:
+Tidak ada nama lengkap. Tidak ada tanda pengenal. Tidak ada penjelasan panjang. Hanya satu kalimat:
 
 **Jangan percaya rekaman yang menunjukkan pintu itu dari depan.**
 
-Sabit hidupnya mendekat ke layar.
+Sabit hidupnya mendekat ke layar. "Kenapa?"
 
-“Kenapa?”
+"Kalau gue tahu, nggak perlu baca pesannya."
 
-“Kalau gue tahu, nggak perlu baca pesannya.”
+"Bisa jadi pintunya malu."
 
-“Bisa jadi pintunya malu.”
+"Pintu nggak punya rasa malu."
 
-“Pintu nggak punya rasa malu.”
+"Lu belum kenal semua pintu."
 
-“Lu belum kenal semua pintu.”
+LEAX membuka lampirannya. Ada tiga file: satu video pendek, satu gambar diam, dan satu dokumen teks tanpa metadata yang jelas.
 
-LEAX membuka lampiran. Ada tiga file: satu video pendek, satu gambar diam, dan satu dokumen teks tanpa metadata yang jelas.
-
-Video itu memperlihatkan sebuah Threshold di dalam bangunan kosong. Bentuknya seperti pintu tinggi dengan permukaan gelap. Kamera menghadap lurus ke arahnya.
-
-Tidak ada yang aneh.
-
-Setidaknya, pada pandangan pertama.
+Video itu memperlihatkan sebuah Threshold di dalam bangunan kosong — pintu tinggi dengan permukaan gelap, kamera menghadap lurus ke arahnya. Tidak ada yang aneh. Setidaknya, pada pandangan pertama.
 
 LEAX memutar ulang.
 
-Sabit menunjuk sisi kanan gambar.
+Sabit menunjuk sisi kanan gambar. "Di situ."
 
-“Di situ.”
+"Apa?"
 
-“Apa?”
+"Bayangannya."
 
-“Bayangannya.”
+LEAX menghentikan video. Di lantai, bayangan benda-benda di sekitar Threshold jatuh ke arah yang sama. Kecuali satu bayangan tipis tepat di bawah pintu.
 
-LEAX menghentikan video.
+"Bisa karena pencahayaan," kata LEAX.
 
-Di lantai, bayangan benda-benda di sekitar Threshold jatuh ke arah yang sama. Kecuali satu bayangan tipis yang tampak tepat di bawah pintu.
+"Bisa."
 
-“Bisa karena pencahayaan,” kata LEAX.
+"Bisa juga kompresi video."
 
-“Bisa.”
+"Bisa."
 
-“Bisa juga kompresi video.”
+"Lu jangan ikut-ikutan gue."
 
-“Bisa.”
+"Gue sedang mendukung semua teori."
 
-“Lu jangan ikut-ikutan gue.”
+LEAX membuka gambar diamnya. Sudutnya sedikit berbeda: pintu terlihat dari samping, tapi permukaannya tertutup pantulan cahaya. Ia memperbesar gambar itu — dan di dalam pantulannya, ada sesuatu yang tampak seperti ruangan.
 
-“Gue sedang mendukung semua teori.”
+Padahal dari sudut kamera, yang seharusnya terpantul adalah dinding kosong di belakang operator.
 
-LEAX membuka gambar diam. Sudutnya sedikit berbeda. Pintu terlihat dari samping, tetapi bagian permukaannya tertutup pantulan cahaya.
+LEAX menyandarkan tubuh. "Oke. Ini menarik."
 
-Ia memperbesar gambar.
+"Masuk?"
 
-Di pantulan itu, ada sesuatu yang tampak seperti ruangan.
+"Belum."
 
-Padahal, dari sudut kamera, seharusnya yang terpantul adalah dinding kosong di belakang operator.
+"Teleport?"
 
-LEAX menyandarkan tubuh.
+"Belum."
 
-“Oke. Ini menarik.”
+"Bikin duplikat?"
 
-“Masuk?”
+"Belum."
 
-“Belum.”
+Sabit menghela napas. "Lu banyak banget belum-nya."
 
-“Teleport?”
+"Karena kita baru punya tiga file dari orang yang nggak jelas."
 
-“Belum.”
-
-“Bikin duplikat?”
-
-“Belum.”
-
-Sabit menghela napas.
-
-“Lu banyak banget belum-nya.”
-
-“Karena kita baru punya tiga file dari orang yang nggak jelas.”
-
----
-
-## 2. Mencari sumber
-
-LEAX membalas pesan tersebut. Ia meminta file asli, lokasi umum, waktu perekaman, dan alasan pengirim menganggap sudut depan tidak dapat dipercaya.
+LEAX membalas pesan itu, meminta file asli, lokasi umum, waktu perekaman, dan alasan pengirim menganggap sudut depan tidak dapat dipercaya.
 
 Tidak ada balasan.
 
-Ia mencoba memeriksa jejak unggahan melalui informasi yang masih tersedia. Namun, file video telah melewati beberapa aplikasi kompresi. Waktu pembuatan tidak konsisten dan beberapa informasi sumber sudah hilang.
+Ia memeriksa jejak unggahannya dari informasi yang masih tersedia, tapi file video itu sudah melewati beberapa aplikasi kompresi. Waktu pembuatannya tidak konsisten, dan sebagian informasi sumbernya hilang.
 
-“Bisa jadi orang iseng,” kata sabit.
+"Bisa jadi orang iseng," kata sabit.
 
-“Bisa.”
+"Bisa."
 
-“Bisa jadi jebakan.”
+"Bisa jadi jebakan."
 
-“Bisa.”
+"Bisa."
 
-“Bisa jadi orang yang punya terlalu banyak waktu.”
+"Bisa jadi orang yang punya terlalu banyak waktu."
 
-LEAX menatapnya.
+LEAX menatapnya. "Lu lagi ngomongin diri sendiri?"
 
-“Lu lagi ngomongin diri sendiri?”
+"Gue sedang cuti."
 
-“Gue sedang cuti.”
+LEAX membuka folder kiriman sebelumnya. Rekaman dari operator perangkat pemetaan yang mengaku melihat pola serupa ternyata punya satu kesamaan kecil: di kedua rekaman, permukaan Threshold tidak pernah benar-benar terlihat jelas dari arah depan. Bukan karena tertutup benda. Bukan karena kamera rusak. Permukaannya tampak gelap dan datar, seperti tidak memantulkan lingkungan sekitar.
 
-LEAX membuka folder kiriman sebelumnya. Rekaman dari operator perangkat pemetaan yang mengaku melihat pola serupa ternyata memiliki satu kesamaan kecil: pada kedua rekaman, bagian permukaan Threshold tidak pernah benar-benar terlihat jelas dari arah depan.
-
-Bukan karena tertutup benda.
-
-Bukan karena kamera rusak.
-
-Permukaannya tampak gelap dan datar, seperti tidak memantulkan lingkungan sekitar.
-
-Namun, ketika kamera bergeser sedikit, pantulan muncul.
+Namun ketika kamera bergeser sedikit, pantulannya muncul.
 
 LEAX membuat catatan:
 
@@ -135,328 +95,212 @@ LEAX membuat catatan:
 - Pantulan terlihat pada sudut miring di satu gambar.
 - Kualitas dan asal file belum cukup untuk memastikan fenomena ini konsisten.
 
-Sabit membaca catatan itu.
+Sabit membaca catatan itu. "Kesimpulan?"
 
-“Kesimpulan?”
+"Belum ada."
 
-“Belum ada.”
+"Teori?"
 
-“Teori?”
+"Ada beberapa."
 
-“Ada beberapa.”
+"Yang paling seru?"
 
-“Yang paling seru?”
+"Yang paling seru biasanya yang paling cepat bikin orang salah paham."
 
-“Yang paling seru biasanya yang paling cepat bikin orang salah paham.”
+Sabit mengangguk. "Benar juga."
 
-Sabit mengangguk.
+Pukul 21.32, LEAX menghubungi Rina dan mengirimkan salinan gambar yang sudah dibersihkan dari informasi yang tidak relevan. Rina menatap gambar itu cukup lama.
 
-“Benar juga.”
+"Dari mana Anda mendapatkannya?"
 
----
+"Email channel. Pengirim anonim."
 
-## 3. Rina tidak suka pesan anonim
+"Apakah Anda mengenali lokasinya?"
 
-Pukul 21.32.
+"Belum."
 
-LEAX menghubungi Rina dan mengirimkan salinan gambar yang sudah dibersihkan dari informasi yang tidak relevan.
+Rina membuka gambar itu di komputernya sendiri. "Ini bisa saja pantulan, artefak kamera, atau hasil manipulasi."
 
-Rina menatap gambar itu cukup lama.
+"Gue tahu. Makanya gue kirim ke lu, bukan langsung bikin video."
 
-“Dari mana Anda mendapatkannya?”
+"Terima kasih."
 
-“Email channel. Pengirim anonim.”
+Sabit muncul di dekat kamera. "Kalau pintunya nggak memantulkan dunia, mungkin dia nggak punya dunia."
 
-“Apakah Anda mengenali lokasinya?”
+Rina mengerutkan dahi. LEAX menepuk gagang sabit.
 
-“Belum.”
+"Dia lagi brainstorming."
 
-Rina membuka gambar di komputernya sendiri.
+"Kalau begitu, tolong brainstorming-nya jangan masuk laporan."
 
-“Ini bisa saja pantulan, artefak kamera, atau hasil manipulasi.”
+"Siap," jawab sabit.
 
-“Gue tahu. Makanya gue kirim ke lu, bukan langsung bikin video.”
+Rina menjelaskan bahwa pusat koordinasi punya laporan Threshold lain dengan rekaman yang kualitasnya lebih baik. Ia tidak bisa membagikan data operasional mentah, tapi bisa meminta tim meninjau apakah ada fenomena serupa.
 
-“Terima kasih.”
+"Kalau memang ada pola, kami akan mengabari Anda."
 
-Sabit muncul di dekat kamera.
+"Gue nggak mau bikin klaim sebelum itu."
 
-“Kalau pintunya nggak memantulkan dunia, mungkin dia nggak punya dunia.”
+"Bagus. Tapi saya ingin Anda berhati-hati dengan pengirim anonim. Kita belum tahu apakah dia saksi, peneliti, atau orang yang sengaja ingin mengarahkan perhatian."
 
-Rina mengerutkan dahi.
+LEAX mengangguk. "Gue juga mikir begitu."
 
-LEAX menepuk gagang sabit.
+"Atau dia pintunya," bisik sabit.
 
-“Dia lagi brainstorming.”
+LEAX mematikan mikrofon sebentar. "Lu bisa nggak sih lima menit normal?"
 
-“Kalau begitu, tolong brainstorming-nya jangan masuk laporan.”
+"Tidak."
 
-“Siap,” jawab sabit.
+Malam itu, LEAX kembali memeriksa videonya. Ia mencoba beberapa filter gambar, mengubah kontras, membandingkan frame, mengisolasi pantulannya. Hasilnya tetap tidak meyakinkan.
 
-Rina menjelaskan bahwa pusat koordinasi memiliki laporan Threshold lain dengan rekaman yang kualitasnya lebih baik. Ia tidak bisa membagikan data operasional mentah, tetapi dapat meminta tim meninjau apakah ada fenomena serupa.
+Sabit memperhatikan layar. "Kenapa nggak lihat langsung?"
 
-“Kalau memang ada pola, kami akan mengabari Anda.”
+LEAX berhenti. "Hmm."
 
-“Gue nggak mau bikin klaim sebelum itu.”
+"Lu bisa teleport ke tempatnya kalau lokasinya ketemu."
 
-“Bagus. Tapi saya ingin Anda berhati-hati dengan pengirim anonim. Kita belum tahu apakah dia saksi, peneliti, atau orang yang sengaja ingin mengarahkan perhatian.”
+"Lokasinya belum ketemu."
 
-LEAX mengangguk.
+"Terus?"
 
-“Gue juga mikir begitu.”
+LEAX mengangkat tangan. Sebuah celah ruang terbuka, dan ia mengeluarkan satu perangkat kecil dari ruang dimensinya. Bukan kamera biasa — benda itu hanya alat bantu untuk merekam apa yang ia lihat saat menggunakan manifestasi pengamatannya sendiri. Bentuk dan mekanismenya belum pernah ia jelaskan kepada siapa pun.
 
-Sabit berbisik, “Atau dia pintunya.”
+Sabit memiringkan bilah. "Lu mau bikin mata tambahan?"
 
-LEAX mematikan mikrofon sebentar.
+"Gue mau bandingin sudut pandang."
 
-“Lu bisa nggak sih lima menit normal?”
+"Bisa lihat dari belakang?"
 
-“Tidak.”
+"Bisa."
 
----
+"Dari atas?"
 
-## 4. Cara yang tidak bisa dilakukan kamera
+"Bisa."
 
-Malam itu, LEAX kembali memeriksa video.
+"Dari dalam?"
 
-Ia mencoba beberapa filter gambar, mengubah kontras, membandingkan frame, dan mengisolasi pantulan. Hasilnya tetap tidak meyakinkan.
-
-Sabit memperhatikan layar.
-
-“Kenapa nggak lihat langsung?”
-
-LEAX berhenti.
-
-“Hmm.”
-
-“Lu bisa teleport ke tempatnya kalau lokasinya ketemu.”
-
-“Lokasinya belum ketemu.”
-
-“Terus?”
-
-LEAX mengangkat tangan. Sebuah celah ruang terbuka, dan ia mengeluarkan satu perangkat kecil dari ruang dimensinya.
-
-Bukan kamera biasa. Benda itu hanya alat bantu untuk merekam apa yang dilihat LEAX ketika ia menggunakan manifestasi pengamatannya sendiri. Bentuk dan mekanisme alat tersebut belum pernah ia jelaskan kepada siapa pun.
-
-Sabit memiringkan bilah.
-
-“Lu mau bikin mata tambahan?”
-
-“Gue mau bandingin sudut pandang.”
-
-“Bisa lihat dari belakang?”
-
-“Bisa.”
-
-“Dari atas?”
-
-“Bisa.”
-
-“Dari dalam?”
-
-LEAX meliriknya.
-
-“Jangan mulai.”
+LEAX meliriknya. "Jangan mulai."
 
 Sabit tertawa.
 
-LEAX membuka rekaman lain yang pernah dikirim secara publik. Lokasi Threshold itu diketahui dan sudah diamankan oleh otoritas setempat. Ia tidak akan mendekat tanpa koordinasi, tetapi ia dapat menggunakan rekaman dari berbagai sudut yang telah dipublikasikan.
+LEAX membuka rekaman lain yang pernah dikirim secara publik. Lokasi Threshold itu diketahui dan sudah diamankan otoritas setempat. Ia tidak akan mendekat tanpa koordinasi, tapi ia bisa memakai rekaman dari berbagai sudut yang sudah dipublikasikan.
 
-Ia membandingkan tampilan frontal dengan rekaman dari kamera samping dan atas.
+Ia membandingkan tampilan frontal dengan rekaman kamera samping dan atas. Pada rekaman samping, pantulan di permukaan Threshold menunjukkan bentuk ruangan yang tidak sesuai dengan lingkungan di luar — tapi hanya selama beberapa frame.
 
-Pada rekaman samping, pantulan di permukaan Threshold menunjukkan bentuk ruangan yang tidak sesuai dengan lingkungan di luar.
+LEAX memperbesar bagian itu. Ada sesuatu di dalam pantulannya. Bukan monster. Bukan manusia yang dapat dikenali. Hanya garis-garis vertikal seperti deretan tiang.
 
-Namun, bentuk itu hanya terlihat selama beberapa frame.
+Sabit mendekat. "Bukannya itu mirip halaman di rekaman ekspedisi?"
 
-LEAX memperbesar bagian tersebut.
+LEAX tidak langsung menjawab. Ia membuka file observasi sebelumnya. Deretan tiang di halaman dalam Threshold itu jaraknya hampir serupa.
 
-Ada sesuatu di dalam pantulan.
+Hampir. Tidak cukup untuk memastikan keduanya tempat yang sama.
 
-Bukan monster.
+"Bisa jadi motif yang sama," kata LEAX. "Bisa juga kebetulan."
 
-Bukan manusia yang dapat dikenali.
+"Jadi ada kemungkinan?"
 
-Hanya garis-garis vertikal seperti deretan tiang.
+"Ada."
 
-Sabit mendekat.
+Sabit mengangkat gagangnya. "Gue suka kemungkinan."
 
-“Bukannya itu mirip halaman di rekaman ekspedisi?”
+Keesokan malamnya, Rina mengirim kabar. Tim menemukan dua rekaman lama dari Threshold berbeda yang memperlihatkan pantulan serupa pada sudut tertentu. Kualitasnya tidak sama, dan tidak ada bukti ketiganya terhubung. Tapi cukup untuk membuat tim menambahkan satu prosedur baru pada dokumentasi visual: setiap Threshold yang diamati harus direkam dari lebih dari satu sudut, dengan posisi kamera dan kondisi pencahayaan dicatat.
 
-LEAX tidak langsung menjawab.
+LEAX membaca pesan itu. "Setidaknya ada manfaatnya."
 
-Ia membuka file observasi sebelumnya. Deretan tiang di halaman dalam Threshold terlihat memiliki jarak yang hampir serupa.
+Sabit mengangguk. "Jadi jangan lihat pintu dari depan?"
 
-Hampir.
+"Bukan. Jangan cuma lihat dari depan."
 
-Tidak cukup untuk memastikan keduanya tempat yang sama.
+"Kalau dari belakang?"
 
-“Bisa jadi motif yang sama,” kata LEAX. “Bisa juga kebetulan.”
+"Kalau ada akses aman."
 
-“Jadi ada kemungkinan?”
+"Kalau dari samping?"
 
-“Ada.”
+"Kalau aman."
 
-Sabit mengangkat gagangnya.
+"Kalau dari bawah?"
 
-“Gue suka kemungkinan.”
+"Kenapa lu mau lihat dari bawah?"
 
----
+"Perspektif."
 
-## 5. Pintu yang tidak ingin difoto
+LEAX tertawa. Ia membuka editor dan menyusun video singkat untuk DUNGEON FILES. Rekaman anonimnya tidak ia tampilkan secara penuh; ia hanya menjelaskan bahwa beberapa file menunjukkan pantulan yang tidak biasa, tapi sumbernya belum terverifikasi. Ia juga menjelaskan prosedur pengambilan gambar multi-sudut yang disarankan tim, tanpa menyebut lokasi atau detail operasional.
 
-Keesokan malamnya, Rina mengirim kabar. Tim menemukan dua rekaman lama dari Threshold berbeda yang memperlihatkan pantulan serupa pada sudut tertentu.
-
-Kualitasnya tidak sama. Tidak ada bukti bahwa ketiganya terhubung.
-
-Namun, cukup untuk membuat tim menambahkan satu prosedur baru pada dokumentasi visual: setiap Threshold yang diamati harus direkam dari lebih dari satu sudut, dengan posisi kamera dan kondisi pencahayaan dicatat.
-
-LEAX membaca pesan itu.
-
-“Setidaknya ada manfaatnya.”
-
-Sabit mengangguk.
-
-“Jadi jangan lihat pintu dari depan?”
-
-“Bukan. Jangan cuma lihat dari depan.”
-
-“Kalau dari belakang?”
-
-“Kalau ada akses aman.”
-
-“Kalau dari samping?”
-
-“Kalau aman.”
-
-“Kalau dari bawah?”
-
-“Kenapa lu mau lihat dari bawah?”
-
-“Perspektif.”
-
-LEAX tertawa.
-
-Ia membuka editor dan menyusun video singkat untuk DUNGEON FILES. Ia tidak menampilkan rekaman anonim secara penuh. Ia menjelaskan bahwa beberapa file menunjukkan pantulan yang tidak biasa, tetapi sumbernya belum terverifikasi.
-
-Ia juga menjelaskan prosedur pengambilan gambar multi-sudut yang disarankan tim, tanpa menyebut lokasi atau detail operasional.
-
-Judul video:
+Judul videonya:
 
 **KENAPA KITA HARUS MEREKAM THRESHOLD DARI BEBERAPA SUDUT?**
 
-Sabit menatap judul itu.
+Sabit menatap judul itu. "Tidak ada kata 'misteri'."
 
-“Tidak ada kata ‘misteri’.”
+"Memang bukan video misteri."
 
-“Memang bukan video misteri.”
+"Tidak ada tanda seru."
 
-“Tidak ada tanda seru.”
+"Tidak perlu."
 
-“Tidak perlu.”
+"Tidak ada lingkaran merah."
 
-“Tidak ada lingkaran merah.”
+"Tidak."
 
-“Tidak.”
+Sabit diam. "Gue kecewa."
 
-Sabit diam.
+"Gue juga, sama hasil thumbnail lu kemarin."
 
-“Gue kecewa.”
-
-“Gue juga, sama hasil thumbnail lu kemarin.”
-
----
-
-## 6. Satu frame yang tertinggal
-
-Pukul 02.51.
-
-Video sudah selesai diekspor. LEAX belum mengunggahnya.
-
-Ia kembali membuka gambar diam dari pengirim anonim. Kali ini ia memperhatikan bagian paling tepi, bukan permukaan Threshold.
+Pukul 02.51. Video sudah selesai diekspor, tapi LEAX belum mengunggahnya. Ia kembali membuka gambar diam dari pengirim anonim — kali ini memperhatikan bagian paling tepi, bukan permukaan Threshold.
 
 Ada sesuatu yang tidak terlihat pada pemeriksaan pertama.
 
-Di sudut kiri bawah, pada pantulan permukaan gelap, tampak bentuk kecil menyerupai kamera.
+Di sudut kiri bawah, pada pantulan permukaan gelap, tampak bentuk kecil menyerupai kamera. Namun posisi kamera itu tidak cocok dengan posisi kamera yang merekam gambar.
 
-Namun posisi kamera itu tidak cocok dengan posisi kamera yang merekam gambar.
+LEAX memperbesar bagian tersebut. Sabit ikut melihat.
 
-LEAX memperbesar bagian tersebut.
+"Loh."
 
-Sabit ikut melihat.
+"Ya."
 
-“Loh.”
+"Yang motret siapa?"
 
-“Ya.”
+"Gue juga mau tahu."
 
-“Yang motret siapa?”
+Mereka memeriksa gambar aslinya sekali lagi. Tidak ada metadata yang membantu. Tidak ada pantulan operator. Tidak ada sumber cahaya yang menjelaskan bentuk itu.
 
-“Gue juga mau tahu.”
+Hanya satu frame. Satu bentuk kecil. Dan satu sudut pandang yang seharusnya tidak ada.
 
-Mereka memeriksa gambar asli sekali lagi. Tidak ada metadata yang dapat membantu. Tidak ada pantulan operator. Tidak ada sumber cahaya yang menjelaskan bentuk itu.
-
-Hanya satu frame.
-
-Satu bentuk kecil.
-
-Dan satu sudut pandang yang seharusnya tidak ada.
-
-LEAX menyimpan gambar tersebut di folder terpisah.
+LEAX menyimpan gambar itu di folder terpisah:
 
 **UNVERIFIED — DO NOT PUBLISH**
 
-Sabit terdiam cukup lama.
+Sabit terdiam cukup lama. Lalu ia berkata, "Jadi ada yang merekam dari tempat lain?"
 
-Lalu ia berkata, “Jadi ada yang merekam dari tempat lain?”
+"Mungkin."
 
-“Mungkin.”
+"Di dalam Threshold?"
 
-“Di dalam Threshold?”
+"Mungkin."
 
-“Mungkin.”
+"Di belakang kita?"
 
-“Di belakang kita?”
+LEAX menatap gambar itu. "Jangan bikin kesimpulan dari satu frame."
 
-LEAX menatap gambar itu.
+Sabit mengangguk. "Benar."
 
-“Jangan bikin kesimpulan dari satu frame.”
+LEAX menutup file. Ia tidak merasa takut — ia hanya tahu ada sesuatu yang belum mereka pahami, dan kali ini masalahnya bukan sekadar kualitas rekaman.
 
-Sabit mengangguk.
-
-“Benar.”
-
-LEAX menutup file.
-
-Ia tidak merasa takut. Ia hanya tahu bahwa ada sesuatu yang belum mereka pahami, dan kali ini masalahnya bukan sekadar kualitas rekaman.
-
-Di layar, sebuah notifikasi baru muncul.
-
-Pengirim anonim yang sama akhirnya membalas:
+Di layar, notifikasi baru muncul. Pengirim anonim yang sama akhirnya membalas:
 
 **Kalau kalian sudah melihat kamera kedua, berarti kalian sudah terlalu dekat.**
 
-LEAX membaca kalimat itu dua kali.
+LEAX membaca kalimat itu dua kali. Sabit menoleh.
 
-Sabit menoleh.
+"Sekarang boleh panik?"
 
-“Sekarang boleh panik?”
+LEAX berdiri. "Sekarang kita cari tahu siapa yang ngirim."
 
-LEAX berdiri.
+"Pakai cara normal?"
 
-“Sekarang kita cari tahu siapa yang ngirim.”
+LEAX membuka celah ruang. "Menurut lu?"
 
-“Pakai cara normal?”
+Sabit tertawa. "Gue suka cara kerja kita."
 
-LEAX membuka celah ruang.
-
-“Menurut lu?”
-
-Sabit tertawa.
-
-“Gue suka cara kerja kita.”
-
----
-
-**Akhir Chapter 13**
-
-*LEAX menemukan pola pantulan yang tidak biasa pada beberapa rekaman Threshold, tetapi belum ada bukti bahwa semuanya terhubung. Prosedur dokumentasi multi-sudut mulai dipertimbangkan. Satu frame anonim memperlihatkan bentuk menyerupai kamera kedua dari posisi yang tidak dapat dijelaskan. Pengirim pesan memperingatkan bahwa LEAX dan sabitnya sudah terlalu dekat.*
+**Bersambung.**

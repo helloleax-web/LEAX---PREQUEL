@@ -1,560 +1,343 @@
 # Chapter 11 — Terms and Conditions Apply
 
-**Status: DRAFT / PROPOSAL.** Bab pembuka Act II. Undangan ekspedisi, nama lembaga, petugas, prosedur, lokasi, dan dialog merupakan rancangan. LEAX tetap bukan personel pemerintah; keterlibatannya bersifat sukarela. Sabit hidup sudah menjadi partner akrabnya, tetapi nama dan asal-usulnya belum ditetapkan.
+Pukul 22.14. LEAX sedang menonton seseorang berusaha menyelesaikan seluruh daily game dalam satu malam ketika sebuah email masuk.
 
----
-
-## 1. Undangan yang sangat formal
-
-Pukul 22.14.
-
-LEAX sedang menonton video tentang seseorang yang mencoba menyelesaikan seluruh daily game dalam satu malam ketika sebuah email masuk.
-
-Pengirimnya berasal dari pusat koordinasi respons Threshold regional.
-
-Subjek:
+Pengirimnya pusat koordinasi respons Threshold regional. Subjeknya saja sudah terasa seperti dokumen resmi yang tidak sengaja nyasar ke kotak masuk manusia biasa:
 
 **UNDANGAN KONSULTASI DAN OBSERVASI LAPANGAN — CASE REVIEW**
 
-LEAX membukanya.
+LEAX membukanya. Isinya panjang. Terlalu panjang. Ada latar belakang, tujuan, daftar peserta, prosedur keselamatan, ketentuan dokumentasi, sampai bagian tanggung jawab pihak yang hadir. Ia menggulir halaman itu. Terus. Terus. Terus.
 
-Isinya panjang.
+"Ini email atau kitab?"
 
-Terlalu panjang.
+Sabit yang bersandar di samping monitor ikut membaca. "Cari bagian bayarannya."
 
-Ada latar belakang, tujuan kegiatan, daftar peserta, prosedur keselamatan, ketentuan dokumentasi, hingga bagian tentang tanggung jawab pihak yang hadir.
+"Ini bukan kerjaan."
 
-LEAX menggulir halaman.
+"Kalau gitu cari bagian makan."
 
-Terus.
+"Ini juga bukan wisata kuliner."
 
-Terus.
+"Sayang. Padahal gue udah siap."
 
-Terus.
+LEAX berhenti di bagian tujuan. Pusat koordinasi hendak mengirim tim kecil untuk observasi awal terhadap sebuah Threshold yang sudah diamankan. Mereka ingin mencatat kondisi sekitar, menguji komunikasi, memetakan bagian awal ruang dungeon jika dinilai aman, dan memastikan prosedur evakuasi bisa dijalankan. LEAX diundang karena dokumentasi publiknya mulai dipakai sebagai bahan pembanding.
 
-“Ini email atau kitab?”
-
-Sabit yang bersandar di samping monitor ikut membaca.
-
-“Cari bagian bayarannya.”
-
-“Ini bukan kerjaan.”
-
-“Kalau begitu cari bagian makan.”
-
-“Ini juga bukan wisata kuliner.”
-
-“Sayang sekali. Padahal gue sudah siap.”
-
-LEAX berhenti di bagian tujuan kegiatan.
-
-Pusat koordinasi hendak mengirim tim kecil untuk melakukan observasi awal terhadap sebuah Threshold yang telah diamankan. Mereka ingin mencatat kondisi sekitar, menguji komunikasi, memetakan bagian awal ruang dungeon jika dinilai aman, dan memastikan prosedur evakuasi dapat dijalankan.
-
-Mereka mengundang LEAX karena dokumentasi publiknya mulai dipakai sebagai bahan pembanding.
-
-Di bagian akhir terdapat satu kalimat:
+Di bagian akhir ada satu kalimat yang membuat alisnya terangkat:
 
 **Kehadiran Anda tidak menjadikan Anda personel atau anggota tetap pusat koordinasi.**
 
-LEAX mengangguk.
+"Nah," kata LEAX. "Ini baru."
 
-“Nah. Ini baru.”
+Sabit mengangkat gagangnya sedikit. "Terus kita ikut?"
 
-Sabit mengangkat gagangnya sedikit.
+"Gue lihat dulu lokasinya."
 
-“Terus kita ikut?”
+"Kalau jauh?"
 
-“Gue lihat dulu lokasinya.”
+"Teleport."
 
-“Kalau jauh?”
+"Kalau macet?"
 
-“Teleport.”
+"Teleport."
 
-“Kalau macet?”
+"Kalau parkir mahal?"
 
-“Teleport.”
+"Teleport."
 
-“Kalau parkir mahal?”
+Sabit terdiam sebentar, seperti baru menemukan agama baru. "Gue suka teknologi."
 
-“Teleport.”
+Keesokan malamnya, LEAX mengikuti pertemuan daring dengan tiga orang dari pusat koordinasi. Di layar ada seorang perempuan berkacamata dengan rambut diikat rapi, seorang pria sekitar empat puluhan yang kelihatan seperti koordinator lapangan, dan seorang petugas pencatat.
 
-Sabit terdiam.
+"Terima kasih sudah bersedia hadir," kata perempuan itu. "Saya Rina Wardani, analis dokumentasi lapangan. Ini Pak Arman, koordinator kegiatan. Dan Dimas, petugas pencatatan."
 
-“Gue suka teknologi.”
+LEAX mengangkat tangan. "Yo."
 
----
+Arman mengangguk. "Kami sudah melihat dokumentasi Anda."
 
-## 2. Syarat dan ketentuan
+"Semoga yang episode pertama. Yang rambut gue masih berantakan."
 
-Keesokan malamnya, LEAX mengikuti pertemuan daring dengan tiga orang dari pusat koordinasi.
+Rina menatapnya sebentar. "Kami ingin meminta Anda menjadi pengamat independen dalam observasi awal."
 
-Di layar terlihat seorang perempuan berkacamata dengan rambut diikat rapi, seorang pria berusia sekitar empat puluhan yang tampak seperti koordinator lapangan, dan seorang petugas pencatat.
+"Gue bukan anggota tim?"
 
-“Terima kasih sudah bersedia hadir,” kata perempuan itu. “Saya Rina Wardani, analis dokumentasi lapangan.”
+"Bukan. Anda tidak berada di bawah rantai komando kami."
 
-Nama dan jabatan itu tercantum di layar.
+"Gue nggak perlu pakai seragam?"
 
-“Ini Pak Arman, koordinator kegiatan. Dan Dimas, petugas pencatatan.”
+"Tidak."
 
-LEAX mengangkat tangan.
+"Baris-berbaris?"
 
-“Yo.”
+"Tidak."
 
-Arman mengangguk. “Kami sudah melihat dokumentasi Anda.”
+"Upacara?"
 
-“Semoga yang episode pertama. Yang rambut gue masih berantakan.”
+"Tidak ada upacara," sela Arman.
 
-Rina menatapnya sebentar.
-
-“Kami ingin meminta Anda menjadi pengamat independen dalam observasi awal.”
-
-“Gue bukan anggota tim?”
-
-“Bukan. Anda tidak berada di bawah rantai komando kami.”
-
-“Gue nggak perlu pakai seragam?”
-
-“Tidak.”
-
-“Baris-berbaris?”
-
-“Tidak.”
-
-“Upacara?”
-
-Arman menyela, “Tidak ada upacara.”
-
-LEAX menghela napas lega.
-
-“Wah. Hampir gue batal.”
+LEAX menghela napas lega. "Wah. Hampir gue batal."
 
 Dimas menunduk, menyembunyikan senyum.
 
-Rina melanjutkan. “Namun, kami tetap perlu menyepakati batas dokumentasi. Ada informasi pribadi, identitas korban, dan data operasional yang tidak boleh disebarkan sembarangan.”
+"Namun, kami tetap perlu menyepakati batas dokumentasi," lanjut Rina. "Ada informasi pribadi, identitas korban, dan data operasional yang tidak boleh disebarkan sembarangan."
 
-LEAX mengangguk.
+"Masuk akal. Gue juga nggak mau bikin orang jadi bahan konten tanpa izin."
 
-“Masuk akal. Gue juga nggak mau bikin orang jadi bahan konten tanpa izin.”
+"Selain itu, jika koordinator lapangan memerintahkan evakuasi, semua pihak di zona kegiatan harus mengikuti prosedur keluar."
 
-“Selain itu, jika koordinator lapangan memerintahkan evakuasi, semua pihak yang berada di zona kegiatan harus mengikuti prosedur keluar.”
+"Kalau gue lihat orang dalam bahaya?"
 
-“Kalau gue melihat orang dalam bahaya?”
+"Kami berharap Anda membantu sesuai kemampuan, tetapi jangan menghambat jalur evakuasi."
 
-“Kami berharap Anda membantu sesuai kemampuan Anda, tetapi jangan menghambat jalur evakuasi.”
+"Bisa."
 
-“Bisa.”
-
-Sabit tiba-tiba mengeluarkan suara dari dekat meja.
-
-“Kalau ada monster, boleh kita foto?”
+Dari dekat meja, sabit tiba-tiba bersuara. "Kalau ada monster, boleh kita foto?"
 
 Ketiga orang di layar terdiam.
 
-LEAX memejamkan mata.
+LEAX memejamkan mata. "Bukan sekarang."
 
-“Bukan sekarang.”
+Rina menatapnya. "Apakah ada orang lain di ruangan?"
 
-Rina melihat ke arah LEAX.
+"Partner gue."
 
-“Apakah ada orang lain di ruangan?”
+"Partner?"
 
-“Partner gue.”
+LEAX mengangkat sabit besar itu ke depan kamera. "Ini."
 
-“Partner?”
+Hening. Dimas berkedip dua kali. Arman mengusap wajah. Rina menatap sabit itu, lalu kembali ke LEAX.
 
-LEAX mengangkat sabit besar itu ke depan kamera.
+"Apakah... benda itu bisa berbicara?"
 
-“Ini.”
+"Bisa," jawab sabit sebelum LEAX sempat membuka mulut. "Dan gue juga bisa mendengar."
 
-Hening.
+LEAX menurunkannya. "Dia ikut."
 
-Dimas berkedip dua kali.
+Rina mencatat sesuatu. "Baik. Kami akan menambahkan satu peserta pendamping."
 
-Arman mengusap wajah.
+Sabit terdengar sangat puas. "Status gue naik."
 
-Rina menatap sabit itu, lalu kembali menatap LEAX.
+"Lu masih senjata."
 
-“Apakah… benda itu bisa berbicara?”
+"Senjata pendamping."
 
-Sabit menjawab sebelum LEAX sempat membuka mulut.
+"Jangan mulai."
 
-“Bisa. Dan gue juga bisa mendengar.”
+Lokasi observasinya berada di pinggiran kawasan industri yang sudah dikosongkan. Threshold-nya muncul di dalam bangunan penyimpanan lama. Perimeter luar dijaga petugas, dan tim berkumpul di area aman yang sudah ditentukan.
 
-LEAX menurunkannya.
+LEAX tiba tanpa kendaraan. Ia muncul begitu saja di dekat tenda koordinasi bersama sabitnya, dan petugas yang sedang memegang clipboard hampir menjatuhkan clipboard itu.
 
-“Dia ikut.”
+"Subjek—"
 
-Rina mencatat sesuatu.
+"Jangan panggil subjek," kata LEAX.
 
-“Baik. Kami akan menambahkan satu peserta pendamping.”
+Petugas itu memeriksa daftar. "LEAX?"
 
-Sabit terdengar puas.
+"Betul."
 
-“Status gue naik.”
+"Dan... perlengkapan?"
 
-“Lu masih senjata.”
+LEAX menunjuk sabit. "Ini."
 
-“Senjata pendamping.”
+Sabit mengayunkan gagangnya sedikit. "Selamat malam."
 
-“Jangan mulai.”
+Petugas itu menatap sabit, lalu LEAX, lalu sabit lagi. Ia menulis sesuatu di clipboard.
 
----
+"Lu nulis apa?" tanya LEAX.
 
-## 3. Persiapan ekspedisi
+"Senjata... dapat berbicara."
 
-Lokasi observasi berada di pinggiran sebuah kawasan industri yang sudah dikosongkan. Threshold muncul di dalam bangunan penyimpanan lama. Perimeter luar dijaga petugas, sementara tim observasi berkumpul di area aman yang telah ditentukan.
+"Jangan tulis kayak gue bawa hewan peliharaan."
 
-LEAX tiba tanpa kendaraan.
+"Kalau hewan peliharaan, gue minta makanan premium," sela sabit.
 
-Ia muncul di dekat tenda koordinasi bersama sabitnya.
+"Lu minta camilan premium tiap hari."
 
-Seorang petugas yang sedang memegang clipboard hampir menjatuhkannya.
+"Karena gue punya standar."
 
-“Subjek—”
+Di dalam tenda, Rina menyiapkan peta sementara Arman menjelaskan urutan kegiatan. Rombongan utamanya empat orang: dua petugas lapangan, seorang tenaga medis, dan seorang analis lingkungan. LEAX hadir sebagai pengamat independen. Sabit tidak tercatat sebagai personel operasional, tapi akhirnya masuk daftar sebagai perlengkapan hidup yang dibawa LEAX, setelah semua orang sepakat kategori formulir yang tersedia memang tidak ada yang cocok.
 
-“Jangan panggil subjek,” kata LEAX.
+Dimas membaca daftar itu. "Perlengkapan hidup?"
 
-Petugas itu memeriksa daftar.
+"Pilihan paling dekat," jawab Rina.
 
-“LEAX?”
+"Akhirnya administrasi mengakui eksistensi gue," komentar sabit.
 
-“Betul.”
+LEAX menepuk gagangnya. "Jangan besar kepala."
 
-“Dan… perlengkapan?”
+Threshold itu tampak seperti pintu tinggi yang berdiri di tengah dinding bangunan penyimpanan. Permukaannya gelap, tapi tidak sepenuhnya padat. Ada gerakan samar di baliknya, seperti bayangan yang bergerak di bawah air. Tidak ada makhluk yang terlihat. Tidak ada suara yang bisa dikenali.
 
-LEAX menunjuk sabit.
+Arman memberi instruksi terakhir. "Kita hanya observasi awal. Tidak ada yang bergerak sendiri. Kita tidak mengejar apa pun yang terlihat. Jika komunikasi terputus atau kondisi berubah, kita keluar."
 
-“Ini.”
+Semua orang mengonfirmasi. LEAX berdiri di belakang garis pengamatan.
 
-Sabit mengayunkan gagangnya sedikit.
+"Pintu," bisik sabit.
 
-“Selamat malam.”
+"Gue lihat."
 
-Petugas menatapnya.
+"Pintu dungeon."
 
-Lalu menatap LEAX.
+"Gue juga tahu."
 
-Lalu kembali ke sabit.
+"Pintu yang kalau dibuka mungkin ada monster."
 
-Ia menulis sesuatu di clipboard.
+"Terima kasih atas analisisnya."
 
-LEAX melirik.
+Sabit diam sebentar. "Bisa jadi ada harta."
 
-“Lu nulis apa?”
+LEAX menoleh. "Lu nonton anime kebanyakan."
 
-“Senjata… dapat berbicara.”
+"Dan lu juga."
 
-“Jangan tulis kayak gue bawa hewan peliharaan.”
+Rina mendekat. "Apakah Anda melihat sesuatu yang berbeda?"
 
-Sabit menyela, “Kalau hewan peliharaan, gue minta makanan premium.”
+LEAX memperhatikan permukaan Threshold. "Belum. Gue cuma mau lihat responsnya kalau ada orang mendekat."
 
-“Lu minta camilan premium tiap hari.”
-
-“Karena gue punya standar.”
-
-Di dalam tenda, Rina sedang menyiapkan peta. Arman menjelaskan urutan kegiatan kepada tim.
-
-Ada empat orang dalam rombongan utama: dua petugas lapangan, seorang tenaga medis, dan seorang analis lingkungan. LEAX hadir sebagai pengamat independen. Sabit tidak tercatat sebagai personel operasional, tetapi dimasukkan dalam daftar perlengkapan hidup yang dibawa LEAX setelah semua orang sepakat bahwa kategori formulir yang tersedia tidak cocok.
-
-Dimas membaca daftar itu.
-
-“Perlengkapan hidup?”
-
-“Pilihan paling dekat,” jawab Rina.
-
-Sabit berkomentar, “Akhirnya administrasi mengakui eksistensi gue.”
-
-LEAX menepuk gagangnya.
-
-“Jangan besar kepala.”
-
----
-
-## 4. Ambang pertama
-
-Threshold itu tampak seperti pintu tinggi yang berdiri di tengah dinding bangunan penyimpanan. Permukaannya gelap, tetapi tidak sepenuhnya padat. Ada gerakan samar di baliknya, seperti bayangan yang bergerak di bawah air.
-
-Tidak ada makhluk yang terlihat.
-
-Tidak ada suara yang dapat dikenali.
-
-Arman memberi instruksi terakhir.
-
-“Kita hanya melakukan observasi awal. Tidak ada yang bergerak sendiri. Kita tidak mengejar apa pun yang terlihat. Jika komunikasi terputus atau kondisi berubah, kita keluar.”
-
-Semua orang mengonfirmasi.
-
-LEAX berdiri di belakang garis pengamatan.
-
-Sabit berbisik, “Pintu.”
-
-“Gue lihat.”
-
-“Pintu dungeon.”
-
-“Gue juga tahu.”
-
-“Pintu yang kalau dibuka mungkin ada monster.”
-
-“Terima kasih atas analisisnya.”
-
-Sabit diam sebentar.
-
-“Bisa jadi ada harta.”
-
-LEAX menoleh.
-
-“Lu nonton anime kebanyakan.”
-
-“Dan lu juga.”
-
-Rina mendekat.
-
-“Apakah Anda melihat sesuatu yang berbeda?”
-
-LEAX memperhatikan permukaan Threshold.
-
-“Belum. Gue cuma mau lihat responsnya kalau ada orang mendekat.”
-
-Analis lingkungan menyalakan alat perekam. Salah satu petugas meletakkan penanda di lantai. Tim mulai mencatat jarak, suhu, suara, dan perubahan visual.
-
-Tidak ada yang langsung masuk.
-
-Mereka menunggu.
+Analis lingkungan menyalakan alat perekam. Salah satu petugas meletakkan penanda di lantai. Tim mulai mencatat jarak, suhu, suara, dan perubahan visual. Tidak ada yang langsung masuk. Mereka menunggu.
 
 Beberapa menit berlalu.
 
-Lalu permukaan Threshold bergetar.
+Lalu permukaan Threshold bergetar. Bukan seperti pintu yang terbuka — lebih seperti permukaan air yang menerima sesuatu dari sisi lain.
 
-Bukan seperti pintu yang terbuka.
+Arman mengangkat tangan. "Semua tetap di posisi."
 
-Lebih seperti permukaan air yang menerima sesuatu dari sisi lain.
+Sebuah garis tipis muncul di tengah permukaan gelap, lalu melebar perlahan dan memperlihatkan ruang di baliknya. Bukan lorong. Bukan ruangan. Yang terlihat justru halaman luar sebuah bangunan, dengan langit kelabu dan deretan tiang jauh di belakangnya.
 
-Arman mengangkat tangan.
+Analis lingkungan menatap alatnya. "Tidak cocok dengan ukuran bangunan ini."
 
-“Semua tetap di posisi.”
+"Jangan simpulkan dulu," kata Rina sambil mencatat.
 
-Sebuah garis tipis muncul di tengah permukaan gelap. Garis itu melebar perlahan, memperlihatkan ruang di baliknya.
+LEAX mengangguk kecil. "Bagus. Ada yang belajar."
 
-Bukan lorong.
+"Kalau ada langit, berarti bisa hujan," bisik sabit.
 
-Bukan ruangan.
+"Bisa jadi."
 
-Yang terlihat justru seperti halaman luar sebuah bangunan, dengan langit berwarna kelabu dan deretan tiang jauh di belakangnya.
+"Kalau hujan, camilan gue basah."
 
-Analis lingkungan menatap alatnya.
+"Camilan lu di dimensi gue."
 
-“Tidak cocok dengan ukuran bangunan ini.”
+"Benar juga. Kita aman."
 
-Rina mencatat.
+Arman memutuskan mengirim perangkat pengamatan kecil lebih dulu, dikendalikan dari jarak jauh. Gambar muncul di monitor: halaman terbuka, tiang-tiang tinggi, permukaan tanah seperti batu. Tidak ada pergerakan. Perangkat itu maju beberapa meter.
 
-“Jangan simpulkan dulu.”
+Lalu gambarnya bergetar.
 
-LEAX mengangguk kecil.
+"Gangguan sinyal," kata Dimas.
 
-“Bagus. Ada yang belajar.”
+"Coba ulang," jawab Arman.
 
-Sabit berbisik, “Kalau ada langit, berarti bisa hujan.”
+Gambar kembali stabil, tapi posisi perangkat tampak berbeda dari yang seharusnya. Penanda visual yang tadi di sebelah kiri kini terlihat di belakang.
 
-“Bisa jadi.”
+Analis lingkungan mengernyit. "Orientasinya berubah."
 
-“Kalau hujan, camilan gue basah.”
+"Perangkatnya berputar?" tanya Rina.
 
-“Camilan lu di dimensi gue.”
+"Tidak ada indikasi rotasi sebesar itu."
 
-“Benar juga. Kita aman.”
+LEAX memperhatikan rekaman. "Jangan kirim orang dulu."
 
----
+"Memang belum," kata Arman.
 
-## 5. Bukan tempat untuk improvisasi
+"Kita bisa masuk, kan?" bisik sabit.
 
-Arman memutuskan mengirim perangkat pengamatan kecil terlebih dahulu. Alat itu bergerak melewati ambang dengan kendali jarak jauh.
+"Bisa."
 
-Gambar muncul di monitor.
+"Terus?"
 
-Halaman terbuka.
+"Terus kita tunggu mereka selesai mengukur."
 
-Tiang-tiang tinggi.
+"Bosan."
 
-Permukaan tanah yang tampak seperti batu.
+"Lu bisa menghitung tiang."
 
-Tidak ada pergerakan yang terlihat.
+"Gue bukan petugas sensus."
 
-Perangkat maju beberapa meter.
+Perangkat bergerak lagi, melewati salah satu tiang. Layar mendadak menampilkan bagian halaman yang sama, tapi dari sudut yang mustahil jika perangkat itu bergerak lurus.
 
-Lalu gambar bergetar.
+Dimas mengangkat kepala. "Ini bukan sekadar sinyal."
 
-“Gangguan sinyal,” kata Dimas.
+LEAX mendekat ke monitor. Ia sebenarnya bisa masuk, mengambil perangkat itu, atau memindahkan seluruh tim keluar dalam sekejap. Tapi tujuan observasi ini bukan menunjukkan bahwa ia bisa menyelesaikan semuanya. Mereka sedang mencoba memahami apa yang terjadi.
 
-“Coba ulang,” jawab Arman.
+"Ambil rekaman mentahnya," kata LEAX. "Jangan cuma simpan hasil tampilan."
 
-Gambar kembali stabil, tetapi posisi perangkat tampak berbeda dari yang seharusnya. Penanda visual yang tadi berada di sebelah kiri kini terlihat di belakang.
+Rina mengangguk. Arman menghentikan pengamatan jarak jauh dan menarik perangkat itu kembali melewati ambang. Tidak ada kerusakan fisik yang terlihat. Tapi rekaman di dalamnya memperlihatkan urutan ruang yang berbeda dari jalur yang ditempuh.
 
-Analis lingkungan mengernyit.
-
-“Orientasinya berubah.”
-
-“Perangkatnya berputar?” tanya Rina.
-
-“Tidak ada indikasi rotasi sebesar itu.”
-
-LEAX memperhatikan rekaman.
-
-“Jangan kirim orang dulu.”
-
-Arman mengangguk. “Memang belum.”
-
-Sabit berbisik, “Kita bisa masuk, kan?”
-
-“Bisa.”
-
-“Terus?”
-
-“Terus kita tunggu mereka selesai mengukur.”
-
-“Bosan.”
-
-“Lu bisa menghitung tiang.”
-
-“Gue bukan petugas sensus.”
-
-Perangkat bergerak lagi. Kali ini ia melewati salah satu tiang.
-
-Layar mendadak menampilkan bagian halaman yang sama, tetapi dari sudut yang mustahil jika perangkat bergerak lurus.
-
-Dimas mengangkat kepala.
-
-“Ini bukan sekadar sinyal.”
-
-LEAX mendekat ke monitor.
-
-Ia bisa saja masuk, mengambil perangkat itu, atau memindahkan seluruh tim keluar dalam sekejap. Tetapi tujuan observasi bukan menunjukkan bahwa ia mampu menyelesaikan semuanya. Mereka sedang mencoba memahami apa yang terjadi.
-
-“Ambil rekaman mentahnya,” kata LEAX. “Jangan cuma simpan hasil tampilan.”
-
-Rina mengangguk.
-
-Arman memutuskan menghentikan pengamatan jarak jauh dan menarik perangkat.
-
-Perangkat itu kembali melewati ambang.
-
-Tidak ada kerusakan fisik yang terlihat.
-
-Namun rekaman di dalamnya memperlihatkan urutan ruang yang berbeda dari jalur yang ditempuh.
-
-Tidak ada yang menyebutnya aman.
-
-Tidak ada yang menyebutnya berbahaya secara pasti.
-
-Mereka hanya punya satu temuan.
+Tidak ada yang menyebutnya aman. Tidak ada yang menyebutnya berbahaya secara pasti. Mereka hanya punya satu temuan:
 
 **OBSERVED: jalur visual dan orientasi perangkat di dalam Threshold tidak konsisten dengan pergerakan yang tercatat dari luar.**
 
-LEAX membaca catatan itu.
+LEAX membaca catatan itu. "Ini menarik."
 
-“Ini menarik.”
+"Akhirnya dungeon yang nggak cuma punya pintu dan monster," sahut sabit.
 
-Sabit menyahut, “Akhirnya dungeon yang nggak cuma punya pintu dan monster.”
+"Jangan berharap terlalu tinggi."
 
-“Jangan berharap terlalu tinggi.”
+"Gue berharap ada boss."
 
-“Gue berharap ada boss.”
-
-“Gue berharap ada minimarket.”
-
----
-
-## 6. Pengamat independen
+"Gue berharap ada minimarket."
 
 Observasi dihentikan untuk malam itu. Tidak ada personel yang masuk. Tim mengamankan perangkat, menyalin rekaman, dan mencatat semua perubahan yang terlihat.
 
-Arman menghampiri LEAX.
+Arman menghampiri LEAX. "Terima kasih. Masukan Anda membantu kami memutuskan untuk tidak melanjutkan."
 
-“Terima kasih. Masukan Anda membantu kami memutuskan untuk tidak melanjutkan.”
+"Gue cuma bilang jangan buru-buru."
 
-“Gue cuma bilang jangan buru-buru.”
+"Itu cukup."
 
-“Itu cukup.”
+Rina menyerahkan salinan data yang boleh dibagikan. "Kami akan mengirimkan hasil pemeriksaan awal. Untuk publikasi, mohon tunggu sampai data yang sensitif disaring."
 
-Rina menyerahkan salinan data yang boleh dibagikan.
+"Bisa."
 
-“Kami akan mengirimkan hasil pemeriksaan awal. Untuk publikasi, mohon tunggu sampai data yang sensitif disaring.”
+"Apakah Anda akan membuat video?"
 
-“Bisa.”
+"Mungkin. Kalau datanya udah jelas dan boleh dibagikan."
 
-“Apakah Anda akan membuat video?”
+"Bikin thumbnail yang bagus," sela sabit.
 
-“Mungkin. Kalau datanya udah jelas dan boleh dibagikan.”
+LEAX menoleh. "Lu nggak ikut ngedit."
 
-Sabit menyela, “Bikin thumbnail yang bagus.”
+"Gue punya selera visual."
 
-LEAX menoleh.
+"Lu pernah milih thumbnail yang tulisannya nutupin seluruh gambar."
 
-“Lu nggak ikut ngedit.”
-
-“Gue punya selera visual.”
-
-“Lu pernah milih thumbnail yang tulisannya nutupin seluruh gambar.”
-
-“Itu namanya hierarki visual.”
+"Itu namanya hierarki visual."
 
 Rina tertawa kecil. Bahkan Arman akhirnya tersenyum.
 
-Sebelum pergi, LEAX melihat kembali Threshold yang masih berdiri di dalam bangunan.
+Sebelum pergi, LEAX melihat lagi Threshold yang masih berdiri di dalam bangunan. Ia tidak tahu apa yang ada di balik halaman itu. Ia juga tidak tahu apakah perubahan orientasi tadi sifat ruang, gangguan alat, atau sesuatu yang belum dipahami. Dan ia tidak akan mengarang jawaban hanya karena penjelasan yang meyakinkan terdengar bagus.
 
-Ia tidak tahu apa yang ada di balik halaman itu.
+"Besok kita bedah rekamannya," kata LEAX.
 
-Ia tidak tahu apakah perubahan orientasi tadi merupakan sifat ruang, gangguan alat, atau sesuatu yang belum dipahami.
+Sabit bergerak di tangannya. "Besok malam?"
 
-Dan ia tidak akan mengarang jawaban hanya karena bisa membuat penjelasan yang terdengar meyakinkan.
+"Ya."
 
-“Besok kita bedah rekamannya,” kata LEAX.
+"Daily dulu?"
 
-Sabit bergerak di tangannya.
+"Kalau lu masih nanya itu, gue lempar lu ke ruang dimensi."
 
-“Besok malam?”
+"Lu nggak akan."
 
-“Ya.”
+"Kenapa?"
 
-“Daily dulu?”
+"Karena nanti lu kangen."
 
-“Kalau lu masih nanya itu, gue lempar lu ke ruang dimensi.”
+LEAX tertawa. "Pede banget."
 
-“Lu nggak akan.”
+Mereka menghilang dari lokasi. Di tenda koordinasi, Rina menatap ruang kosong tempat LEAX tadi berdiri.
 
-“Kenapa?”
+"Dia benar-benar tidak seperti yang saya bayangkan."
 
-“Karena nanti lu kangen.”
+Arman mengangguk. "Setidaknya dia tahu kapan harus berhenti."
 
-LEAX tertawa.
+Dimas melihat daftar tempat sabit tadi tercatat. "Pak."
 
-“Pede banget.”
+"Ya?"
 
-Mereka menghilang dari lokasi.
-
-Di tenda koordinasi, Rina menatap ruang kosong tempat LEAX tadi berdiri.
-
-“Dia benar-benar tidak seperti yang saya bayangkan.”
-
-Arman mengangguk.
-
-“Setidaknya dia tahu kapan harus berhenti.”
-
-Dimas melihat sabit yang tadi tercatat dalam daftar.
-
-“Pak.”
-
-“Ya?”
-
-“Kalau senjatanya bisa bicara, apakah kita perlu membuat formulir baru?”
+"Kalau senjatanya bisa bicara, apakah kita perlu membuat formulir baru?"
 
 Arman menatapnya lama.
 
-“Besok saja.”
+"Besok saja."
 
----
-
-**Akhir Chapter 11**
-
-*LEAX menerima peran sebagai pengamat independen dalam observasi Threshold. Tim tidak memasuki dungeon, tetapi rekaman awal menunjukkan ketidaksesuaian antara pergerakan perangkat dan orientasi ruang di dalamnya. Fenomena tersebut belum memiliki penjelasan.*
-
+**Bersambung.**

@@ -1,274 +1,196 @@
 # Chapter 12 — Frame by Frame
 
-**Status: DRAFT / PROPOSAL.** Bab lanjutan Act II. Analisis rekaman, percakapan, tanggapan publik, dan perkembangan channel merupakan rancangan naratif. Fenomena Threshold tetap dicatat berdasarkan bukti yang tersedia; tidak ada penjelasan final tentang mekanisme atau asal-usulnya.
+Pukul 23.06. Di monitor utama, sebuah video berhenti pada gambar halaman luas di balik Threshold.
 
----
+LEAX memajukan rekaman tiga detik. Mundur dua detik. Memajukan lagi.
 
-## 1. Empat puluh tujuh menit rekaman
+Sabit hidupnya berada di samping keyboard, ujung bilahnya menunjuk layar seperti analis yang sedang memimpin rapat.
 
-Pukul 23.06.
+"Ulang."
 
-Di monitor utama, sebuah video berhenti pada gambar halaman luas di balik Threshold.
+"Baru aja."
 
-LEAX memajukan rekaman tiga detik.
+"Ulang lagi."
 
-Mundur dua detik.
+"Lu mau gue putar atau lu mau gue bacain?"
 
-Memajukan lagi.
+"Dua-duanya."
 
-Sabit hidupnya berada di samping keyboard. Ujung bilahnya menunjuk layar seperti seorang analis yang sedang memimpin rapat.
+LEAX memutar ulang bagian ketika perangkat pengamatan melewati tiang batu. Di frame pertama, tiang itu di sisi kanan gambar. Di frame berikutnya, tiang yang sama terlihat di belakang perangkat. Lalu, tanpa perubahan arah yang terlihat, halaman yang sama muncul dari sudut berbeda.
 
-“Ulang.”
+Sabit terdiam. "Glitch?"
 
-“Baru aja.”
+"Bisa."
 
-“Ulang lagi.”
+"Ruangnya berubah?"
 
-“Lu mau gue putar atau lu mau gue bacain?”
+"Bisa juga."
 
-“Dua-duanya.”
+"Perangkatnya dipindahin?"
 
-LEAX memutar ulang bagian ketika perangkat pengamatan melewati tiang batu.
+"Bisa."
 
-Pada frame pertama, tiang berada di sisi kanan gambar.
+"Jadi kita belum tahu?"
 
-Pada frame berikutnya, tiang itu terlihat di belakang perangkat.
+LEAX menoleh. "Selamat. Lu berhasil memahami isi rekaman."
 
-Lalu, tanpa perubahan arah yang terlihat, halaman yang sama muncul dari sudut berbeda.
+Sabit mengangkat gagangnya. "Gue memang cepat belajar."
 
-Sabit terdiam.
+LEAX membuka salinan rekaman mentah dari tim koordinasi dan membandingkan waktu pada file, data sensor yang tersedia, dan catatan pergerakan perangkat. Ada bagian yang tidak sinkron, tapi data itu belum cukup untuk menentukan apakah penyebabnya gangguan transmisi, masalah sensor, perubahan posisi perangkat, atau sesuatu pada ruang di balik Threshold.
 
-“Glitch?”
+"Kalau gue bikin video sekarang, judulnya cuma 'Ada Sesuatu yang Mungkin Terjadi, Tapi Belum Tahu Apa'."
 
-“Bisa.”
+"Thumbnail-nya kasih panah merah."
 
-“Ruangnya berubah?”
+"Terus tulisan?"
 
-“Bisa juga.”
+"DUNGEON PALING ANEH!"
 
-“Perangkatnya dipindahin?”
+"Lu dilarang pegang channel."
 
-“Bisa.”
+"Sensor kreativitas."
 
-“Jadi kita belum tahu?”
+LEAX menyimpan satu salinan kerja. "Gue mau tanya Rina dulu soal data yang boleh dipakai."
 
-LEAX menoleh.
+Sabit mengangguk. "Bagus. Jangan sampai kita masuk penjara gara-gara thumbnail."
 
-“Selamat. Lu berhasil memahami isi rekaman.”
+"Lu yang masuk."
 
-Sabit mengangkat gagangnya.
+"Kita duo."
 
-“Gue memang cepat belajar.”
+"Kalau ada masalah, lu senjata sitaan."
 
-LEAX membuka salinan rekaman mentah yang dikirim tim koordinasi. Ia membandingkan waktu pada file, data sensor yang tersedia, dan catatan pergerakan perangkat.
+Pukul 00.12, LEAX mengirim pesan kepada Rina. Tidak sampai lima menit, panggilan video masuk. Wajah Rina muncul di layar, kali ini terlihat lebih santai meski masih memakai pakaian kerja.
 
-Ada bagian yang tidak sinkron. Namun, data itu belum cukup untuk menentukan apakah penyebabnya gangguan transmisi, masalah sensor, perubahan posisi perangkat, atau sesuatu pada ruang di balik Threshold.
+"Maaf menghubungi malam-malam," katanya.
 
-“Kalau gue bikin video sekarang, judulnya cuma ‘Ada Sesuatu yang Mungkin Terjadi, Tapi Belum Tahu Apa’.”
+"Gue juga belum tidur."
 
-“Thumbnail-nya kasih panah merah.”
+"Kami sedang menyusun laporan awal. Ada beberapa bagian rekaman yang ingin kami pastikan tidak disalahartikan."
 
-“Terus tulisan?”
+"Bagus. Gue juga lagi memeriksa bagian yang sama."
 
-“DUNGEON PALING ANEH!”
+Rina membagikan satu gambar. "Di sini, posisi perangkat terlihat berubah. Apakah Anda melihat perpindahan fisik?"
 
-“Lu dilarang pegang channel.”
+"Belum bisa dipastikan dari rekaman ini. Kamera berubah sudut, tapi kita nggak punya data gerak yang cukup buat membedakan perangkatnya berputar, jalurnya berubah, atau gambarnya yang terganggu."
 
-“Sensor kreativitas.”
+"Jadi jangan disebut perubahan ruang?"
 
-LEAX menyimpan satu salinan kerja.
+"Jangan dulu. Itu salah satu kemungkinan, bukan hasil."
 
-“Gue mau tanya Rina dulu soal data yang boleh dipakai.”
+"Bisa disebut dungeon lagi mabuk?" sela sabit dari luar kamera.
 
-Sabit mengangguk.
+Rina berhenti bicara. LEAX memandang sabit.
 
-“Bagus. Jangan sampai kita masuk penjara gara-gara thumbnail.”
+"Jangan."
 
-“Lu yang masuk.”
+"Tapi gambarnya miring."
 
-“Kita duo.”
+"Bukan berarti dungeon mabuk."
 
-“Kalau ada masalah, lu senjata sitaan.”
+Rina menahan senyum. "Baik. Kami akan mempertahankan istilah ketidaksesuaian orientasi dalam laporan."
 
----
+LEAX mengangguk. "Kalau data mentahnya sudah dibersihkan, kirim bagian yang boleh dipublikasikan. Gue bisa bantu bikin penjelasan visual."
 
-## 2. Rapat yang tidak ada di kalender
+"Kami juga ingin meminta satu hal. Jika video Anda terbit, mohon jangan menampilkan koordinat perimeter dan identitas personel."
 
-Pukul 00.12.
+"Bisa. Gue nggak butuh itu."
 
-LEAX mengirim pesan kepada Rina. Tidak sampai lima menit, panggilan video masuk.
+Rina melihat sesuatu di luar layar. "Dan... apakah sabit Anda selalu ikut dalam diskusi?"
 
-Wajah Rina muncul di layar. Kali ini ia terlihat lebih santai, meskipun masih mengenakan pakaian kerja.
+"Kalau dia belum tidur."
 
-“Maaf menghubungi malam-malam,” katanya.
+"Gue nggak punya jam tidur," jawab sabit.
 
-“Gue juga belum tidur.”
+"Pantes berisik."
 
-“Kami sedang menyusun laporan awal. Ada beberapa bagian rekaman yang ingin kami pastikan tidak disalahartikan.”
+"Gue dengar."
 
-“Bagus. Gue juga lagi memeriksa bagian yang sama.”
+"Memang sengaja."
 
-Rina membagikan satu gambar.
+Rina akhirnya tertawa. Sebelum panggilan berakhir, ia mengirim catatan bahwa tim akan memeriksa perangkat dan rekaman lebih lanjut. Belum ada jadwal untuk memasuki Threshold.
 
-“Di sini, posisi perangkat terlihat berubah. Apakah Anda melihat perpindahan fisik?”
+LEAX menutup panggilan. "Orangnya enak diajak kerja."
 
-“Belum bisa dipastikan dari rekaman ini. Kamera berubah sudut, tapi kita nggak punya data gerak yang cukup untuk membedakan perangkatnya berputar, jalurnya berubah, atau gambarnya yang terganggu.”
+"Yang mana?"
 
-“Jadi jangan disebut perubahan ruang?”
+"Rina."
 
-“Jangan dulu. Itu salah satu kemungkinan, bukan hasil.”
+"Arman juga lumayan."
 
-Sabit menyela dari luar kamera.
+"Dimas?"
 
-“Bisa disebut dungeon lagi mabuk?”
-
-Rina berhenti bicara.
-
-LEAX memandang sabit.
-
-“Jangan.”
-
-“Tapi gambarnya miring.”
-
-“Bukan berarti dungeon mabuk.”
-
-Rina menahan senyum.
-
-“Baik. Kami akan mempertahankan istilah ketidaksesuaian orientasi dalam laporan.”
-
-LEAX mengangguk.
-
-“Kalau data mentahnya sudah dibersihkan, kirim bagian yang boleh dipublikasikan. Gue bisa bantu bikin penjelasan visual.”
-
-“Kami juga ingin meminta satu hal. Jika video Anda terbit, mohon jangan menampilkan koordinat perimeter dan identitas personel.”
-
-“Bisa. Gue nggak butuh itu.”
-
-Rina melihat sesuatu di luar layar.
-
-“Dan… apakah sabit Anda selalu ikut dalam diskusi?”
-
-“Kalau dia belum tidur.”
-
-Sabit menjawab, “Gue nggak punya jam tidur.”
-
-“Pantes berisik.”
-
-“Gue dengar.”
-
-“Memang sengaja.”
-
-Rina akhirnya tertawa.
-
-Sebelum panggilan berakhir, ia mengirimkan catatan bahwa tim akan melakukan pemeriksaan tambahan terhadap perangkat dan rekaman. Belum ada jadwal untuk memasuki Threshold.
-
-LEAX menutup panggilan.
-
-“Orangnya enak diajak kerja.”
-
-“Yang mana?”
-
-“Rina.”
-
-“Arman juga lumayan.”
-
-“Dimas?”
-
-“Dia butuh formulir baru.”
+"Dia butuh formulir baru."
 
 LEAX tertawa.
 
----
-
-## 3. Editor, sutradara, dan senjata
-
-Pukul 01.03.
-
-LEAX membuka proyek video baru.
-
-Judul sementara:
+Pukul 01.03, LEAX membuka proyek video baru. Judul sementaranya:
 
 **APA YANG TERJADI DI BALIK THRESHOLD INI?**
 
-Sabit langsung bergerak.
+Sabit langsung bergerak. "Ganti."
 
-“Ganti.”
+"Kenapa?"
 
-“Kenapa?”
+"Kurang menjual."
 
-“Kurang menjual.”
+"Ini dokumentasi, bukan drama."
 
-“Ini dokumentasi, bukan drama.”
+"Justru dokumentasi harus menarik."
 
-“Justru dokumentasi harus menarik.”
+LEAX menunjuk layar. "Kasih ide."
 
-LEAX menunjuk layar.
+Sabit berpikir sejenak. "THRESHOLD INI MELANGGAR HUKUM FISIKA."
 
-“Kasih ide.”
+"Belum terbukti."
 
-Sabit berpikir sejenak.
+"RUANG DUNGEON INI BIKIN PUSING."
 
-“THRESHOLD INI MELANGGAR HUKUM FISIKA.”
+"Lebih mendekati, tapi tetap berlebihan."
 
-“Belum terbukti.”
+"PERANGKAT MASUK, KELUAR JADI ORANG LAIN."
 
-“RUANG DUNGEON INI BIKIN PUSING.”
+LEAX menatapnya. "Apaan?"
 
-“Lebih mendekati, tapi tetap berlebihan.”
+"Clickbait."
 
-“PERANGKAT MASUK, KELUAR JADI ORANG LAIN.”
+"Lu bahkan nggak tahu arti clickbait."
 
-LEAX menatapnya.
-
-“Apaan?”
-
-“Clickbait.”
-
-“Lu bahkan nggak tahu arti clickbait.”
-
-“Gue hidup di internet.”
+"Gue hidup di internet."
 
 LEAX menghela napas, lalu mengetik judul yang lebih sederhana:
 
 **MENGAMATI THRESHOLD: APA YANG KITA KETAHUI SEJAUH INI?**
 
-Sabit mendekatkan ujung gagangnya ke layar.
+Sabit mendekatkan ujung gagangnya ke layar. "Kurang merah."
 
-“Kurang merah.”
+"Judul nggak harus merah."
 
-“Judul nggak harus merah.”
+"Kurang panah."
 
-“Kurang panah.”
+"Tidak."
 
-“Tidak.”
+"Kurang lingkaran."
 
-“Kurang lingkaran.”
+"Tidak."
 
-“Tidak.”
+"Kurang ekspresi kaget."
 
-“Kurang ekspresi kaget.”
+"Gue nggak mau thumbnail muka gue melotot."
 
-“Gue nggak mau thumbnail muka gue melotot.”
-
-“Padahal bagus.”
+"Padahal bagus."
 
 LEAX membuat thumbnail sederhana: gambar Threshold, satu potongan frame perangkat pengamatan, dan teks kecil **ORIENTASI TIDAK KONSISTEN?**
 
-Sabit memiringkan bilah.
+Sabit memiringkan bilah. "Lumayan."
 
-“Lumayan.”
+"Terima kasih."
 
-“Terima kasih.”
+"Tapi kalau gue yang bikin—"
 
-“Tapi kalau gue yang bikin—”
+"Lu nggak bikin."
 
-“Lu nggak bikin.”
-
-Mereka mulai menyusun video.
-
-LEAX membuka dengan cuplikan singkat yang memperlihatkan perubahan sudut gambar. Ia tidak memakai musik dramatis berlebihan. Setelah itu, ia menjelaskan konteks observasi: tim tidak memasuki dungeon, perangkat pengamatan dikendalikan dari luar, dan rekaman yang tersedia hanya berasal dari satu sesi.
-
-Ia membagi penjelasan menjadi empat bagian.
+Mereka mulai menyusun video. LEAX membuka dengan cuplikan singkat perubahan sudut gambar, tanpa musik dramatis berlebihan. Setelah itu ia menjelaskan konteks observasinya: tim tidak memasuki dungeon, perangkat dikendalikan dari luar, dan rekaman yang tersedia hanya berasal dari satu sesi. Penjelasannya ia bagi menjadi empat bagian.
 
 **CONFIRMED**
 - Sebuah perangkat pengamatan melewati Threshold.
@@ -288,264 +210,158 @@ Ia membagi penjelasan menjadi empat bagian.
 - Klaim bahwa dungeon tersebut dapat memindahkan orang secara acak.
 - Klaim bahwa semua Threshold memiliki ruang yang lebih besar di bagian dalam.
 
-Sabit melihat daftar terakhir.
+Sabit melihat daftar terakhir. "Kenapa klaim yang belum terbukti tetap dimasukin?"
 
-“Kenapa klaim yang belum terbukti tetap dimasukin?”
+"Biar orang tahu itu belum punya bukti."
 
-“Biar orang tahu itu belum punya bukti.”
+"Kalau nggak dimasukin?"
 
-“Kalau nggak dimasukin?”
+"Bisa jadi orang menganggap kita sengaja menghindari rumor. Mending jelaskan batas informasinya."
 
-“Bisa jadi orang menganggap kita sengaja menghindari rumor. Mending jelaskan batas informasinya.”
+Sabit mengangguk. "Wah. Bijak."
 
-Sabit mengangguk.
+"Gue memang—"
 
-“Wah. Bijak.”
+"Jangan diterusin. Nanti aneh."
 
-“Gue memang—”
-
-“Jangan diterusin. Nanti aneh.”
-
----
-
-## 4. Komentar pertama
-
-Video itu diunggah malam berikutnya.
-
-Tidak langsung viral.
-
-Awalnya hanya beberapa ratus penonton. Sebagian besar komentar berasal dari orang-orang yang mengikuti video sebelumnya.
-
-LEAX membaca satu per satu.
+Video itu diunggah malam berikutnya. Tidak langsung viral — awalnya hanya beberapa ratus penonton, sebagian besar orang-orang yang mengikuti video sebelumnya. LEAX membaca komentarnya satu per satu.
 
 *Bang, berarti dungeon-nya lebih luas di dalam?*
 
-Ia mengetik:
-
-**Belum bisa disimpulkan dari rekaman ini. Kita hanya melihat halaman yang tidak sesuai ukuran bangunan luar.**
-
-Komentar lain:
+Ia mengetik: **Belum bisa disimpulkan dari rekaman ini. Kita hanya melihat halaman yang tidak sesuai ukuran bangunan luar.**
 
 *Alatnya rusak kali.*
 
 **Mungkin. Itu salah satu kemungkinan yang masih diperiksa.**
 
-Komentar berikutnya:
-
 *Lu kan bisa teleport, kenapa nggak masuk aja?*
-
-LEAX mengetik:
 
 **Bisa masuk bukan berarti semua orang lain harus mengambil risiko tanpa data. Tujuan observasi ini justru mengumpulkan informasi sebelum langkah berikutnya.**
 
-Sabit membaca komentar itu.
+Sabit membaca komentar itu. "Bilang aja lu malas."
 
-“Bilang aja lu malas.”
+"Gue nggak malas."
 
-“Gue nggak malas.”
+"Daily kemarin telat."
 
-“Daily kemarin telat.”
+"Itu beda."
 
-“Itu beda.”
+"Prinsipnya sama."
 
-“Prinsipnya sama.”
-
-LEAX mengabaikannya.
-
-Beberapa jam kemudian, jumlah penonton meningkat. Ada yang mengapresiasi penjelasannya. Ada yang menganggap videonya terlalu hati-hati. Ada yang memotong cuplikan perubahan orientasi dan mengunggahnya ulang dengan judul yang lebih sensasional.
-
-Salah satu unggahan menulis:
+LEAX mengabaikannya. Beberapa jam kemudian penontonnya meningkat. Ada yang mengapresiasi penjelasannya, ada yang menganggap videonya terlalu hati-hati, dan ada yang memotong cuplikan perubahan orientasi lalu mengunggahnya ulang dengan judul yang jauh lebih sensasional:
 
 **BUKTI DUNGEON BISA MELIPAT RUANG!**
 
-LEAX membuka video itu.
+LEAX membuka unggahan itu. "Gue nggak pernah bilang begitu."
 
-“Gue nggak pernah bilang begitu.”
+Sabit ikut menonton. "Wah, lu terkenal."
 
-Sabit ikut menonton.
+"Ini bukan terkenal. Ini orang motong omongan."
 
-“Wah, lu terkenal.”
+"Berarti terkenal dengan cara yang salah."
 
-“Ini bukan terkenal. Ini orang motong omongan.”
+LEAX membuat komentar koreksi di unggahan aslinya dan menambahkan tautan ke video penuh. Kritik soal kualitas data dan metode pengamatan ia biarkan — itu sah. Tapi klaim yang menyatakan hasil pengamatan sebagai fakta final perlu diluruskan.
 
-“Berarti terkenal dengan cara yang salah.”
+"Internet itu aneh," kata LEAX.
 
-LEAX membuat komentar koreksi di unggahan aslinya dan menambahkan tautan ke video penuh.
+"Lu juga," jawab sabit.
 
-Ia tidak menghapus semua kritik. Sebagian komentar memang mempertanyakan kualitas data dan metode pengamatan. Itu sah.
+"Gue tahu."
 
-Namun, klaim yang menyatakan hasil pengamatan sebagai fakta final perlu diluruskan.
+Pukul 03.26, saat LEAX hendak menutup komputer, sebuah pesan masuk lewat alamat kontak channel. Pengirimnya mengaku pernah bekerja sebagai operator perangkat pemetaan sebelum Threshold muncul. Ia melihat video DUNGEON FILES dan merasa ada sesuatu yang terlewat.
 
-“Internet itu aneh,” kata LEAX.
+Pesan itu menyertakan satu potongan rekaman dari sudut berbeda. Tidak ada wajah, tidak ada lokasi rinci — hanya perangkat pengamatan lain yang bergerak melewati sebuah ambang. Dalam rekaman itu, sebuah penanda diletakkan di lantai sebelum perangkat masuk. Setelah perangkat kembali, penanda tersebut terlihat di sisi yang berbeda dari posisi awal.
 
-Sabit menjawab, “Lu juga.”
+Pengirimnya menulis: *Saya tidak tahu apakah ini berkaitan dengan kasus yang Anda bahas. Saya hanya merasa pola ini mirip.*
 
-“Gue tahu.”
+LEAX memutar video itu. Sekali. Dua kali.
 
----
+Sabit mendekat. "Wah. Ada episode baru."
 
-## 5. Satu pesan dari orang asing
+"Belum tentu."
 
-Pukul 03.26.
+"Dua rekaman. Polanya mirip."
 
-Saat LEAX hendak menutup komputer, sebuah pesan masuk melalui alamat kontak channel.
+"Dua rekaman yang belum diverifikasi."
 
-Pengirimnya mengaku pernah bekerja sebagai operator perangkat pemetaan sebelum munculnya Threshold. Ia melihat video DUNGEON FILES dan merasa ada sesuatu yang terlewat.
+"Berarti?"
 
-Pesan itu menyertakan satu potongan rekaman dari sudut berbeda.
+"Berarti kita periksa sumbernya."
 
-Tidak ada wajah.
+Sabit menghela napas dramatis. "Gue kangen masa ketika kita cuma main game."
 
-Tidak ada lokasi rinci.
+LEAX meliriknya. "Lu yang tiap hari minta masuk dungeon."
 
-Hanya gambar perangkat pengamatan lain yang bergerak melewati sebuah ambang.
+"Gue berubah."
 
-Dalam rekaman itu, sebuah penanda ditempatkan di lantai sebelum perangkat masuk. Setelah perangkat kembali, penanda tersebut terlihat di sisi yang berbeda dari posisi awal.
+"Dalam tiga detik?"
 
-Pengirim menulis:
+"Perkembangan karakter."
 
-*Saya tidak tahu apakah ini berkaitan dengan kasus yang Anda bahas. Saya hanya merasa pola ini mirip.*
+LEAX menyimpan pesan itu di folder **INCOMING — UNVERIFIED** dan membalas pengirimnya, meminta file asli, tanggal perekaman, dan izin penggunaan jika materinya nanti relevan. Ia tidak langsung mengunggahnya. Belum ada alasan untuk menganggap dua rekaman itu berasal dari fenomena yang sama.
 
-LEAX memutar video itu.
+Pukul 04.02, LEAX akhirnya menutup aplikasi penyuntingan. Sabit masih memperhatikan layar.
 
-Sekali.
+"Lu sadar nggak?"
 
-Dua kali.
+"Apa?"
 
-Sabit mendekat.
+"Sekarang orang-orang bakal kirim video ke kita setiap kali lihat sesuatu."
 
-“Wah. Ada episode baru.”
+"Memang dari awal begitu."
 
-“Belum tentu.”
+"Bukan. Maksud gue, bakal banyak."
 
-“Dua rekaman. Polanya mirip.”
+LEAX membuka kotak masuk channel. Ada dua puluh tiga pesan baru. Ia menatap angka itu. Sabit ikut menatap.
 
-“Dua rekaman yang belum diverifikasi.”
+"Selamat."
 
-“Berarti?”
+"Jangan."
 
-“Berarti kita periksa sumbernya.”
+"Lu sekarang customer service dungeon."
 
-Sabit menghela napas dramatis.
+LEAX menyandarkan punggung. "Gue butuh moderator."
 
-“Gue kangen masa ketika kita cuma main game.”
+"Gue bisa."
 
-LEAX meliriknya.
+"Lu bakal hapus semua komentar yang nggak setuju sama kita."
 
-“Lu yang tiap hari minta masuk dungeon.”
+"Biar bersih."
 
-“Gue berubah.”
+"Tidak."
 
-“Dalam tiga detik?”
+"Terus gue ngapain?"
 
-“Perkembangan karakter.”
+"Baca pesan, kelompokkan rekaman, jangan bikin keputusan."
 
-LEAX menyimpan pesan itu dalam folder **INCOMING — UNVERIFIED**. Ia membalas pengirimnya dengan meminta file asli, tanggal perekaman, dan izin penggunaan jika materi tersebut nantinya relevan untuk dokumentasi.
+"Berarti gue admin."
 
-Ia tidak langsung mengunggahnya.
+"Admin yang tidak punya akses hapus."
 
-Belum ada alasan untuk menganggap dua rekaman itu berasal dari fenomena yang sama.
+Sabit terdiam. "Itu penghinaan."
 
----
+"Selamat datang di dunia kerja."
 
-## 6. Pekerjaan sampingan baru
+LEAX menutup laptop dan berdiri. "Besok kita cek kiriman yang baru."
 
-Pukul 04.02.
+"Besok malam?"
 
-LEAX akhirnya menutup aplikasi penyuntingan.
+"Iya."
 
-Sabit masih memperhatikan layar.
+"Daily dulu?"
 
-“Lu sadar nggak?”
+LEAX mengambil camilan dari ruang dimensinya. "Kalau lu nanya sekali lagi, gue ganti password game."
 
-“Apa?”
-
-“Sekarang orang-orang bakal kirim video ke kita setiap kali lihat sesuatu.”
-
-“Memang dari awal begitu.”
-
-“Bukan. Maksud gue, bakal banyak.”
-
-LEAX membuka kotak masuk channel.
-
-Ada dua puluh tiga pesan baru.
-
-Ia menatap angka itu.
-
-Sabit ikut menatap.
-
-“Selamat.”
-
-“Jangan.”
-
-“Lu sekarang customer service dungeon.”
-
-LEAX menyandarkan punggung.
-
-“Gue butuh moderator.”
-
-“Gue bisa.”
-
-“Lu bakal hapus semua komentar yang nggak setuju sama kita.”
-
-“Biar bersih.”
-
-“Tidak.”
-
-“Terus gue ngapain?”
-
-“Baca pesan, kelompokkan rekaman, jangan bikin keputusan.”
-
-“Berarti gue admin.”
-
-“Admin yang tidak punya akses hapus.”
-
-Sabit terdiam.
-
-“Itu penghinaan.”
-
-“Selamat datang di dunia kerja.”
-
-LEAX menutup laptop dan berdiri.
-
-“Besok kita cek kiriman yang baru.”
-
-“Besok malam?”
-
-“Iya.”
-
-“Daily dulu?”
-
-LEAX mengambil camilan dari ruang dimensinya.
-
-“Kalau lu nanya sekali lagi, gue ganti password game.”
-
-Sabit langsung diam.
-
-Beberapa detik kemudian, ia berkata pelan:
-
-“Gue bisa bantu moderasi.”
+Sabit langsung diam. Beberapa detik kemudian, ia berkata pelan, "Gue bisa bantu moderasi."
 
 LEAX tertawa.
 
-Di luar sana, semakin banyak orang mulai merekam Threshold, mengumpulkan laporan, dan mencoba memahami ruang yang belum pernah mereka lihat sebelumnya.
+Di luar sana, semakin banyak orang mulai merekam Threshold, mengumpulkan laporan, dan mencoba memahami ruang yang belum pernah mereka lihat. DUNGEON FILES baru saja mendapat dua hal: penonton yang lebih banyak, dan tanggung jawab yang lebih besar.
 
-DUNGEON FILES baru saja mendapat dua hal: penonton yang lebih banyak, dan tanggung jawab yang lebih besar.
-
-Sementara itu, di kotak masuk channel, satu pesan baru muncul.
-
-Tanpa judul.
-
-Tanpa penjelasan.
-
-Hanya satu kalimat:
+Sementara itu, di kotak masuk channel, satu pesan baru muncul. Tanpa judul. Tanpa penjelasan. Hanya satu kalimat:
 
 **Jangan percaya rekaman yang menunjukkan pintu itu dari depan.**
 
 LEAX belum membukanya.
 
----
-
-**Akhir Chapter 12**
-
-*LEAX menerbitkan dokumentasi observasi pertama dengan batas bukti yang jelas. Video tersebut memicu diskusi dan penyebaran ulang yang sensasional. Dua rekaman tambahan masuk ke arsip, tetapi belum diverifikasi. Satu pesan baru memperingatkan agar rekaman Threshold tertentu tidak dilihat dari sudut depan; maksud peringatan itu belum diketahui.*
+**Bersambung.**

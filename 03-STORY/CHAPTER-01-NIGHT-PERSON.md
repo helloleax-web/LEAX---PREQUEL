@@ -1,237 +1,161 @@
 # Chapter 01 — Night Person
 
-**Status: DRAFT / PROPOSAL.** Naskah pembuka untuk menguji suara karakter dan arah komedi. Kota, tanggal, nama sipil, serta detail kehidupan yang belum ditetapkan sengaja tidak dikunci. Sabit hidup belum dimunculkan di bab ini karena waktu dan alasan perkenalannya masih perlu dibangun.
+Jam menunjukkan pukul 02.47. Manusia normal sudah tidur sejak lama, tapi bagi LEAX, malam baru saja dimulai.
 
----
+Di dalam kamar yang tirainya tertutup rapat, dua monitor menyala seperti dua jendela kecil menuju dunia lain. Di layar utama, sebuah game HoYoverse sedang terbuka. Di layar kedua, video anime berhenti pada adegan yang sama — adegan yang sudah ia putar ulang tiga kali malam ini. Bukan karena ia tidak memahaminya. Ia hanya menyukainya, dan bagi LEAX, itu alasan yang cukup.
 
-Pukul 02.47.
+Di atas meja berserakan gelas kosong, bungkus camilan, dan sepiring sisa makanan yang sudah lama kehilangan hak untuk disebut bersih. Hoodie hitam kebesaran melekat di tubuhnya, dan kalung yang terbalik di dekat zipper sesekali menangkap cahaya monitor setiap kali ia bergerak.
 
-Bagi sebagian orang, itu waktu yang tidak manusiawi untuk masih terjaga.
-
-Bagi LEAX, itu baru jam produktif.
-
-Cahaya monitor menerangi sebuah kamar yang tirainya tertutup rapat. Di layar utama, sebuah game HoYoverse sedang terbuka. Di layar kedua, video anime berhenti pada adegan yang sudah diputar ulang tiga kali. Bukan karena LEAX tidak paham adegannya.
-
-Dia cuma suka.
-
-Di meja ada gelas kosong, bungkus camilan, dan satu piring yang sepertinya sudah lama kehilangan hak untuk disebut bersih. Hoodie hitam kebesaran melekat di tubuhnya. Kalung terbalik di sekitar zipper memantulkan cahaya monitor setiap kali ia bergerak.
-
-LEAX menatap layar.
+LEAX menatap layar dengan ekspresi seseorang yang sedang mempertaruhkan seluruh harga dirinya.
 
 Klik.
 
-Menunggu.
+Ia menunggu.
 
 Klik lagi.
 
-“Come on…”
+"Come on..."
 
-Dia menyandarkan badan.
+Ia menyandarkan punggungnya ke kursi. "Jangan sekarang. Jangan bikin gue kecewa di depan umum."
 
-“Jangan sekarang. Jangan bikin gue kecewa di depan umum.”
+Padahal tidak ada umum di kamar itu. Tidak ada penonton, tidak ada siaran langsung, tidak ada siapa pun selain dirinya dan dua monitor yang menyala. Namun harga diri tetaplah harga diri, bahkan pada pukul tiga pagi.
 
-Tidak ada orang lain di kamar itu. Tidak ada penonton. Tidak ada siaran langsung.
+Hasilnya muncul.
 
-Tetap saja, LEAX merasa perlu menjaga harga dirinya.
+LEAX terdiam selama beberapa detik, lalu menarik napas panjang seperti seseorang yang baru saja menerima kabar duka dari pejabat negara.
 
-Hasil yang muncul membuatnya diam beberapa detik.
+"Ya. Oke. Bagus."
 
-Lalu ia menarik napas panjang.
+Ia mengangguk pelan.
 
-“Ya. Oke. Bagus.”
+"Gue dihina."
 
-Dia mengangguk pelan, seolah baru menerima kabar duka dari seorang pejabat negara.
+Menu game segera ditutup. Sebuah tab baru dibuka, dan lima menit kemudian LEAX sudah tenggelam dalam diskusi panjang orang-orang yang memiliki pendapat sangat kuat tentang karakter fiksi. Awalnya ia hanya membaca. Lalu ia ikut berpendapat. Lalu, entah bagaimana, tiga tab tambahan sudah terbuka untuk membuktikan pendapatnya.
 
-“Gue dihina.”
+Dua puluh menit berlalu begitu saja.
 
-Ia menutup menu game, membuka tab lain, lalu mencari sesuatu di internet. Lima menit kemudian, ia sudah membaca diskusi panjang dari orang-orang yang punya pendapat sangat kuat tentang karakter fiksi.
+"Argumennya nggak masuk," katanya sambil menunjuk layar dengan camilan di tangannya. "Lu nggak bisa bilang dia menang cuma karena kelihatan lebih sangar. Itu bukan analisis. Itu rasa takut."
 
-LEAX ikut membaca.
+Ia menggulir halaman, membaca balasan lain, lalu berhenti.
 
-Lalu ikut berpendapat.
+"...Oke, yang ini lumayan."
 
-Lalu membuka tiga tab tambahan untuk membuktikan pendapatnya.
-
-Dua puluh menit berlalu.
-
-“Argumennya nggak masuk.”
-
-Ia menunjuk layar dengan camilan.
-
-“Lu nggak bisa bilang karakter A menang cuma karena dia kelihatan lebih sangar. Itu bukan analisis. Itu rasa takut.”
-
-Ia berhenti.
-
-Membaca balasan lain.
-
-“...Oke, yang ini lumayan.”
-
-LEAX menyimpan tautan itu. Bukan karena setuju sepenuhnya, melainkan karena ia ingin kembali berdebat nanti.
-
-Internet adalah tempat yang luar biasa. Perpustakaan tanpa penjaga, panggung tanpa tiket, dan arena pertarungan tempat orang bisa menghabiskan dua jam untuk membahas siapa yang akan menang dalam duel yang tidak akan pernah terjadi.
+Tautan itu ia simpan. Bukan karena ia setuju sepenuhnya, melainkan karena perdebatan ini terlalu bagus untuk ditinggalkan begitu saja. Besok, ia akan kembali. Internet memang tempat yang aneh — perpustakaan tanpa penjaga, panggung tanpa tiket, dan arena pertarungan bagi orang-orang yang rela menghabiskan dua jam membahas duel yang tidak akan pernah terjadi.
 
 LEAX menyukai semuanya.
 
-Ponselnya bergetar.
+Ponselnya bergetar di atas meja. Sebuah notifikasi muncul, ia meliriknya sekilas, lalu mengabaikannya. Beberapa detik kemudian ponsel itu bergetar lagi.
 
-Sebuah notifikasi muncul. Ia melirik jam, lalu mengabaikannya.
+Akhirnya ia mengambilnya. "Orang-orang ini kenapa belum tidur?"
 
-Beberapa detik kemudian, notifikasi lain masuk.
-
-LEAX mengambil ponsel.
-
-“Orang-orang ini kenapa belum tidur?”
-
-Ia melihat jam lagi.
+Matanya jatuh pada jam di sudut layar.
 
 02.58.
 
-Ia mempertimbangkan pertanyaan itu selama dua detik.
+Ia mempertimbangkan pertanyaannya sendiri selama dua detik.
 
-“Pertanyaan bagus.”
+"Pertanyaan bagus."
 
-Ia kembali ke layar.
+Ponsel diletakkan kembali, dan perhatian LEAX kembali pada monitor, seolah tidak terjadi apa-apa.
 
-Dari speaker, musik hip-hop mulai terdengar. Beat yang masuk membuat jari LEAX mengetuk meja. Kepalanya ikut bergerak. Bahunya menyusul. Tidak lama kemudian, ia berdiri dari kursi.
+Tak lama kemudian, dari speaker terdengar beat hip-hop yang masuk perlahan. Jari LEAX mulai mengetuk meja mengikuti irama. Kepalanya ikut bergerak. Bahunya menyusul. Dan sebelum ia sempat menyadarinya, ia sudah berdiri dari kursinya.
 
-Gerakannya santai pada awalnya. Lalu semakin lepas.
+Awalnya gerakannya santai, hanya goyangan kecil mengikuti musik. Lalu semakin lepas. Tangannya membentuk gerakan-gerakan aneh yang hanya ia sendiri yang benar-benar memahami — bukan koreografi yang dipelajari dari siapa pun, bukan pula sesuatu yang bisa ia jelaskan kepada orang lain. Itu gayanya sendiri, dan malam ini, di kamar yang gelap itu, gaya itu terasa sempurna.
 
-Ia melakukan beberapa gerakan tangan khas yang bentuknya hanya ia sendiri yang benar-benar pahami. Bukan koreografi yang dipelajari. Bukan pula sesuatu yang bisa dijelaskan dengan mudah kepada orang lain.
+Ia berhenti tepat ketika beat-nya berubah.
 
-Itu gaya LEAX.
+"Yeah."
 
-Ia berhenti tepat saat bagian beat berubah.
+Ia mengangguk puas pada dirinya sendiri.
 
-“Yeah.”
+"Masih ada."
 
-Ia mengangguk puas.
+Kalau ada orang yang melihatnya saat itu, mungkin mereka akan bertanya mengapa seseorang bisa terlihat begitu serius saat menari sendirian di kamar pada hampir pukul tiga pagi. Sayangnya, LEAX tidak akan punya jawaban yang membantu.
 
-“Masih ada.”
+Ia duduk kembali dan melanjutkan anime yang tadi tertunda sambil mengemil. Sesekali ia tertawa kecil. Sesekali ia mengulang bagian tertentu. Dan sesekali, seperti penonton yang terlalu terlibat, ia mengomentari keputusan karakter di layar seolah-olah karakter itu bisa mendengarnya.
 
-Kalau ada orang yang melihatnya sekarang, mungkin mereka akan bertanya kenapa seseorang bisa terlihat begitu serius saat berjoget sendirian di kamar pada hampir pukul tiga pagi.
-
-LEAX tidak akan punya jawaban yang membantu.
-
-Ia duduk kembali, membuka video anime yang tadi tertunda, lalu menonton sambil makan camilan. Sesekali ia tertawa kecil. Sesekali ia mengulang bagian tertentu. Sesekali ia mengomentari keputusan karakter di layar seolah-olah karakter itu bisa mendengar.
-
-“Jangan masuk situ.”
+"Jangan masuk situ."
 
 Ia menunjuk layar.
 
-“Jangan.”
+"Jangan."
 
 Karakter itu tetap masuk.
 
-LEAX memejamkan mata.
+LEAX memejamkan mata dengan pasrah. "Ya sudah. Mati aja sana."
 
-“Ya sudah. Mati aja.”
+Adegan berlanjut beberapa detik.
 
-Adegan berlanjut.
+"NAH, KAN."
 
-“NAH, KAN.”
+Ia tertawa sendiri di dalam kamar yang gelap.
 
-Ia tertawa sendiri.
+Malam berjalan tanpa banyak gangguan. Bagi LEAX, malam selalu terasa seperti ruang yang dibuat khusus untuknya — tenang, gelap, dan tidak menuntutnya menjadi orang yang berbeda. Di jam-jam seperti ini, dunia terasa jauh, dan itu justru membuatnya nyaman.
 
-Waktu berjalan tanpa banyak gangguan. Malam terasa seperti ruang yang dibuat khusus untuknya: tenang, gelap, dan tidak menuntutnya menjadi orang yang berbeda.
+Namun menjelang pagi, kantuk mulai datang menghampirinya.
 
-Menjelang pagi, rasa kantuk mulai datang.
+Itu bukan kantuk biasa. Tubuh LEAX seolah memiliki jadwalnya sendiri dan tidak pernah meminta persetujuan pemiliknya. Sepanjang malam ia bisa terjaga berjam-jam tanpa masalah, tetapi begitu pagi mendekat, energinya perlahan turun seperti baterai yang kehabisan daya.
 
-Bukan kantuk biasa. Tubuh LEAX seolah punya jadwal sendiri yang tidak pernah meminta persetujuan pemiliknya. Saat malam, ia bisa bertahan berjam-jam tanpa masalah. Begitu pagi mendekat, energinya mulai turun.
+Ia menguap, lalu melirik jendela. Tirai masih tertutup rapat.
 
-Ia menguap.
+"Bagus," gumamnya. "Kita tidak perlu berurusan dengan matahari hari ini."
 
-Melirik jendela.
+Ia bangkit untuk mengambil minum. Namun saat melewati celah tirai yang sedikit terbuka, seberkas cahaya pagi menyentuh kulit tangannya.
 
-Tirai masih tertutup.
+LEAX langsung menarik tangannya.
 
-“Bagus. Kita tidak perlu berurusan dengan matahari hari ini.”
+"Ah. Sial."
 
-Ia bangkit untuk mengambil minum. Saat melewati celah tirai yang sedikit terbuka, seberkas cahaya pagi mengenai kulit tangannya.
+Tidak ada asap. Tidak ada api. Tubuhnya juga tidak berubah menjadi abu seperti vampir dalam film-film lama. Yang ada hanya rasa lemah yang menjalar perlahan, membuatnya semakin malas bergerak.
 
-LEAX langsung menarik tangan.
+Ia menutup celah tirai itu rapat-rapat.
 
-“Ah. Sial.”
+"Jam segini matahari sudah sok sibuk."
 
-Tidak ada asap. Tidak ada api. Tidak ada tubuh yang berubah menjadi abu.
-
-Hanya rasa lemah yang menjalar dan membuatnya semakin malas bergerak.
-
-Ia menutup celah tirai dengan rapat.
-
-“Jam segini matahari udah sok sibuk.”
-
-LEAX kembali ke kursinya, mengambil minum, lalu memeriksa internet sekali lagi. Tidak ada hal penting. Tidak ada pesan yang mendesak. Tidak ada alasan untuk keluar.
+Kembali ke kursinya, LEAX mengambil minum dan memeriksa internet sekali lagi. Tidak ada hal penting. Tidak ada pesan mendesak. Tidak ada alasan untuk keluar rumah.
 
 Sempurna.
 
-Ia membuka game lagi.
+Ia membuka game-nya sekali lagi. Sebuah pengumuman kecil muncul di layar, dan setelah membacanya, senyum tipis terbit di wajahnya.
 
-Sebuah pengumuman kecil muncul di layar. LEAX membacanya, lalu tersenyum tipis.
+"Oke. Nanti malam kita lanjut."
 
-“Oke. Nanti malam kita lanjut.”
+Game ditutup. Kepala disandarkan. Untuk beberapa saat, semuanya terasa biasa saja.
 
-Ia menutup game dan menyandarkan kepala.
+Di luar sana, orang-orang mulai terbangun. Kendaraan perlahan memenuhi jalan, toko-toko bersiap membuka pintunya, dan berita pagi mulai disusun seperti hari-hari sebelumnya. Dunia menjalankan rutinitasnya, tidak peduli pada pemuda berhoodie yang baru saja mematikan monitornya.
 
-Untuk beberapa saat, semuanya terasa biasa.
-
-Di luar sana, orang-orang mulai bangun. Kendaraan mulai memenuhi jalan. Toko-toko bersiap membuka pintu. Berita pagi mulai disusun. Dunia menjalankan rutinitasnya seperti yang selalu dilakukan.
-
-LEAX mematikan monitor.
-
-Ia tidak tahu apa yang sedang terjadi di tempat lain. Tidak ada alasan baginya untuk tahu.
+LEAX tidak tahu apa yang sedang terjadi di tempat lain. Lagipula, tidak ada alasan baginya untuk tahu.
 
 Lalu ponselnya bergetar sekali lagi.
 
-Sebuah video pendek muncul di beranda.
-
-Judulnya sederhana:
+Sebuah video pendek muncul di beranda. Judulnya sederhana, tetapi cukup untuk membuat matanya berhenti bergerak:
 
 **ADA PINTU DI TENGAH LAHAN KOSONG. KATANYA KEMARIN BELUM ADA.**
 
-LEAX menatap thumbnail itu.
+Di thumbnail itu, sebuah pintu berdiri sendirian di tengah lahan terbuka. Tidak ada dinding. Tidak ada bangunan. Hanya sebuah pintu, tegak di tempat yang seharusnya tidak ada apa-apa.
 
-Sebuah pintu berdiri sendirian di tengah area terbuka. Tidak ada dinding. Tidak ada bangunan. Hanya pintu.
+LEAX memperbesar gambarnya.
 
-Ia memperbesar gambar.
+"...Hah?"
 
-“...Hah?”
+Video itu mulai diputar secara otomatis. Orang yang merekam terdengar tertawa gugup sementara kameranya bergerak mendekat perlahan. Di kolom komentar, sebagian orang menyebut video itu palsu, sementara yang lain mengaku tinggal tidak jauh dari lokasi tersebut.
 
-Video itu mulai diputar otomatis. Orang yang merekam terdengar tertawa gugup. Kamera bergerak mendekat. Beberapa komentar menyebut video itu palsu. Yang lain mengaku tinggal tidak jauh dari lokasi.
+LEAX menontonnya sampai selesai, lalu membaca komentar teratas.
 
-LEAX menonton sampai selesai.
+"Prank."
 
-Kemudian ia membaca komentar teratas.
+Komentar kedua: "Editan."
 
-“Prank.”
+Komentar ketiga: "Gue lewat sana kemarin. Nggak ada pintu."
 
-Komentar kedua:
+Ia mengusap dagunya, menatap layar dengan mata yang kini jauh lebih terjaga daripada sebelumnya.
 
-“Editan.”
+"Kalau editan, niat juga."
 
-Komentar ketiga:
-
-“Gue lewat sana kemarin. Nggak ada pintu.”
-
-LEAX mengusap dagu.
-
-“Kalau editan, niat juga.”
-
-Ia menyimpan video itu ke daftar tontonan.
-
-Bukan karena takut.
-
-Bukan juga karena merasa ada sesuatu yang memanggilnya.
+Video itu ia simpan ke daftar tontonannya. Bukan karena takut. Bukan pula karena ia merasa ada sesuatu yang memanggilnya dari balik pintu itu.
 
 Ia hanya penasaran.
 
-Dan bagi LEAX, rasa penasaran adalah alasan yang cukup untuk membuka satu tab lagi.
+Dan bagi LEAX, rasa penasaran selalu menjadi alasan yang cukup untuk membuka satu tab lagi.
 
 **Bersambung.**
-
----
-
-## Catatan editorial
-- Bab ini memperkenalkan ritme malam, sifat vampir, hip-hop, anime, game HoYoverse, dan kebiasaan internet LEAX.
-- Sabit hidup sengaja belum muncul. Perkenalannya akan diberi adegan dan alasan tersendiri agar tidak terasa ditempelkan.
-- Video pintu misterius adalah hook menuju Chapter 02; detail lokasi dan insidennya belum dikunci.
-- Adegan dan dialog adalah rancangan penulisan, bukan fakta tambahan tentang canon di luar informasi kreator.

@@ -1,110 +1,76 @@
 # Chapter 18 — The One Who Looks Back
 
-**Status: DRAFT / PROPOSAL.** Bab lanjutan Act II. Metode pengamatan, lokasi Threshold pembanding, dan hasil yang dilihat sabit merupakan rancangan cerita. Pengalaman visual sabit dicatat sebagai observasi, bukan bukti tentang identitas atau sifat sesuatu di balik Threshold.
-
----
-
-## 1. Sukarelawan yang terlalu percaya diri
-
-Pukul 02.23.
-
-Sabit sudah berada di atas meja sejak LEAX selesai membaca pesan anonim.
+Pukul 02.23. Sabit sudah berada di atas meja sejak LEAX selesai membaca pesan anonim itu.
 
 **Kalau ingin tahu apa yang dilihat dari posisi itu, gunakan sesuatu yang bukan manusia.**
 
-“Gue mau,” kata sabit.
+"Gue mau," kata sabit.
 
-LEAX masih menatap layar.
+LEAX masih menatap layar. "Gue belum bilang kita bakal melakukannya."
 
-“Gue belum bilang kita bakal melakukannya.”
+"Gue sudah bilang mau."
 
-“Gue sudah bilang mau.”
+"Ini bukan audisi."
 
-“Ini bukan audisi.”
+"Gue kandidat terbaik."
 
-“Gue kandidat terbaik.”
+"Lu satu-satunya kandidat yang gue kenal."
 
-“Lu satu-satunya kandidat yang gue kenal.”
+"Berarti gue menang."
 
-“Berarti gue menang.”
+LEAX menutup laptop. Mereka belum tahu apakah posisi CAM-02 benar-benar bisa digunakan untuk mengamati Threshold. Mereka juga belum tahu apakah larangan menempatkan operator dibuat karena alasan keselamatan, keterbatasan teknis, atau sesuatu yang lain.
 
-LEAX menutup laptop.
+Sabit bisa bergerak dan berbicara. Ia bukan manusia, tapi itu tidak otomatis membuatnya kebal terhadap semua hal yang mungkin terjadi di dalam dungeon.
 
-Mereka belum tahu apakah posisi CAM-02 benar-benar bisa digunakan untuk mengamati Threshold. Mereka juga belum tahu apakah larangan menempatkan operator dibuat karena alasan keselamatan, keterbatasan teknis, atau sesuatu yang lain.
+"Kalau ada sesuatu yang nggak beres, gue tarik lu keluar," kata LEAX.
 
-Sabit bisa bergerak dan berbicara. Ia bukan manusia, tetapi itu tidak otomatis membuatnya kebal terhadap semua hal yang mungkin terjadi di dalam dungeon.
+"Gue tahu."
 
-“Kalau ada sesuatu yang nggak beres, gue tarik lu keluar,” kata LEAX.
+"Kalau gue bilang berhenti, berhenti."
 
-“Gue tahu.”
+"Siap."
 
-“Kalau gue bilang berhenti, berhenti.”
+"Jangan improvisasi."
 
-“Siap.”
+Sabit terdiam. "Bagian itu berat."
 
-“Jangan improvisasi.”
+"Gue serius."
 
-Sabit terdiam.
+"Gue juga."
 
-“Bagian itu berat.”
+LEAX mengangkat sabit itu dari meja. "Bagus. Kita bikin prosedur dulu."
 
-“Gue serius.”
+Rina menerima permintaan pemeriksaan lanjutan. Kali ini LEAX tidak hanya meminta akses ke lokasi lama — ia ingin menguji apakah posisi pembanding CAM-02 dapat direkonstruksi pada Threshold lain yang sedang diamati.
 
-“Gue juga.”
+Tim koordinasi menemukan satu lokasi yang cocok untuk observasi terbatas: bangunan parkir bertingkat dengan Threshold aktif di lantai dasar. Area luar sudah diamankan, dan tim dokumentasi memiliki denah serta rekaman dari beberapa sudut.
 
-LEAX mengangkat sabit itu dari meja.
+Naufal ikut memeriksa denah. "Strukturnya tidak sama persis dengan lokasi lama. Tapi ada dinding servis di sisi utara. Kita bisa menentukan satu titik pembanding di luar garis pandang langsung."
 
-“Bagus. Kita bikin prosedur dulu.”
+"Apakah titik itu aman?" tanya LEAX.
 
----
+"Untuk manusia, kita belum bisa menyatakan aman jika tidak ada garis pandang dan tidak ada hasil pengujian."
 
-## 2. Tempat yang bisa dibandingkan
+"Berarti manusia nggak masuk."
 
-Rina menerima permintaan pemeriksaan lanjutan. Kali ini LEAX tidak meminta akses ke lokasi lama saja. Ia ingin menguji apakah posisi pembanding CAM-02 dapat direkonstruksi pada Threshold lain yang sedang diamati.
+Rina mengangguk. "Itu sebabnya kami menyetujui pemeriksaan ini hanya sebagai uji pengamatan terbatas. Tidak ada personel yang akan ditempatkan di titik tersebut."
 
-Tim koordinasi menemukan satu lokasi yang cocok untuk observasi terbatas: sebuah bangunan parkir bertingkat yang memiliki Threshold aktif di lantai dasar. Area luar sudah diamankan, dan tim dokumentasi memiliki denah serta rekaman dari beberapa sudut.
+Sabit mengangkat bilah. "Bagaimana dengan personel berbentuk sabit?"
 
-Naufal ikut memeriksa denah.
+Rina memandangnya. "Kami akan mencatat Anda sebagai objek pengamatan."
 
-“Strukturnya tidak sama persis dengan lokasi lama,” katanya. “Tapi ada dinding servis di sisi utara. Kita bisa menentukan satu titik pembanding di luar garis pandang langsung.”
+"Bisa tulis sebagai konsultan?"
 
-“Apakah titik itu aman?” tanya LEAX.
+"Tidak."
 
-“Untuk manusia, kita belum bisa menyatakan aman jika tidak ada garis pandang dan tidak ada hasil pengujian.”
+"Freelancer?"
 
-“Berarti manusia nggak masuk.”
+"Tidak."
 
-Rina mengangguk.
+"Talent?"
 
-“Itu sebabnya kami menyetujui pemeriksaan ini hanya sebagai uji pengamatan terbatas. Tidak ada personel yang akan ditempatkan di titik tersebut.”
+LEAX menyela. "Udah. Lu sabit."
 
-Sabit mengangkat bilah.
-
-“Bagaimana dengan personel berbentuk sabit?”
-
-Rina memandangnya.
-
-“Kami akan mencatat Anda sebagai objek pengamatan.”
-
-“Bisa tulis sebagai konsultan?”
-
-“Tidak.”
-
-“Freelancer?”
-
-“Tidak.”
-
-“Talent?”
-
-LEAX menyela.
-
-“Udah. Lu sabit.”
-
-“Eksploitasi tenaga kerja.”
-
----
-
-## 3. Menyiapkan pengamatan
+"Eksploitasi tenaga kerja."
 
 Mereka tidak akan membuka Threshold atau memaksa sesuatu masuk ke dalamnya. Tujuan pemeriksaan hanya melihat apakah posisi CAM-02 memberikan sudut pandang berbeda dari area pengamatan utama.
 
@@ -116,183 +82,143 @@ LEAX menandai tiga titik:
 
 Naufal menempatkan perangkat pencatat di titik utama. Tidak ada kamera yang dipasang pada titik CAM-02.
 
-Sabit memperhatikan diagram.
+Sabit memperhatikan diagram. "Jadi gue masuk ke titik dua."
 
-“Jadi gue masuk ke titik dua.”
+"Lu bergerak ke titik itu. Jangan melewati batas yang sudah ditentukan."
 
-“Lu bergerak ke titik itu. Jangan melewati batas yang sudah ditentukan.”
+"Terus kalau gue lihat sesuatu?"
 
-“Terus kalau gue lihat sesuatu?”
+"Jelaskan apa yang lu lihat. Jangan langsung bikin teori."
 
-“Jelaskan apa yang lu lihat. Jangan langsung bikin teori.”
+"Kalau gue lihat monster?"
 
-“Kalau gue lihat monster?”
+"Jangan menyerang kecuali memang ada bahaya langsung."
 
-“Jangan menyerang kecuali memang ada bahaya langsung.”
+"Kalau gue lihat makanan?"
 
-“Kalau gue lihat makanan?”
+"Jangan dimakan."
 
-“Jangan dimakan.”
+Sabit terdiam. "Dungeon pelit banget."
 
-Sabit terdiam.
+LEAX memegang gagangnya. Ia bisa memindahkan sabit itu kembali kapan saja, dan ia juga menyiapkan ruang terbuka yang aman sebagai titik kembali — tanpa menganggap hal itu alasan untuk mengabaikan prosedur.
 
-“Dungeon pelit banget.”
+Rina memberi aba-aba setelah semua personel berada di posisi aman. "Pengamatan dimulai."
 
-LEAX memegang gagangnya. Ia bisa memindahkan sabit itu kembali kapan saja. Ia juga menyiapkan ruang terbuka yang aman sebagai titik kembali, tanpa menganggap hal tersebut sebagai alasan untuk mengabaikan prosedur.
+Sabit bergerak menuju titik CAM-02. Dari sisi luar, LEAX melihatnya melewati dinding servis tanpa merusak struktur; ia menggunakan manipulasi ruang untuk menempatkannya pada posisi yang sesuai dengan koordinat di denah.
 
-Rina memberi aba-aba setelah semua personel berada di posisi aman.
+"Sudah sampai?" tanya LEAX.
 
-“Pengamatan dimulai.”
+"Sudah."
 
----
+"Apa yang lu lihat?"
 
-## 4. Sudut yang tidak seharusnya ada
+"Dinding."
 
-Sabit bergerak menuju titik CAM-02.
+"Selain dinding?"
 
-Dari sisi luar, LEAX melihat sabit melewati dinding servis tanpa merusak struktur. Ia menggunakan manipulasi ruang untuk menempatkannya pada posisi yang sesuai dengan koordinat di denah.
+"Dinding yang sangat niat menjadi dinding."
 
-“Sudah sampai?” tanya LEAX.
+LEAX menutup mata sebentar. "Fokus."
 
-“Sudah.”
+Sabit menggeser posisinya sedikit. "Sekarang gue lihat Threshold."
 
-“Apa yang lu lihat?”
+Rina langsung memperhatikan layar pencatat. "Dari titik yang tidak memiliki garis pandang?"
 
-“Dinding.”
+"Iya. Dari sini kelihatan."
 
-“Selain dinding?”
+Naufal memeriksa diagram. "Tidak mungkin dari sudut itu."
 
-“Dinding yang sangat niat menjadi dinding.”
+LEAX tidak langsung menyimpulkan apa pun. "Jelaskan bentuknya."
 
-LEAX menutup mata sebentar.
+Sabit diam beberapa detik. "Bentuknya seperti pintu."
 
-“Fokus.”
+"Seperti Threshold yang di depan?"
 
-Sabit menggeser posisinya sedikit.
+"Bukan. Pintu biasa. Ada kusen. Ada bagian bawah yang agak terang."
 
-“Sekarang gue lihat Threshold.”
+"Cahaya dari mana?"
 
-Rina langsung memperhatikan layar pencatat.
+"Nggak tahu. Seperti ada lampu dari sisi lain."
 
-“Dari titik yang tidak memiliki garis pandang?”
+LEAX meminta sabit menggeser posisi sedikit ke kanan. "Masih kelihatan?"
 
-“Iya. Dari sini kelihatan.”
+"Masih."
 
-Naufal memeriksa diagram.
+"Ke kiri?"
 
-“Tidak mungkin dari sudut itu.”
+"Masih."
 
-LEAX tidak langsung menyimpulkan apa pun.
-
-“Jelaskan bentuknya.”
-
-Sabit diam beberapa detik.
-
-“Bentuknya seperti pintu.”
-
-“Seperti Threshold yang di depan?”
-
-“Bukan. Pintu biasa. Ada kusen. Ada bagian bawah yang agak terang.”
-
-“Cahaya dari mana?”
-
-“Nggak tahu. Seperti ada lampu dari sisi lain.”
-
-LEAX meminta sabit menggeser posisi sedikit ke kanan.
-
-“Masih kelihatan?”
-
-“Masih.”
-
-“Ke kiri?”
-
-“Masih.”
-
-“Kalau lu membelakangi Threshold?”
+"Kalau lu membelakangi Threshold?"
 
 Sabit tidak langsung menjawab.
 
-“Masih kelihatan.”
+"Masih kelihatan."
 
 Ruangan observasi mendadak hening.
 
----
-
-## 5. Yang terlihat dari sisi lain
-
 LEAX meminta sabit menjelaskan apa yang berubah ketika ia menghadap menjauhi Threshold.
 
-“Pintunya tetap di depan gue,” kata sabit.
+"Pintunya tetap di depan gue," kata sabit.
 
-“Padahal lu membelakangi Threshold?”
+"Padahal lu membelakangi Threshold?"
 
-“Iya.”
+"Iya."
 
-“Lu yakin bukan pantulan?”
+"Lu yakin bukan pantulan?"
 
-“Gue nggak melihat pantulan. Gue melihat pintu itu seperti berdiri di ruangan lain.”
+"Gue nggak melihat pantulan. Gue melihat pintu itu seperti berdiri di ruangan lain."
 
-Naufal memeriksa rekaman dari CAM-01. Tidak ada perubahan visual yang sepadan. Threshold tetap terlihat sebagai bidang gelap pada posisi semula.
+Naufal memeriksa rekaman dari CAM-01. Tidak ada perubahan visual yang sepadan; Threshold tetap terlihat sebagai bidang gelap pada posisi semula.
 
-Rina bertanya, “Apakah ada sesuatu di sekitar pintu?”
+Rina bertanya, "Apakah ada sesuatu di sekitar pintu?"
 
-Sabit menjawab, “Ada lantai. Dinding. Sama cahaya dari bawah pintu.”
+"Ada lantai. Dinding. Sama cahaya dari bawah pintu."
 
-“Apakah ada tulisan atau tanda?”
+"Apakah ada tulisan atau tanda?"
 
-“Nggak.”
+"Nggak."
 
-“Suara?”
+"Suara?"
 
-Sabit terdiam.
+Sabit terdiam. "Sebentar."
 
-“Sebentar.”
+LEAX menegakkan tubuh. "Ada apa?"
 
-LEAX menegakkan tubuh.
+"Gue dengar langkah."
 
-“Ada apa?”
+"Dari mana?"
 
-“Gue dengar langkah.”
+"Di balik pintu."
 
-“Dari mana?”
+"Berapa orang?"
 
-“Di balik pintu.”
-
-“Berapa orang?”
-
-“Nggak tahu. Langkahnya pelan. Seperti seseorang berjalan mendekat.”
+"Nggak tahu. Langkahnya pelan. Seperti seseorang berjalan mendekat."
 
 Rina memberi instruksi agar pengamatan dihentikan jika ada perubahan yang tidak dapat dijelaskan. LEAX setuju.
 
-“Sab, cukup. Balik.”
+"Sab, cukup. Balik."
 
-“Sebentar. Langkahnya berhenti.”
+"Sebentar. Langkahnya berhenti."
 
-“Sekarang balik.”
+"Sekarang balik."
 
 Sabit tidak membantah. LEAX langsung menariknya kembali ke posisi aman.
 
-Tidak ada ledakan. Tidak ada serangan. Tidak ada makhluk yang menerobos keluar.
-
-Hanya satu pengamatan yang tidak cocok dengan apa yang dilihat semua orang lain.
-
----
-
-## 6. Rekaman yang tidak merekam
+Tidak ada ledakan. Tidak ada serangan. Tidak ada makhluk yang menerobos keluar. Hanya satu pengamatan yang tidak cocok dengan apa yang dilihat semua orang lain.
 
 Sabit kembali berada di samping LEAX.
 
-“Lu dengar langkahnya?” tanya LEAX.
+"Lu dengar langkahnya?" tanya LEAX.
 
-“Gue dengar.”
+"Gue dengar."
 
-“Bisa bedain jumlahnya?”
+"Bisa bedain jumlahnya?"
 
-“Nggak. Satu rangkaian langkah. Gue nggak tahu itu satu orang atau lebih.”
+"Nggak. Satu rangkaian langkah. Gue nggak tahu itu satu orang atau lebih."
 
-Naufal memeriksa semua perangkat. Mikrofon di titik utama tidak menangkap suara langkah tersebut. Rekaman visual juga tidak menunjukkan pintu biasa yang digambarkan sabit.
+Naufal memeriksa semua perangkat. Mikrofon di titik utama tidak menangkap suara langkah tersebut, dan rekaman visual juga tidak menunjukkan pintu biasa yang digambarkan sabit.
 
-Rina menuliskan hasilnya.
+Rina menuliskan hasilnya:
 
 **OBSERVED**
 - Sabit ditempatkan pada titik pembanding CAM-02 tanpa menempatkan manusia di sana.
@@ -307,146 +233,100 @@ Rina menuliskan hasilnya.
 - Suara langkah berasal dari makhluk hidup.
 - Pengamatan sabit dapat direplikasi oleh objek atau pengamat lain.
 
-Sabit membaca catatan itu.
+Sabit membaca catatan itu. "Kenapa bagian gue nggak ditulis sebagai saksi utama?"
 
-“Kenapa bagian gue nggak ditulis sebagai saksi utama?”
+"Karena lu saksi," kata LEAX. "Bukan bukti yang berdiri sendiri."
 
-“Karena lu saksi,” kata LEAX. “Bukan bukti yang berdiri sendiri.”
+"Gue tersinggung secara ilmiah."
 
-“Gue tersinggung secara ilmiah.”
+"Lu bahkan nggak tahu arti ilmiah."
 
-“Lu bahkan nggak tahu arti ilmiah.”
-
-“Gue tahu. Itu yang suka bikin orang nggak bisa tidur.”
-
----
-
-## 7. Pintu yang tidak terbuka
+"Gue tahu. Itu yang suka bikin orang nggak bisa tidur."
 
 Sebelum mereka meninggalkan lokasi, LEAX meminta satu pemeriksaan terakhir. Ia mengamati titik CAM-02 dari sudut lain menggunakan manipulasi ruangnya sendiri.
 
-Ia tidak melihat pintu yang dilaporkan sabit.
-
-Tidak ada cahaya dari bawah pintu.
-
-Tidak ada langkah.
+Ia tidak melihat pintu yang dilaporkan sabit. Tidak ada cahaya dari bawah pintu. Tidak ada langkah.
 
 Ia mengulangi pengamatan dari posisi berbeda. Hasilnya tetap sama.
 
-LEAX tidak mencoba memaksakan pengamatan sabit agar muncul pada dirinya. Ia juga tidak mengirim siapa pun untuk menggantikan sabit.
+LEAX tidak mencoba memaksakan pengamatan sabit agar muncul pada dirinya, dan ia juga tidak mengirim siapa pun untuk menggantikan sabit.
 
-“Cukup untuk malam ini,” katanya.
+"Cukup untuk malam ini," katanya.
 
-Rina menyetujui penghentian uji.
+Rina menyetujui penghentian uji. "Data ini harus diperiksa sebelum ada percobaan berikutnya."
 
-“Data ini harus diperiksa sebelum ada percobaan berikutnya.”
+"Gue setuju."
 
-“Gue setuju.”
+Sabit bergerak mendekati LEAX. "Gue mau bilang sesuatu."
 
-Sabit bergerak mendekati LEAX.
+"Apa?"
 
-“Gue mau bilang sesuatu.”
+"Pintunya nggak serem."
 
-“Apa?”
+"Lu dengar langkah dari balik pintu yang nggak kelihatan orang lain."
 
-“Pintunya nggak serem.”
+"Iya."
 
-“Lu dengar langkah dari balik pintu yang nggak kelihatan orang lain.”
+"Terus?"
 
-“Iya.”
+"Gue cuma nggak suka pintu yang nggak punya gagang."
 
-“Terus?”
+LEAX tertawa pendek. "Masuk akal."
 
-“Gue cuma nggak suka pintu yang nggak punya gagang.”
+"Kalau nggak ada gagang, cara bukanya gimana?"
 
-LEAX tertawa pendek.
+"Jangan dibuka."
 
-“Masuk akal.”
+"Kalau dia yang buka?"
 
-“Kalau nggak ada gagang, cara bukanya gimana?”
+LEAX menatap Threshold yang kini kembali tampak gelap. "Makanya kita pulang."
 
-“Jangan dibuka.”
+Pukul 04.12. LEAX mengarsipkan catatan pemeriksaan. Hasil lengkapnya tidak ia unggah ke DUNGEON FILES — informasi itu masih perlu diverifikasi dan dapat memicu orang mencoba meniru pengamatan berbahaya.
 
-“Kalau dia yang buka?”
+Sabit sedang menonton video teori game HoYoverse. "Menurut gue pintunya mirip domain."
 
-LEAX menatap Threshold yang kini kembali tampak gelap.
+"Jangan campur teori game ke laporan."
 
-“Makanya kita pulang.”
+"Gue cuma bilang mirip."
 
----
+"Lu bilang semua hal mirip domain."
 
-## 8. Pesan tanpa tanda tangan
+"Karena desain level mereka bagus."
 
-Pukul 04.12.
-
-LEAX mengarsipkan catatan pemeriksaan. Ia tidak mengunggah hasil lengkapnya ke DUNGEON FILES. Informasi itu masih perlu diverifikasi dan dapat memicu orang mencoba meniru pengamatan berbahaya.
-
-Sabit sedang menonton video teori game HoYoverse.
-
-“Menurut gue pintunya mirip domain.”
-
-“Jangan campur teori game ke laporan.”
-
-“Gue cuma bilang mirip.”
-
-“Lu bilang semua hal mirip domain.”
-
-“Karena desain level mereka bagus.”
-
-LEAX membuka alamat anonim.
-
-Ada pesan baru.
+LEAX membuka alamat anonim. Ada pesan baru:
 
 **Jangan buka pintunya. Belum.**
 
-LEAX menatap layar.
-
-Pesan kedua menyusul.
+LEAX menatap layar. Pesan kedua menyusul:
 
 **Kalau langkahnya berhenti, berarti ia tahu kalian sedang mendengarkan.**
 
-Sabit berhenti menonton.
+Sabit berhenti menonton. "Dia tahu soal langkahnya."
 
-“Dia tahu soal langkahnya.”
+LEAX tidak membalas. Untuk pertama kalinya, pengirim anonim tidak hanya memberi petunjuk tentang dokumen atau prosedur — ia mengetahui sesuatu yang hanya dilaporkan oleh sabit, sesuatu yang tidak terekam oleh perangkat mana pun.
 
-LEAX tidak membalas.
+LEAX menyimpan pesan itu. "Besok kita cari tahu siapa yang bisa tahu."
 
-Untuk pertama kalinya, pengirim anonim tidak hanya memberi petunjuk tentang dokumen atau prosedur.
+Sabit mengangkat bilah. "Dan pintunya?"
 
-Ia mengetahui sesuatu yang hanya dilaporkan oleh sabit—sesuatu yang tidak terekam oleh perangkat mana pun.
+"Jangan dibuka."
 
-LEAX menyimpan pesan itu.
+"Gue nggak bilang mau buka."
 
-“Besok kita cari tahu siapa yang bisa tahu.”
+"Lu tadi nanya cara bukanya."
 
-Sabit mengangkat bilah.
+"Riset."
 
-“Dan pintunya?”
+"Tidur."
 
-“Jangan dibuka.”
+"Gue nggak bisa tidur."
 
-“Gue nggak bilang mau buka.”
+"Lu sabit."
 
-“Lu tadi nanya cara bukanya.”
+"Dan itu membuat insomnia gue tidak valid?"
 
-“Riset.”
-
-“Tidur.”
-
-“Gue nggak bisa tidur.”
-
-“Lu sabit.”
-
-“Dan itu membuat insomnia gue tidak valid?”
-
-LEAX mematikan monitor.
-
-Di arsip, satu baris catatan baru ditambahkan:
+LEAX mematikan monitor. Di arsip, satu baris catatan baru ditambahkan:
 
 **CAM-02 — pengamatan non-manusia melaporkan pintu berbeda dan suara langkah. Sumber pengamatan belum terverifikasi. Jangan melakukan upaya membuka atau memasuki pintu.**
 
----
-
-**Akhir Chapter 18**
-
-*Dalam uji terbatas, sabit hidup LEAX ditempatkan di titik CAM-02. Ia melaporkan melihat pintu biasa yang tidak terlihat dari titik pengamatan utama, bahkan ketika membelakangi Threshold. Ia juga mendengar langkah dari balik pintu. Tidak ada perangkat yang merekam hal tersebut dan LEAX sendiri tidak dapat mereplikasi pengamatan itu. Pengirim anonim mengetahui laporan tentang langkah tersebut dan memperingatkan agar pintu tidak dibuka.*
+**Bersambung.**

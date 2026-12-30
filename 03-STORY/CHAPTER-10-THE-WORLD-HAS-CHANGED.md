@@ -1,34 +1,24 @@
 # Chapter 10 — The World Has Changed
 
-**Status: DRAFT / PROPOSAL.** Bab penutup Act I. Perubahan sosial, nama lembaga, prosedur, tokoh sampingan, dialog, dan kejadian spesifik dalam bab ini merupakan rancangan naratif. Fakta kreator tentang LEAX dan sabit hidupnya menjadi dasar pengenalan duo mereka; asal-usul sabit tidak ditetapkan.
-
----
-
-## 1. Dunia tidak menunggu
-
-Dua minggu setelah insiden yang membuat DUNGEON FILES ramai dibicarakan, dunia belum kembali normal.
-
-Sebenarnya, kata *kembali* mulai terasa tidak tepat.
+Dua minggu setelah insiden yang membuat DUNGEON FILES ramai dibicarakan, dunia belum kembali normal. Sebenarnya, kata *kembali* mulai terasa tidak tepat.
 
 Di beberapa kota, bangunan yang sebelumnya dipakai sebagai kantor sementara kini berubah menjadi pusat koordinasi permanen. Peta digital menampilkan area pembatas yang diperbarui berkala. Rumah sakit menyiapkan jalur triase untuk korban insiden anomali. Tim pemadam kebakaran, medis, polisi, dan unit khusus mulai menjalani latihan bersama.
 
 Di layar televisi, seorang pembawa berita berdiri di depan grafik yang terlalu rumit untuk jam makan siang.
 
-“Pemerintah mengumumkan pembentukan pusat koordinasi respons Threshold. Pusat ini akan mengumpulkan laporan kemunculan, mengatur evakuasi, dan menghubungkan tim lapangan dengan fasilitas medis.”
+"Pemerintah mengumumkan pembentukan pusat koordinasi respons Threshold. Pusat ini akan mengumpulkan laporan kemunculan, mengatur evakuasi, dan menghubungkan tim lapangan dengan fasilitas medis."
 
 Grafik di belakangnya menampilkan beberapa wilayah dengan status berbeda.
 
-“Pihak berwenang juga mengingatkan bahwa pembentukan tim ekspedisi tidak berarti masyarakat diperbolehkan memasuki dungeon secara mandiri.”
+"Pihak berwenang juga mengingatkan bahwa pembentukan tim ekspedisi tidak berarti masyarakat diperbolehkan memasuki dungeon secara mandiri."
 
 Di bawah layar, teks berjalan:
 
 **JANGAN MENDEKATI THRESHOLD TANPA OTORISASI DAN PROSEDUR KESELAMATAN.**
 
-Seorang pria di studio bertanya, “Apakah ini berarti kita sudah bisa mengendalikan situasi?”
+Seorang pria di studio bertanya, "Apakah ini berarti kita sudah bisa mengendalikan situasi?"
 
-Narasumbernya tidak langsung menjawab.
-
-“Belum. Kita baru mulai membangun cara untuk meresponsnya.”
+Narasumbernya tidak langsung menjawab. "Belum. Kita baru mulai membangun cara untuk meresponsnya."
 
 Itu jawaban yang jauh lebih jujur daripada slogan kemenangan.
 
@@ -46,415 +36,283 @@ Ada juga iklan yang jelas-jelas mencurigakan:
 
 **DUNGEON EXPLORER. GAJI BESAR. TIDAK PERLU PENGALAMAN.**
 
-LEAX membaca iklan itu sambil makan mi instan.
-
-“Ini mah lowongan buat jadi almarhum.”
+LEAX membaca iklan itu sambil makan mi instan. "Ini mah lowongan buat jadi almarhum."
 
 Ia mengambil tangkapan layar dan mengirimkannya ke folder laporan penipuan.
 
 ---
 
-## 2. Pekerjaan baru, masalah baru
+Di sebuah pusat koordinasi regional, beberapa orang duduk mengelilingi meja yang dipenuhi peta dan laporan. Mereka bukan pasukan pemburu monster — setidaknya, belum ada yang berani menyebut diri mereka begitu. Mereka adalah tim yang dibentuk untuk mengumpulkan informasi, mengatur akses, memantau perimeter, dan memastikan orang-orang di lapangan tidak bekerja berdasarkan rumor.
 
-Di sebuah pusat koordinasi regional, beberapa orang duduk mengelilingi meja yang dipenuhi peta dan laporan.
+Seorang analis menunjuk dua titik pada peta. "Dua Threshold ini muncul dalam rentang waktu yang berdekatan. Yang pertama punya struktur seperti lorong bangunan. Yang kedua terlihat seperti ruang terbuka."
 
-Mereka bukan pasukan pemburu monster. Setidaknya, belum ada yang berani menyebut diri mereka begitu.
+"Apakah keduanya terhubung?"
 
-Mereka adalah tim yang dibentuk untuk mengumpulkan informasi, mengatur akses, memantau perimeter, dan memastikan orang-orang di lapangan tidak bekerja berdasarkan rumor.
+"Belum ada bukti."
 
-Seorang analis menunjuk dua titik pada peta.
+"Apakah jenis makhluknya sama?"
 
-“Dua Threshold ini muncul dalam rentang waktu yang berdekatan. Yang pertama punya struktur seperti lorong bangunan. Yang kedua terlihat seperti ruang terbuka.”
+"Belum bisa dipastikan."
 
-“Apakah keduanya terhubung?”
+Seorang petugas menghela napas. "Jadi semua jawaban kita masih belum tahu?"
 
-“Belum ada bukti.”
-
-“Apakah jenis makhluknya sama?”
-
-“Belum bisa dipastikan.”
-
-Seorang petugas menghela napas. “Jadi semua jawaban kita masih belum tahu?”
-
-“Untuk pertanyaan itu, iya.”
+"Untuk pertanyaan itu, iya."
 
 Tidak ada yang tertawa.
 
 Mereka mulai menyusun protokol berdasarkan hal-hal yang benar-benar diketahui: menjaga jarak, mengamankan warga, mencatat perubahan lingkungan, menyimpan rekaman asli, dan tidak mengirim personel masuk tanpa alasan serta persiapan yang jelas.
 
-Sementara itu, tim ekspedisi pertama mulai dibentuk di beberapa wilayah. Mereka terdiri dari tenaga medis, peneliti, personel penyelamat, dan individu yang menunjukkan kemampuan khusus. Tujuan awal mereka bukan menaklukkan dungeon. Mereka harus mengumpulkan informasi dan, jika memungkinkan, menemukan orang yang belum berhasil dievakuasi.
+Sementara itu, tim ekspedisi pertama mulai dibentuk di beberapa wilayah. Mereka terdiri dari tenaga medis, peneliti, personel penyelamat, dan individu yang menunjukkan kemampuan khusus. Tujuan awal mereka bukan menaklukkan dungeon — mereka harus mengumpulkan informasi dan, jika memungkinkan, menemukan orang yang belum berhasil dievakuasi.
 
-Istilah *ekspedisi* terdengar gagah.
+Istilah *ekspedisi* terdengar gagah. Isi formulir persiapannya tidak. Daftar perlengkapan, pemeriksaan kesehatan, komunikasi darurat, pencatatan lokasi, dan prosedur pembatalan memenuhi puluhan halaman.
 
-Isi formulir persiapannya tidak.
+Seseorang di ruang rapat membaca bagian terakhir. "Kalau kondisi berubah, pemimpin lapangan wajib membatalkan misi."
 
-Daftar perlengkapan, pemeriksaan kesehatan, komunikasi darurat, pencatatan lokasi, dan prosedur pembatalan memenuhi puluhan halaman.
-
-Seseorang di ruang rapat membaca bagian terakhir.
-
-“Kalau kondisi berubah, pemimpin lapangan wajib membatalkan misi.”
-
-Ia menatap dokumen itu.
-
-“Bagus. Setidaknya ada satu kalimat yang semua orang harus patuhi.”
+Ia menatap dokumen itu. "Bagus. Setidaknya ada satu kalimat yang semua orang harus patuhi."
 
 ---
 
-## 3. Nomor enam di layar
-
 Pukul 23.48.
 
-LEAX duduk di depan komputer dengan satu kaki di atas kursi. Di monitor sebelah kiri, ia memeriksa rekaman baru. Di monitor sebelah kanan, ia membaca komentar DUNGEON FILES.
+LEAX duduk di depan komputer dengan satu kaki di atas kursi. Di monitor sebelah kiri ia memeriksa rekaman baru; di monitor sebelah kanan ia membaca komentar DUNGEON FILES. Jumlah penontonnya meningkat — bukan angka yang membuatnya terkenal di seluruh dunia, tetapi cukup untuk membuat beberapa lembaga mulai mengirimkan pertanyaan dan beberapa peneliti meminta izin menggunakan dokumentasinya sebagai bahan pembanding.
 
-Jumlah penontonnya meningkat.
+Ia membaca satu pesan: *Bang, kalau pemerintah sudah punya pusat data, kenapa masih perlu channel lu?*
 
-Bukan angka yang membuatnya terkenal di seluruh dunia, tetapi cukup untuk membuat beberapa lembaga mulai mengirimkan pertanyaan dan beberapa peneliti meminta izin menggunakan dokumentasinya sebagai bahan pembanding.
+LEAX berpikir sebentar sebelum mengetik balasan: **Karena arsip publik, rekaman warga, dan dokumentasi independen tetap berguna. Tapi jangan anggap channel gue pengganti arahan resmi atau data lembaga yang punya akses lapangan. Bandingkan sumbernya.**
 
-Ia membaca satu pesan.
+Ia mengangguk sendiri. "Profesional."
 
-*Bang, kalau pemerintah sudah punya pusat data, kenapa masih perlu channel lu?*
+Komentar berikutnya: *Bang, lu bisa bikin tier list awakened?*
 
-LEAX berpikir sebentar sebelum mengetik balasan.
+"Bisa bikin tier list orang? Nanti gue dituntut."
 
-**Karena arsip publik, rekaman warga, dan dokumentasi independen tetap berguna. Tapi jangan anggap channel gue pengganti arahan resmi atau data lembaga yang punya akses lapangan. Bandingkan sumbernya.**
-
-Ia mengangguk sendiri.
-
-“Profesional.”
-
-Komentar berikutnya:
-
-*Bang, lu bisa bikin tier list awakened?*
-
-“Bisa bikin tier list orang? Nanti gue dituntut.”
-
-Ia menutup kolom komentar.
-
-Di layar lain, sebuah klip berita menampilkan rekaman LEAX saat insiden Case 06. Judulnya:
+Ia menutup kolom komentar. Di layar lain, klip berita menampilkan rekaman LEAX saat insiden Case 06, berjudul:
 
 **SIAPA SEBENARNYA AWAKENED NOMOR ENAM?**
 
-Seorang analis di studio menjelaskan bahwa penomoran itu berasal dari urutan kasus yang terdokumentasi dalam arsip tertentu, bukan peringkat kekuatan atau jumlah total orang yang mengalami kebangkitan.
+Seorang analis di studio menjelaskan penomoran itu berasal dari urutan kasus yang terdokumentasi dalam arsip tertentu, bukan peringkat kekuatan atau jumlah total orang yang mengalami kebangkitan.
 
-LEAX menunjuk layar.
+LEAX menunjuk layar. "Nah. Ada yang baca catatan."
 
-“Nah. Ada yang baca catatan.”
-
-Ia kembali ke rekaman dungeon yang dikirim beberapa hari lalu. Bentuk di bagian belakang video masih belum jelas. Ia mencoba membandingkannya dengan rekaman lain, tetapi sudut kamera dan kualitas gambar terlalu buruk.
-
-Ia tidak menambahkan kesimpulan.
-
-Sebagai gantinya, ia membuat catatan untuk episode berikutnya:
+Ia kembali ke rekaman dungeon yang dikirim beberapa hari lalu. Bentuk di bagian belakang video masih belum jelas; ia mencoba membandingkannya dengan rekaman lain, tetapi sudut kamera dan kualitas gambar terlalu buruk. Ia tidak menambahkan kesimpulan. Sebagai gantinya, ia membuat catatan untuk episode berikutnya:
 
 **DUNGEON FILES — FIELD NOTES**
 - Beberapa Threshold memperlihatkan bentuk akses yang berbeda.
 - Rekaman yang tersedia belum cukup untuk memastikan apakah perbedaan bentuk berkaitan dengan ruang di dalamnya.
 - Belum ada dasar untuk menyimpulkan semua dungeon memiliki struktur, ekologi, atau mekanisme yang sama.
 
-Ia menyimpan dokumen itu.
-
-“Besok lanjut. Kalau sekarang dipaksa, jadinya teori konspirasi.”
+Ia menyimpan dokumen itu. "Besok lanjut. Kalau sekarang dipaksa, jadinya teori konspirasi."
 
 ---
 
-## 4. Ada yang tidak masuk laporan
+LEAX berdiri dan meregangkan tubuh. Di luar jendela, kota masih menyala; sirene terdengar jauh, lalu menghilang di antara suara kendaraan.
 
-LEAX berdiri dan meregangkan tubuh.
-
-Di luar jendela, kota masih menyala. Sirene terdengar jauh, lalu menghilang di antara suara kendaraan.
-
-Ia berjalan ke ruang tengah.
-
-“Gue lapar.”
+Ia berjalan ke ruang tengah. "Gue lapar."
 
 Tidak ada jawaban.
 
-“Gue bilang lapar.”
+"Gue bilang lapar."
 
 Masih tidak ada jawaban.
 
-LEAX mengangkat tangan. Sebuah celah ruang terbuka di samping sofa. Ia merogoh ke dalamnya dan mengeluarkan sekantong camilan.
+LEAX mengangkat tangan. Sebuah celah ruang terbuka di samping sofa; ia merogoh ke dalamnya dan mengeluarkan sekantong camilan. Ia melihat bungkusnya.
 
-Ia melihat bungkusnya.
-
-“Masih aman.”
+"Masih aman."
 
 Ia duduk, membuka bungkus, lalu mengambil sesuatu yang lain dari ruang dimensinya.
 
-Sebuah sabit besar.
+Sebuah sabit besar. Bilahnya melengkung lebar, dengan desain yang tampak terlalu mencolok untuk disebut perlengkapan biasa. Gagangnya panjang dan kokoh, dan detail bentuknya menangkap cahaya layar komputer. LEAX meletakkannya bersandar di sofa.
 
-Bilahnya melengkung lebar, dengan desain yang tampak terlalu mencolok untuk disebut perlengkapan biasa. Gagangnya panjang dan kokoh. Detail bentuknya menangkap cahaya layar komputer.
+Beberapa detik berlalu. Lalu terdengar suara.
 
-LEAX meletakkannya bersandar di sofa.
+"Lu beli camilan, nggak beli yang rasa favorit gue?"
 
-Beberapa detik berlalu.
+LEAX menoleh. "Lu bahkan nggak punya lidah."
 
-Lalu terdengar suara.
+"Terus? Selera gue tetap ada."
 
-“Lu beli camilan, nggak beli yang rasa favorit gue?”
+"Argumen yang kuat."
 
-LEAX menoleh.
+"Terima kasih."
 
-“Lu bahkan nggak punya lidah.”
+LEAX mengambil satu bungkus lagi dari ruang dimensinya. Sabit itu bergerak sedikit, seolah sedang menunjuk camilan yang dipilih.
 
-“Terus? Selera gue tetap ada.”
+"Yang itu."
 
-“Argumen yang kuat.”
+"Lu tadi protes."
 
-“Terima kasih.”
+"Gue protes karena pilihan lu kurang berkelas."
 
-LEAX mengambil satu bungkus lagi dari ruang dimensinya.
+"Ini keripik kentang."
 
-Sabit itu bergerak sedikit, seolah sedang menunjuk camilan yang dipilih.
+"Justru. Klasik."
 
-“Yang itu.”
+LEAX menyerahkan bungkus itu ke dekat gagang sabit. Sabit tersebut adalah senjata hidup — ia dapat berbicara dengan LEAX, dan dari cara keduanya saling menanggapi, jelas percakapan seperti ini bukan hal baru.
 
-“Lu tadi protes.”
+"Lu lihat berita tadi?" tanya LEAX.
 
-“Gue protes karena pilihan lu kurang berkelas.”
+"Yang orang-orang bikin organisasi baru itu?"
 
-“Ini keripik kentang.”
+"Iya."
 
-“Justru. Klasik.”
+"Banyak formulir."
 
-LEAX menyerahkan bungkus itu ke dekat gagang sabit.
+"Banyak banget."
 
-Sabit tersebut adalah senjata hidup. Ia dapat berbicara dengan LEAX, dan dari cara keduanya saling menanggapi, jelas bahwa percakapan seperti ini bukan hal baru.
+"Kalau gue daftar, bagian pekerjaan gue apa?"
 
-“Lu lihat berita tadi?” tanya LEAX.
+LEAX meliriknya. "Senjata."
 
-“Yang orang-orang bikin organisasi baru itu?”
+"Wah. Posisi strategis."
 
-“Iya.”
+"Job description lu: diam, tajam, jangan bikin masalah."
 
-“Banyak formulir.”
+"Berarti lu nggak memenuhi syarat jadi atasan."
 
-“Banyak banget.”
+LEAX tertawa. "Kurang ajar."
 
-“Kalau gue daftar, bagian pekerjaan gue apa?”
+"Gue belajar dari yang terbaik."
 
-LEAX meliriknya.
+Mereka terdiam sebentar. Di layar televisi, siaran berita menampilkan rekaman Threshold yang baru saja muncul di area terbuka — bentuknya menyerupai lengkungan tinggi dengan permukaan yang bergetar seperti air.
 
-“Senjata.”
+LEAX memperhatikan. "Bentuknya beda lagi."
 
-“Wah. Posisi strategis.”
+Sabit itu ikut menghadap layar. "Yang kemarin kayak pintu. Yang ini kayak gerbang."
 
-“Job description lu: diam, tajam, jangan bikin masalah.”
+"Belum tentu isi dalamnya beda."
 
-“Berarti lu nggak memenuhi syarat jadi atasan.”
+"Ya makanya masuk."
 
-LEAX tertawa.
+"Gue belum bilang mau masuk."
 
-“Kurang ajar.”
+"Gue juga belum bilang lu harus masuk. Gue cuma menyampaikan opini."
 
-“Gue belajar dari yang terbaik.”
+"Opini lu selalu berakhir dengan gue harus ngurus sesuatu."
 
-Mereka terdiam sebentar. Di layar televisi, siaran berita menampilkan rekaman sebuah Threshold yang baru saja muncul di area terbuka. Bentuknya menyerupai lengkungan tinggi dengan permukaan yang bergetar seperti air.
+"Karena lu punya kemampuan."
 
-LEAX memperhatikan.
+"Dan lu punya mulut."
 
-“Bentuknya beda lagi.”
+"Fungsi utama gue memang komunikasi."
 
-Sabit itu ikut menghadap layar.
+LEAX menggeleng. Di televisi, reporter mengingatkan masyarakat agar menjauh dari lokasi, dan petugas mulai memasang perimeter. LEAX tidak bergerak; ia hanya menyimpan lokasi dan waktu kemunculan ke daftar pemantauan.
 
-“Yang kemarin kayak pintu. Yang ini kayak gerbang.”
+"Besok kita cek rekamannya," katanya.
 
-“Belum tentu isi dalamnya beda.”
+"Besok malam?"
 
-“Ya makanya masuk.”
+"Ya jelas malam."
 
-“Gue belum bilang mau masuk.”
+"Bagus. Jadwal kerja manusia normal memang tidak cocok buat kita."
 
-“Gue juga belum bilang lu harus masuk. Gue cuma menyampaikan opini.”
+LEAX mengambil remote dan mematikan televisi. "Lu jangan sok-sokan ngomong manusia normal. Lu sabit."
 
-“Opini lu selalu berakhir dengan gue harus ngurus sesuatu.”
+"Dan lu vampir."
 
-“Karena lu punya kemampuan.”
-
-“Dan lu punya mulut.”
-
-“Fungsi utama gue memang komunikasi.”
-
-LEAX menggeleng.
-
-Di televisi, reporter mengingatkan masyarakat agar menjauh dari lokasi. Petugas mulai memasang perimeter.
-
-LEAX tidak bergerak. Ia hanya menyimpan lokasi dan waktu kemunculan ke daftar pemantauan.
-
-“Besok kita cek rekamannya,” katanya.
-
-“Besok malam?”
-
-“Ya jelas malam.”
-
-“Bagus. Jadwal kerja manusia normal memang tidak cocok buat kita.”
-
-LEAX mengambil remote dan mematikan televisi.
-
-“Lu jangan sok-sokan ngomong manusia normal. Lu sabit.”
-
-“Dan lu vampir.”
-
-“Poin bagus.”
+"Poin bagus."
 
 ---
 
-## 5. Dua orang yang tidak ikut rapat
-
 Pukul 00.37.
 
-LEAX kembali ke meja komputer. Sabit hidup itu berada di dekatnya, sesekali bergerak untuk menunjuk sesuatu di layar.
+LEAX kembali ke meja komputer. Sabit hidup itu berada di dekatnya, sesekali bergerak untuk menunjuk sesuatu di layar. Mereka membuka halaman game HoYoverse.
 
-Mereka membuka halaman game HoYoverse.
+"Event-nya tinggal sedikit," kata sabit.
 
-“Event-nya tinggal sedikit,” kata sabit.
+"Gue tahu."
 
-“Gue tahu.”
+"Daily belum."
 
-“Daily belum.”
+"Gue tahu."
 
-“Gue tahu.”
+"Energi lu penuh."
 
-“Energi lu penuh.”
+"GUE TAHU."
 
-“GUE TAHU.”
+"Kenapa belum dikerjain?"
 
-“Kenapa belum dikerjain?”
+"Gue lagi kerja."
 
-“Gue lagi kerja.”
+"Prioritas lu kacau."
 
-“Prioritas lu kacau.”
+LEAX menatap sabitnya. "Lu yang ngomong?"
 
-LEAX menatap sabitnya.
+"Gue punya standar."
 
-“Lu yang ngomong?”
+"Standar lu kemarin nyuruh gue nonton anime sampai jam lima pagi."
 
-“Gue punya standar.”
+"Itu riset budaya."
 
-“Standar lu kemarin nyuruh gue nonton anime sampai jam lima pagi.”
+"Riset budaya apaan?"
 
-“Itu riset budaya.”
-
-“Riset budaya apaan?”
-
-“Penting untuk perkembangan karakter.”
+"Penting untuk perkembangan karakter."
 
 LEAX tertawa, lalu membuka game.
 
-Di luar sana, manusia sedang menyusun protokol, membangun pusat koordinasi, menyiapkan tim ekspedisi, dan memperdebatkan masa depan orang-orang yang memiliki kemampuan khusus.
+Di luar sana, manusia sedang menyusun protokol, membangun pusat koordinasi, menyiapkan tim ekspedisi, dan memperdebatkan masa depan orang-orang yang memiliki kemampuan khusus. Di dalam kamar, dua makhluk yang seharusnya bisa menjadi aset strategis paling berharga di dunia sedang memperdebatkan siapa yang harus mengerjakan daily.
 
-Di dalam kamar, dua makhluk yang seharusnya bisa menjadi aset strategis paling berharga di dunia sedang memperdebatkan siapa yang harus mengerjakan daily.
+Beberapa menit kemudian, sebuah notifikasi masuk. Rekaman baru — lokasi berbeda, waktu berbeda, bentuk Threshold yang belum pernah mereka lihat.
 
-Beberapa menit kemudian, sebuah notifikasi masuk.
+LEAX membuka file tersebut. Sabit itu ikut memperhatikan.
 
-Rekaman baru.
+"Yang ini aneh."
 
-Lokasi berbeda. Waktu berbeda. Bentuk Threshold yang belum pernah mereka lihat.
+"Semua juga aneh."
 
-LEAX membuka file tersebut.
+"Bukan. Lihat bagian pinggirnya."
 
-Sabit itu ikut memperhatikan.
+LEAX memperbesar gambar. Di sekitar Threshold, lingkungan tampak berubah secara tidak merata — bukan sekadar distorsi gambar; beberapa objek terlihat berada pada posisi yang tidak cocok dengan perspektif kamera.
 
-“Yang ini aneh.”
+Mereka menonton ulang. Sekali. Dua kali. Tidak ada kesimpulan.
 
-“Semua juga aneh.”
-
-“Bukan. Lihat bagian pinggirnya.”
-
-LEAX memperbesar gambar.
-
-Di sekitar Threshold, lingkungan tampak berubah secara tidak merata. Bukan sekadar distorsi gambar. Beberapa objek terlihat berada pada posisi yang tidak cocok dengan perspektif kamera.
-
-Mereka menonton ulang.
-
-Sekali.
-
-Dua kali.
-
-Tidak ada kesimpulan.
-
-LEAX menyimpan rekaman itu dalam folder baru.
+LEAX menyimpan rekaman itu dalam folder baru:
 
 **UNVERIFIED — PATTERN REVIEW**
 
-“Besok?” tanya sabit.
+"Besok?" tanya sabit.
 
-“Besok.”
+"Besok."
 
-“Daily dulu?”
+"Daily dulu?"
 
-LEAX menutup file.
-
-“Daily dulu.”
+LEAX menutup file. "Daily dulu."
 
 Sabit itu mengangguk puas.
 
 ---
 
-## 6. Era baru
+Pagi berikutnya, dunia kembali menjalankan rutinitas barunya. Petugas memeriksa perimeter, peneliti menunggu hasil analisis, rumah sakit menerima laporan, pemerintah mengadakan rapat, tim ekspedisi menyelesaikan persiapan, warga membaca peringatan di ponsel mereka.
 
-Pagi berikutnya, dunia kembali menjalankan rutinitas barunya.
+Tidak semua orang setuju dengan cara dunia merespons. Ada yang menuntut penutupan total semua lokasi Threshold, ada yang ingin ekspedisi segera dilakukan, ada yang menganggap orang-orang dengan tanda fisik harus berada di bawah pengawasan ketat, ada pula yang menganggap mereka harus diberi kebebasan penuh. Tidak ada satu jawaban yang menyelesaikan semuanya.
 
-Petugas memeriksa perimeter. Peneliti menunggu hasil analisis. Rumah sakit menerima laporan. Pemerintah mengadakan rapat. Tim ekspedisi menyelesaikan persiapan. Warga membaca peringatan di ponsel mereka.
+Namun satu hal mulai berubah. Dungeon tidak lagi diperlakukan sebagai kejadian aneh yang akan hilang dengan sendirinya. Mereka mulai dicatat, dipelajari, dipetakan, dikelilingi prosedur, diperbincangkan dalam rapat, berita, laboratorium, dan rumah-rumah.
 
-Tidak semua orang setuju dengan cara dunia merespons.
+Manusia belum memahami dunia baru ini. Tetapi mereka mulai belajar hidup di dalamnya.
 
-Ada yang menuntut penutupan total semua lokasi Threshold. Ada yang ingin ekspedisi segera dilakukan. Ada yang menganggap orang-orang dengan tanda fisik harus berada di bawah pengawasan ketat. Ada pula yang menganggap mereka harus diberi kebebasan penuh.
+Di sebuah kamar yang tirainya tertutup rapat, LEAX tertidur di sofa, hoodie hitamnya menutupi sebagian wajah. Sabit hidupnya tergeletak di samping meja, layar komputer masih menyala. Di monitor, halaman DUNGEON FILES terbuka; di tab lain, rekaman Threshold yang belum teridentifikasi menunggu untuk diperiksa.
 
-Tidak ada satu jawaban yang menyelesaikan semuanya.
-
-Namun satu hal mulai berubah.
-
-Dungeon tidak lagi diperlakukan sebagai kejadian aneh yang akan hilang dengan sendirinya.
-
-Mereka mulai dicatat. Dipelajari. Dipetakan. Dikelilingi prosedur. Diperbincangkan dalam rapat, berita, laboratorium, dan rumah-rumah.
-
-Manusia belum memahami dunia baru ini.
-
-Tetapi mereka mulai belajar hidup di dalamnya.
-
-Di sebuah kamar yang tirainya tertutup rapat, LEAX tertidur di sofa. Hoodie hitamnya menutupi sebagian wajah. Sabit hidupnya tergeletak di samping meja, layar komputer masih menyala.
-
-Di monitor, halaman DUNGEON FILES terbuka.
-
-Di tab lain, rekaman Threshold yang belum teridentifikasi menunggu untuk diperiksa.
-
-Sabit itu mengeluarkan suara pelan.
-
-“Bangun nanti jangan lupa makan.”
+Sabit itu mengeluarkan suara pelan. "Bangun nanti jangan lupa makan."
 
 LEAX tidak menjawab.
 
-“Dan jangan lupa daily.”
+"Dan jangan lupa daily."
 
 Tidak ada jawaban.
 
-“Kalau lu lupa, gue yang main.”
+"Kalau lu lupa, gue yang main."
 
-Satu mata LEAX terbuka.
+Satu mata LEAX terbuka. "Jangan sentuh akun gue."
 
-“Jangan sentuh akun gue.”
+Sabit itu diam, lalu berkata: "Berarti lu belum tidur."
 
-Sabit itu diam.
+LEAX menarik hoodie menutupi wajahnya. "Gue benci lu."
 
-Lalu berkata:
+"Gue juga sayang lu."
 
-“Berarti lu belum tidur.”
-
-LEAX menarik hoodie menutupi wajahnya.
-
-“Gue benci lu.”
-
-“Gue juga sayang lu.”
-
-Di luar, dunia memasuki era baru.
-
-Di dalam kamar, tidak banyak yang berubah.
+Di luar, dunia memasuki era baru. Di dalam kamar, tidak banyak yang berubah.
 
 Dan mungkin, untuk sementara, itu justru yang LEAX butuhkan.
 
 ---
 
 **Akhir Act I — The Threshold**
-
-*Manusia mulai membangun dunia yang mampu merespons dungeon. LEAX mulai menjadi bagian dari perubahan itu, meski caranya sendiri. Sementara itu, pola Threshold yang berbeda-beda menunjukkan bahwa pengetahuan manusia masih jauh dari lengkap.*

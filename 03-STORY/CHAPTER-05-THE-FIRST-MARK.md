@@ -1,208 +1,112 @@
 # Chapter 05 — The First Mark
 
-**Status: DRAFT / PROPOSAL.** Tokoh utama bab ini menggunakan rancangan karakter Mara Voss dari roster The First Six. Identitas, lokasi, tanggal, kekuatan, dan detail kejadian belum menjadi canon sampai disahkan kreator. "Pertama" dalam judul merujuk pada kemunculan tanda awakened pertama yang menjadi pusat cerita ini, bukan klaim bahwa tidak ada awakened lain di dunia sebelumnya.
-
----
-
 Pukul 06.52.
 
-Kota itu belum benar-benar bangun.
-
-Sebagian toko masih tutup. Lampu lalu lintas bekerja seperti biasa. Kendaraan pertama mulai memenuhi jalan, dan orang-orang yang semalam tidak tidur berusaha meyakinkan diri bahwa hari ini akan berjalan normal.
+Kota itu belum benar-benar bangun. Sebagian toko masih tutup, lampu lalu lintas bekerja seperti biasa, kendaraan pertama mulai memenuhi jalan, dan orang-orang yang semalam tidak tidur berusaha meyakinkan diri bahwa hari ini akan berjalan normal.
 
 Mereka salah.
 
-Di sebuah gedung parkir bertingkat, alarm kebakaran berbunyi tanpa henti.
+Di sebuah gedung parkir bertingkat, alarm kebakaran berbunyi tanpa henti. Beberapa orang berlari menuruni tangga darurat. Di lantai bawah, sebuah pintu berdiri di antara dua pilar beton — tidak ada dinding yang terhubung dengannya, tidak ada tanda proyek konstruksi. Hanya pintu, terbuka sedikit, dengan kegelapan di baliknya.
 
-Beberapa orang berlari menuruni tangga darurat. Di lantai bawah, sebuah pintu berdiri di antara dua pilar beton.
+Seorang petugas keamanan mengarahkan orang-orang ke pintu keluar. "Jangan lewat sana! Gunakan tangga sebelah!"
 
-Tidak ada dinding yang terhubung dengannya.
+"Kenapa? Mobil saya di bawah!"
 
-Tidak ada tanda proyek konstruksi.
+"Mobilnya bisa diambil nanti!"
 
-Hanya pintu, terbuka sedikit, dengan kegelapan di baliknya.
+"Bapak yang tanggung kalau hilang?"
 
-Seorang petugas keamanan mengarahkan orang-orang ke pintu keluar.
-
-“Jangan lewat sana! Gunakan tangga sebelah!”
-
-“Kenapa? Mobil saya di bawah!”
-
-“Mobilnya bisa diambil nanti!”
-
-“Bapak yang tanggung kalau hilang?”
-
-Petugas itu menatapnya.
-
-“Kalau Anda tetap di sini, mungkin bukan cuma mobil yang hilang.”
+Petugas itu menatapnya. "Kalau Anda tetap di sini, mungkin bukan cuma mobil yang hilang."
 
 Pria itu akhirnya bergerak.
 
-Di ujung lorong, terdengar suara benda diseret.
+Di ujung lorong terdengar suara benda diseret. Petugas keamanan menoleh.
 
-Petugas keamanan menoleh.
+Sesuatu keluar dari ambang. Tubuhnya rendah, bergerak dengan empat anggota tubuh yang terlalu panjang. Permukaannya tampak seperti kulit basah yang menempel pada rangka, dan kepalanya tidak memiliki bentuk yang mudah dikenali.
 
-Sesuatu keluar dari ambang.
-
-Tubuhnya rendah, bergerak dengan empat anggota tubuh yang terlalu panjang. Permukaannya tampak seperti kulit basah yang menempel pada rangka. Kepalanya tidak memiliki bentuk yang mudah dikenali.
-
-Salah satu orang menjerit.
-
-Petugas keamanan segera mengangkat radio.
-
-“Objek keluar! Semua orang segera evakuasi!”
+Salah satu orang menjerit. Petugas keamanan segera mengangkat radio. "Objek keluar! Semua orang segera evakuasi!"
 
 ---
 
-Di lantai atas, beberapa orang terjebak ketika sebagian struktur plafon runtuh akibat benturan sebelumnya.
+Di lantai atas, beberapa orang terjebak ketika sebagian struktur plafon runtuh akibat benturan sebelumnya. Debu memenuhi lorong.
 
-Debu memenuhi lorong.
+Mara Voss berada di sana. Ia bukan petugas khusus, bukan tentara, bukan pula orang yang datang untuk mencari monster. Ia hanya sedang membantu seorang perempuan tua turun lewat tangga ketika getaran membuat lampu-lampu bergoyang.
 
-Mara Voss berada di sana.
+"Pegang lengan saya," kata Mara.
 
-Ia bukan petugas khusus. Bukan tentara. Bukan pula orang yang datang untuk mencari monster.
+Perempuan itu mengangguk, napasnya pendek. Di belakang mereka, seorang anak kecil menangis memanggil ibunya. Seorang pria berusaha mengangkat balok ringan yang menimpa kaki rekannya.
 
-Ia hanya membantu seorang perempuan tua turun melalui tangga ketika getaran membuat lampu-lampu bergoyang.
+"Jangan angkat sendiri!" Mara memperingatkan.
 
-“Pegang lengan saya,” kata Mara.
+"Dia kejepit!"
 
-Perempuan itu mengangguk, napasnya pendek.
+"Kita cari tumpuan dulu!"
 
-Di belakang mereka, seorang anak kecil menangis memanggil ibunya. Seorang pria berusaha mengangkat balok ringan yang menimpa kaki rekannya.
+Suara benturan terdengar dari bawah. Kemudian suara lain. Lebih dekat.
 
-“Jangan angkat sendiri!” Mara memperingatkan.
-
-“Dia kejepit!”
-
-“Kita cari tumpuan dulu!”
-
-Suara benturan terdengar dari bawah.
-
-Kemudian suara lain.
-
-Lebih dekat.
-
-Mara melihat ke arah tangga.
-
-Makhluk itu muncul di ujung lorong.
+Mara melihat ke arah tangga. Makhluk itu muncul di ujung lorong.
 
 Orang-orang mundur. Pria yang tadi berusaha mengangkat balok terjatuh. Anak kecil itu menangis semakin keras.
 
-Mara berdiri di antara mereka dan makhluk tersebut.
-
-“Ke belakang saya.”
+Mara berdiri di antara mereka dan makhluk tersebut. "Ke belakang saya."
 
 Tidak ada yang bergerak.
 
-“SEKARANG!”
+"SEKARANG!"
 
 Kali ini mereka bergerak.
 
-Makhluk itu merendahkan tubuhnya.
+Makhluk itu merendahkan tubuhnya, lalu menerjang.
 
-Lalu menerjang.
+Mara mengangkat kedua tangan. Ia tidak tahu apa yang hendak dilakukannya — tidak ada mantra yang ia hafal, tidak ada alat di tangannya, tidak ada rencana. Ia hanya tidak ingin orang-orang di belakangnya terkena serangan itu.
 
-Mara mengangkat kedua tangan.
+Sesuatu menyala di dadanya. Cahaya tipis muncul di bawah pakaian, membentuk pola seperti retakan melingkar. Pola itu menyebar beberapa sentimeter, lalu berhenti.
 
-Ia tidak tahu apa yang hendak dilakukannya.
-
-Tidak ada mantra yang ia hafal. Tidak ada alat di tangannya. Tidak ada rencana.
-
-Ia hanya tidak ingin orang-orang di belakangnya terkena serangan itu.
-
-Sesuatu menyala di dadanya.
-
-Cahaya tipis muncul di bawah pakaian, membentuk pola seperti retakan melingkar. Pola itu menyebar beberapa sentimeter, lalu berhenti.
-
-Udara di hadapannya bergetar.
-
-Sebuah bidang transparan terbentuk.
+Udara di hadapannya bergetar. Sebuah bidang transparan terbentuk.
 
 Makhluk itu menghantamnya.
 
 DUG!
 
-Benturan tersebut mengguncang lorong.
+Benturan itu mengguncang lorong. Namun bidang itu tidak pecah. Makhluk itu terpental beberapa meter dan menghantam dinding dengan suara keras.
 
-Namun, bidang itu tidak pecah.
+Semua orang terdiam. Mara sendiri menatap kedua tangannya.
 
-Makhluk itu terpental beberapa meter, menghantam dinding dengan suara keras.
+"Apa...?"
 
-Semua orang terdiam.
-
-Mara sendiri menatap kedua tangannya.
-
-“Apa...?”
-
-Ia tidak sempat menyelesaikan kalimat.
-
-Makhluk itu bangkit lagi.
+Ia tidak sempat menyelesaikan kalimat. Makhluk itu bangkit lagi.
 
 ---
 
-Benturan kedua datang lebih kuat.
+Benturan kedua datang lebih kuat. Mara terdorong mundur selangkah; bidang transparan di depannya bergetar, tetapi tetap bertahan. Ia tidak memahami cara mempertahankannya — ia hanya tahu selama ia terus mengangkat tangan, sesuatu di hadapannya tetap berdiri.
 
-Mara terdorong mundur satu langkah. Bidang transparan di depannya bergetar, tetapi tetap bertahan.
+"Lari!" teriaknya.
 
-Ia tidak memahami bagaimana cara mempertahankannya. Ia hanya tahu bahwa selama ia terus mengangkat tangan, sesuatu di hadapannya tetap berdiri.
+Orang-orang mulai bergerak menuju tangga. Seorang pria yang kakinya terluka tidak mampu berdiri; dua orang lain mencoba membantunya, tetapi puing-puing menghalangi jalan.
 
-“Lari!” teriaknya.
+Mara melirik ke belakang. Bidangnya masih ada. Ia menggeser satu tangan, dan bidang itu ikut bergeser — tidak banyak, hanya cukup untuk menutup celah di sisi lorong.
 
-Orang-orang mulai bergerak menuju tangga.
+Mara menahan napas. "Bisa..."
 
-Seorang pria yang kakinya terluka tidak mampu berdiri. Dua orang lain mencoba membantunya, tetapi puing-puing menghalangi jalan.
+Makhluk itu kembali menerjang. Kali ini bidang tersebut membentuk lengkungan yang lebih lebar; serangannya tertahan, lalu terdorong ke samping.
 
-Mara melirik ke belakang.
-
-Bidangnya masih ada.
-
-Ia menggeser satu tangan.
-
-Bidang itu ikut bergeser.
-
-Tidak banyak. Hanya cukup untuk menutup celah di sisi lorong.
-
-Mara menahan napas.
-
-“Bisa...”
-
-Makhluk itu kembali menerjang.
-
-Kali ini, bidang tersebut membentuk lengkungan yang lebih lebar. Serangan itu tertahan, lalu terdorong ke samping.
-
-“Bisa!” Mara mengulang, kali ini lebih keras.
-
-Ia tidak tahu dari mana keyakinan itu datang.
-
-Namun, untuk pertama kalinya sejak alarm berbunyi, orang-orang di belakangnya memiliki waktu untuk bergerak.
+"Bisa!" Mara mengulang, kali ini lebih keras. Ia tidak tahu dari mana keyakinan itu datang. Namun untuk pertama kalinya sejak alarm berbunyi, orang-orang di belakangnya punya waktu untuk bergerak.
 
 Seorang petugas keamanan tiba bersama dua orang lain. Mereka membantu mengangkat korban dan mengarahkan semua orang ke tangga.
 
-“Siapa yang membuat penghalang itu?”
+"Siapa yang membuat penghalang itu?"
 
-Tidak ada yang menjawab.
-
-Mara bahkan tidak tahu harus menjawab apa.
+Tidak ada yang menjawab. Mara bahkan tidak tahu harus menjawab apa.
 
 ---
 
-Rekaman kejadian pertama kali muncul dari kamera ponsel seorang warga yang berada di lantai atas.
+Rekaman kejadian itu pertama kali muncul dari kamera ponsel seorang warga di lantai atas. Gambarnya goyang, suaranya penuh teriakan, sebagian besar kejadian tertutup debu. Tetapi satu bagian terlihat jelas: seorang perempuan berdiri menghadap makhluk aneh, dan di hadapannya terdapat bidang transparan yang menahan serangan.
 
-Gambarnya goyang. Suaranya penuh teriakan. Sebagian besar kejadian tertutup debu.
-
-Tetapi satu bagian terlihat jelas.
-
-Seorang perempuan berdiri menghadap makhluk aneh. Di hadapannya terdapat bidang transparan yang menahan serangan.
-
-Video itu diunggah tanpa judul.
-
-Lima menit kemudian, seseorang memberi judul:
+Video itu diunggah tanpa judul. Lima menit kemudian seseorang memberinya judul:
 
 **MANUSIA MEMBUAT SHIELD?!**
 
-Sepuluh menit kemudian, video tersebut sudah tersebar di banyak platform.
-
-Komentarnya bergerak lebih cepat daripada kemampuan siapa pun untuk memeriksa kebenarannya.
+Sepuluh menit kemudian, video itu sudah tersebar di banyak platform. Komentarnya bergerak lebih cepat daripada kemampuan siapa pun memeriksa kebenarannya.
 
 *Itu hologram.*
 
@@ -216,153 +120,97 @@ Komentarnya bergerak lebih cepat daripada kemampuan siapa pun untuk memeriksa ke
 
 *Promo film baru?*
 
-Satu komentar mendapat ribuan tanda suka:
-
-*Gue cuma mau tahu kenapa orang ini baru muncul sekarang.*
+Satu komentar mendapat ribuan tanda suka: *Gue cuma mau tahu kenapa orang ini baru muncul sekarang.*
 
 ---
 
-Di ruang kerja sementara, para pengarsip bukti menerima rekaman tersebut.
+Di ruang kerja sementara, para pengarsip bukti menerima rekaman tersebut. Perempuan yang sebelumnya memeriksa video Threshold membuka file itu.
 
-Perempuan yang sebelumnya memeriksa video Threshold membuka file.
+"Ini sumber baru."
 
-“Ini sumber baru.”
+Seorang analis mendekat. "Lokasi?"
 
-Seorang analis mendekat.
+"Gedung parkir. Identitas gedung belum dipastikan."
 
-“Lokasi?”
+"Waktunya?"
 
-“Gedung parkir. Identitas gedung belum dipastikan.”
+"Unggahan pertama beberapa menit lalu. Kita perlu metadata sumber asli."
 
-“Waktunya?”
+Ia memutar bagian ketika bidang transparan muncul. Semua orang di ruangan itu terdiam.
 
-“Unggahan pertama beberapa menit lalu. Kita perlu metadata sumber asli.”
-
-Ia memutar bagian ketika bidang transparan muncul.
-
-Semua orang di ruangan itu terdiam.
-
-“Ulangi.”
+"Ulangi."
 
 Video diputar lagi.
 
-“Perbesar bagian dadanya.”
+"Perbesar bagian dadanya."
 
 Gambar diperbesar. Di balik pakaian yang bergerak, terlihat kilatan pola melingkar.
 
-“Apakah itu perangkat?”
+"Apakah itu perangkat?"
 
-“Tidak terlihat ada alat.”
+"Tidak terlihat ada alat."
 
-“Proyeksi?”
+"Proyeksi?"
 
-“Tidak ada sumber proyeksi yang jelas.”
+"Tidak ada sumber proyeksi yang jelas."
 
-Analis itu mencatat waktu kejadian dan meminta salinan file asli.
+Analis itu mencatat waktu kejadian dan meminta salinan file asli. "Jangan tulis 'manusia membuat perisai' dulu."
 
-“Jangan tulis 'manusia membuat perisai' dulu.”
+"Lalu kita tulis apa?"
 
-“Lalu kita tulis apa?”
+Ia berpikir sejenak. "Seorang individu menghasilkan atau memunculkan penghalang yang menahan serangan makhluk. Mekanismenya belum diketahui."
 
-Ia berpikir sejenak.
+"Panjang sekali."
 
-“Seorang individu menghasilkan atau memunculkan penghalang yang menahan serangan makhluk. Mekanismenya belum diketahui.”
-
-“Panjang sekali.”
-
-“Lebih baik panjang daripada salah.”
+"Lebih baik panjang daripada salah."
 
 ---
 
-Mara duduk di dalam ambulans.
+Mara duduk di dalam ambulans. Ia tidak mengalami luka serius, tetapi napasnya masih cepat dan kedua tangannya gemetar.
 
-Ia tidak mengalami luka serius. Napasnya masih cepat, dan kedua tangannya gemetar setelah kejadian itu.
+Seorang petugas medis memeriksa tekanan darahnya. "Apakah Anda merasa pusing?"
 
-Seorang petugas medis memeriksa tekanan darahnya.
+"Tidak."
 
-“Apakah Anda merasa pusing?”
-
-“Tidak.”
-
-“Nyeri dada?”
+"Nyeri dada?"
 
 Mara menggeleng.
 
-Petugas itu melihat pola di dada Mara melalui bagian pakaian yang sedikit terbuka. Pola tersebut masih terlihat samar, seperti bekas cahaya yang tertinggal di bawah kulit.
+Petugas itu melihat pola di dada Mara lewat bagian pakaian yang sedikit terbuka. Pola itu masih terlihat samar, seperti bekas cahaya yang tertinggal di bawah kulit.
 
-“Ini sudah ada sebelumnya?”
+"Ini sudah ada sebelumnya?"
 
-Mara menunduk.
+Mara menunduk. "Tidak."
 
-“Tidak.”
+"Apakah terasa sakit?"
 
-“Apakah terasa sakit?”
-
-“Tidak. Cuma hangat.”
+"Tidak. Cuma hangat."
 
 Petugas medis meminta rekannya mendokumentasikan tanda tersebut. Mereka tidak menyentuhnya lebih jauh.
 
-Di luar ambulans, beberapa orang mulai berkumpul.
+Di luar ambulans, beberapa orang mulai berkumpul. Seseorang mengangkat ponsel. "Bu! Bu! Bisa bikin perisainya lagi?"
 
-Seseorang mengangkat ponsel.
+Mara menatapnya dengan lelah. "Saya juga nggak tahu caranya."
 
-“Bu! Bu! Bisa bikin perisainya lagi?”
+"Sekali aja!"
 
-Mara menatapnya dengan lelah.
+Petugas medis menutup pintu ambulans. "Tidak ada demonstrasi. Mundur."
 
-“Saya juga nggak tahu caranya.”
-
-“Sekali aja!”
-
-Petugas medis menutup pintu ambulans.
-
-“Tidak ada demonstrasi. Mundur.”
-
-Pintu tertutup.
-
-Mara menyandarkan kepala.
-
-Ia memandangi kedua telapak tangannya.
-
-Tadi, ia hanya ingin melindungi orang-orang di belakangnya.
-
-Sekarang semua orang ingin tahu bagaimana ia melakukannya.
+Pintu tertutup. Mara menyandarkan kepala dan memandangi kedua telapak tangannya. Tadi ia hanya ingin melindungi orang-orang di belakangnya. Sekarang semua orang ingin tahu bagaimana ia melakukannya.
 
 ---
 
-Menjelang siang, pihak berwenang mengeluarkan pernyataan singkat.
+Menjelang siang, pihak berwenang mengeluarkan pernyataan singkat. Mereka mengonfirmasi seorang warga telah menunjukkan kemampuan yang belum dapat dijelaskan selama proses evakuasi. Identitasnya tidak dipublikasikan; pemeriksaan medis dan pengumpulan keterangan sedang berlangsung. Pernyataan itu juga meminta masyarakat tidak mendatangi fasilitas kesehatan atau tempat evakuasi untuk mencari individu tersebut.
 
-Mereka mengonfirmasi bahwa seorang warga telah menunjukkan kemampuan yang belum dapat dijelaskan selama proses evakuasi. Identitasnya tidak dipublikasikan. Pemeriksaan medis dan pengumpulan keterangan sedang berlangsung.
+Namun identitasnya tidak sepenuhnya bisa disembunyikan. Video wajahnya sudah tersebar. Ada akun yang mengunggah foto lama yang diduga milik Mara, ada yang mengklaim tahu alamat rumahnya, ada pula yang membuat akun palsu dengan namanya.
 
-Pernyataan itu juga meminta masyarakat tidak mendatangi fasilitas kesehatan atau tempat evakuasi untuk mencari individu tersebut.
+Seseorang mengirim pesan: *Ajari kami cara bikin shield.*
 
-Namun, identitasnya tidak sepenuhnya bisa disembunyikan.
+Pesan lain: *Pemerintah pasti mau menjadikanmu senjata.*
 
-Video wajahnya sudah tersebar.
+Ada juga yang menulis: *Terima kasih sudah menyelamatkan mereka.*
 
-Ada akun yang mengunggah foto lama yang diduga milik Mara. Ada yang mengklaim mengetahui alamat rumahnya. Ada pula yang membuat akun palsu dengan namanya.
-
-Seseorang mengirim pesan:
-
-*Ajari kami cara bikin shield.*
-
-Pesan lain:
-
-*Pemerintah pasti mau menjadikanmu senjata.*
-
-Ada juga yang menulis:
-
-*Terima kasih sudah menyelamatkan mereka.*
-
-Mara membaca beberapa pesan itu dari ponsel petugas yang mendampinginya.
-
-Ia tidak membalas.
-
-Ia belum tahu apa yang terjadi pada tubuhnya.
-
-Ia belum tahu apakah kemampuan itu akan muncul lagi.
-
-Dan ia belum tahu apakah ia bisa menyelamatkan orang lain dengan cara yang sama.
+Mara membaca beberapa pesan itu dari ponsel petugas yang mendampinginya. Ia tidak membalas. Ia belum tahu apa yang terjadi pada tubuhnya, belum tahu apakah kemampuan itu akan muncul lagi, dan belum tahu apakah ia bisa menyelamatkan orang lain dengan cara yang sama.
 
 ---
 
@@ -372,13 +220,9 @@ Malam harinya, sebuah istilah mulai muncul di berbagai diskusi.
 
 Sebagian orang menggunakannya untuk menyebut individu yang menunjukkan kemampuan di luar batas manusia normal. Sebagian lain menolak istilah itu karena belum ada penjelasan ilmiah.
 
-Sebuah akun menulis:
+Sebuah akun menulis: *Kalau mereka bisa punya kekuatan, berarti kita semua bisa?*
 
-*Kalau mereka bisa punya kekuatan, berarti kita semua bisa?*
-
-Balasannya:
-
-*Belum tentu.*
+Balasannya: *Belum tentu.*
 
 *Terus tandanya di badan itu apa?*
 
@@ -386,57 +230,26 @@ Balasannya:
 
 *Namanya juga baru kejadian, sabar.*
 
-LEAX membaca diskusi itu dari kamarnya.
+LEAX membaca diskusi itu dari kamarnya. Di layar lain, video Mara diputar berulang kali. Ia memperhatikan momen ketika pola di dada perempuan itu menyala.
 
-Di layar lain, video Mara diputar berulang kali.
+"Jadi bukan cuma monster."
 
-Ia memperhatikan momen ketika pola di dada perempuan itu menyala.
+Ia memundurkan video. Memutar lagi.
 
-“Jadi bukan cuma monster.”
+"Manusia juga mulai berubah?"
 
-Ia memundurkan video.
-
-Memutar lagi.
-
-“Manusia juga mulai berubah?”
-
-Ia membuka folder arsip dan menyimpan rekaman tersebut.
-
-Nama file:
+Ia membuka folder arsip dan menyimpan rekaman tersebut dengan nama file:
 
 **AWAKENED? — FIRST PUBLIC SHIELD**
 
-Ia berhenti sejenak, lalu menambahkan catatan:
+Ia berhenti sejenak, lalu menambahkan catatan: **Tanda fisik terlihat di area dada. Kemampuan penghalang teramati. Identitas dan mekanisme belum diverifikasi.**
 
-**Tanda fisik terlihat di area dada. Kemampuan penghalang teramati. Identitas dan mekanisme belum diverifikasi.**
+LEAX menatap catatan itu. "Kalau besok ada orang bisa terbang, gue nggak kaget."
 
-LEAX menatap catatan itu.
-
-“Kalau besok ada orang bisa terbang, gue nggak kaget.”
-
-Ia kembali ke layar.
-
-Beberapa detik kemudian, ia menambahkan satu baris lagi:
+Ia kembali ke layar. Beberapa detik kemudian, ia menambahkan satu baris lagi:
 
 **Jangan menyimpulkan semua awakened punya kemampuan yang sama.**
 
-Di luar sana, dunia baru saja menemukan sesuatu yang mungkin mengubah cara manusia bertahan hidup.
-
-Namun, belum ada yang tahu berapa banyak orang seperti Mara.
-
-Belum ada yang tahu bagaimana tanda itu muncul.
-
-Dan belum ada yang tahu bahwa rangkaian penemuan ini belum selesai.
+Di luar sana, dunia baru saja menemukan sesuatu yang mungkin mengubah cara manusia bertahan hidup. Namun belum ada yang tahu berapa banyak orang seperti Mara, belum ada yang tahu bagaimana tanda itu muncul, dan belum ada yang tahu bahwa rangkaian penemuan ini belum selesai.
 
 **Bersambung.**
-
----
-
-## Catatan editorial
-- Mara Voss digunakan berdasarkan roster The First Six sebagai karakter PROPOSAL, bukan canon.
-- Bab ini memperlihatkan salah satu individu pertama yang terdokumentasi secara publik menunjukkan kemampuan awakened. Tidak diklaim sebagai manusia pertama di dunia yang mengalami kebangkitan.
-- Nama kerja kemampuan Bastion dan bentuk tanda di dada mengikuti roster PROPOSAL.
-- Asal tanda, mekanisme kekuatan, hubungan dengan Threshold, dan alasan kemunculannya tidak dijelaskan.
-- Istilah "Awakened" mulai digunakan publik dalam cerita, tetapi statusnya masih PROPOSAL dan belum menjadi istilah resmi universal.
-- LEAX tetap mengamati dan mengarsipkan informasi. Ia belum menunjukkan tanda atau kekuatannya.
-- Semua adegan, dialog, identitas, dan detail peristiwa berstatus DRAFT / PROPOSAL.
