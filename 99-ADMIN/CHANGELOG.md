@@ -594,3 +594,8 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Draft Part IV Chapter 66-73 ditambahkan ke `03-STORY/`.
 - Draft prekuel *The Last Human Era* tamat pada 73 chapter; fase selesai, menunggu review kreator.
 - File: `03-STORY/` dan `99-ADMIN/PROJECT-STATUS.md` diperbarui.
+
+## 2026-12-30 — Revisi light novel seluruh chapter
+- Chapter 01-73 dan 5 interlude di `03-STORY/` diganti dengan versi revisi gaya light novel (nama file sama), diunggah dalam 4 batch.
+- Nama para awakened dibuat konsisten di seluruh chapter.
+- File: `03-STORY/` dan `99-ADMIN/PROJECT-STATUS.md` diperbarui.
