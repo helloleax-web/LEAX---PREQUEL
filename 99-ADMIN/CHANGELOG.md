@@ -549,14 +549,14 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Memperbarui PROJECT-STATUS. Semua detail baru tetap DRAFT / PROPOSAL.
 
 
-## 2026-11-30 — Creator update: LEAX's MMORPG and Avarra
+## 2026-11-30 — Creator update: LEAX's MMORPG and Avarran
 - Memperbarui `01-CHARACTERS/LEAX.md` dengan fakta kreator bahwa LEAX membuat MMORPG fair-play tanpa top-up/pay-to-win; progresi kekuatan dicapai melalui eksplorasi dan usaha bermain.
-- Membuat `02-WORLD/AVARRA-MMO-PROJECT.md` untuk mencatat dunia game bernama Avarra yang sama persis dengan dunia Avarra sebenarnya.
+- Membuat `02-WORLD/AVARRAN-MMO-PROJECT.md` untuk mencatat dunia game bernama Avarran yang sama persis dengan dunia Avarran sebenarnya.
 - Menyusun kerangka misteri. Resonansi lintas dunia direkomendasikan sebagai hipotesis awal, sedangkan penciptaan melalui IMAGINATION dan hubungan lintas waktu tetap alternatif proposal. Tidak ada hipotesis yang dinaikkan menjadi canon.
-- Memperbarui PROJECT-STATUS. Detail sistem MMORPG dan penyebab kesamaan Avarra tetap OPEN QUESTION.
+- Memperbarui PROJECT-STATUS. Detail sistem MMORPG dan penyebab kesamaan Avarran tetap OPEN QUESTION.
 
 ## 2026-11-30 — Model Bootstrap Paradox kekuatan LEAX (NON-CANON)
 - Menambahkan `02-WORLD/LEAX-POWER-BOOTSTRAP-LOOP.md` sebagai catatan pengembangan berdasarkan arahan kreator: kekuatan LEAX merupakan satu eksistensi yang sama dalam closed causal loop, tanpa titik penciptaan pertama, bukan duplikasi, dan kembali ke Bumi sebagai bagian loop.
 - Mekanisme lengkap tetap UNKNOWN. Tidak ada penjelasan asal-usul yang ditambahkan.
-- Memperjelas di `02-WORLD/AVARRA-MMO-PROJECT.md` bahwa MMORPG dan kesamaan Avarra tidak otomatis terlibat dalam loop.
+- Memperjelas di `02-WORLD/AVARRAN-MMO-PROJECT.md` bahwa MMORPG dan kesamaan Avarran tidak otomatis terlibat dalam loop.
 - Status seluruh materi: CATATAN PENGEMBANGAN / NON-CANON; tidak ada perubahan CANON.
