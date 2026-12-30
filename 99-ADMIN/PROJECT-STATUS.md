@@ -1,7 +1,7 @@
 # Project Status — PREQUEL LEAX
 
-**Last updated:** 2026-11-30  
-**Project phase:** Act II planning and drafting  
+**Last updated:** 2026-12-30  
+**Project phase:** Draft prekuel tamat (73 chapter) — menunggu review kreator  
 **Status:** Active
 
 ## Current Direction
@@ -195,3 +195,9 @@
 - Draft Part III Chapter 56-65 telah dibuat dan ditambahkan ke `03-STORY/` (kehancuran Bumi).
 - Draft kini mencapai 65 chapter.
 - Berikutnya: Part IV.
+
+
+## Latest Progress — 2026-12-30 (Part IV, tamat)
+- Draft Part IV Chapter 66-73 telah dibuat dan ditambahkan ke `03-STORY/`.
+- Draft prekuel *The Last Human Era* tamat pada 73 chapter.
+- Fase selesai, menunggu review kreator.
