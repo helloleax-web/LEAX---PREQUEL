@@ -19,14 +19,14 @@
 - Jangan menciptakan penjelasan tentang siapa/apa yang menciptakan kekuatan, bagaimana loop dimulai, atau titik waktu pertama.
 - Jangan menggambarkan kekuatan sebagai duplikat, salinan, atau versi kedua dari kekuatan lain.
 - Jangan menyimpulkan bahwa MMORPG yang dibuat LEAX terlibat, menjadi penyebab, menjadi media, atau menjadi bagian dari loop.
-- Kesamaan dunia MMORPG dengan Avarra adalah misteri terpisah sampai kreator secara eksplisit menghubungkannya.
+- Kesamaan dunia MMORPG dengan Avarran adalah misteri terpisah sampai kreator secara eksplisit menghubungkannya.
 - Jangan mengubah CANON yang sudah ada tanpa persetujuan kreator.
 - Status catatan ini tetap NON-CANON sampai ada pengesahan lebih lanjut.
 
 ## Pertanyaan yang sengaja dibiarkan terbuka
 
 - Bagaimana dan kapan kekuatan tersebut berpindah atau kembali ke Bumi?
-- Bagaimana hubungan temporal antara Avarra, Bumi, PREQUEL, dan peristiwa setelah Great War?
+- Bagaimana hubungan temporal antara Avarran, Bumi, PREQUEL, dan peristiwa setelah Great War?
 - Apakah LEAX menyadari loop tersebut?
 - Apa saja bukti atau gejala yang dapat diamati karakter?
 - Apakah loop memiliki struktur waktu tertentu atau hanya hubungan kausal yang tertutup?
