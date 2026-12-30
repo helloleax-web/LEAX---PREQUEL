@@ -565,3 +565,9 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Cerita utama (sekuel) dan prekuel adalah satu cerita besar dengan konsep multiverse yang berputar (loop).
 - Asal-usul kekuatan LEAX sengaja tidak dijelaskan secara jelas (bootstrap loop, tanpa sebab pertama).
 - Status konsep dalam `02-WORLD/LEAX-POWER-BOOTSTRAP-LOOP.md` dan PROJECT-STATUS diperbarui menjadi konsep yang diadopsi kreator; rincian mekanismenya tetap belum ditentukan.
+
+## 2026-12-30 — Sabit hidup adalah kesadaran IMAGINATION
+- IMAGINATION memiliki kesadarannya sendiri, dan kesadaran itu adalah sabit hidup LEAX: rekan sabit yang berisik adalah kesadaran dari kekuatan LEAX itu sendiri.
+- Hal ini menjelaskan mengapa sabit berbagi kepribadian dan selera dengan LEAX, dan mengapa sabit mungkin mengingat loop-loop sebelumnya sementara ingatan LEAX sendiri tidak lengkap.
+- Apakah dan bagaimana hal ini diungkapkan kepada pembaca tetap merupakan pilihan pengarang.
+- Dicatat di `02-WORLD/LEAX-POWER-BOOTSTRAP-LOOP.md` dan `01-CHARACTERS/LEAX.md`.
