@@ -45,7 +45,7 @@
 - Dicatat model **Bootstrap Paradox kekuatan LEAX** sebagai CATATAN PENGEMBANGAN / NON-CANON dalam `02-WORLD/LEAX-POWER-BOOTSTRAP-LOOP.md`.
 - Model menyatakan kekuatan LEAX adalah satu eksistensi yang sama sepanjang closed causal loop, tanpa titik penciptaan pertama; bukan salinan atau duplikasi. Kekuatan tersebut kembali ke Bumi sebagai bagian loop.
 - Mekanisme loop belum ditentukan. Jangan mengarang asal-usul atau mengubah CANON.
-- MMORPG buatan LEAX dan kesamaannya dengan Avarra tetap misteri terpisah; keterlibatannya dalam loop belum ditetapkan.
+- MMORPG buatan LEAX dan kesamaannya dengan Avarran tetap misteri terpisah; keterlibatannya dalam loop belum ditetapkan.
 - Catatan lintas proyek yang bersesuaian disimpan di repository *The Dancing Demon* dan berstatus NON-CANON.
 
 ## Character Interests — Update Kreator
@@ -176,10 +176,10 @@
 - Draft saat ini mencapai 51 chapter. Jumlah akhir chapter belum ditetapkan.
 
 
-## Creator Update — LEAX's MMORPG and Avarra (2026-11-30)
+## Creator Update — LEAX's MMORPG and Avarran (2026-11-30)
 - Fakta kreator: LEAX membuat sebuah MMORPG dengan prinsip fair-play; tidak ada top-up/pay-to-win untuk membeli kekuatan atau keunggulan progresi.
 - Pemain harus menjadi lebih kuat melalui eksplorasi dan usaha bermain.
-- Fakta kreator: nama dunia game tersebut adalah Avarra, dan dunia game sama persis dengan dunia Avarra yang sebenarnya.
-- Alasan, mekanisme, kronologi, dan hubungan antara game dengan Avarra nyata belum ditetapkan.
-- Dokumen pengembangan dibuat: `02-WORLD/AVARRA-MMO-PROJECT.md`. Prinsip fair-play dicatat sebagai fakta; opsi resonansi lintas dunia, penciptaan melalui IMAGINATION, dan hubungan lintas waktu dicatat sebagai hipotesis/proposal, bukan canon.
-- Profil `01-CHARACTERS/LEAX.md` diperbarui dengan fakta MMORPG dan Avarra.
+- Fakta kreator: nama dunia game tersebut adalah Avarran, dan dunia game sama persis dengan dunia Avarran yang sebenarnya.
+- Alasan, mekanisme, kronologi, dan hubungan antara game dengan Avarran nyata belum ditetapkan.
+- Dokumen pengembangan dibuat: `02-WORLD/AVARRAN-MMO-PROJECT.md`. Prinsip fair-play dicatat sebagai fakta; opsi resonansi lintas dunia, penciptaan melalui IMAGINATION, dan hubungan lintas waktu dicatat sebagai hipotesis/proposal, bukan canon.
+- Profil `01-CHARACTERS/LEAX.md` diperbarui dengan fakta MMORPG dan Avarran.
