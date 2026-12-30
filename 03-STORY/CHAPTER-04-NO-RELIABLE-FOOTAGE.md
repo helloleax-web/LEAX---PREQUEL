@@ -1,239 +1,157 @@
 # Chapter 04 — No Reliable Footage
 
-Pukul 21.38.
+Jam 21.38 gue masih di tengah kamar.
 
-Internet sedang tidak baik-baik saja. Bukan karena koneksi lambat, bukan karena server game gangguan, bukan juga karena seseorang mengunggah spoiler episode anime terbaru.
+Video parkiran itu gue putar sekali lagi. Lampunya kedip, pintunya diam. Enggak ada yang keluar. Gue simpan videonya, terus duduk lagi. Perut gue bunyi, tapi gue belum jadi ke dapur.
 
-Kali ini semua orang membicarakan hal yang sama. Monster. Pintu aneh. Ledakan. Tank. Dan video berdurasi tujuh detik yang memperlihatkan sesuatu berlari melewati kamera sebelum layar berubah hitam.
+Di bawah video itu sudah ada video lain. Judulnya bilang monster kebal peluru. Gue klik, soalnya gue memang gampang kepancing judul begitu.
 
-LEAX duduk di depan monitor dengan beberapa tab terbuka — siaran berita di satu layar, video warga di layar lain, ponselnya terus bergetar di samping keyboard.
+Makhluknya berdiri di tengah jalan. Ada orang nembak dari luar gambar. Makhluknya enggak gerak.
 
-Ia membuka satu unggahan.
+Gue putar lagi. Terus buka video yang katanya sudut lain.
 
-**BUKTI MONSTER KEBAL PELURU!**
+Di kanan gambar ada papan iklan. Papan yang sama, tapi tulisannya beda.
 
-Video itu memperlihatkan makhluk tinggi berwarna gelap berdiri di tengah jalan. Seseorang menembakkan sesuatu ke arahnya. Makhluk itu tidak bergerak.
+Gue diam sebentar. Terus gue cari gambarnya.
 
-LEAX memutar video itu, lalu memutarnya lagi. Ia membuka unggahan lain yang menampilkan video serupa dari sudut berbeda.
+Ternyata potongan film pendek lama. Sudah diupload bertahun-tahun lalu, cuma dipotong bagian makhluknya doang.
 
-"Lah."
+Gue tutup tabnya.
 
-Ia memperbesar gambar. Di sudut kanan ada papan iklan yang sama — tetapi tulisan pada papan itu berubah di antara dua video. LEAX membuka pencarian gambar dan menemukan sumber video pertama: rekaman itu ternyata berasal dari film pendek yang diunggah beberapa tahun sebelumnya.
+Video berikutnya makhluk gede berkepala mirip tengkorak. Keterangannya bilang monster kedua muncul di pusat kota. Gue baca komentar paling atas, ada orang nunjukin kalau itu video lokasi pertama yang dibalik kiri-kanan terus dipotong.
 
-Ia menatap layar dua detik. "Monster-nya udah punya karier sebelum dungeon muncul."
+Gue perhatiin. Iya juga. Tiang di belakangnya kebalik posisinya.
 
-Ia menutup tab itu. Unggahan berikutnya menampilkan makhluk bertubuh besar berkepala menyerupai tengkorak, berjudul:
+Dalam sejam isinya begitu semua. Potongan film, rekaman game, video lama dikasih judul baru. Ada juga suara berita palsu, dibikin mirip saluran resmi, tapi pengucapannya aneh di beberapa kata.
 
-**MONSTER KEDUA MUNCUL DI PUSAT KOTA.**
+Yang bikin capek, enggak semuanya gampang kelihatan palsu.
 
-LEAX memeriksa komentarnya. Seseorang menunjukkan bahwa video itu sebenarnya direkam di lokasi pertama, hanya dibalik secara horizontal dan dipotong.
+Ada video asli, tapi keterangannya salah lokasi. Ada video lokasi lain dibilang kejadian yang sama. Ada yang dipotong pas sebelum bagian pentingnya, jadi orang cuma lihat petugas lari.
 
-"Usaha banget." Ia mengambil camilan. "Kalau niatnya bikin hoaks, minimal jangan malas."
+Satu video itu rame banget. Petugas lari ninggalin lokasi, katanya warga ditinggalin.
 
----
+Gue cari rekaman lain dari kamera berbeda. Petugas yang sama ternyata lagi narik warga yang jatuh ke tempat aman. Bagian itu enggak masuk di video pertama.
 
-Dalam satu jam, jumlah video palsu bertambah. Ada hasil editan, cuplikan film, rekaman game, animasi komputer, dan video lama yang diberi judul baru. Sebagian bahkan memakai suara berita palsu yang dibuat seolah berasal dari saluran resmi.
+Komentarnya sudah telanjur berantem. Ada yang marah ke pemerintah, ada yang nyuruh lihat video lengkapnya, ada yang nanya video lengkapnya mana, dijawab cari sendiri.
 
-Masalahnya, tidak semua rekaman palsu terlihat jelas. Ada video yang benar-benar memperlihatkan kejadian di lapangan, tetapi diberi keterangan salah. Ada rekaman dari lokasi berbeda yang diklaim sebagai kejadian yang sama. Ada pula video asli yang dipotong tepat sebelum bagian penting terjadi.
+Gue keluar dari komentar itu. Mata gue sudah perih lihat layar terus.
 
-Sebuah akun mengunggah video petugas berlari meninggalkan lokasi, berketerangan:
+Terus iklan lewat.
 
-**APARAT MELARIKAN DIRI, WARGA DITINGGALKAN.**
+Paket survival dungeon. Helm proyek, rompi tebal, masker, tongkat logam. Harganya hampir kayak laptop bekas. Keterangannya bilang sudah terbukti melindungi dari serangan monster.
 
-LEAX menemukan rekaman lain dari kamera berbeda. Petugas yang sama ternyata sedang menarik seorang warga yang terjatuh ke area perlindungan.
+Gue buka halamannya. Deskripsinya panjang, banyak istilah yang kedengaran meyakinkan. Ada foto sertifikat, buram. Di bawahnya ada garansi keamanan seratus persen.
 
-Ia membuka kolom komentar.
+Di bagian tanya-jawab ada yang nanya bisa nahan peluru atau enggak. Penjualnya jawab ketahanan tingkat tinggi.
 
-*Pemerintah pengecut.*
+Ada yang nanya bisa nahan monster atau enggak. Dijawab sudah terbukti.
 
-*Petugasnya kabur semua.*
+Ada yang nanya buktinya mana. Dijawab silakan DM admin.
 
-*Lihat video lengkapnya dulu.*
+Gue lihat jawaban itu agak lama.
 
-*Video lengkapnya mana?*
+Di bawahnya ada penjual lain. Jimat anti-monster. Air suci botol plastik. Tiket tempat perlindungan rahasia, lokasinya enggak disebut. Terus kelas daring cara membunuh monster dalam tiga menit. Harganya mahal, materinya belum tersedia, testimoninya tiga akun yang baru dibuat hari ini.
 
-*Ya cari sendiri.*
+Gue tutup semuanya.
 
-LEAX menghela napas. "Internet itu tempat yang luar biasa." Ia menggigit camilannya. "Luar biasa melelahkan."
+Jam 23.06 gue nemu utas yang beda.
 
----
+Penulisnya enggak bilang tahu asal monster. Enggak jualan apa-apa juga. Dia cuma minta orang kirim rekaman asli, pakai waktu dan lokasi kalau tahu, dan jangan edit file-nya sebelum dikirim.
 
-Sebuah iklan muncul di antara unggahan.
+Gue baca sampai bawah.
 
-**PAKET SURVIVAL DUNGEON — TERBUKTI MELINDUNGI DARI SERANGAN MONSTER.**
+Akunnya nyambung ke kelompok peneliti independen yang lagi ngumpulin bukti insiden. Permintaannya sederhana. Simpan file asli kalau masih ada. Jangan potong awal atau akhir rekaman. Tulis kapan dan dari mana video didapat. Pisahkan yang kelihatan dari yang cuma diduga. Terus jangan dekati pintu buat dapat rekaman tambahan.
 
-Gambarnya memperlihatkan helm proyek, rompi tebal, masker, dan tongkat logam, ditata seperti perlengkapan militer. Harganya hampir setara laptop bekas.
+Yang terakhir itu gue baca dua kali. Soalnya dari tadi gue lihat orang malah makin dekat.
 
-LEAX mengangkat alis. "Paket survival apaan?"
+Di utas itu mereka juga nunjukin cara mereka kerja. Rekaman yang masuk dipisah jadi terkonfirmasi, belum terverifikasi, sama palsu atau salah konteks. Terus ada satu kategori lagi, belum tahu, buat yang enggak masuk tiga-tiganya.
 
-Ia membuka halaman penjual. Deskripsinya panjang, penuh istilah teknis yang terdengar meyakinkan, foto sertifikat yang tidak jelas, dan klaim bahwa bahan rompinya telah diuji terhadap serangan makhluk dari dimensi lain. Di bagian bawah tertulis:
+Gue buka folder yang tadi gue bikin. Isinya sudah puluhan file. Sebagian gue tahu sumbernya, sebagian cuma repost, sebagian lagi gue enggak tahu siapa yang pertama upload.
 
-**GARANSI KEAMANAN 100%.**
+Gue bikin subfolder. Yang sumbernya jelas sendiri. Repost yang sumbernya enggak ketemu sendiri. Yang palsu atau menyesatkan sendiri. Yang belum terverifikasi sendiri.
 
-LEAX tertawa pendek. "Seratus persen dari mana?"
+File-nya gue pindahin satu-satu. Lama juga ternyata. Ada file yang namanya cuma angka, gue harus buka dulu buat ingat itu video apa.
 
-Ia menggulir ke bagian pertanyaan.
+Terus gue sampai ke video parkiran tadi.
 
-*Apakah bisa menahan peluru?*
+Video itu sudah diupload banyak akun. Ada yang bilang pintunya muncul di mal, ada yang bilang gedung perkantoran, ada yang bilang itu dari negara lain. Keterangannya beda-beda, videonya sama.
 
-Penjual menjawab: *Produk ini memiliki ketahanan tingkat tinggi.*
+Gue buka versi paling panjang yang bisa gue temukan. Gue perhatiin latarnya. Lampu darurat, nomor lantai, papan petunjuk arah. Ada logo yang cuma kelihatan beberapa frame di tiang.
 
-*Apakah bisa menahan monster?*
+Gue perbesar. Gambarnya pecah, tapi logonya masih bisa gue cari.
 
-*Sudah terbukti.*
+Hasilnya ngarah ke satu gedung parkir. Masalahnya ada beberapa bangunan pakai logo mirip. Jadi belum bisa gue pastikan itu lokasi yang mana.
 
-*Buktinya mana?*
+Gue tulis catatan di file itu. Lokasi belum terkonfirmasi. Jangan disebarkan sebagai fakta.
 
-*Silakan DM admin.*
+Gue sandaran. Leher gue pegal lagi. Jam sudah lewat tengah malam, gue baru sadar.
 
-LEAX menatap layar. "Bukti ilmiah: DM admin."
+Notif berita muncul. Akun berita besar bilang semua video monster yang beredar itu manipulasi digital. Beberapa menit kemudian unggahannya dihapus. Terus muncul klarifikasi, katanya yang dimaksud cuma sebagian video.
 
-Ia membuka halaman lain. Ada penjual jimat anti-monster, air suci dalam botol plastik, sampai tiket menuju tempat perlindungan rahasia. Salah satu iklan menawarkan kelas daring berjudul:
+Akun lain sudah telanjur screenshot unggahan pertama. Keterangannya bilang media resmi mengakui semua video palsu.
 
-**CARA MEMBUNUH MONSTER DUNGEON DALAM 3 MENIT.**
+Gue lihat tiga unggahan itu bergantian.
 
-LEAX menekan halaman penjualannya. Harga kelas: mahal. Materi: belum tersedia. Testimoni: tiga akun baru dibuat hari itu.
+Siaran berita di tab sebelah lagi bacain pernyataan pihak berwenang. Masyarakat diminta enggak menyebarkan rekaman yang belum terverifikasi. Info lokasi dan evakuasi lewat saluran resmi. Laporan pintu baru diminta kirim lewat jalur pengaduan.
 
-Ia menutup halaman. "Kalau bisa bunuh monster tiga menit, kenapa nggak bantu yang di berita?"
+Tapi pertanyaan yang orang tanya belum kejawab juga. Pintunya ada berapa. Semuanya ngarah ke tempat yang sama atau enggak. Makhluk yang keluar jenisnya sama atau beda. Ada cara menghentikan mereka atau enggak.
 
-Ia kembali ke daftar video.
+Di komentar, orang-orang sudah jawab sendiri-sendiri. Yakin banget lagi jawabnya.
 
----
+Jam 00.17 ada unggahan baru soal kelemahan monster.
 
-Di tempat lain, sebuah ruang kerja sementara dipenuhi monitor dan laptop. Beberapa peneliti, analis, dan relawan mengumpulkan rekaman dari berbagai sumber. Mereka tidak punya akses ke seluruh data resmi; sebagian besar materi berasal dari warga, kamera jalan, siaran berita, dan unggahan media sosial.
+Videonya orang ngelempar benda kecil ke layar yang lagi nampilin gambar monster. Bendanya mantul dari monitor. Naratornya bilang monster lemah sama logam tertentu.
 
-Seorang perempuan memeriksa daftar file. "Yang ini waktu unggahnya berbeda, tapi gambar awalnya identik."
+Gue putar sekali lagi, memastikan gue enggak salah lihat.
 
-Pria di sebelahnya mendekat. "Duplikat?"
+Enggak salah. Itu monitor.
 
-"Belum tentu. Bisa jadi salinan dari sumber yang sama. Kita perlu file aslinya."
+Gue ketawa dikit. Terus berhenti, soalnya di tab sebelah siaran evakuasinya masih jalan.
 
-"Pemiliknya bisa dihubungi?"
+Pesan masuk dari akun peneliti tadi.
 
-"Sudah. Dia cuma punya versi yang diunduh dari grup pesan."
+Mereka bilang lihat beberapa arsip yang gue kumpulin. Mereka nanya gue bersedia bagi salinan rekaman sama sumber yang ada atau enggak. Mereka lagi nyusun katalog bukti.
 
-Pria itu mengusap wajah. "Berarti kita belum punya sumber pertama."
+Gue baca pesan itu, terus lihat folder gue.
 
-Di layar lain, seorang analis membandingkan dua rekaman. Ia menandai bagian yang memperlihatkan kendaraan yang sama, lalu mencocokkan posisi lampu jalan dan bangunan di latar belakang.
+Banyak file di situ yang sumber awalnya belum ketemu. Gue enggak mau kirim semuanya terus dianggap benar semua.
 
-"Ini kemungkinan lokasi yang sama. Tapi waktunya belum pasti."
+Gue balas. Bisa, tapi beberapa file cuma repost dan sumber awalnya belum ketemu. Gue pisahin biar enggak kecampur.
 
-"Kenapa?"
+Balasannya cepat. Itu justru membantu, katanya. Kirim yang sumbernya jelas dulu.
 
-"Bayangan dan kondisi jalan tidak cocok dengan keterangan unggahan."
+Gue kirim beberapa file yang asal unggahan dan konteksnya paling lengkap. Enggak pakai teori. Gue juga enggak bilang gue paham monsternya. Cuma rekaman sama catatan yang gue punya.
 
-Mereka bekerja tanpa banyak bicara. Seseorang menempelkan kertas besar di dinding:
+Habis itu gue tambahin catatan di folder utama.
 
-**JANGAN MENYIMPULKAN SEBELUM MEMERIKSA SUMBER.**
+Jangan percaya judul video.
 
-Di bawahnya ada tiga kolom: TERKONFIRMASI, BELUM TERVERIFIKASI, dan PALSU / SALAH KONTEKS.
+Gue lihat kalimat itu sebentar. Terus gue tambahin di bawahnya, termasuk punya gue sendiri nanti.
 
-Seorang relawan menambahkan kolom keempat: **BELUM TAHU.**
+Di luar ada sirene lewat, jauh. Berita masih nayangin perkembangan insiden. Beberapa wilayah keluarin peringatan buat hindari area tertentu.
 
-Perempuan yang memimpin pemeriksaan melihatnya. "Kenapa tambah satu?"
+Gue tutup sebagian tab. Akhirnya gue ambil makanan beneran.
 
-"Karena banyak yang nggak masuk tiga kategori tadi."
+Baru satu suapan, HP gue bunyi lagi.
 
-Ia mengangguk. "Pakai."
+Video baru dari akun warga. Gedung parkir yang sama kayak video pintu kedua. Kameranya ngarah ke ujung lorong.
 
----
+Pintu kembarnya terbuka. Enggak ada orang di sekitarnya.
 
-Pukul 23.06.
+Terus ada yang bergerak di balik ambang pintu.
 
-LEAX menemukan sebuah utas yang berbeda dari unggahan lain. Penulisnya tidak mengklaim tahu asal monster, tidak menjual alat pelindung, tidak menyebut teori dimensi atau kutukan. Ia hanya meminta orang-orang mengirim rekaman asli, menyertakan waktu dan lokasi jika diketahui, serta tidak mengedit file sebelum dikirim.
+Kameranya maju dikit. Sosok kecil merangkak keluar.
 
-LEAX membaca utas itu sampai selesai. "Hmm. Ini baru."
+Bukan yang tinggi kayak rekaman pertama. Bentuknya beda. Badannya rendah, geraknya pakai tangan sama kaki.
 
-Ia membuka profil pengunggahnya. Akun itu terhubung dengan kelompok peneliti independen yang sedang mengumpulkan bukti insiden. Mereka meminta beberapa hal sederhana: simpan file asli jika masih tersedia; jangan memotong bagian awal atau akhir rekaman; sertakan informasi kapan dan dari mana video diperoleh; pisahkan apa yang terlihat dari apa yang diduga; dan jangan mendekati Threshold untuk mendapatkan rekaman tambahan.
+Makanan gue turunin lagi.
 
-LEAX mengangguk. "Bagus. Nomor lima terutama."
+Video berhenti sebelum makhluk itu kelihatan jelas.
 
-Ia membuka folder **THRESHOLD — INCIDENT 001**. Di dalamnya sudah ada puluhan file — beberapa sumbernya jelas, beberapa hanya salinan, sebagian lain tidak diketahui siapa yang pertama mengunggahnya. Ia mulai membuat subfolder: **ORIGINAL / SOURCE KNOWN**, **REPOST / SOURCE UNKNOWN**, **FALSE OR MISLEADING**, **UNVERIFIED**. File dipindahkan satu per satu.
+Gue buka folder arsip, bikin subfolder baru. Gue kasih nama insiden kedua, tapi pakai tanda tanya di belakangnya.
 
-Kemudian ia menemukan video pintu kedua di lorong parkir bawah tanah. Video itu sudah diunggah banyak akun: ada yang bilang pintunya muncul di pusat perbelanjaan, ada yang menyebut gedung perkantoran, ada yang bilang berasal dari negara lain.
+Soalnya gue belum tahu itu beneran insiden terpisah atau bukan. Makhluknya beda jenis atau bukan. Rekamannya asli atau bukan.
 
-LEAX membuka versi terpanjang yang bisa ditemukan dan memperhatikan detail latar belakangnya. Lampu darurat. Nomor lantai. Papan petunjuk arah. Sebuah logo yang hanya terlihat beberapa frame.
-
-Ia memperbesar gambar. "Sebentar."
-
-Ia mencari logo itu. Hasilnya mengarah ke sebuah gedung parkir, tetapi belum cukup untuk memastikan lokasi — ada beberapa bangunan dengan logo serupa. LEAX menyimpan catatan:
-
-**Lokasi belum terkonfirmasi. Jangan disebarkan sebagai fakta.**
-
-Ia bersandar. "Wah. Gue sekarang jadi admin investigasi." Ia melihat jam. "Belum digaji pula."
-
----
-
-Sebuah notifikasi muncul. Akun berita besar mengunggah pernyataan bahwa semua video monster yang beredar merupakan manipulasi digital. Beberapa menit kemudian pernyataan itu dihapus. Lalu muncul klarifikasi bahwa mereka hanya merujuk pada sebagian video. Kemudian akun lain mengunggah tangkapan layar pernyataan pertama, berjudul:
-
-**MEDIA RESMI AKHIRNYA MENGAKUI SEMUA VIDEO PALSU.**
-
-LEAX menatap layar. "Ini udah kayak main telepon rusak, tapi semua orang pakai megafon."
-
-Ia membuka siaran berita. Pembawa acara membacakan pernyataan pihak berwenang: masyarakat diminta tidak menyebarkan rekaman yang belum terverifikasi, informasi lokasi dan evakuasi akan disampaikan lewat saluran resmi, dan laporan Threshold baru diminta dikirim lewat jalur pengaduan yang disediakan.
-
-Namun saluran resmi pun belum mampu menjawab semua pertanyaan. Berapa banyak pintu yang muncul? Apakah semuanya mengarah ke tempat yang sama? Apakah makhluk yang keluar jenisnya berbeda-beda? Apakah ada cara menghentikan mereka?
-
-Belum ada jawaban pasti. Dan kekosongan informasi itu segera diisi orang-orang yang mengaku punya jawaban.
-
----
-
-Pukul 00.17.
-
-LEAX membuka unggahan baru.
-
-**RAHASIA KELEMAHAN MONSTER TERUNGKAP.**
-
-Video itu memperlihatkan seseorang melempar benda kecil ke arah layar yang menampilkan gambar monster. Benda itu memantul dari monitor. Naratornya berkata monster punya kelemahan terhadap logam tertentu.
-
-LEAX diam. Ia memutar video itu sekali lagi, kemudian menutupnya.
-
-"Bang, itu monitor."
-
-Ia tertawa sampai bahunya bergerak. Untuk beberapa detik, rasa tegang malam itu sedikit berkurang.
-
-Lalu sebuah pesan masuk dari akun yang sebelumnya ia temukan: *Kami melihat beberapa arsip yang Anda kumpulkan. Apakah Anda bersedia membagikan salinan rekaman beserta sumber yang tersedia? Kami sedang menyusun katalog bukti.*
-
-LEAX membaca pesan itu. Ia melihat folder yang sudah dibuatnya. Banyak rekaman, tetapi ia tidak ingin mengirim file yang belum jelas asal-usulnya seolah semuanya benar.
-
-Ia membalas: *Bisa. Tapi beberapa file cuma repost dan sumber awalnya belum ketemu. Gue pisahin biar nggak kecampur.*
-
-Balasan datang beberapa saat kemudian: *Itu justru membantu. Kirim yang sumbernya jelas terlebih dahulu.*
-
-LEAX mengirim beberapa file yang asal unggahan dan konteksnya paling lengkap. Tidak ada teori. Tidak ada klaim ia memahami monster. Hanya rekaman dan catatan.
-
-Setelah selesai, ia menambahkan catatan pada folder utama:
-
-**JANGAN PERCAYA JUDUL VIDEO.**
-
-Ia memandang kalimat itu, lalu menambahkan:
-
-**TERMASUK PUNYA GUE SENDIRI NANTI.**
-
----
-
-Malam semakin larut. Di luar, sirene masih terdengar sesekali dari kejauhan. Berita terus menayangkan perkembangan insiden, dan beberapa wilayah mengeluarkan peringatan untuk menghindari area tertentu.
-
-LEAX menutup sebagian tab. Ia akhirnya mengambil makanan.
-
-Baru satu suapan, ponselnya berbunyi lagi. Sebuah video baru muncul dari akun warga — rekamannya berasal dari gedung parkir yang sama dengan video pintu kedua. Kali ini kamera mengarah ke ujung lorong.
-
-Pintu itu terbuka. Tidak ada orang di sekitarnya.
-
-Lalu sesuatu bergerak di balik ambang. Kamera mendekat sedikit. Sosok kecil merangkak keluar.
-
-Bukan sosok tinggi yang terlihat di rekaman pertama. Bentuknya berbeda.
-
-LEAX menurunkan makanannya. "...Oke. Yang ini beda."
-
-Video berhenti sebelum makhluk itu terlihat jelas. Ia membuka folder arsip, lalu membuat subfolder baru:
-
-**THRESHOLD — INCIDENT 002?**
-
-Tanda tanya itu sengaja ia tulis. Ia belum tahu apakah pintu tersebut benar-benar insiden terpisah, apakah makhluk itu berbeda jenis, apakah rekaman itu asli.
-
-Untuk pertama kalinya malam itu, LEAX merasa ia tidak sedang menonton satu kejadian aneh. Ia sedang menyaksikan awal dari sesuatu yang jauh lebih besar.
-
-Dan internet, dengan segala kebisingannya, belum siap menghadapinya.
+Tanda tanyanya gue biarin di situ.
 
 **Bersambung.**
