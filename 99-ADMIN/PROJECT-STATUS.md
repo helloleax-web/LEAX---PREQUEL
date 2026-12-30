@@ -209,3 +209,7 @@
 
 ## Latest Progress — 2026-12-30 (profil awakened)
 - Profil lima awakened pertama ditambahkan di `01-CHARACTERS/AWAKENED-PROFILES.md`; nama final: hanya LEAX yang orang Indonesia; Mara Voss (Belanda), Arjun Mehta (India), Rafael Duarte (Brasil), Hikari Amane (Jepang), Elias Grant (Kanada).
+
+## Latest Progress — 2026-12-30 (revisi light novel)
+- Seluruh chapter (01-73) dan 5 interlude di `03-STORY/` telah direvisi ke gaya light novel.
+- Nama para awakened telah dibuat konsisten di seluruh chapter.
