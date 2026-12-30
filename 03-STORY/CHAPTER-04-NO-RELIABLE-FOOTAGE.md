@@ -108,9 +108,15 @@ Enggak salah. Itu monitor.
 
 Gue ketawa dikit. Terus berhenti, soalnya di tab sebelah siaran evakuasinya masih jalan.
 
-Pesan masuk dari akun peneliti tadi.
+Malam itu enggak ada yang menghubungi gue. Gue juga enggak menghubungi siapa-siapa. Foldernya gue rapikan, catatannya gue tulis, terus gue tidur pas matahari sudah naik.
 
-Mereka bilang lihat beberapa arsip yang gue kumpulin. Mereka nanya gue bersedia bagi salinan rekaman sama sumber yang ada atau enggak. Mereka lagi nyusun katalog bukti.
+Besoknya gue lanjut lagi. Besoknya lagi juga.
+
+Folder itu makin gede. Gue mulai taruh daftar isinya di utas peneliti tadi, bukan file-nya, cuma daftar mana yang sumbernya jelas, mana yang repost, mana yang palsu. Awalnya enggak ada yang peduli. Terus ada yang nanya video tertentu. Gue jawab pakai catatan yang sudah gue punya. Ada yang membagikan daftar itu ke tempat lain. Beberapa hari begitu, orang mulai nanya ke gue dulu sebelum menyebarkan video baru. Aneh rasanya. Gue cuma orang yang rajin bikin folder.
+
+Baru sesudah itu pesan dari akun peneliti masuk.
+
+Mereka bilang lihat daftar arsip yang gue bagikan. Mereka nanya gue bersedia bagi salinan rekaman sama sumber yang ada atau enggak. Mereka lagi nyusun katalog bukti.
 
 Gue baca pesan itu, terus lihat folder gue.
 
@@ -118,7 +124,7 @@ Banyak file di situ yang sumber awalnya belum ketemu. Gue enggak mau kirim semua
 
 Gue balas. Bisa, tapi beberapa file cuma repost dan sumber awalnya belum ketemu. Gue pisahin biar enggak kecampur.
 
-Balasannya cepat. Itu justru membantu, katanya. Kirim yang sumbernya jelas dulu.
+Balasannya datang besoknya. Itu justru membantu, katanya. Kirim yang sumbernya jelas dulu.
 
 Gue kirim beberapa file yang asal unggahan dan konteksnya paling lengkap. Enggak pakai teori. Gue juga enggak bilang gue paham monsternya. Cuma rekaman sama catatan yang gue punya.
 
@@ -128,9 +134,7 @@ Jangan percaya judul video.
 
 Gue lihat kalimat itu sebentar. Terus gue tambahin di bawahnya, termasuk punya gue sendiri nanti.
 
-Di luar ada sirene lewat, jauh. Berita masih nayangin perkembangan insiden. Beberapa wilayah keluarin peringatan buat hindari area tertentu.
-
-Gue tutup sebagian tab. Akhirnya gue ambil makanan beneran.
+Malamnya gue tutup sebagian tab. Akhirnya gue ambil makanan beneran.
 
 Baru satu suapan, HP gue bunyi lagi.
 
