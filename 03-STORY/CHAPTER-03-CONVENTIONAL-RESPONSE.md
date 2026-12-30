@@ -1,221 +1,133 @@
 # Chapter 03 — Conventional Response
 
-Pukul 20.14.
+Jam 20.14 gue masih lihat gambar yang sama.
 
-Video itu sudah diunggah ulang ratusan kali. Versi pertama berdurasi sebelas detik. Versi kedua diberi musik horor. Versi ketiga diperlambat sampai sosok di balik pintu terlihat seperti sedang melakukan gerakan tari kontemporer. Versi keempat bertuliskan:
+HP gue sudah dicas. Gambarnya gue pause dari tadi, jadi tiap gue buka HP yang muncul ya itu lagi. Sesuatu di celah pintu, kepalanya nengok ke kamera.
 
-**JANGAN NONTON SENDIRIAN JAM 3 PAGI.**
+Gue geser ke bawah. Video itu sudah diupload ulang entah berapa kali. Ada yang dikasih musik horor. Ada yang diperlambat, jadi gerakannya kelihatan aneh.
 
-Padahal saat itu bahkan belum jam sembilan malam.
+Gue buka yang paling jernih. Itu juga masih buram sih.
 
-LEAX menatap layar. "Algoritma memang tidak mengenal waktu."
+Badannya kurus. Lengannya kepanjangan, tangannya hampir sampai lutut. Bahunya miring sebelah. Kepalanya ngadep kamera, tapi mukanya enggak kelihatan. Bukan ketutup bayangan, memang enggak ada yang bisa gue lihat di situ.
 
-Ia membuka video asli yang berhasil disimpan seseorang sebelum siaran langsung terputus. Gambarnya masih buram. Sosok di balik pintu tampak kurus, lengannya terlalu panjang, bahunya miring. Kepalanya menghadap kamera, tetapi wajahnya tidak terlihat jelas.
+Terus dia gerak.
 
-Lalu sosok itu bergerak. Bukan berjalan keluar — ia seperti jatuh ke depan, kemudian mendadak sudah berada di luar ambang.
+Bukan jalan keluar. Badannya kayak jatuh ke depan, terus tahu-tahu sudah di luar pintu. Gue mundurin. Putar lagi. Tetap sama. Satu gambar dia masih di celah, gambar berikutnya sudah di rumput.
 
-Kamera berguncang. Orang yang merekam mengumpat. Video berakhir.
+Mungkin videonya kepotong di tengah. Mungkin memang geraknya begitu.
 
-LEAX memutar ulang. Sekali. Dua kali. Tiga kali.
+Gue buka komentar, kebiasaan jelek.
 
-"Gerakannya patah-patah. Entah rekamannya rusak atau memang begitu."
+Ada yang bilang itu orang pakai kostum. Di bawahnya ada yang nanya tulangnya dari mana kalau orang. Ada yang bilang CGI.
 
-Ia membuka komentar.
+Gue hampir ketawa. Hampir.
 
-*Itu orang pakai kostum.*
+Notif berita lokal muncul di atas layar. Gue klik.
 
-*Kalau orang, tulangnya dari mana?*
+Lokasinya sudah beda dari live tadi. Warga sudah disuruh menjauh, pembatasnya sekarang berlapis, ada mobil polisi, ada ambulans parkir di jalan masuk. Orang-orang yang tadi foto-foto sudah enggak ada. Atau sudah disuruh pergi, entahlah.
 
-*CGI.*
+Kamera berita ngarah ke jalan. Di ujungnya sesuatu itu berdiri membelakangi kamera. Badannya bungkuk dikit. Tangannya menggantung sampai dekat tanah.
 
-*Kalau CGI, siapa yang bayar? Gue mau ikut.*
+Reporternya ngomong cepat banget, gue cuma nangkep sebagian. Pihak berwenang minta masyarakat tidak mendekati lokasi. Belum dapat dipastikan apakah makhluk dalam rekaman merupakan—
 
-LEAX mengangguk pelan. "Pertanyaan ekonomi yang valid."
+Terus reporter di lapangan teriak.
 
-Notifikasi baru muncul: sebuah siaran berita lokal mulai menayangkan kejadian itu. Ia mengecilkan jendela game dan membuka siarannya.
+"Makhluk tersebut bergerak!"
 
----
+Kameranya goyang. Sesuatu itu lari ke arah deretan kendaraan yang nutup jalan. Cepat. Gue sampai majuin badan, kayak itu ngebantu lihat.
 
-Di lokasi, keadaan sudah berubah. Area yang sebelumnya dipenuhi warga kini ditutup pembatas berlapis. Kendaraan darurat memenuhi jalan masuk. Polisi mengarahkan warga menjauh, sementara petugas medis menyiapkan area triase di tempat yang relatif aman.
+Polisi teriak-teriak nyuruh mundur. Ada yang angkat senjata. Ada suara orang bilang jangan tembak dulu, tapi kalimatnya enggak selesai.
 
-Tidak ada lagi yang meminta foto bersama pintu. Setidaknya, tidak di depan petugas.
+Tembakan pertama bunyi.
 
-Sebuah kendaraan taktis berhenti di belakang barisan polisi. Personel bersenjata turun dan mengambil posisi. Komandan lapangan menerima laporan singkat dari petugas yang lebih dulu berada di sana.
+Gue kaget, HP gue hampir jatuh. Suaranya keras banget dari speaker HP, padahal volume gue enggak gede-gede amat.
 
-"Objek keluar dari ambang sekitar beberapa menit lalu. Bentuk menyerupai manusia, tetapi belum teridentifikasi. Ada korban. Jarak aman belum dapat dipastikan."
+Sesuatu itu kena. Badannya kesenggol ke samping dikit. Terus dia lanjut gerak.
 
-"Apakah sudah ada tembakan?"
+Tembakan lagi. Banyak. Gue enggak hitung, enggak sempat. Dia tetap jalan di tengah suara itu, terus nabrak kendaraan taktis yang parkir di jalan. Kendaraannya geser. Bukan goyang doang, geser beneran, rodanya sampai miring.
 
-"Belum. Kami menunggu identifikasi ancaman."
+Kamera berita hilang fokus. Reporternya teriak lagi nyuruh warga menjauh, diulang dua kali, suaranya sudah enggak rapi.
 
-Komandan itu melihat ke arah jalan. Di ujung area, sosok tadi berdiri membelakangi mereka. Tubuhnya sedikit membungkuk, kedua tangannya menggantung hampir menyentuh tanah. Ia tidak tampak seperti manusia yang sedang berdiri, melainkan sesuatu yang sedang berusaha meniru cara manusia berdiri.
+Gue kecilin volume. Bukan karena enggak mau dengar. Tangan gue aja yang gerak sendiri.
 
-"Peringatkan semua personel. Jangan mendekat tanpa perintah."
+Di layar ada orang lari sambil gendong anak. Ada petugas narik temannya yang jatuh. Barisan polisi yang tadi rapi mulai pecah, orang-orang mundur ke arah yang beda-beda.
 
-Radio mengeluarkan suara statis.
+Gue diam lihat itu semua. Enggak ngomong apa-apa. Biasanya gue ngomong sendiri kalau lihat video. Kali ini enggak keluar.
 
-Seorang petugas medis berlari membawa tandu. Di belakangnya, dua orang membantu seorang warga yang kakinya terluka. Wajah mereka pucat. Salah satu terus mengulang kalimat yang sama.
+Terus ada suara kendaraan berat dari jalan utama.
 
-"Dia tadi ada di belakang kami. Tadi ada di belakang kami."
+Tank.
 
-Petugas medis mencoba menenangkannya. "Sekarang Anda sudah di sini. Lihat saya. Tarik napas."
+Gue baca tulisan di bawah layar buat mastiin gue enggak salah lihat. Iya, tank. Beneran tank masuk ke lahan kosong dekat rumah orang, malam-malam, karena ada sesuatu keluar dari pintu.
 
-Di kejauhan, makhluk itu mengangkat kepalanya.
+Tanknya berhenti agak jauh. Larasnya ngarah ke sesuatu itu, yang sekarang lagi gerak di antara kendaraan yang rusak.
 
-Lalu berbalik.
+Gue tahan napas. Enggak sengaja.
 
----
+Tembakannya bunyi. Kamera berita sampai goyang, debu naik nutupin gambar. Orang-orang di dekat lokasi pada nunduk.
 
-LEAX berhenti mengunyah. "Waduh. Dia lihat ke sana."
+Debunya turun pelan-pelan.
 
-Siaran berita berganti ke kamera jarak jauh. Pembawa berita berbicara cepat, berusaha menyampaikan informasi yang belum sepenuhnya terverifikasi.
+Sesuatu itu masih berdiri.
 
-"Pihak berwenang meminta masyarakat untuk tidak mendekati lokasi. Kami belum dapat memastikan apakah makhluk yang terlihat dalam rekaman merupakan bagian dari insiden yang sama—"
+Gue zoom layar pakai dua jari. Gambarnya pecah, tapi dia masih di situ. Enggak jatuh. Enggak kelihatan luka juga, walaupun dari jauh begini gue memang enggak bisa lihat apa-apa.
 
-Siaran terpotong suara reporter di lapangan. "Makhluk tersebut bergerak!"
+Tanknya gerak dikit, nembak lagi.
 
-Kamera bergetar saat operator mencoba mengikuti gerakannya. Makhluk itu melesat — bukan menuju kerumunan utama, melainkan ke arah barisan kendaraan yang menutup jalan. Polisi berteriak agar semua orang mundur. Beberapa personel mengangkat senjata.
+Sama aja.
 
-"JANGAN TEMBAK SEBELUM—"
+Sesuatu itu jalan lagi, pelan sekarang, kayak tembakan tadi cuma ganggu dia sebentar. Di radio petugas ada yang teriak minta unit udara. Gue dengar samar-samar dari siaran, ketutup suara reporter.
 
-Terlambat.
+Beberapa menit kemudian ada suara pesawat lewat di atas lokasi. Kamera cuma nangkep kilatan jauh, terus asap. Gambarnya pindah-pindah, operator kameranya kayaknya bingung mau ngarah ke mana.
 
-Rentetan tembakan memecah suara malam. Makhluk itu tersentak beberapa kali, tubuhnya bergeser, tetapi tidak jatuh. Ia terus bergerak melewati asap tipis dan suara tembakan yang masih terdengar.
+Pembawa beritanya juga bingung. Dia ngomong, berhenti, ngomong lagi. "Pihak militer telah mengerahkan—kami belum mendapat konfirmasi mengenai jenis persenjataan yang digunakan. Namun berdasarkan gambar yang kami terima, objek tersebut masih—"
 
-Barisan pertama mundur.
-
-"Tidak mempan!"
-
-Tembakan berikutnya dilepaskan. Tetap tidak ada dampak yang sebanding. Makhluk itu tidak menunjukkan luka yang seharusnya menghentikan gerakannya. Ia menghantam kendaraan taktis hingga kendaraan itu terdorong menyamping.
-
-Kamera berita kehilangan fokus. Reporter berteriak, "Petugas meminta semua warga menjauh! Kami ulangi, menjauh dari lokasi!"
-
-LEAX memiringkan kepala. "...Itu harusnya kena."
-
-Ia tidak terdengar kagum. Hanya bingung.
-
-Di layar, seseorang berlari sambil membawa seorang anak. Petugas lain menarik rekannya yang terjatuh. Barisan pertahanan mulai terpecah.
-
-LEAX menurunkan volume televisi. "Ini bukan film."
-
-Untuk beberapa saat, ia hanya menonton.
-
----
-
-Tidak lama kemudian, suara kendaraan berat terdengar dari arah jalan utama. Sebuah tank memasuki area operasi.
-
-Kehadirannya membuat beberapa personel kembali mengambil posisi. Kendaraan itu berhenti pada jarak yang dianggap aman, laras meriamnya diarahkan ke makhluk yang kini bergerak di antara kendaraan-kendaraan yang rusak.
-
-Perintah diberikan. Tembakan dilepaskan.
-
-Ledakannya mengguncang kamera. Debu dan asap menutupi sebagian besar pandangan. Orang-orang di sekitar lokasi menunduk.
-
-Ketika asap mulai menipis, makhluk itu masih berdiri. Tidak ada kerusakan berarti yang terlihat.
-
-Tank mengubah posisi. Tembakan berikutnya dilepaskan.
-
-Hasilnya sama.
-
-Makhluk itu bergerak lagi. Salah satu personel terdengar berteriak lewat radio, meminta unit udara bersiap. Beberapa menit kemudian, suara mesin pesawat melintas di atas area tersebut.
-
-Siaran berita tidak mampu menangkap seluruh operasi. Kamera hanya memperlihatkan kilatan dari kejauhan, lalu gambar makhluk yang tetap bergerak di antara asap. Serangan dari udara pun tidak menghasilkan dampak yang dapat menghentikannya.
-
-Pembawa berita kehilangan susunan kalimatnya. "Pihak militer telah mengerahkan—kami belum mendapat konfirmasi mengenai jenis persenjataan yang digunakan. Namun, berdasarkan gambar yang kami terima, objek tersebut masih—"
-
-Ia berhenti. Di layar, makhluk itu menoleh ke arah kamera.
+Di layar, sesuatu itu nengok ke kamera.
 
 "Masih bergerak."
 
----
+Gue taruh HP di meja. Layarnya tetap nyala.
 
-Ponsel LEAX bergetar tanpa henti. Grup diskusi yang ia ikuti mendadak aktif.
+HP gue getar terus dari tadi sebenarnya. Grup diskusi gue rame. Gue buka, isinya huruf kapital semua.
 
-**[Grup: Malam Tanpa Tidur]**
+Ada yang nulis tank sudah turun. Ada yang nanya terus. Dijawab enggak ngaruh. Ada yang nanya tanknya rusak. Dijawab bukan, monsternya yang enggak kenapa-kenapa. Terus ada yang bilang dia baru mau tidur, dibalas ya tidur aja, dibalas lagi gimana mau tidur ada monster di berita.
 
-*Orang 1:* BRO TANK UDAH TURUN.
+Gue baca sebentar, terus balik lihat siaran.
 
-*Orang 2:* Terus?
+Komentarnya jalan cepat banget. Ada yang minta senjata lebih besar. Ada yang nyalahin petugas. Ada yang bilang makhluk itu kebal peluru karena dari dimensi lain. Yang terakhir itu belum ada buktinya, tapi dia nulisnya yakin banget.
 
-*Orang 1:* GAK NGARUH.
+Gue simpan beberapa rekaman dari sudut lain sebelum dihapus. Satu video kendaraan yang rusak. Satu lagi petugas lagi evakuasi warga. Ada rekaman kamera jalan, sesuatu itu lewat di area yang barusan kena ledakan, jalannya biasa aja.
 
-*Orang 3:* Tanknya rusak?
+Gue bikin folder baru di laptop. Namanya THRESHOLD — INCIDENT 001. Rekaman yang masih bisa gue akses gue masukin semua ke situ.
 
-*Orang 1:* BUKAN. MONSTERNYA YANG GAK KENAPA-NAPA.
+Enggak tahu buat apa. Buat jaga-jaga aja. Kalau besok internet masih ada, gue cek lagi.
 
-*Orang 4:* Gue baru mau tidur.
+Siaran berita pindah ke evakuasi. Petugas medis kerja di belakang barisan yang tersisa. Ambulans mau keluar tapi kejebak di antara kendaraan yang saling nutup jalan. Ada yang teriak jalur kanan kosong, ada yang bilang jangan, ada warga di sana. Ada yang bilang bawa pasien dulu.
 
-*Orang 2:* Ya tidur aja.
+Petugas di persimpangan ngatur lalu lintas pakai tangan. Dia berdiri di tengah jalan, gerak-gerak terus, padahal suaranya sudah enggak kedengaran sama sekali dari siaran.
 
-*Orang 4:* GIMANA MAU TIDUR ADA MONSTER DI BERITA.
+Di belakang dia, sesuatu itu gerak lagi.
 
-LEAX mengetik: *Matikan berita.* Ia berhenti sebentar, lalu menambahkan: *Tapi jangan matikan internet. Gue masih nonton.*
+Petugas itu nengok. Terus lari ke arah perlindungan.
 
-Seseorang langsung membalas: *LU MASIH BISA BERCANDA?*
+Rekaman kamera jalannya berhenti di situ, gambarnya ketutup debu. Siaran berita ganti ke studio. Pembawa beritanya ngulang peringatan resmi.
 
-LEAX mengetik lagi: *Kalau panik juga monster-nya nggak ilang.*
+Jam 21.02 pemerintah keluarin peringatan darurat. Isinya masyarakat diminta menghindari area kejadian, tidak mendekati objek menyerupai pintu, ikuti instruksi petugas. Rumah sakit sekitar lokasi diminta siap terima korban.
 
-Ia meletakkan ponsel dan kembali memperhatikan layar utama. Komentar siaran langsung berubah cepat. Ada yang meminta pemerintah mengirim senjata lebih besar. Ada yang menyalahkan petugas. Ada yang mengklaim makhluk itu kebal peluru karena berasal dari dimensi lain — belum ada bukti untuk klaim terakhir.
+Enggak ada jawaban soal sesuatu itu apa. Enggak ada juga yang jelasin kenapa tank enggak ngaruh.
 
-LEAX membaca beberapa komentar. "Orang-orang udah bikin teori padahal baru satu video."
+Gue sandaran di kursi. Leher gue pegal. Perut gue bunyi lagi, dari tadi belum makan beneran.
 
-Ia membuka tab pencarian dan menyimpan beberapa rekaman dari sudut berbeda. Satu video memperlihatkan kendaraan rusak. Video lain menunjukkan petugas mengevakuasi warga. Rekaman kamera jalan memperlihatkan makhluk itu bergerak melewati area yang sebelumnya terkena ledakan.
+Gue bangun mau ke dapur. Baru dua langkah, HP gue bunyi. Unggahan baru, bukan dari lokasi yang sama.
 
-Ia membuat folder baru.
+Gue berhenti di tengah kamar.
 
-**THRESHOLD — INCIDENT 001**
+Videonya lorong parkir bawah tanah. Lampu-lampunya kedip satu-satu, dari yang paling jauh, makin dekat ke kamera. Di ujung lorong ada pintu kembar lagi, gede, gelap, berdiri di antara tiang-tiang parkir. Mobil di sebelahnya kelihatan kecil banget.
 
-Lalu memasukkan semua rekaman yang masih bisa diakses.
+Akunnya beda. Keterangannya nyebut nama mal di kota sebelah, parkiran bawah tanahnya.
 
-"Kalau besok masih ada internet, gue cek lagi."
+Gue lihat video itu sampai selesai. Lampunya kedip terus. Pintunya enggak gerak.
 
----
-
-Di lokasi, komando operasi akhirnya mengubah prioritas. Bukan lagi menghentikan makhluk itu dengan cara apa pun, melainkan menarik warga keluar dari area dan mencegah korban bertambah.
-
-Petugas medis bekerja di bawah perlindungan personel yang tersisa. Kendaraan evakuasi diarahkan lewat jalur alternatif. Polisi menggunakan pengeras suara untuk memperingatkan warga sekitar agar tidak mendekat, tidak merekam dari jarak dekat, dan tidak mencoba kembali mengambil barang yang tertinggal.
-
-Sebuah ambulans yang hendak keluar terjebak di antara kendaraan yang saling menghalangi.
-
-"Jalur kanan kosong!"
-
-"Tidak, ada warga di sana!"
-
-"Bawa pasien dulu!"
-
-"Kalau kita maju, kita menabrak mereka!"
-
-Seorang petugas berlari ke persimpangan dan mengatur lalu lintas secara manual. Ia terus memberi isyarat meskipun suara di sekitarnya semakin kacau.
-
-Di belakangnya, makhluk itu bergerak lagi.
-
-Petugas tersebut menoleh. Ia sempat melihat bentuk tubuh yang mendekat, lalu berlari menuju perlindungan.
-
-Rekaman kamera jalan berakhir ketika gambar tertutup debu. Tidak ada yang tahu berapa lama insiden itu berlangsung setelahnya.
-
-Yang jelas, operasi evakuasi tidak berhenti.
-
----
-
-Pukul 21.02.
-
-Pemerintah mengeluarkan peringatan darurat lewat saluran resmi. Masyarakat diminta menghindari area kejadian, tidak mendekati objek menyerupai pintu, dan mengikuti instruksi petugas. Rumah sakit di sekitar lokasi diminta bersiap menerima korban. Layanan darurat membuka jalur komunikasi tambahan.
-
-Pernyataan itu tidak menjawab pertanyaan paling besar: apa sebenarnya yang keluar dari pintu tersebut? Dan mengapa senjata yang biasanya mampu menghancurkan kendaraan lapis baja tidak mampu menghentikannya?
-
-Di layar LEAX, siaran berita menampilkan rekaman tank yang melepaskan tembakan. Setelah itu, makhluk yang tetap berdiri. Pembawa berita mengulang peringatan resmi.
-
-LEAX menyandarkan punggung ke kursi. "Jadi... monster beneran."
-
-Ia melihat camilan di tangannya. "Dan gue belum makan malam."
-
-Ia berdiri, berjalan ke dapur, lalu berhenti di tengah jalan. Menoleh kembali ke monitor.
-
-Ada unggahan baru. Bukan dari lokasi yang sama.
-
-Video itu memperlihatkan pintu lain, berdiri di lorong parkir bawah tanah. Di belakangnya, lampu-lampu berkedip satu per satu. Keterangan unggahannya hanya satu kalimat:
-
-**INI BUKAN DI TEMPAT YANG TADI.**
-
-LEAX menatap layar. "...Lah. Nambah?"
+"...Lah," kata gue. "Nambah?"
 
 **Bersambung.**
