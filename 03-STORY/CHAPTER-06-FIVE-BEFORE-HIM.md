@@ -16,19 +16,17 @@ Guru mereka teriak. Dia ulurkan tangan, kayak mau nahan rak itu pakai tangan kos
 
 Rak itu enggak jatuh ke depan. Rak itu jatuh miring ke samping, nabrak dinding, terus meluncur turun pelan-pelan. Aneh banget lihatnya. Barang lain di koridor itu juga ikut geser. Botol minum gelinding ke arah yang sama. Kertas-kertas nempel ke dinding sebentar, terus jatuh.
 
-Murid yang ngerekam nanya, "Pak, Bapak barusan..."
-
-Gurunya jawab cepat. "Saya tidak tahu. Keluar dulu."
+Ada murid teriak ke gurunya. Gue enggak ngerti bahasanya. Gurunya teriak balik sambil nunjuk pintu, berkali-kali.
 
 Habis itu dia pegangan ke dinding. Mukanya pucat. Di video lain yang diambil sesudahnya, dia duduk di tangga sambil muntah ke ember. Murid-muridnya yang bawain air.
 
 Namanya Arjun Mehta. Empat puluh satu tahun, guru fisika, anaknya dua. Di pergelangan tangan kirinya ada tanda lingkaran tipis. Ada titik kecil di lingkaran itu, posisinya berubah-ubah. Gue enggak tahu itu beneran atau cuma kata orang yang ngunggah, fotonya buram.
 
-Peneliti nyebut kemampuannya gravitasi lokal. Kedengarannya rapi. Padahal di video dia sendiri enggak bisa ngatur arah jatuhnya mau ke mana. Raknya memang enggak nimpa murid, tapi botol sama kertas juga ikut-ikutan. Kalau ada orang berdiri di sisi dinding itu, ya kena juga.
+Peneliti nyebut kemampuannya gravitasi lokal. Di video dia sendiri enggak bisa ngatur arah jatuhnya mau ke mana. Raknya memang enggak nimpa murid, tapi botol sama kertas juga ikut-ikutan. Kalau ada orang berdiri di sisi dinding itu, ya kena juga.
 
 Ada kabar dia menolak dipanggil ke kota lain buat pemeriksaan lanjutan. Ibunya tinggal serumah, jalannya sudah susah. Anaknya masih kecil. Dia cuma mau bantu kalau kejadian di sekitar kotanya aja.
 
-Gue baca itu dua kali. Terus gue tulis di catatan: Arjun Mehta, gravitasi lokal, jangkauan belum tahu. Habis pakai dia muntah. Menolak dipanggil jauh.
+Gue baca itu dua kali. Terus gue tulis di catatan: Arjun Mehta, gravitasi lokal, jangkauan belum tahu. Habis pakai dia muntah. Dipanggil ke kota lain dia enggak mau.
 
 Dua hari sesudah Arjun, laporan ketiga masuk. Recife, Brasil.
 
@@ -38,7 +36,7 @@ Rekaman kamera keamanannya pendek. Rafael sama dua rekannya terjebak di koridor.
 
 Api di dekat tangannya menyusut.
 
-Bukan padam. Api itu mundur dari telapak tangannya, kayak panasnya ditarik masuk ke dia. Ada celah kebuka di koridor. Dia dorong dua rekannya lewat celah itu. Dia sendiri keluar terakhir, terus jatuh.
+Apinya enggak padam. Di depan telapak tangannya ada jarak kosong, apinya enggak nyentuh dia. Dari situ ada celah kebuka di koridor. Dia dorong dua rekannya lewat celah itu. Dia sendiri keluar terakhir, terus jatuh.
 
 Di rumah sakit suhu badannya empat puluh derajat. Telapak tangannya melepuh. Dia bangun beberapa jam kemudian, nanya dapur hotelnya masih bisa dipakai atau enggak. Itu kata rekannya di wawancara. Gue enggak tahu dia bercanda atau memang kepikiran kerjaan.
 
@@ -52,21 +50,21 @@ Hikari Amane. Penyanyi Jepang, tiga puluh satu tahun. Gue tahu namanya dari sebe
 
 Di tengah konser, Threshold buka di area luar arena. Penonton yang baru mau masuk berbalik lari, yang di dalam ikut panik, barikade berdesakan. Ada remaja terinjak dekat panggung, napasnya berhenti.
 
-Hikari turun dari panggung. Masih pakai baju konser. Dia tekan dada anak itu, teriak minta jalan buat tim medis. Suaranya kedengaran sampai belakang, ya iyalah, dia penyanyi.
+Hikari turun dari panggung. Masih pakai baju konser. Dia tekan dada anak itu, teriak-teriak sambil ngibas-ngibasin tangan. Orang-orang di dekatnya minggir.
 
 Napas anak itu balik. Tipis, tapi balik. Luka di pelipisnya juga berhenti berdarah deras.
 
-Korban berikutnya, telapak tangan Hikari mulai bercahaya samar. Ada pola garis halus di kulitnya, mirip urat daun. Hidungnya berdarah di depan kamera. Dia tetap lanjut sampai petugas medis maksa dia duduk. Dia sempat protes, katanya masih ada yang belum ditangani. Petugasnya enggak peduli, dia disuruh duduk juga akhirnya.
+Korban berikutnya, telapak tangan Hikari mulai bercahaya samar. Ada pola garis halus di kulitnya, mirip urat daun. Hidungnya berdarah di depan kamera. Dia tetap lanjut sampai petugas medis maksa dia duduk. Dia sempat protes pakai bahasa Jepang, nunjuk-nunjuk korban yang belum ditangani. Petugasnya enggak peduli, dia disuruh duduk juga akhirnya.
 
-Media langsung nyebut dia malaikat. Dia sendiri yang bantah. Dia bilang dia juga enggak tahu tadi itu apa, enggak tahu bisa sejauh apa, dan jangan berharap lebih dari yang kelihatan. Dia kelihatan capek banget waktu ngomong itu.
+Media langsung nyebut dia malaikat. Dia sendiri yang bantah. Dia juga enggak tahu tadi itu apa, enggak tahu bisa sejauh apa, jangan berharap lebih dari yang kelihatan. Dia kelihatan capek banget waktu ngomong itu.
 
-Terus ada yang nanya dia mau jadi aset medis khusus buat pejabat atau enggak.
+Beberapa hari kemudian dia muncul di konferensi pers. Ada wartawan nanya soal tawaran jadi aset medis khusus buat pejabat.
 
-Dia jawab, "Luka tidak punya pangkat."
+Dia jawab pendek pakai bahasa Jepang. Terjemahannya nyebar ke mana-mana: "Luka tidak punya pangkat."
 
-Kalimat itu nyebar ke mana-mana. Gue simpan pernyataannya yang lengkap.
+Gue simpan pernyataannya yang lengkap.
 
-Catatan gue: Hikari Amane, penyembuhan terbatas. Hidungnya berdarah, dia dipaksa berhenti sama petugas medis. Jangan percaya judul berita.
+Catatan gue: Hikari Amane, penyembuhan terbatas.
 
 Laporan kelima datang paling belakangan, dan ini yang paling susah gue periksa.
 
@@ -90,7 +88,7 @@ Beberapa hari sesudah laporan Elias, peneliti ngirim dokumen ringkasan. Isinya s
 
 Nomor itu bukan peringkat. Bukan siapa paling kuat. Cuma urutan pencatatan. Peneliti nulis itu jelas-jelas di dokumennya, soalnya orang sudah mulai bikin peringkat sendiri di komentar.
 
-Ada yang bilang Mara jadi tank. Hikari jadi healer. Rafael DPS. Arjun support. Elias radar.
+Di komentar ada yang nyusun mereka kayak tim game. Mara tank, Hikari healer, Rafael DPS, Arjun support. Elias enggak ada yang tahu mau ditaruh di mana.
 
 Gue baca itu sambil geleng-geleng. Orang-orang ini baru bangkit beberapa hari, badannya aja belum beres, sudah disusun kayak tim game.
 

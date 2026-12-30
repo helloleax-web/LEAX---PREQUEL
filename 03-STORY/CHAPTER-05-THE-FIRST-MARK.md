@@ -16,7 +16,7 @@ Gambarnya goyang parah. Orang teriak-teriak, alarm bunyi terus, debu di mana-man
 
 Eh, bukan kecil ternyata. Di video ini kelihatan lebih jelas. Badannya rendah karena jalannya pakai empat anggota tubuh, tapi panjang-panjang. Kulitnya basah, nempel ke rangka. Kepalanya... gue enggak tahu itu kepala atau bukan.
 
-Orang-orang mundur. Ada perempuan berdiri di depan mereka. Rambutnya diikat, bajunya kotor kena debu. Dia teriak nyuruh yang lain ke belakang dia.
+Orang-orang mundur. Ada perempuan berdiri di depan mereka. Rambutnya diikat, bajunya kotor kena debu. Dia teriak, "Behind me! Stay behind me!" sambil ngibas-ngibasin tangan ke belakang.
 
 Makhluk itu nerjang.
 
@@ -30,7 +30,7 @@ Gue mundurin. Putar lagi pelan-pelan.
 
 Di dada perempuan itu ada cahaya. Tipis, di bawah bajunya, bentuknya kayak retakan melingkar. Muncul pas dia angkat tangan, terus bidang transparan itu terbentuk di depannya.
 
-Gue tonton sampai selesai. Makhluknya bangkit, nerjang lagi. Perempuan itu mundur selangkah, hampir jatuh. Bidang di depannya retak lagi, bunyinya kayak kaca mau pecah. Dia teriak nyuruh orang-orang lari, suaranya pecah. Satu tangannya turun dikit, bidangnya langsung miring dan celah di sebelah kanan kebuka. Dia angkat lagi tangannya buru-buru. Orang-orang di belakangnya mulai lari ke tangga. Ada petugas datang bantu angkat yang kejepit. Perempuan itu tetap berdiri di situ, badannya gemetar, sampai orang terakhir lewat. Habis itu bidangnya hilang begitu saja dan dia jatuh duduk di lantai.
+Gue tonton sampai selesai. Makhluknya bangkit, nerjang lagi. Perempuan itu mundur selangkah, hampir jatuh. Bidang di depannya retak lagi, bunyinya kayak kaca mau pecah. Dia teriak, "Go! Go now!" suaranya pecah. Satu tangannya turun dikit, bidangnya langsung miring dan celah di sebelah kanan kebuka. Dia angkat lagi tangannya buru-buru. Orang-orang di belakangnya mulai lari ke tangga. Ada petugas datang bantu angkat yang kejepit. Perempuan itu tetap berdiri di situ, badannya gemetar, sampai orang terakhir lewat. Habis itu bidangnya hilang begitu saja dan dia jatuh duduk di lantai.
 
 Di bagian awal video yang lain kelihatan petugas keamanan ngarahin orang ke tangga sebelah. Ada bapak-bapak yang enggak mau pergi karena mobilnya di bawah. Petugasnya bilang mobilnya bisa diambil nanti. Bapak itu masih nanya siapa yang tanggung kalau hilang. Akhirnya dia pergi juga, soalnya suara benda diseret kedengaran dari ujung lorong.
 
@@ -62,11 +62,11 @@ Sambil nunggu, gue cari kabar perempuan itu. Wajahnya sudah tersebar di mana-man
 
 Yang agak jelas cuma dari berita lokal. Namanya Mara Voss. Insinyur struktur dari Belanda, lagi ikut proyek gedung di sini. Makanya dia ada di parkiran itu pagi-pagi. Perusahaan proyeknya cuma bilang dia karyawan mereka dan sekarang lagi dirawat. Sisanya enggak dijawab.
 
-Ada video pendek dari luar ambulans. Mara duduk di dalam, tangannya gemetar terus. Petugas medis megang bahunya biar dia enggak jatuh. Dia ditanya pusing atau enggak, nyeri dada atau enggak. Dia geleng pelan. Terus petugas itu lihat dadanya. Pola melingkar itu masih ada, samar, kayak bekas cahaya di bawah kulit.
+Ada video pendek dari luar ambulans. Mara duduk di dalam, tangannya gemetar terus. Petugas medis megang bahunya biar dia enggak jatuh. Petugasnya nanya pakai bahasa Inggris, pusing atau enggak, nyeri dada atau enggak. Dia geleng pelan. Terus petugas itu lihat dadanya. Pola melingkar itu masih ada, samar, kayak bekas cahaya di bawah kulit.
 
 Petugasnya nanya itu sudah ada sebelumnya atau enggak.
 
-Dia bilang enggak. Baru tadi. Dia juga bilang dia enggak tahu tadi itu apa. Suaranya kecil banget, hampir enggak kedengaran.
+"No," kata dia. "Just now. I don't know what that was." Suaranya kecil banget, hampir enggak kedengaran.
 
 Di luar ambulans ada orang ngangkat HP, minta dia bikin perisainya lagi sekali aja. Petugas medis langsung tutup pintu ambulansnya. Gue lega lihat itu. Orang baru saja hampir mati, masih diminta pertunjukan.
 
