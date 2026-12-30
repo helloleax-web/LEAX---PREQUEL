@@ -1,209 +1,107 @@
 # Chapter 06 — Five Before Him
 
-Pukul 02.11.
+Besoknya enggak ada video orang lain.
 
-LEAX punya masalah. Bukan masalah monster, bukan masalah pintu misterius, bukan juga masalah koneksi internet.
+Besoknya lagi juga enggak. Yang ada cuma video Mara diunggah ulang pakai judul makin lebay, terus orang berantem di komentar soal dia beneran bisa bikin penghalang atau itu kaca gedung yang kebetulan ada di situ. Kaca gedung dari mana coba, di tengah lorong parkir.
 
-Masalahnya adalah folder. Terlalu banyak folder.
+Gue tetap simpan yang sumbernya jelas. Sisanya gue biarin.
 
-Di monitor, direktori arsipnya sudah memiliki subfolder untuk rekaman asli, salinan, video palsu, lokasi yang belum diketahui, dan laporan yang belum bisa diverifikasi.
+Hari ketiga baru ada laporan lain. Bukan dari sini. Dari Pune, India.
 
-Ia menatap layar. "Gue butuh orang yang kerjaannya cuma beresin folder."
+Videonya dari HP murid sekolah. Gambarnya miring, suaranya berisik banget. Lantai koridornya tergenang, sepatu orang-orang bunyi waktu mereka evakuasi basah-basahan. Di ujung koridor ada pipa pecah nyemburin air. Gue enggak lihat pintunya di video.
 
-Ia berhenti. "Gue butuh orang yang mau kerja gratis."
+Terus rak besi gede roboh ke arah murid-murid.
 
-Ia menggeleng sendiri. "Mustahil."
+Guru mereka teriak. Dia ulurkan tangan, kayak mau nahan rak itu pakai tangan kosong, padahal jaraknya jauh.
 
-Sebuah tab baru terbuka. Kelompok pengarsip bukti yang ia hubungi sebelumnya mengunggah ringkasan kasus terbaru; mereka mulai mengelompokkan laporan orang-orang yang memperlihatkan kemampuan tidak biasa. Mara Voss menjadi salah satu kasus yang paling banyak dibicarakan — namun bukan satu-satunya.
+Rak itu enggak jatuh ke depan. Rak itu jatuh miring ke samping, nabrak dinding, terus meluncur turun pelan-pelan. Aneh banget lihatnya. Barang lain di koridor itu juga ikut geser. Botol minum gelinding ke arah yang sama. Kertas-kertas nempel ke dinding sebentar, terus jatuh.
 
-LEAX membuka dokumen itu. Di bagian atas tertulis:
+Murid yang ngerekam nanya, "Pak, Bapak barusan..."
 
-**LIMA INDIVIDU — LAPORAN AWAL KEMAMPUAN ANOMALI**
+Gurunya jawab cepat. "Saya tidak tahu. Keluar dulu."
 
-Ia mengklik halaman pertama.
+Habis itu dia pegangan ke dinding. Mukanya pucat. Di video lain yang diambil sesudahnya, dia duduk di tangga sambil muntah ke ember. Murid-muridnya yang bawain air.
 
----
+Namanya Arjun Mehta. Empat puluh satu tahun, guru fisika, anaknya dua. Di pergelangan tangan kirinya ada tanda lingkaran tipis. Ada titik kecil di lingkaran itu, posisinya berubah-ubah. Gue enggak tahu itu beneran atau cuma kata orang yang ngunggah, fotonya buram.
 
-**01 — Mara Voss**
+Peneliti nyebut kemampuannya gravitasi lokal. Kedengarannya rapi. Padahal di video dia sendiri enggak bisa ngatur arah jatuhnya mau ke mana. Raknya memang enggak nimpa murid, tapi botol sama kertas juga ikut-ikutan. Kalau ada orang berdiri di sisi dinding itu, ya kena juga.
 
-Rekaman Mara sudah menjadi salah satu video paling banyak dibagikan sejak insiden stasiun bawah tanah di Rotterdam, Belanda. Insinyur struktur berusia tiga puluh empat tahun itu terlihat mengangkat kedua tangan ketika reruntuhan mulai jatuh ke peron — dan reruntuhan itu berhenti di udara, tertahan permukaan tak terlihat di atas orang-orang yang sedang dievakuasi. Garis-garis tipis seperti retakan kaca tampak di kedua lengan bawahnya.
+Ada kabar dia menolak dipanggil ke kota lain buat pemeriksaan lanjutan. Ibunya tinggal serumah, jalannya sudah susah. Anaknya masih kecil. Dia cuma mau bantu kalau kejadian di sekitar kotanya aja.
 
-Sebelas menit. Selama itu ia berdiri di tempat yang salah karena orang lain masih lewat di belakangnya. Baru setelah peron kosong ia pingsan.
+Gue baca itu dua kali. Terus gue tulis di catatan: Arjun Mehta, gravitasi lokal, jangkauan belum tahu. Habis pakai dia muntah. Menolak dipanggil jauh.
 
-Dalam wawancara singkat, Mara hanya mengatakan ia tidak ingin orang-orang di belakangnya terluka. Seorang reporter bertanya apakah ia menganggap dirinya pahlawan.
+Dua hari sesudah Arjun, laporan ketiga masuk. Recife, Brasil.
 
-Mara menjawab: "Saya cuma berdiri di tempat yang kebetulan perlu dijaga."
+Rafael Duarte, dua puluh tujuh tahun, teknisi pendingin ruangan. Dia lagi kerja di area servis dapur hotel. Di gudang sebelah Threshold buka, rak tabung gas roboh, selangnya bocor, apinya nyambar nutup jalan keluar koridor.
 
-LEAX membaca kutipan itu. "Jawaban bagus."
+Rekaman kamera keamanannya pendek. Rafael sama dua rekannya terjebak di koridor. Api di depan mereka. Rafael angkat tangan nutup muka.
 
-Ia menambahkan catatan di arsip: **Penghalang teramati. Beban maksimum dan pengulangan belum diketahui.**
+Api di dekat tangannya menyusut.
 
----
+Bukan padam. Api itu mundur dari telapak tangannya, kayak panasnya ditarik masuk ke dia. Ada celah kebuka di koridor. Dia dorong dua rekannya lewat celah itu. Dia sendiri keluar terakhir, terus jatuh.
 
-**02 — Arjun Mehta**
+Di rumah sakit suhu badannya empat puluh derajat. Telapak tangannya melepuh. Dia bangun beberapa jam kemudian, nanya dapur hotelnya masih bisa dipakai atau enggak. Itu kata rekannya di wawancara. Gue enggak tahu dia bercanda atau memang kepikiran kerjaan.
 
-Kasus kedua datang dari Pune, India, dan rekamannya bukan dari kamera berita. Rekaman itu dari ponsel seorang murid.
+Kemampuannya disebut termal. Dia mindahin panas lewat telapak tangan, masuk ke badannya sendiri.
 
-Banjir bandang baru saja bercampur dengan kemunculan Threshold kecil di dekat sebuah sekolah. Air naik lebih cepat daripada yang bisa ditangani siapa pun, dan di tengah evakuasi sebuah rak besi besar roboh ke arah murid-murid yang berdesakan di koridor.
+Gue tulis catatannya. Rafael Duarte, termal, batas belum tahu. Tangannya melepuh, demam tinggi. Orangnya masuk duluan, mikirnya belakangan. Itu kata dia sendiri di wawancara, bukan kata gue.
 
-Guru fisika mereka berteriak. Arjun Mehta, empat puluh satu tahun, ayah dua anak, mengulurkan tangan seperti orang yang refleks hendak menahan sesuatu yang jauh lebih besar dari dirinya.
+Laporan keempat enggak perlu gue cari. Semua orang ngomongin itu.
 
-Rak itu tidak jatuh menimpa siapa pun. Rak itu jatuh miring ke samping, meluncur ke dinding, seolah gravitasi di ruangan itu tiba-tiba punya arah lain.
+Hikari Amane. Penyanyi Jepang, tiga puluh satu tahun. Gue tahu namanya dari sebelum semua ini, lagunya pernah lewat di playlist orang. Dia lagi tur Asia, konser amal di Jakarta. Waktu itu dia sudah nyanyi beberapa lagu, penonton sudah di dalam semua.
 
-Di rekaman, terdengar murid-murid berteriak. Lalu seseorang tertawa gugup. Lalu guru mereka sendiri menatap tangannya seperti baru saja melihat soal ujian yang tidak pernah ia ajarkan.
+Di tengah konser, Threshold buka di area luar arena. Penonton yang baru mau masuk berbalik lari, yang di dalam ikut panik, barikade berdesakan. Ada remaja terinjak dekat panggung, napasnya berhenti.
 
-"Pak," kata murid yang merekam. "Bapak barusan..."
+Hikari turun dari panggung. Masih pakai baju konser. Dia tekan dada anak itu, teriak minta jalan buat tim medis. Suaranya kedengaran sampai belakang, ya iyalah, dia penyanyi.
 
-"Saya tidak tahu," jawab Arjun cepat. "Keluar dulu. Fisikanya belakangan."
+Napas anak itu balik. Tipis, tapi balik. Luka di pelipisnya juga berhenti berdarah deras.
 
-Tidak ada yang terluka. Rekaman itu menyebar sebelum pemerintah sempat menghubunginya, dan dalam semalam guru fisika itu menjadi awakened kedua yang tercatat. Di pergelangan tangan kirinya kemudian ditemukan tanda lingkaran tipis menyerupai orbit kecil, dengan satu titik yang posisinya berubah-ubah sepanjang hari.
+Korban berikutnya, telapak tangan Hikari mulai bercahaya samar. Ada pola garis halus di kulitnya, mirip urat daun. Hidungnya berdarah di depan kamera. Dia tetap lanjut sampai petugas medis maksa dia duduk. Dia sempat protes, katanya masih ada yang belum ditangani. Petugasnya enggak peduli, dia disuruh duduk juga akhirnya.
 
-Dalam laporan awal, kemampuannya disebut **gravitasi lokal**: ia tidak menghapus massa benda, hanya membengkokkan arah jatuhnya dalam area sebesar satu ruangan. Beberapa meter ke samping. Sering kali, beberapa meter itu cukup.
+Media langsung nyebut dia malaikat. Dia sendiri yang bantah. Dia bilang dia juga enggak tahu tadi itu apa, enggak tahu bisa sejauh apa, dan jangan berharap lebih dari yang kelihatan. Dia kelihatan capek banget waktu ngomong itu.
 
-LEAX memutar rekaman itu dua kali. "Guru fisika yang bisa ngubah gravitasi. Muridnya pasti langsung percaya semua rumus."
+Terus ada yang nanya dia mau jadi aset medis khusus buat pejabat atau enggak.
 
-Ia membaca catatan berikutnya: Arjun menolak penugasan jauh. Ibunya tinggal serumah dan tidak bisa berjalan jauh; dua anaknya masih kecil. Ia hanya membantu kejadian di sekitar kotanya.
+Dia jawab, "Luka tidak punya pangkat."
 
-LEAX berhenti mengunyah. "Hmm."
+Kalimat itu nyebar ke mana-mana. Gue simpan pernyataannya yang lengkap.
 
-Ia menulis catatan arsip: **Gravitasi lokal teramati. Jangkauan dan batas massa belum diketahui.** Lalu, setelah berpikir sebentar, ia menambahkan: **Menolak dipanggil jauh. Alasannya masuk akal.**
+Catatan gue: Hikari Amane, penyembuhan terbatas. Hidungnya berdarah, dia dipaksa berhenti sama petugas medis. Jangan percaya judul berita.
 
----
+Laporan kelima datang paling belakangan, dan ini yang paling susah gue periksa.
 
-**03 — Rafael Duarte**
+Elias Grant, lima puluh dua tahun, dari Winnipeg, Kanada. Kerjaannya operator radio, sukarelawan pencarian orang hilang di wilayah utara. Daerahnya luas, sepi, salju di mana-mana. Orang hilang di sana bisa mati kedinginan kalau enggak cepat ketemu.
 
-Kasus ketiga berasal dari Recife, Brasil, dan awalnya bahkan bukan laporan Threshold. Awalnya itu kebakaran dapur hotel.
+Waktu itu ada badai salju, Threshold muncul di daerah terpencil. Radio utama timnya mati di tengah dingin. Yang cadangan masih nyala. Jarak pandang nol, kata laporannya. Elias mandu anggota timnya pulang satu-satu lewat radio cadangan itu. Dia sebut posisi mereka, arah langkah mereka, siapa yang mulai panik. Padahal dia enggak bisa lihat mereka sama sekali.
 
-Rafael Duarte, dua puluh tujuh tahun, teknisi pendingin ruangan yang sedang bekerja di area servis, terjebak di koridor bersama dua rekan kerjanya ketika api menutup jalan keluar — dan di saat yang sama, sebuah Threshold membuka di area yang sama, membuat semua orang yang sudah panik menjadi jauh lebih panik.
+Belakangan dia bilang dia dengar ritme mereka. Detak jantung, napas, langkah kaki. Kayak peta, tapi bunyi. Di tepi badai dia juga dengar ritme lain. Detaknya enggak teratur, napasnya enggak kayak orang. Dia enggak tahu itu apa. Ritme itu berhenti waktu dia berhenti napas, kayak lagi dengar juga.
 
-Rekaman kamera keamanan menunjukkan Rafael mengangkat tangan untuk melindungi wajahnya dari api.
+Gue baca bagian itu pelan-pelan. Enggak ada video yang bisa gue putar ulang buat mastiin. Cuma laporan resmi sama pengakuan dia sendiri. Laporan resminya nyebut itu intuisi berpengalaman. Dia sendiri ngomongnya hati-hati banget, kayak takut dibilang bohong.
 
-Api di depannya menyusut.
+Di belakang telinga kanannya ada garis melengkung tipis, mirip gelombang suara. Itu ada fotonya, walaupun kecil.
 
-Bukan padam seperti disiram air. Api itu seperti kehabisan keberanian, menarik diri dari telapak tangan Rafael yang menyala redup seperti bara. Ia menarik panas dari api ke dirinya sendiri, membuka celah di koridor yang terbakar, lalu mendorong kedua rekannya keluar sebelum akhirnya pingsan dengan demam empat puluh derajat.
+Kemampuannya disebut persepsi jauh. Dia enggak baca pikiran orang. Dia ngerasain posisi makhluk hidup di sekitarnya. Di tempat ramai kemampuannya malah kacau, terlalu banyak ritme masuk sekaligus. Sesudah badai itu dia enggak bisa tidur beneran beberapa hari. Kepalanya sakit terus, kata laporan medisnya. Suara orang di ruangan sebelah aja kedengaran kayak di sebelah telinganya.
 
-Kedua rekannya selamat. Rafael bangun di rumah sakit dan pertanyaan pertamanya, menurut laporan, adalah apakah dapur hotel itu masih bisa dipakai.
+Gue tulis catatannya. Elias Grant, persepsi jauh, jangkauan belum tahu. Enggak ada rekaman jelas. Kasihan juga orangnya.
 
-"Dia baru aja narik api pakai tangan kosong," kata LEAX kepada monitornya. "Terus nanya dapurnya."
+Beberapa hari sesudah laporan Elias, peneliti ngirim dokumen ringkasan. Isinya sempat diperbarui dua kali. Lima kasus, diurutkan dari laporan pertama yang bisa diverifikasi.
 
-Kemampuan awalnya disebut **termal**: ia memindahkan dan mengubah panas, terutama lewat telapak tangan. Panas di tangannya naik saat ia panik dan turun saat ia fokus, yang menurut LEAX adalah mekanisme kekuatan paling jujur yang pernah ia dengar.
+01 Mara Voss. 02 Arjun Mehta. 03 Rafael Duarte. 04 Hikari Amane. 05 Elias Grant.
 
-Dalam wawancara, Rafael tertawa ketika ditanya apakah ia takut. "Takut. Tapi kalau saya mikir dulu, saya tidak akan masuk. Jadi saya masuk dulu, mikirnya sambil jalan."
+Nomor itu bukan peringkat. Bukan siapa paling kuat. Cuma urutan pencatatan. Peneliti nulis itu jelas-jelas di dokumennya, soalnya orang sudah mulai bikin peringkat sendiri di komentar.
 
-LEAX menunjuk layar dengan camilannya. "Nah. Ini orang bahaya."
+Ada yang bilang Mara jadi tank. Hikari jadi healer. Rafael DPS. Arjun support. Elias radar.
 
-Ia menyimpan video itu dengan catatan: **Termal teramati. Batas suhu dan area belum diketahui. Orangnya masuk duluan.**
+Gue baca itu sambil geleng-geleng. Orang-orang ini baru bangkit beberapa hari, badannya aja belum beres, sudah disusun kayak tim game.
 
----
+Gue buka folder arsip, gue bikin satu baris kosong di bawah lima nama itu.
 
-**04 — Hikari Amane**
+06 — belum ada.
 
-Kasus keempat tidak perlu dicari. Kasus keempat ada di mana-mana.
+Belum tahu siapa. Belum tahu kapan. Mungkin besok, mungkin enggak ada lagi. Lima orang ini aja sudah bikin dunia ribut berminggu-minggu.
 
-Hikari Amane, tiga puluh satu tahun, penyanyi dan aktris Jepang yang dikenal dunia, sedang berada di Indonesia untuk tur Asia dan konser amal ketika dungeon mulai bermunculan. Jadwal pulangnya runtuh bersama jadwal semua orang. Lalu, di konser amal di Jakarta, sebuah Threshold membuka di area luar arena.
+Gue simpan dokumennya, terus gue tutup laptop.
 
-Penonton panik. Barikade berdesakan. Seorang remaja terinjak dan berhenti bernapas tidak jauh dari panggung.
-
-Rekaman ponsel menunjukkan Hikari turun dari panggung — masih dengan pakaian konsernya — menekan dada anak itu, dan berteriak meminta jalan untuk tim medis dengan suara yang selama bertahun-tahun mengisi stadion. Napas anak itu kembali tipis. Pendarahan di pelipisnya melambat. Cukup lama, sampai tandu datang.
-
-Pada korban ketiga malam itu, kedua telapak tangan Hikari bercahaya samar, pola garis halus seperti urat daun menyala di kulitnya. Hidungnya mulai berdarah di depan kamera yang masih menyala.
-
-Ia tidak berhenti sampai petugas medis memaksanya duduk.
-
-Media langsung menyebutnya malaikat. Hikari, dalam pernyataan pertamanya, justru membantah dengan sangat jelas: ia tidak bisa menghidupkan yang sudah mati, tidak bisa menumbuhkan kembali yang hilang, dan siapa pun yang menyebutnya bisa melakukan itu sedang berbohong kepada orang yang sedang berduka. Ia hanya memberi tubuh waktu untuk pulih sendiri.
-
-"Luka tidak punya pangkat," katanya, ketika ditanya apakah ia akan menjadi aset medis khusus untuk pejabat. Kalimat itu menyebar lebih cepat daripada rekaman konsernya.
-
-LEAX membaca pernyataan itu sampai habis. "Artis terkenal, kekuatan penyembuhan, terus nolak jadi aset pemerintah."
-
-Ia mengangguk pelan. "Oke. Dia ngerti."
-
-Catatan arsipnya: **Penyembuhan terbatas teramati. Batas dan biaya belum diketahui. Jangan percaya judul berita.**
-
----
-
-**05 — Elias Grant**
-
-Kasus kelima adalah yang paling sulit dipercaya, justru karena tidak ada yang terlihat di rekamannya.
-
-Elias Grant, lima puluh dua tahun, operator radio dan koordinator pencarian-penyelamatan sukarela dari Winnipeg, Kanada. Ia menghabiskan puluhan tahun mendengarkan frekuensi darurat di wilayah utara yang luas dan sepi — orang yang dipanggil ketika seseorang hilang di salju.
-
-Saat operasi pencarian di badai salju yang bersamaan dengan kemunculan Threshold di daerah terpencil, radio timnya mati dan jarak pandang menjadi nol. Laporan resmi menyebut apa yang terjadi sesudahnya sebagai intuisi berpengalaman.
-
-Elias memandu setiap anggota timnya pulang satu per satu lewat radio cadangan. Ia menyebut posisi mereka, arah langkah mereka, siapa yang mulai panik dan siapa yang masih tenang — padahal ia tidak bisa melihat satu pun dari mereka.
-
-Belakangan ia mengaku, dengan sangat hati-hati, bahwa ia "mendengar" ritme mereka. Detak. Napas. Langkah. Seperti peta yang berbunyi. Dan di tepi badai, ia juga mendengar sesuatu yang bukan manusia bergerak — sesuatu yang berhenti ketika ia berhenti bernapas.
-
-Di belakang telinga kanannya ditemukan garis melengkung tipis, seperti gelombang suara yang membeku.
-
-Kemampuan awalnya disebut **persepsi jauh**. Ia tidak membaca pikiran dan tidak tahu nama orang asing; ia merasakan posisi dan keadaan makhluk hidup, dan Threshold terasa baginya sebagai ritme yang salah. Di tempat ramai, kata laporan itu, kemampuannya justru menyusut — terlalu banyak ritme sekaligus, seperti radio yang semua salurannya menyala.
-
-LEAX membaca bagian itu dua kali. "Radar manusia yang nggak bisa dimatiin."
-
-Ia membayangkan mendengar detak jantung satu kota sekaligus, lalu menggeleng. "Nggak. Makasih."
-
-Catatan arsip: **Persepsi jauh teramati. Jangkauan belum diketahui. Kasihan juga.**
-
----
-
-Lima nama, lima pertanyaan.
-
-LEAX menutup satu video dan membuka ringkasan keseluruhan. Mara dari Belanda. Arjun dari India. Rafael dari Brasil. Hikari dari Jepang. Elias dari Kanada.
-
-Lima orang dari lima negara, dengan tanda yang berbeda dan kemampuan yang tidak terlihat berasal dari sumber yang sama — setidaknya, belum ada bukti yang dapat memastikan hubungan di antara mereka. Mereka tidak bertemu dalam satu kejadian dan tidak membentuk kelompok resmi.
-
-Namun laporan-laporan tersebut mulai memiliki pola yang menarik perhatian para peneliti. Setiap individu memiliki tanda fisik. Setiap kemampuan muncul dalam situasi krisis. Dan tidak ada seorang pun yang dapat menjelaskan mengapa hal itu terjadi.
-
-Kelompok pengarsip bukti mulai menyusun urutan kasus berdasarkan waktu laporan pertama yang dapat diverifikasi. Mereka memberi label sementara:
-
-**AWAKENED CASE 01 — MARA VOSS**
-
-**AWAKENED CASE 02 — ARJUN MEHTA**
-
-**AWAKENED CASE 03 — RAFAEL DUARTE**
-
-**AWAKENED CASE 04 — HIKARI AMANE**
-
-**AWAKENED CASE 05 — ELIAS GRANT**
-
-Label itu bukan peringkat kekuatan, bukan urutan siapa yang paling hebat, bukan pula bukti bahwa hanya ada lima orang. Itu sekadar urutan lima kasus yang berhasil mereka dokumentasikan dalam arsip awal.
-
----
-
-Pukul 03.26.
-
-LEAX menatap daftar tersebut. Ia membuka kolom komentar dari salah satu ringkasan.
-
-*Berarti lima orang ini bakal jadi tim superhero?*
-
-*Bikin Avengers versi dungeon.*
-
-*Yang healer jangan mati dulu.*
-
-*Yang bisa bikin shield jadi tank.*
-
-*Yang termal jadi DPS.*
-
-*Yang gravitasi jadi support.*
-
-*Yang bisa dengar dari jauh jadi radar.*
-
-LEAX membaca semuanya. "Build party-nya udah jadi."
-
-Ia mengambil camilan dari meja. "Kurang satu DPS."
-
-Ia tertawa sendiri, lalu membuka kembali arsipnya. Di bagian bawah daftar, ia membuat satu baris kosong.
-
-**06 — PENDING**
-
-Ia belum tahu siapa yang akan mengisi nomor itu, belum tahu kapan kasus berikutnya muncul. Namun ia menambahkan satu catatan:
-
-**Nomor kasus adalah urutan pencatatan, bukan ukuran kekuatan.**
-
-LEAX menyimpan dokumen tersebut.
-
-Di luar sana, orang-orang mulai membicarakan lima individu itu seolah mereka adalah jawaban dari semua masalah. Padahal kelimanya masih manusia yang sedang berusaha memahami kemampuan mereka sendiri — guru yang menolak pergi jauh dari ibunya, teknisi yang masuk duluan, artis yang hidungnya berdarah di depan kamera, operator radio yang mendengar terlalu banyak, dan insinyur yang berdiri di tempat yang salah supaya orang lain bisa lewat.
-
-Dan dunia masih memiliki lebih banyak pertanyaan daripada jawaban.
+Di luar sirene lewat lagi. Sudah biasa sekarang, tiap malam ada aja.
 
 **Bersambung.**
