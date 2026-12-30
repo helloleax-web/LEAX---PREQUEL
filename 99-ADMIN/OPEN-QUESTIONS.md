@@ -41,8 +41,8 @@ Daftar ini mencatat keputusan yang belum ditetapkan. Tidak ada jawaban yang menj
 - [ ] Bagaimana menjaga jarak waktu tetap UNKNOWN?
 - [ ] Misteri apa yang harus tetap terbuka?
 
-## Multiverse dan LEAX alternatif — KONSEP PARKIR
-Bagian ini adalah gagasan pengembangan, bukan canon dan belum menjadi komitmen untuk membuat saga atau cerita tersendiri.
+## Multiverse dan LEAX alternatif — KONSEP PENULIS YANG DIADOPSI — RAHASIA PENULIS (2026-12-30)
+Status: konsep penulis yang diadopsi pada 2026-12-30 sebagai RAHASIA PENULIS. Entitas kosmik yang menghancurkan Bumi lama adalah LEAX lain yang tidak memiliki moral. Ini tidak pernah dikonfirmasi kepada pembaca; dalam cerita hanya boleh ada petunjuk samar, dan canon seri utama tetap menjaga entitas tersebut misterius. Bagian ini bukan canon yang dikonfirmasi di dalam cerita dan belum menjadi komitmen untuk membuat saga atau cerita tersendiri.
 
 - [ ] Entitas yang menghancurkan peradaban Bumi dalam *The Dancing Demon* mungkin merupakan versi LEAX dari universe lain.
 - [ ] LEAX alternatif tersebut dibayangkan tidak memiliki moral seperti LEAX utama.
