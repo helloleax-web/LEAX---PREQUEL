@@ -36,3 +36,7 @@ Tidak satu pun pertanyaan di atas boleh dijawab dengan asumsi sebelum ada keputu
 ## Konsep pengarang: akumulasi kekuatan per loop
 
 **Pedoman isyarat (hint) untuk pengarang — bukan konfirmasi dalam cerita:** IMAGINATION pada dasarnya tidak sekuat itu; kekuatannya terakumulasi sedikit demi sedikit pada setiap iterasi loop, dan setelah loop yang tak terhitung jumlahnya, kekuatan LEAX telah menjadi luar biasa kuat. Pembaca hanya menerima isyarat samar tentang hal ini; akumulasi tersebut tidak pernah dikonfirmasi secara jelas dalam cerita.
+
+## Kesadaran IMAGINATION: sabit hidup
+
+IMAGINATION memiliki kesadarannya sendiri, dan kesadaran itu adalah sabit hidup LEAX — rekan sabit yang berisik itu adalah kesadaran dari kekuatan LEAX itu sendiri. Hal ini menjelaskan mengapa sabit berbagi kepribadian dan selera dengan LEAX, dan mengapa sabit mungkin mengingat loop-loop sebelumnya sementara ingatan LEAX sendiri tidak lengkap. Apakah dan bagaimana hal ini diungkapkan kepada pembaca tetap merupakan pilihan pengarang.
