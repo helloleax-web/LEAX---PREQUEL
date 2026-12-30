@@ -1,264 +1,273 @@
 # Chapter 15 — A View Without a Camera
 
-Pukul 02.46. LEAX memutar pesan itu sekali lagi.
+Gue punya kebiasaan jelek. Kalau ada pesan yang enggak gue ngerti, gue baca ulang terus. Kayak baca ulang bisa bikin kalimatnya berubah sendiri.
 
-**Kalian salah mengira CAM-02 sebagai kamera.**
+Jam 02.46 gue baca lagi pesan itu.
 
-Sabit hidupnya menggantung terbalik dari sisi meja. "Kalau bukan kamera, mungkin kamera yang belum jadi."
+Kalian salah mengira CAM-02 sebagai kamera.
 
-"Lu ngomong apa?"
+Sabit gue gantung terbalik di sisi meja. Enggak tahu kenapa dia milih posisi itu. Katanya biar beda.
+
+"Kalau bukan kamera," kata dia, "mungkin kamera yang belum jadi."
+
+"Apaan."
 
 "Konsep."
 
-"Konsep lu perlu direvisi."
+"Konsep lu aneh."
 
-LEAX membuka dua catatan yang dikirim Damar. Label CAM-02 muncul pada dua sesi berbeda. Tidak ada video yang bisa dibuka. Tidak ada perangkat kedua dalam inventaris.
+Dia diam. Tangan transparannya muncul, ngambil HP gue dari meja, scroll sesuatu. Gue biarin. HP itu isinya kebanyakan meme dia sendiri.
 
-Ia mengetik tiga kemungkinan awal:
+Catatan dari Damar gue buka lagi. Dua sesi berbeda, label CAM-02 muncul di dua-duanya. Videonya enggak bisa dibuka. Malah sebenarnya enggak ada video buat dibuka. Di inventaris juga enggak ada perangkat kedua.
 
-- Label internal atau alias sumber.
-- Kesalahan pencatatan atau sinkronisasi.
-- Sesuatu yang belum dipahami oleh sistem dokumentasi.
+Gue ketik kemungkinan di catatan gue sendiri. Label internal. Salah catat. Salah sinkron. Terus gue berhenti, soalnya kemungkinan keempat yang kepikiran sama gue enggak enak ditulis.
 
-Sabit membaca. "Kenapa nggak ada kemungkinan hantu?"
+Sabit ngintip. "Hantu enggak masuk?"
 
-"Karena kita sedang menyusun pemeriksaan, bukan daftar ide buat film horor."
+"Enggak."
 
-"Padahal judulnya bagus."
+"Padahal..."
 
-"Judul apa?"
+"Enggak."
 
-"CAM-02: The Camera That Pays Rent."
+"Ya udah."
 
-LEAX menatapnya. "Lu mau gue blokir dari channel?"
+Gue hubungi Rina. Gue kirim dua catatan CAM-02 itu, pesan anonimnya, terus nanya apa tim bisa meriksa struktur log aslinya. Bukan salinan ekspornya doang.
 
-"Channel kita."
+Balasannya agak lama. Gue sampai sempat bikin mi, terus mi-nya keburu lembek karena gue lupa.
 
-"Channel gue."
+Rina bilang bisa diajukan, tapi pemeriksaannya harus bareng petugas yang berwenang. Arsip mentahnya enggak akan dikirim ke alamat pribadi.
 
-"Gue admin."
+"Setuju," kata gue.
 
-"Lu nggak punya akun."
+Sabit mendekat ke mikrofon. "Kami bawa camilan."
 
-"Masalah administratif."
+Di seberang diam sebentar. "Camilan tidak termasuk persyaratan akses."
 
-LEAX menghubungi Rina. Ia mengirim dua catatan CAM-02, pesan anonim terbaru, dan pertanyaan yang lebih spesifik: bisakah tim memeriksa struktur log asli, bukan hanya salinan yang sudah diekspor?
+"Oh."
 
-Rina membalas setelah beberapa saat. "Bisa diajukan. Tetapi pemeriksaan harus dilakukan bersama petugas yang berwenang. Kami tidak akan mengirim arsip mentah ke alamat pribadi."
+Gue lihat sabit. "Tuh."
 
-"Gue setuju."
+"Sayang aja sih."
 
-Sabit mendekat ke mikrofon. "Kalau begitu kami datang membawa camilan."
+Malam berikutnya gue datang ke ruang dokumentasi. Rina sudah di sana, sama teknisi sistem namanya Naufal. Damar ikut lewat panggilan, buat jelasin catatan yang dulu dia buat.
 
-"Camilan tidak termasuk persyaratan akses," jawab Rina datar.
+Naufal nampilin salinan log yang sudah disiapkan. Sistem pemantauannya enggak nyambung ke jaringan publik selama sesi itu. Data personel yang enggak berkaitan juga enggak dibuka. Gue enggak nanya-nanya soal itu, memang bukan urusan gue.
 
-"Sayang sekali."
+"Gue cuma mau tahu," kata gue, "CAM-02 ini nama perangkat, nama file, atau label bikinan sistem."
 
-Pemeriksaan dijadwalkan malam berikutnya di ruang dokumentasi. LEAX datang sebagai pengamat independen. Rina hadir bersama seorang teknisi sistem bernama Naufal, dan Damar bergabung lewat panggilan untuk menjelaskan catatan yang pernah ia buat.
+Naufal angguk. "Pertanyaannya tepat. Jawabannya mungkin tidak sesederhana itu."
 
-Naufal menampilkan salinan log yang sudah disiapkan. Sistem pemantauan tidak tersambung ke jaringan publik selama sesi itu, dan tidak ada akses ke data personel yang tidak berkaitan.
+Sabit bisik, "Kalimat itu..."
 
-LEAX memperhatikan layar. "Gue cuma mau tahu CAM-02 itu nama perangkat, nama file, atau label yang dibuat sistem."
+"Jangan."
 
-"Pertanyaan yang tepat," kata Naufal. "Tapi jawabannya mungkin tidak sesederhana itu."
+"Belum ngomong."
 
-"Kalimat pembuka teknisi yang bikin orang pulang jam tiga pagi," bisik sabit.
+"Baru mau."
 
-Naufal membuka catatan sesi pertama. CAM-01 tercatat sebagai sumber video utama. CAM-02 muncul dalam daftar sumber beberapa detik setelah sistem mulai merekam — tapi tidak ada alamat perangkat, nomor seri, atau jalur masukan yang dapat dikaitkan dengannya.
+Naufal buka catatan sesi pertama. CAM-01 tercatat sebagai sumber video utama. CAM-02 muncul di daftar sumber beberapa detik sesudah sistem mulai merekam.
 
-"Jadi bukan kamera fisik?" tanya LEAX.
+Tapi alamat perangkatnya enggak ada. Nomor seri enggak ada. Jalur masukannya juga enggak ketemu.
 
-"Kita belum bisa menyimpulkan itu. Yang bisa saya katakan: tidak ada perangkat kedua yang tercatat di inventaris sesi tersebut."
+"Jadi bukan kamera fisik?" kata gue.
 
-Naufal membuka catatan sesi lain. CAM-02 muncul lagi. Kali ini label itu tercatat setelah sesi utama dihentikan.
+"Kita belum bisa menyimpulkan itu," kata Naufal. "Yang bisa saya katakan, tidak ada perangkat kedua yang tercatat di inventaris sesi tersebut."
 
-Rina menyilangkan tangan. "Apakah ada proses otomatis yang bisa membuat label seperti ini?"
+"Berarti labelnya doang yang ada."
 
-"Ada beberapa proses yang bisa menghasilkan entri sumber sementara. Tapi format catatannya tidak cukup untuk menentukan proses mana yang terjadi."
+"Kurang lebih begitu. Untuk sesi ini."
 
-LEAX memperbesar urutan waktu. "Bisa kita lihat apakah ada data gambar yang pernah terhubung?"
+Catatan sesi lain dibuka. CAM-02 muncul lagi. Kali ini labelnya tercatat sesudah sesi utama dihentikan.
 
-Naufal memeriksa indeks arsip. Tidak ada berkas video kedua. Tidak ada thumbnail. Tidak ada ukuran data yang dapat diverifikasi sebagai rekaman.
+Rina lipat tangan. "Ada proses otomatis yang bisa membuat label seperti ini?"
 
-Hanya entri sumber.
+"Ada beberapa proses yang bisa menghasilkan entri sumber sementara," kata Naufal. "Tapi format catatannya tidak cukup untuk menentukan proses mana yang terjadi."
 
-Sabit mengangkat bilah. "Jadi kita punya nama, tapi nggak punya orangnya."
+Gue perbesar urutan waktunya. "Data gambarnya pernah ada yang nyambung enggak?"
+
+Naufal periksa indeks arsipnya. Enggak ada berkas video kedua. Thumbnail enggak ada. Ukuran data yang bisa diverifikasi sebagai rekaman juga enggak ada.
+
+Cuma entri sumbernya.
+
+Sabit angkat bilah dikit. "Jadi ada namanya, orangnya enggak ada."
 
 "Kurang lebih," kata Naufal.
 
-"Gue juga punya nama."
+"Gue juga ada namanya."
 
-LEAX mengangguk. "Iya. Sabit."
+Gue angguk. "Sabit."
 
-"Terima kasih sudah mengakui identitas gue."
+"Makasih. Akhirnya diakui."
 
-Rina mengizinkan LEAX menampilkan kembali satu gambar anonim yang sebelumnya sudah disunting — tanpa lokasi atau identitas personel. Naufal membandingkannya dengan potongan rekaman resmi dari sesi yang sama. Ia tidak menebak isi pantulannya; ia hanya memeriksa urutan frame dan posisi objek yang terlihat.
+Rina ngizinin gue nampilin lagi satu gambar anonim yang sebelumnya sudah disunting. Lokasi sama identitas personelnya enggak ada di gambar itu. Naufal bandingin sama potongan rekaman resmi dari sesi yang sama. Dia enggak nebak isi pantulannya, cuma meriksa urutan frame sama posisi benda yang kelihatan.
 
-"Di sini," katanya, menunjuk pantulan kecil pada permukaan Threshold.
+"Di sini," kata dia, nunjuk pantulan kecil di permukaan Threshold.
 
 "Bentuk yang mirip kamera itu?"
 
 "Ya. Tapi saya tidak bisa memastikan itu kamera."
 
-LEAX memperbesar bagian tersebut. Bentuknya terlalu buram untuk mengidentifikasi benda apa pun. Ada garis gelap, pantulan ruang, dan satu titik yang mungkin hanya pantulan cahaya.
+Gue perbesar. Buram banget. Ada garis gelap, pantulan ruangan, satu titik yang mungkin cuma pantulan cahaya. Kalau gue bilang itu kamera, itu gue ngarang.
 
-Sabit menyipitkan mata. "Kelihatan kayak kamera."
+Sabit miring-miring. "Kelihatan kayak kamera sih."
 
-"Kelihatan seperti sesuatu," jawab LEAX. "Itu beda."
+"Kelihatan kayak sesuatu," kata gue. "Beda."
 
-Ia meminta izin membandingkan sudut pandang dari lokasi yang sama. Rina memastikan area itu sudah tidak menjadi zona operasi aktif dan menghubungi petugas lapangan. Mereka mendapat persetujuan untuk pemeriksaan singkat di area luar yang aman, tanpa memasuki Threshold.
+"Ya... iya juga."
 
-LEAX sebenarnya bisa muncul di sana dalam sekejap. Tapi ia memilih mengikuti prosedur, supaya hasil pengamatannya dapat dibandingkan dengan catatan tim.
+Gue minta izin bandingin sudut pandang dari lokasi yang sama. Rina hubungi petugas lapangan dulu, mastiin area itu sudah bukan zona operasi aktif. Akhirnya dapat persetujuan buat pemeriksaan singkat di area luar yang aman. Enggak masuk Threshold.
+
+Gue sebenarnya bisa muncul di sana sekarang juga. Tapi gue ikut prosedur aja malam itu. Kalau pengamatan gue enggak bisa dibandingin sama catatan tim, hasilnya cuma jadi cerita gue doang.
 
 "Tumben patuh," kata sabit.
 
-"Gue lagi pengin lihat apakah orang lain bisa mengulang pengamatannya."
+"Gue lagi pengin lihat orang lain bisa ngulang pengamatannya apa enggak."
 
 "Lu sakit?"
 
-"Bisa jadi."
+"Mungkin."
 
-Malam berikutnya, LEAX berdiri di area luar bekas lokasi observasi. Rina dan Naufal mendampingi. Threshold sudah tidak aktif, dan area dinyatakan aman untuk pemeriksaan terbatas.
+Malam berikutnya gue berdiri di area luar bekas lokasi observasi. Rina sama Naufal nemenin. Threshold-nya sudah enggak aktif, areanya dinyatakan aman buat pemeriksaan terbatas.
 
-LEAX tidak menyentuh permukaannya. Ia menggunakan manipulasi ruang untuk mengamati lokasi dari beberapa posisi yang tidak ditempati kamera dokumentasi, membandingkan bentuk ruangan, garis pandang, dan pantulan dari sudut-sudut berbeda.
+Permukaannya enggak gue sentuh. Gue pakai manipulasi ruang buat ngamatin lokasi dari beberapa posisi yang enggak ditempati kamera dokumentasi. Bentuk ruangan, garis pandang, pantulannya, gue bandingin dari sudut yang beda-beda.
 
-Sabit melayang di sampingnya. "Coba dari atas."
+"Coba dari atas," kata sabit.
 
-LEAX berpindah sudut.
+Gue pindah sudut.
 
 "Dari bawah."
 
-Ia mengubah posisi pengamatan lagi.
+Gue geser lagi.
 
-"Dari posisi orang yang lagi nyari Wi-Fi."
+"Dari posisi orang nyari sinyal."
 
-"Posisi itu nggak ada."
+"Posisi itu enggak ada."
 
-"Berarti belum ditemukan."
+"Belum ketemu aja."
 
-Dari beberapa sudut, permukaan Threshold tampak gelap dan memantulkan sebagian lingkungan. Tapi tidak ada bentuk yang dapat dipastikan sebagai kamera kedua.
+Dari beberapa sudut permukaannya gelap, mantulin sebagian lingkungan. Enggak ada bentuk yang bisa dipastikan kamera kedua.
 
-LEAX meminta Naufal menampilkan satu frame pembanding di perangkatnya. Ia berdiri pada posisi yang sesuai dengan sudut gambar, lalu menggeser pengamatannya sedikit ke kiri.
+Naufal tampilin satu frame pembanding di perangkatnya. Gue berdiri di posisi yang sesuai sama sudut gambar itu, terus geser pengamatan gue dikit ke kiri.
 
 Pantulan berubah.
 
-Di salah satu sudut, bagian ruangan yang seharusnya berada di luar garis pandang terlihat selama sesaat. Bukan gambar yang jelas — hanya bentuk dinding dan tepi sebuah objek yang tidak cocok dengan apa yang ada di belakang LEAX.
+Di satu sudut, bagian ruangan yang harusnya di luar garis pandang kelihatan sebentar. Enggak jelas. Cuma bentuk dinding sama tepi benda yang enggak cocok sama yang ada di belakang gue.
 
-Ia mengulangi pengamatan. Hasilnya tidak muncul dengan jelas untuk kedua kalinya.
+Gue ulang pengamatannya.
 
-Naufal memeriksa posisi dan catatan sudut. "Bisa jadi ada permukaan lain yang memantulkan gambar dari arah berbeda. Kita perlu pengukuran lebih baik."
+Kali kedua enggak muncul sejelas itu.
 
-LEAX mengangguk. "Gue nggak akan menyebut itu kamera."
+Naufal periksa posisi sama catatan sudutnya. "Bisa jadi ada permukaan lain yang memantulkan gambar dari arah berbeda. Kita perlu pengukuran yang lebih baik."
 
-Sabit mengangkat bilah. "Boleh disebut penampakan?"
+Gue angguk. "Gue enggak akan nyebut itu kamera."
 
-"Tidak."
+"Boleh disebut penampakan?" kata sabit.
 
-"Boleh disebut mantan kamera?"
+"Enggak."
 
-"Tidak."
+"Mantan kamera?"
 
-"CAM-02 sedang mencari jati diri?"
+"Enggak juga."
 
-"Lu yang sedang mencari masalah."
+"Ya udah."
 
-Setelah pemeriksaan, Naufal menemukan satu detail tambahan dalam indeks arsip. CAM-02 tidak memiliki ukuran berkas, durasi, atau format video. Tapi entri itu memiliki waktu mulai dan waktu berhenti.
+Habis pemeriksaan, Naufal nemu satu detail lagi di indeks arsip. CAM-02 enggak punya ukuran berkas, durasi, atau format video. Tapi entri itu punya waktu mulai sama waktu berhenti.
 
-"Kalau bukan rekaman, apa yang punya waktu mulai dan berhenti?" tanya Rina.
+"Kalau bukan rekaman, apa yang punya waktu mulai dan berhenti?" kata Rina.
 
-"Banyak proses sistem," jawab Naufal. "Sesi, masukan virtual, proses sinkronisasi, atau sumber yang gagal dibuat. Kita tidak boleh memilih satu sebelum ada bukti."
+"Banyak proses sistem," kata Naufal. "Sesi, masukan virtual, proses sinkronisasi, atau sumber yang gagal dibuat. Kita tidak boleh memilih satu sebelum ada bukti."
 
-LEAX membaca ulang waktunya. Waktu mulai CAM-02 muncul ketika operator mulai memeriksa permukaan Threshold dari sudut depan. Waktu berhentinya tercatat beberapa detik setelah operator mengalihkan kamera.
+Gue baca ulang waktunya. CAM-02 mulai pas operator mulai meriksa permukaan Threshold dari sudut depan. Berhentinya tercatat beberapa detik sesudah operator ngalihin kamera.
 
-Tidak ada hubungan sebab-akibat yang bisa dipastikan. Urutan waktu saja tidak membuktikan satu kejadian memicu kejadian lain. Tapi polanya cukup untuk dicatat:
+Gue enggak bilang itu sebab-akibat. Urutan waktu doang enggak ngebuktiin apa-apa. Tapi polanya gue catat, pendek aja, biar enggak hilang.
 
-**OBSERVED**
-- CAM-02 muncul sebagai entri sumber dalam dua catatan sesi berbeda.
-- Tidak ditemukan perangkat fisik kedua dalam inventaris.
-- Tidak ditemukan berkas video, ukuran data, atau durasi rekaman yang dapat diverifikasi.
-- Dalam satu sesi, waktu entri CAM-02 berdekatan dengan perubahan sudut pengamatan operator.
-- Pemeriksaan lapangan menemukan pantulan yang tidak sepenuhnya cocok dengan lingkungan di belakang pengamat, tetapi hasilnya belum konsisten.
+Naufal baca catatan gue. "Ini jauh lebih aman daripada kesimpulan yang beredar di internet."
 
-**NOT CONFIRMED**
-- CAM-02 adalah kamera.
-- CAM-02 merekam sesuatu.
-- CAM-02 berasal dari dalam Threshold.
-- CAM-02 dan pesan anonim memiliki sumber yang sama.
-
-Naufal membaca catatan itu. "Ini jauh lebih aman daripada kesimpulan yang beredar di internet."
-
-Sabit menunjuk dirinya sendiri. "Gue bisa bikin kesimpulan yang lebih seru."
+"Gue bisa bikin kesimpulan yang lebih seru," kata sabit.
 
 "Justru itu masalahnya," kata Rina.
 
-Pukul 03.19. LEAX sudah kembali ke rumah. Ia mengunggah pembaruan singkat ke arsip DUNGEON FILES — bukan video sensasional. Isinya menjelaskan bahwa CAM-02 merupakan label sumber yang belum dapat diidentifikasi, bukan bukti kamera kedua.
+Sabit diam. Terus dia buka ruang kecil di sebelahnya. "Camilan dong."
+
+Gue masukin sebungkus ke ruang itu. Hilang.
+
+Rina lihat sebentar, terus balik lihat catatannya. Kayaknya dia sudah mulai kebal.
+
+Jam 03.19 gue sudah di rumah lagi. Gue unggah pembaruan singkat ke arsip DUNGEON FILES. Bukan video heboh. Isinya cuma CAM-02 itu label sumber yang belum bisa diidentifikasi, bukan bukti ada kamera kedua.
 
 Sabit duduk di samping keyboard. "Judulnya kurang menjual."
 
-"Judulnya harus akurat."
+"Judulnya harus bener."
 
-"Gimana kalau: KAMERA HANTU TERTANGKAP—"
+"Gimana kalau kamera hantu tertangkap—"
 
-"Tidak."
+"Enggak."
 
-"CAM-02 MENGINTAI KITA—"
+"CAM-02 mengintai kita—"
 
-"Tidak."
+"Enggak."
 
-"GUE MENEMUKAN SESUATU YANG TIDAK PUNYA KTP—"
+Dia mikir. "Gue menemukan sesuatu yang tidak punya KTP."
 
-LEAX berhenti. "Yang itu lumayan."
+Gue berhenti ngetik. "Yang itu... lumayan sih."
 
-Sabit langsung tegak. "Gue tahu selera pasar."
+"Tuh kan."
 
-LEAX menyelesaikan pembaruan dengan judul netral: **Apa yang Sebenarnya Kita Ketahui tentang CAM-02?**
+"Tetap enggak gue pakai."
 
-Beberapa menit setelah publikasi, alamat pribadinya menerima pesan baru.
+"Yah."
 
-**Kalian akhirnya berhenti menyebutnya kamera. Bagus.**
+Judul yang gue pakai netral aja. Apa yang Sebenarnya Kita Ketahui tentang CAM-02?
 
-LEAX tidak langsung membalas. Sabit mendekat.
+Beberapa menit sesudah terbit, alamat pribadi gue dapat pesan baru.
 
-"Dia mengikuti kita."
+Kalian akhirnya berhenti menyebutnya kamera. Bagus.
 
-"Dia mengikuti pembaruan."
+Gue enggak langsung balas. Sabit mendekat.
 
-"Berarti dia tahu kita sudah memeriksa log."
+"Dia ngikutin kita."
 
-"Atau dia membaca postingan."
+"Dia ngikutin pembaruannya."
 
-Pesan kedua masuk:
+"Berarti dia tahu kita habis meriksa log."
 
-**Sekarang periksa siapa yang pertama kali memberi nama CAM-02. Bukan siapa yang mencatatnya.**
+"Atau dia baca postingannya."
 
-LEAX menatap kalimat itu. Ia membuka kembali arsipnya. Damar mencatat label tersebut, tapi tidak menciptakannya. Naufal hanya memeriksa salinan. Rina menerima informasi dari tim dokumentasi.
+Pesan kedua masuk.
+
+Sekarang periksa siapa yang pertama kali memberi nama CAM-02. Bukan siapa yang mencatatnya.
+
+Gue baca kalimat itu dua kali.
+
+Damar mencatat label itu, tapi dia enggak menciptakannya. Naufal cuma meriksa salinan. Rina dapat informasinya dari tim dokumentasi.
 
 Nama CAM-02 sudah ada sebelum catatan itu sampai ke tangan mereka.
 
-"Berarti kita perlu menemukan sumber penamaan awal," kata LEAX.
+"Berarti cari sumber penamaan awalnya," kata gue.
 
-Sabit mengangguk. "Dan setelah itu?"
+"Terus habis itu?" kata sabit.
 
-"Kita lihat."
+"Lihat nanti."
 
-"Bisa jadi orangnya?"
+"Orangnya?"
 
 "Bisa."
 
-"Bisa jadi pintunya?"
+"Pintunya?"
 
-LEAX mematikan layar. "Besok kita cari tahu siapa yang pertama kali memasukkan nama itu."
+Gue matiin layar. "Besok kita cari siapa yang pertama masukin nama itu."
 
-Sabit tertawa. "Detektif malam."
+"Detektif malam."
 
 "Tidur."
 
 "Detektif malam yang belum selesai."
 
-"Tidur."
+"Tidur, sabit."
 
 "Gue butuh jas."
 
 "Lu butuh diam."
 
-**Bersambung.**
+Bersambung.

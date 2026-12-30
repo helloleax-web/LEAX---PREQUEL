@@ -1,188 +1,192 @@
 # Chapter 26 — The Inspection From Both Sides
 
-Pukul 22.18. LEAX membuka folder yang dikirim Bima.
+Jam 22.18 gue buka folder dari Bima.
 
-Isinya bukan satu laporan, melainkan kumpulan dokumen pemeliharaan fasilitas dari beberapa tahun sebelumnya. Ada jadwal perawatan lampu, penggantian engsel, daftar pemeriksaan panel listrik, dan beberapa foto koridor.
+Isinya dokumen pemeliharaan. Jadwal perawatan lampu. Penggantian engsel. Pemeriksaan panel listrik. Foto koridor beberapa biji.
+
+Gue scroll pelan. Ini bukan tipe file yang biasanya gue buka jam segini. Biasanya sih... ya game.
 
 Sabit melayang di atas laptop. "Gue suka arsip."
 
-"Sejak kapan?"
+"Sejak kapan lu suka arsip."
 
-"Sejak gue tahu ada kemungkinan menemukan rahasia."
+"Sejak ada kemungkinan nemu rahasia."
 
-"Lu bahkan nggak suka baca syarat dan ketentuan."
+"Lu baca syarat ketentuan aja nggak mau."
 
-"Itu beda. Arsip punya potensi harta karun."
+"Itu beda. Arsip ada potensi harta karunnya."
 
-LEAX membuka foto yang memperlihatkan dua garis penanda di lantai, masing-masing berada di sisi berbeda pintu ruang pemeliharaan.
+"Potensi..."
 
-Di sudut foto terdapat kode dokumen:
+Gue berhenti di satu foto. Di lantai ada dua garis penanda. Satu di sisi koridor, satu lagi di sisi dalam pintu ruang pemeliharaan. Pintunya sendiri biasa aja kelihatannya.
 
-**MNT-04 / DOOR ALIGNMENT / REV. 2**
+Di sudut foto ada kode dokumen.
 
-"Door alignment," gumam LEAX.
+MNT-04 / DOOR ALIGNMENT / REV. 2
+
+"Door alignment," gumam gue.
 
 "Penyelarasan pintu?"
 
-"Sepertinya."
+"Kayaknya."
 
-"Berarti pintunya miring?"
+"Pintunya miring berarti."
 
-"Bisa jadi. Tapi kenapa harus diperiksa dari dua sisi?"
+"Bisa jadi. Tapi kenapa diperiksanya dari dua sisi."
 
-Sabit terdiam. "Karena pintunya punya dua sisi?"
+Dia diam sebentar. "Karena pintunya punya dua sisi?"
 
-LEAX menutup mata sebentar. "Analisis yang luar biasa."
+Gue pejam mata. "Iya. Makasih. Ngebantu banget."
 
-Bima mengatur panggilan dengan petugas administrasi pemeliharaan. Namanya Darto. Ia sudah bekerja di fasilitas itu sejak sebelum insiden bayangan pertama, tapi tidak lagi bertugas di shift malam.
+Bima ngatur panggilan sama petugas administrasi pemeliharaan. Namanya Darto. Dia kerja di fasilitas itu dari sebelum insiden bayangan pertama, tapi sekarang udah nggak shift malam lagi.
 
-Darto memeriksa kode dokumen. "Ini prosedur lama. Saya ingat pernah melihatnya, tapi bukan saya yang menyusun."
+Joko ikut juga di panggilan itu.
 
-"Apa yang diperiksa?" tanya LEAX.
+Darto lihat kode dokumennya. "Ini prosedur lama. Saya pernah lihat, tapi bukan saya yang menyusun."
 
-"Awalnya dilaporkan sebagai pemeriksaan keselarasan pintu. Ada keluhan bahwa posisi pintu terlihat berbeda dari sisi koridor dan sisi dalam."
+"Yang diperiksa apa?" kata gue.
 
-"Berbeda bagaimana?"
+"Awalnya dilaporkan pemeriksaan keselarasan pintu. Ada keluhan posisi pintu terlihat berbeda dari sisi koridor dan sisi dalam."
 
-Darto membuka salinan laporan. "Catatan awal menyebut jarak antara daun pintu dan kusen tidak konsisten. Teknisi mengukur dari kedua sisi. Hasilnya tidak cocok."
+"Bedanya gimana?"
 
-Joko, yang ikut dalam panggilan, mengerutkan dahi. "Kalau pintunya tertutup, pengukuran dari dua sisi harusnya tetap menghasilkan dimensi yang sama."
+Dia buka salinan laporan. "Catatan awalnya jarak daun pintu sama kusen nggak konsisten. Teknisi ngukur dari dua sisi. Hasilnya nggak cocok."
 
-"Betul," kata Darto. "Itulah sebabnya prosedurnya dibuat."
+Joko ngerut dahi. "Kalau pintunya tertutup, pengukuran dari dua sisi harusnya dimensinya sama."
 
-LEAX meminta dokumen sumber, bukan ringkasan. Darto mengirim dua halaman yang masih tersimpan di arsip.
+"Betul," kata Darto. "Makanya prosedurnya dibuat."
 
-Di bagian atas tertulis:
+Gue minta dokumen sumbernya, jangan ringkasan. Darto kirim dua halaman yang masih kesimpan di arsip.
 
-**Tujuan: membandingkan posisi visual daun pintu dan kusen dari dua titik observasi tetap.**
+Di bagian atasnya tertulis tujuan: membandingkan posisi visual daun pintu dan kusen dari dua titik observasi tetap.
 
-Tidak ada keterangan tentang bayangan.
+Udah. Itu doang.
 
-Tidak ada keterangan tentang monster.
+Nggak ada tulisan soal bayangan. Nggak ada monster juga. Gue sempat berharap ada, tapi ya ini dokumen pemeliharaan, mau berharap apa.
 
-Namun ada instruksi tambahan:
+Terus ada instruksi tambahan di bawahnya. Dua teknisi harus mencatat terpisah. Jangan saling menunjukkan hasil sebelum formulir dikumpulkan.
 
-**Dua teknisi harus melakukan pencatatan secara terpisah. Jangan saling menunjukkan hasil sebelum formulir dikumpulkan.**
-
-Sabit mengangkat bilah. "Wah. Ujian nasional pintu."
+Sabit angkat bilahnya dikit. "Wah. Ujian nasional pintu."
 
 "Diam dulu."
 
-Formulir pemeriksaan lama berisi dua kolom.
+Formulirnya dua kolom.
 
-**OBSERVER A — CORRIDOR SIDE**
+OBSERVER A — CORRIDOR SIDE
 
-**OBSERVER B — ROOM SIDE**
+OBSERVER B — ROOM SIDE
 
-Keduanya diminta mencatat apakah daun pintu tampak menempel pada kusen, apakah celah bawah pintu terlihat, apakah garis tepi pintu sejajar dengan lantai, dan apakah bayangan pada lantai berada di sisi yang sama dengan sumber cahaya.
+Mereka disuruh catat daun pintu nempel kusen atau nggak, celah bawah pintu kelihatan atau nggak, garis tepi pintu sejajar lantai atau nggak, sama bayangan di lantai ada di sisi yang sama dengan sumber cahaya atau nggak.
 
-Pada lembar hasil yang tersisa, sebagian besar kolom kosong.
+Lembar hasil yang masih ada, kebanyakan kolomnya kosong.
 
-Namun dua jawaban ditulis dengan tinta berbeda.
+Tapi dua jawaban ditulis pakai tinta yang beda.
 
-Observer A: **Pintu tertutup. Celah bawah terlihat.**
+Observer A: Pintu tertutup. Celah bawah terlihat.
 
-Observer B: **Pintu tertutup. Tidak terlihat celah bawah.**
+Observer B: Pintu tertutup. Tidak terlihat celah bawah.
 
-LEAX membaca keduanya. "Ini bukan selisih ukuran kecil."
+Gue baca dua kali. "Ini bukan selisih kecil."
 
-"Bisa saja posisi lampunya berbeda," kata Joko.
+"Bisa aja posisi lampunya beda," kata Joko.
 
-"Bisa. Tapi formulir meminta kondisi cahaya dicatat juga."
+"Bisa. Tapi formulirnya minta kondisi cahaya dicatat juga."
 
-Mereka memeriksa halaman berikutnya. Catatan kondisi cahaya tidak lengkap. Hanya ada tanda centang pada bagian "lampu utama menyala". Tidak ada pengukuran intensitas atau posisi sumber cahaya.
+Kami cek halaman berikutnya. Catatan cahayanya nggak lengkap. Cuma ada centang di "lampu utama menyala". Intensitasnya nggak diukur. Posisi sumber cahayanya juga nggak ditulis.
 
-Sabit melayang mendekat. "Jadi satu orang melihat celah, satu orang nggak."
+Sabit melayang lebih dekat ke layar. "Jadi satu orang lihat celah, satu orang nggak."
 
-"Ya."
+"Iya."
 
-"Padahal mereka berdiri di dua sisi pintu yang sama."
+"Padahal pintunya sama."
 
-"Ya."
+"Iya."
 
 "Pintunya punya masalah komunikasi."
 
-LEAX tidak tertawa, tapi sudut mulutnya bergerak sedikit.
+Gue nggak ketawa. Hampir sih.
 
-Di halaman terakhir ada inisial penyusun: **H.S.**
+Di halaman terakhir ada inisial penyusunnya. H.S.
 
-Darto mengidentifikasi nama itu sebagai Hendra Sasmita, mantan supervisor pemeliharaan. Hendra sudah pensiun dan tidak lagi memiliki akses ke sistem fasilitas.
+Darto bilang itu Hendra Sasmita, mantan supervisor pemeliharaan. Udah pensiun, udah nggak punya akses ke sistem fasilitas.
 
-Bima menawarkan untuk menghubunginya melalui jalur resmi. LEAX meminta mereka tidak mengirim foto anomali atau menyebut teori tertentu sebelum Hendra menjelaskan konteksnya.
+Bima nawarin mau hubungi lewat jalur resmi. Gue bilang jangan kirim foto anomali dulu, jangan sebut teori apa-apa. Biar Hendra jelasin konteksnya sendiri dulu.
 
-Dua hari kemudian, Hendra bersedia berbicara melalui panggilan video. Pria itu tampak berhati-hati saat melihat dokumen yang ditampilkan LEAX.
+Dua hari kemudian Hendra mau ngomong lewat panggilan video.
 
-"Saya ingat prosedur itu," katanya. "Tapi sudah lama."
+Dia kelihatan hati-hati pas gue tampilin dokumennya. Nggak langsung jawab. Lihat dulu agak lama.
 
-"Bapak yang menyusun?" tanya LEAX.
+"Saya ingat prosedur itu," kata dia. "Tapi sudah lama."
 
-"Saya yang menulis ulang. Laporan awalnya dibuat teknisi lain."
+"Bapak yang menyusun?"
 
-"Apa yang terjadi?"
+"Saya yang menulis ulang. Laporan awalnya teknisi lain yang buat."
 
-Hendra mengusap dagunya. "Dua orang melaporkan hal berbeda saat memeriksa pintu yang sama. Kami mengira masalahnya ada pada engsel atau pencahayaan. Setelah pengukuran berulang, kami tidak menemukan kerusakan mekanis yang cukup untuk menjelaskan perbedaan itu."
+"Terus kejadiannya gimana?"
 
-"Apakah pintunya pernah dibuka saat pemeriksaan?"
+Dia usap dagu. "Dua orang melaporkan hal berbeda waktu memeriksa pintu yang sama. Kami kira masalahnya di engsel atau pencahayaan. Sesudah pengukuran berulang, nggak ketemu kerusakan mekanis yang cukup buat menjelaskan perbedaan itu."
 
-"Tidak. Instruksi awalnya justru jangan membuka pintu sampai pengukuran selesai."
+"Pintunya pernah dibuka pas pemeriksaan?"
 
-Sabit berbisik, "Akhirnya ada orang yang paham prosedur."
+"Nggak. Instruksi awalnya justru jangan membuka pintu sampai pengukuran selesai."
 
-LEAX mengabaikannya. "Kenapa pemeriksaan dihentikan?"
+Sabit bisik-bisik di samping gue. "Akhirnya ada orang yang paham prosedur."
 
-Hendra terdiam sejenak.
+Gue cuekin. "Kenapa pemeriksaannya berhenti?"
 
-"Karena dua teknisi mulai melaporkan hal yang tidak ada di formulir."
+Hendra diam.
 
-Hendra menjelaskan bahwa setelah pemeriksaan pertama, seorang teknisi mengatakan ia melihat garis cahaya di bawah pintu. Teknisi dari sisi seberang mengatakan tidak ada cahaya sama sekali.
+"Karena dua teknisi mulai melaporkan hal yang nggak ada di formulir."
 
-Pada pemeriksaan berikutnya, keduanya diminta bertukar posisi.
+Sesudah pemeriksaan pertama, satu teknisi bilang dia lihat garis cahaya di bawah pintu. Teknisi di sisi seberangnya bilang nggak ada cahaya sama sekali.
 
-Hasilnya tidak berubah.
+Pemeriksaan berikutnya mereka disuruh tukar posisi.
 
-Orang yang berdiri di koridor tetap melihat celah bawah pintu. Orang yang berdiri di dalam tetap tidak melihatnya.
+Hasilnya nggak berubah.
 
-"Jadi fenomenanya mengikuti posisi, bukan orang?" tanya LEAX.
+Yang berdiri di koridor tetap lihat celah bawah pintu. Yang berdiri di dalam tetap nggak lihat.
 
-"Itu yang kami simpulkan waktu itu. Tapi kami tidak punya alat untuk memastikan apa yang sebenarnya dilihat."
+"Jadi hasilnya ngikutin posisi, bukan orangnya?" kata gue.
 
-Hendra kemudian mengirim satu catatan tulisan tangan yang tidak termasuk dalam laporan resmi.
+"Itu yang kami simpulkan waktu itu. Tapi kami nggak punya alat buat memastikan apa yang sebenarnya dilihat."
 
-**Jangan tukar pengamat lagi. Hasil mengikuti sisi.**
+Hendra kirim satu catatan tulisan tangan. Catatan itu nggak masuk laporan resmi.
 
-Di bawahnya ada kalimat lain:
+Jangan tukar pengamat lagi. Hasil mengikuti sisi.
 
-**Jangan mencoba memastikan dengan membuka pintu.**
+Di bawahnya ada kalimat lain.
 
-Sabit diam.
+Jangan mencoba memastikan dengan membuka pintu.
 
-LEAX memperbesar tulisan tersebut. "Siapa yang menulis catatan ini?"
+Sabit diam. Tumben.
 
-"Saya tidak ingat pasti. Bisa jadi saya, bisa jadi teknisi yang memimpin pemeriksaan."
+Gue perbesar tulisannya. "Ini siapa yang nulis?"
 
-"Apakah ada laporan lanjutan?"
+"Saya nggak ingat pasti. Bisa saya, bisa teknisi yang memimpin pemeriksaan."
 
-"Seharusnya ada. Tapi setelah fasilitas mengalami renovasi, beberapa arsip dipindahkan. Saya tidak tahu apakah semuanya masih tersimpan."
+"Ada laporan lanjutannya nggak?"
 
-LEAX meminta nomor dokumen yang dirujuk di bagian bawah catatan.
+"Seharusnya ada. Tapi sesudah fasilitas renovasi, beberapa arsip dipindahkan. Saya nggak tahu semuanya masih tersimpan atau nggak."
 
-Hendra membacanya.
+Gue minta nomor dokumen yang dirujuk di bawah catatan itu.
 
-**MNT-04 / INCIDENT NOTE / 03**
+Hendra baca.
 
-Setelah panggilan selesai, LEAX dan sabit membahas hasilnya.
+MNT-04 / INCIDENT NOTE / 03
 
-"Kalau pengamatan mengikuti sisi, berarti bukan mata orangnya," kata sabit.
+Panggilan selesai. Gue sama sabit masih lihat layar.
 
-"Belum tentu. Bisa ada perbedaan pencahayaan, posisi, atau kondisi ruangan yang belum tercatat."
+"Kalau pengamatannya ngikutin sisi, berarti bukan mata orangnya," kata dia.
 
-"Tapi orangnya ditukar dan hasilnya tetap."
+"Belum tentu. Bisa beda pencahayaan, posisi, kondisi ruangan yang nggak tercatat."
 
-"Itu memperkuat dugaan bahwa posisi punya pengaruh. Belum menjelaskan penyebabnya."
+"Tapi orangnya ditukar hasilnya tetap."
 
-Sabit memutar gagang. "Jadi pintu itu punya dua versi."
+"Itu bikin dugaan posisi ngaruh jadi lebih kuat. Penyebabnya belum jelas."
 
-"Atau dua pengamatan yang tidak cocok."
+Dia muter gagangnya pelan. "Jadi pintu itu punya dua versi."
+
+"Atau dua pengamatan yang nggak cocok."
 
 "Kalau gue berdiri di dua sisi sekaligus?"
 
@@ -190,43 +194,45 @@ Sabit memutar gagang. "Jadi pintu itu punya dua versi."
 
 "Gue senjata dimensional."
 
-"Bukan alasan."
+"Itu bukan alasan buat... ya pokoknya nggak."
 
-LEAX menambahkan hasil baru ke catatan kasus. Yang terkonfirmasi: arsip lama memuat prosedur pemeriksaan pintu dari dua titik observasi, dua teknisi mencatat kondisi berbeda pada pintu tertutup, dan pemeriksaan lanjutan menyatakan perbedaan mengikuti sisi pengamatan setelah kedua teknisi bertukar posisi. Yang teramati: catatan tangan meminta pemeriksaan dihentikan dan melarang pintu dibuka untuk memastikan perbedaan. Yang belum terverifikasi: apakah perbedaan berasal dari pencahayaan, geometri, persepsi, atau fenomena lain; apakah pemeriksaan lama berhubungan dengan bayangan dalam rekaman terbaru; dan apakah pintu ruang pemeliharaan saat ini masih menunjukkan perbedaan yang sama.
+Gue tambahin ke catatan kasus. Arsip lama memang ada prosedur periksa pintu dari dua titik. Dua teknisi catat kondisi beda di pintu yang tertutup. Ditukar posisinya, bedanya tetap ngikutin sisi. Terus ada catatan tangan yang bilang berhenti dan jangan buka pintu buat memastikan.
 
-LEAX menghubungi Bima dan Rina untuk menjelaskan temuan tersebut. Ia menyarankan agar pintu tidak dijadikan objek eksperimen publik.
+Sisanya gue belum tahu. Pencahayaan kah, geometri kah, persepsi kah, atau apa. Hubungannya sama bayangan di rekaman terbaru juga belum tahu. Pintu ruang pemeliharaan yang sekarang masih begitu atau nggak, itu juga belum.
 
-"Kalau memang ingin mengulang pengamatan, kita butuh prosedur tertulis dan pengamat independen," kata Rina.
+Gue hubungi Bima sama Rina, ceritain temuannya. Gue bilang pintu itu jangan dijadiin bahan eksperimen publik.
+
+"Kalau memang mau mengulang pengamatan, kita butuh prosedur tertulis dan pengamat independen," kata Rina.
 
 "Setuju. Dan jangan buka pintunya."
 
-Bima mengangguk. "Saya akan minta pengelola mengamankan arsip MNT-04 / INCIDENT NOTE / 03."
+Bima angguk. "Saya minta pengelola mengamankan arsip MNT-04 / INCIDENT NOTE / 03."
 
-Sabit menyela. "Kalau pintunya ternyata beda di dua sisi, kita bisa pasang dua kamera."
+Sabit nyela. "Kalau pintunya beda di dua sisi, kita bisa pasang dua kamera."
 
-"Bisa," kata LEAX. "Tapi jangan menempatkan orang di dalam dan luar tanpa prosedur."
+"Bisa," kata gue. "Tapi jangan taruh orang di dalam dan di luar tanpa prosedur."
 
 "Dua kamera, dua tripod, dua camilan."
 
-"Kenapa camilannya dua?"
+"Camilannya kenapa dua."
 
-"Karena pengamatnya dua."
+"Pengamatnya dua."
 
-Rina menatap layar beberapa detik. "Apakah sabit selalu ikut rapat?"
+Rina lihat layar beberapa detik. "Sabitnya selalu ikut rapat?"
 
-"Sayangnya," jawab LEAX.
+"Sayangnya," kata gue.
 
 "Saya dengar," kata sabit.
 
 "Memang sengaja."
 
-Malam itu, Bima mengirim kabar bahwa arsip renovasi lama sudah ditemukan sebagian. Dokumen MNT-04 / INCIDENT NOTE / 03 tercatat pernah dipindahkan ke ruang penyimpanan eksternal, tapi belum muncul dalam indeks digital.
+Malam itu Bima kirim kabar. Arsip renovasi lama ketemu sebagian. Dokumen MNT-04 / INCIDENT NOTE / 03 tercatat pernah dipindahkan ke ruang penyimpanan eksternal, tapi belum muncul di indeks digital.
 
-Ada satu catatan pada daftar pemindahan:
+Di daftar pemindahannya ada satu catatan.
 
-**Lampiran fisik: 1 amplop. Status: tidak dipindai.**
+Lampiran fisik: 1 amplop. Status: tidak dipindai.
 
-LEAX membaca baris itu. "Jadi ada dokumen yang belum pernah masuk sistem digital."
+Gue baca baris itu lagi. "Jadi ada dokumen yang belum pernah masuk sistem digital."
 
 Sabit mendekat. "Dokumen rahasia?"
 
@@ -238,38 +244,36 @@ Sabit mendekat. "Dokumen rahasia?"
 
 "Dokumen rahasia yang belum dipindai."
 
-LEAX membuka jadwal akses ruang penyimpanan. Bima sudah meminta pengelola menyiapkan pemeriksaan dengan saksi dan pencatatan resmi.
+Gue buka jadwal akses ruang penyimpanan. Bima udah minta pengelola siapin pemeriksaan pakai saksi dan pencatatan resmi.
 
-Sebelum LEAX menutup laptop, satu pesan masuk dari nomor anonim.
+Sebelum laptop gue tutup, ada pesan masuk dari nomor anonim.
 
-**"Kalian sudah menemukan alasan mereka berhenti. Jangan cari jawaban di sisi dalam."**
+"Kalian sudah menemukan alasan mereka berhenti. Jangan cari jawaban di sisi dalam."
 
-LEAX membaca pesan itu tanpa berkedip.
+Gue baca tanpa kedip. Nggak tahu kenapa, tapi gue baca lagi.
 
-Sabit tidak bercanda kali ini. "Dia tahu isi catatan Hendra?"
+Sabit nggak bercanda kali ini. "Dia tahu isi catatan Hendra?"
 
-"Pesan ini menyebut alasan mereka berhenti. Itu ada di percakapan kita."
+"Pesan ini nyebut alasan mereka berhenti. Itu ada di percakapan kita."
 
 "Berarti dia tahu pembicaraan kita."
 
-"Atau dia tahu prosedur lama dan menebak arah penyelidikan."
+"Atau dia tahu prosedur lamanya dan nebak arah penyelidikan kita."
 
-LEAX menyimpan pesan tersebut.
+Pesan itu gue simpan.
 
-Satu hal kini lebih jelas: pemeriksaan lama bukan sekadar pengecekan engsel. Dua pengamat melihat kondisi berbeda pada pintu tertutup, dan perbedaan itu tetap mengikuti sisi meskipun orangnya bertukar posisi.
+Pemeriksaan lama itu ternyata bukan cuma cek engsel. Dua pengamat lihat kondisi beda di pintu tertutup, orangnya ditukar pun bedanya tetap di sisi yang sama.
 
-Namun pengirim anonim memberi peringatan baru.
+Terus ada yang ngirim pesan jangan cari jawaban di sisi dalam.
 
-Jangan cari jawaban di sisi dalam.
+Gue tutup laptop. "Besok kita periksa lampiran fisiknya."
 
-LEAX menutup laptop. "Besok kita periksa lampiran fisiknya."
-
-Sabit mengangguk. "Dari sisi luar?"
+"Dari sisi luar?" kata sabit.
 
 "Dari meja arsip."
 
 "Gue suka investigasi yang nggak perlu masuk pintu."
 
-"Untuk sekali ini, kita sepakat."
+"Sekali ini kita sepakat."
 
-**Bersambung.**
+Bersambung.

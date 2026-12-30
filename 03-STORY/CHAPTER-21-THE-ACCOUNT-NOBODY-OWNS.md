@@ -1,26 +1,32 @@
 # Chapter 21 — The Account Nobody Owns
 
-Pukul 00.52, dan LEAX sedang menatap daftar izin ARCHIVE-SYNC yang panjangnya tidak masuk akal.
+Jam 00.52 gue lagi lihat daftar izin ARCHIVE-SYNC.
 
-"Ini daftar akses atau daftar peserta konser?"
+Panjang. Panjang banget. Gue scroll, scroll lagi, kok enggak habis-habis.
 
-Sabit yang bersandar di meja ikut melongok. "Banyak banget."
+"Ini daftar akses apa daftar..."
 
-"Gue pernah lihat roster game lebih pendek dari ini."
+Gue enggak selesai ngomong. Sabit di samping meja ikut nunduk lihat layar.
 
-Di panggilan video, Rina muncul bersama Naufal yang sedang membuka hasil audit awal tim keamanan informasi. Seperti biasa, Rina langsung ke intinya.
+"Banyak," kata dia.
 
-"Daftar ini bukan berarti semua akun bisa membaca semua dokumen," katanya. "Izin dibagi berdasarkan fungsi. Ada yang bisa mengelola sistem, ada yang hanya bisa mencari arsip, ada yang hanya menerima hasil sinkronisasi."
+"Iya gue juga lihat."
 
-"Berapa akun yang bisa mencari indeks dokumen induk?" tanya LEAX.
+Di panggilan video ada Rina sama Naufal. Naufal lagi buka hasil audit awal dari tim keamanan informasi, layarnya dibagi ke kami. Rina langsung ngomong, seperti biasa dia enggak pakai pembuka lama-lama.
 
-"Tujuh akun manusia dan dua akun layanan," jawab Naufal. "Tapi itu daftar izin saat ini. Kami sedang mencocokkannya dengan konfigurasi pada tanggal dokumen PAPERCLIP dibuat."
+"Daftar ini bukan berarti semua akun bisa membaca semua dokumen. Izinnya dibagi berdasarkan fungsi. Ada yang mengelola sistem, ada yang hanya mencari arsip, ada yang hanya menerima hasil sinkronisasi."
 
-Sabit mengangkat bilahnya. "Gue punya pertanyaan."
+Gue angguk-angguk. Paham sih. Setengah.
+
+"Yang bisa nyari indeks dokumen induk berapa?" kata gue.
+
+"Tujuh akun manusia dan dua akun layanan," kata Naufal. "Tapi itu daftar izin saat ini. Kami sedang mencocokkannya dengan konfigurasi pada tanggal dokumen PAPERCLIP dibuat."
+
+Sabit angkat bilahnya dikit. "Gue mau nanya."
 
 "Silakan," kata Rina.
 
-"Kalau gue masuk daftar izin, apakah gue dapat akses premium?"
+"Kalau gue masuk daftar izin, gue dapat akses premium enggak?"
 
 "Tidak."
 
@@ -32,51 +38,55 @@ Sabit mengangkat bilahnya. "Gue punya pertanyaan."
 
 "Tidak."
 
-LEAX menggeser daftar itu ke bawah. "Lanjut."
+Gue geser daftarnya ke bawah lagi. "Udah, lanjut. Lanjut."
 
-Hasil pencocokan awalnya begini: dari tujuh akun manusia, tiga baru memperoleh izin setelah dokumen PAPERCLIP dibuat. Empat lainnya sudah punya akses sebelumnya. Dua akun layanan fungsinya berbeda — satu untuk sinkronisasi arsip, satu lagi memelihara indeks pencarian.
+Hasil cocok-cocokannya baru awal, kata Naufal. Dari tujuh akun manusia itu, tiga baru dapat izin sesudah dokumen PAPERCLIP dibuat. Empat sisanya sudah punya akses dari sebelum itu. Dua akun layanannya beda urusan, satu buat sinkronisasi arsip, satu lagi ngurus indeks pencarian.
 
-"Apakah ada catatan pencarian dengan kata PAPERCLIP?" tanya LEAX.
+Gue catat di kertas. Tulisannya jelek, biarin.
+
+"Ada catatan orang nyari kata PAPERCLIP enggak?" kata gue.
 
 "Tidak ada pada log pencarian yang berhasil kami pulihkan."
 
-"Pencarian dengan nama dokumennya?"
+"Nyari pakai nama dokumennya?"
 
 "Ada beberapa pencarian berdasarkan nomor berkas. Tapi belum ada yang bisa dikaitkan dengan pesan anonim."
 
-Rina menambahkan, "Log pencarian tidak mencatat setiap tampilan dokumen. Ada aktivitas yang tercatat sebagai permintaan indeks, bukan pencarian kata kunci."
+Rina nambahin, log pencarian itu enggak nyatat semua tampilan dokumen. Ada aktivitas yang tercatatnya sebagai permintaan indeks, bukan pencarian kata kunci.
 
-"Jadi seseorang bisa melihat hasil tanpa mengetik PAPERCLIP?"
+Gue berhenti nulis. "Jadi orang bisa lihat hasilnya tanpa ngetik PAPERCLIP?"
 
 "Dalam kondisi tertentu, iya. Misalnya lewat daftar dokumen terbaru atau panel pratinjau."
 
-Sabit langsung semangat. "Panel pratinjau. Itu kayak spoiler anime."
+"Panel pratinjau," kata sabit. "Itu kayak—"
 
-"Bukan," kata LEAX.
+"Jangan."
 
-"Lu belum lihat episodenya, tapi thumbnail sudah kasih tahu siapa yang mati."
+"Gue belum ngomong."
 
-Rina menghela napas. "Analogi itu tidak membantu."
+"Lu mau ngomong spoiler anime. Gue tahu."
 
-"Buat gue membantu."
+Dia diam. Enggak lama sih.
 
-LEAX meminta Naufal memeriksa panel pratinjau dan layanan yang menghasilkan ringkasan otomatis. Kalau isi dokumen bisa muncul tanpa pencarian manual, daftar akun pencari saja jelas belum cukup.
+Gue minta Naufal periksa panel pratinjau itu, sama layanan yang bikin ringkasan otomatisnya. Soalnya kalau isi dokumen bisa muncul sendiri tanpa ada yang nyari manual, daftar akun pencari doang enggak cukup. Nanti kami muter-muter di tempat yang salah.
 
-Naufal membuka dokumentasi sistem. ARCHIVE-SYNC memproses dokumen dan menyimpan indeks teks. Layanan lain membuat pratinjau singkat supaya staf bisa melihat ringkasan tanpa membuka dokumen penuh. Pratinjau itu disimpan sementara di cache internal.
+Naufal buka dokumentasi sistemnya. ARCHIVE-SYNC memproses dokumen, nyimpan indeks teksnya. Layanan lain bikin pratinjau singkat biar staf bisa lihat ringkasan tanpa buka dokumen penuh. Pratinjau itu disimpan sementara di cache internal.
 
-"Berapa lama?" tanya LEAX.
+"Berapa lama nyimpannya?" kata gue.
 
-"Secara normal, beberapa hari. Tergantung jenis dokumen dan status sinkronisasi."
+"Secara normal beberapa hari. Tergantung jenis dokumen dan status sinkronisasi."
 
-"Siapa yang bisa melihatnya?"
+"Yang bisa lihat siapa?"
 
 "Pengguna yang memiliki izin ke folder induk atau panel arsip terkait."
 
-"Apakah pratinjau PAPERCLIP dibuat sebelum salinan Kelompok B?"
+"Pratinjau PAPERCLIP dibikin sebelum salinan Kelompok B enggak?"
 
-Naufal memeriksa waktu. "Ya. Beberapa detik setelah proses indeks selesai."
+Naufal periksa waktunya. Gue nunggu sambil ngunyah camilan. Sabit ngelihatin camilan gue, terus ruang kecil kebuka di sebelah dia. Gue masukin satu bungkus ke situ. Udah, jangan ribut.
 
-Sabit mendekat ke layar. "Berarti siapa pun yang punya akses panel bisa lihat?"
+"Ya," kata Naufal. "Beberapa detik setelah proses indeks selesai."
+
+Sabit dekat-dekat ke layar. "Berarti siapa aja yang punya akses panel bisa lihat?"
 
 "Tidak semua orang. Hanya akun dengan izin yang sesuai."
 
@@ -88,67 +98,69 @@ Sabit mendekat ke layar. "Berarti siapa pun yang punya akses panel bisa lihat?"
 
 "Karena Anda tidak punya akun."
 
-Sabit terdiam.
+Sabit diam agak lama.
 
-"Diskriminasi terhadap senjata."
+"Diskriminasi terhadap senjata," katanya pelan.
 
-LEAX tertawa pendek. Tapi di balik bercandanya, pratinjau itu memberi mereka jalur baru yang masuk akal. Seseorang tidak harus membuka dokumen induk. Tidak harus mencari kata PAPERCLIP. Cukup melihat panel arsip yang menampilkan pratinjau otomatis.
+Gue ketawa dikit. Enggak keras, ini lagi rapat.
 
-Mereka tetap belum tahu siapa yang melihatnya.
+Tapi ya itu. Pratinjau itu jalur lain. Orang enggak harus buka dokumen induknya. Enggak harus nyari kata PAPERCLIP juga. Lihat panel arsip aja, ringkasannya sudah nongol di situ.
 
-Lalu tim keamanan menemukan satu hal lagi. Salah satu akun layanan lama masih tercantum dalam konfigurasi panel pratinjau.
+Siapa yang lihat, kami tetap enggak tahu.
 
-Namanya **LEGACY-REVIEW**.
+Terus tim keamanan nemu satu lagi. Ada akun layanan lama yang masih tercantum di konfigurasi panel pratinjau.
 
-Bukan akun staf aktif. Tidak ada nama pemilik personal di kolom penanggung jawab. Catatan inventaris menyebutnya akun migrasi dari sistem arsip sebelumnya.
+Namanya LEGACY-REVIEW.
 
-"Masih aktif?" tanya LEAX.
+Bukan akun staf yang masih aktif. Kolom penanggung jawabnya enggak ada nama orang, kosong aja gitu. Catatan inventarisnya bilang itu akun migrasi dari sistem arsip yang lama.
 
-"Tidak sepenuhnya," jawab Naufal. "Akun itu tidak bisa login interaktif. Tapi beberapa izin lama masih tercantum pada layanan pratinjau."
+"Masih aktif?" kata gue.
 
-"Berarti dia bisa melihat dokumen?"
+"Tidak sepenuhnya," kata Naufal. "Akun itu tidak bisa login interaktif. Tapi beberapa izin lama masih tercantum pada layanan pratinjau."
+
+"Berarti dia bisa lihat dokumen?"
 
 "Belum tentu. Akun layanan tidak selalu berperilaku seperti pengguna. Kami perlu memeriksa apa yang benar-benar dapat diakses oleh proses yang memakai izin tersebut."
 
-Rina membuka catatan lama. "LEGACY-REVIEW seharusnya sudah dinonaktifkan ketika sistem arsip diperbarui."
+Rina buka catatan lama. "LEGACY-REVIEW seharusnya sudah dinonaktifkan ketika sistem arsip diperbarui."
 
-"Seharusnya," kata LEAX.
+"Seharusnya," kata gue.
 
-Sabit mengangkat bilah. "Nama akun ini cocok jadi karakter misterius."
+Sabit angkat bilah. "Nama akun ini cocok jadi karakter—"
 
-"Jangan kasih dia desain dulu."
+"Jangan kasih dia desain."
 
-"Jubah hitam. Mata merah. Latar belakang tragis."
+"Jubah hitam. Mata—"
 
-"Lu baru saja mendesain setengah karakter anime."
+"Enggak."
 
-"Dan semuanya laku."
+"Lu enggak seru."
 
-LEAX meminta tim keamanan tidak menghapus atau mengubah akun itu sebelum bukti konfigurasi dan log yang tersedia disalin secara resmi. Kalau ada izin yang tertinggal, mereka perlu tahu apa yang pernah diizinkan — dan apakah izin itu benar-benar digunakan.
+Gue minta tim keamanan jangan hapus atau ubah akun itu dulu sebelum bukti konfigurasi sama log yang ada disalin resmi. Kalau memang ada izin yang ketinggalan, kami perlu tahu izinnya dulu apa aja. Dan dipakai beneran enggak.
 
-Audit lanjutannya menemukan sesuatu yang lebih spesifik. Pada malam dokumen PAPERCLIP dibuat, layanan pratinjau menghasilkan cache dari dokumen induk. Prosesnya berjalan otomatis. Log mencatat keberhasilan pembuatan cache, tapi tidak mencatat pengguna yang melihatnya.
+Audit lanjutannya nemu yang lebih jelas dikit. Malam dokumen PAPERCLIP dibuat, layanan pratinjau bikin cache dari dokumen induk. Prosesnya otomatis. Lognya nyatat cache berhasil dibuat, tapi enggak nyatat siapa yang lihat.
 
-"Tidak ada permintaan tampilan?" tanya LEAX.
+"Permintaan tampilannya enggak ada?" kata gue.
 
-"Tidak ada log yang bisa memastikan itu," jawab Naufal. "Sistem lama hanya mencatat pembuatan dan penghapusan cache. Akses baca ke cache tidak dicatat per pengguna."
+"Tidak ada log yang bisa memastikan itu," kata Naufal. "Sistem lama hanya mencatat pembuatan dan penghapusan cache. Akses baca ke cache tidak dicatat per pengguna."
 
-"Berarti ada jendela yang tidak bisa kita periksa."
+Gue sandaran. "Berarti ada bagian yang enggak bisa kita periksa."
 
 "Benar."
 
-Rina terlihat tidak senang. "Kita tidak boleh menganggap celah pencatatan sebagai bukti bahwa seseorang memanfaatkannya."
+Rina mukanya enggak senang. "Kita tidak boleh menganggap celah pencatatan sebagai bukti bahwa seseorang memanfaatkannya."
 
-"Gue setuju," kata LEAX. "Tapi kita juga nggak boleh pura-pura jalur itu nggak ada."
+"Iya, gue setuju," kata gue. "Tapi jalurnya ada. Itu juga jangan pura-pura enggak ada."
 
-Sabit memandang daftar akun. "Jadi ada tempat yang bisa menampilkan informasi, tapi nggak ada catatan siapa yang melihat?"
+Sabit lihat daftar akun lagi. "Jadi ada tempat yang bisa nampilin informasi, tapi enggak ada catatan siapa yang lihat?"
 
 "Secara historis, iya."
 
-"Kayak papan pengumuman yang nggak punya CCTV."
+"Kayak papan pengumuman enggak ada CCTV-nya."
 
 "Kurang lebih."
 
-"Gue mau pasang foto buronan di sana."
+"Gue mau pasang foto—"
 
 "Jangan."
 
@@ -156,27 +168,27 @@ Sabit memandang daftar akun. "Jadi ada tempat yang bisa menampilkan informasi, t
 
 "Apalagi."
 
-LEAX lalu meminta Rina memastikan apakah LEGACY-REVIEW pernah terhubung dengan personel tertentu pada masa sistem lama. Tim arsip menemukan dokumen migrasi, tapi kolom pemilik akun hanya berisi nama unit kerja yang sudah dibubarkan. Tidak ada nama individu yang bisa diverifikasi.
+Gue minta Rina pastiin LEGACY-REVIEW dulu pernah nyambung ke orang tertentu enggak, waktu sistem lama masih jalan. Tim arsip nemu dokumen migrasinya, tapi kolom pemilik akun isinya cuma nama unit kerja yang sudah dibubarkan. Nama orangnya enggak ada yang bisa diverifikasi.
 
-Akun itu tidak membuktikan adanya operator tersembunyi. Bisa jadi hanya sisa konfigurasi yang tidak dibersihkan dengan benar. Tapi izin pratinjau yang pernah melekat padanya berarti audit harus diperluas ke riwayat konfigurasi, bukan hanya daftar pengguna saat ini.
+Jadi akun itu enggak buktiin ada operator tersembunyi. Bisa aja memang sisa konfigurasi yang enggak dibersihin bener. Tapi izin pratinjaunya pernah nempel di situ, jadi auditnya harus mundur ke riwayat konfigurasi lama. Bukan cuma daftar pengguna yang sekarang.
 
-"Jadi kita belum punya orang," kata LEAX.
+"Jadi orangnya belum ada," kata gue.
 
-"Belum," jawab Rina.
+"Belum," kata Rina.
 
-"Belum punya bukti akses."
-
-"Benar."
-
-"Dan belum tahu apakah ini berhubungan dengan pesan anonim."
+"Bukti akses juga belum."
 
 "Benar."
 
-Sabit menghela napas dramatis. "Kasus ini kekurangan tersangka."
+"Hubungannya sama pesan anonim juga belum tahu."
 
-"Kasus ini kekurangan bukti."
+"Benar."
 
-"Kalimat itu kurang menjual."
+Sabit buang napas, agak lebay. "Kasus ini kurang tersangka."
+
+"Kurang bukti."
+
+"Kalimat lu kurang menjual."
 
 "Makanya lu bukan analis."
 
@@ -184,63 +196,67 @@ Sabit menghela napas dramatis. "Kasus ini kekurangan tersangka."
 
 "Jangan."
 
-Pukul 03.26. Sebelum rapat ditutup, ponsel LEAX bergetar.
+Jam 03.26. Rapatnya mau ditutup, HP gue getar.
 
 Alamat anonim. Pesannya pendek.
 
-**Kalian menemukan pratinjaunya. Jangan salah mengira cache sebagai sumber.**
+"Kalian menemukan pratinjaunya. Jangan salah mengira cache sebagai sumber."
 
-LEAX tidak langsung bereaksi.
+Gue enggak langsung ngomong apa-apa. Baca lagi. Baca lagi.
 
-Sabit membaca dari samping. "Dia tahu kita sedang membahas cache."
+Sabit baca dari samping. "Dia tahu kita lagi bahas cache."
 
-Rina terdiam.
+Rina diam.
 
-Naufal menatap log panggilan. "Pembahasan ini hanya berlangsung di ruang koordinasi tertutup."
+Naufal lihat log panggilannya. "Pembahasan ini hanya berlangsung di ruang koordinasi tertutup."
 
-LEAX melihat daftar peserta rapat. Tidak ada pihak luar yang tercantum. Tapi mereka juga tidak bisa memastikan semua jalur komunikasi dan perangkat yang terlibat sudah diaudit.
+Gue lihat daftar peserta rapat. Enggak ada orang luar yang tercantum. Tapi ya itu, kami juga enggak bisa pastiin semua jalur komunikasi sama perangkat yang dipakai sudah diaudit semua. Belum.
 
-"Jangan ada yang mengirim balasan," kata LEAX. "Simpan pesan, waktu, dan metadata. Batasi distribusi catatan rapat."
+"Jangan ada yang balas," kata gue. "Simpan pesannya, waktunya, metadatanya. Catatan rapat jangan disebar luas-luas dulu."
 
-Sabit menatap layar. "Kalimatnya aneh."
+Sabit masih lihat layar. "Kalimatnya aneh."
 
-"Bagian mana?"
+"Yang mana?"
 
-"Dia bilang jangan salah mengira cache sebagai sumber."
+"Yang jangan salah mengira cache sebagai sumber itu."
 
-LEAX mengulang kalimat itu dalam hati. Pesan itu tidak menyatakan cache tidak pernah diakses. Tidak juga menyatakan pengirimnya menggunakan cache. Ia hanya mengoreksi arah penyelidikan — seolah tahu mereka mulai menganggap pratinjau sebagai jawaban.
+Gue ulang kalimat itu di kepala. Dia enggak bilang cache enggak pernah diakses. Enggak bilang dia pakai cache juga. Dia cuma ngoreksi arah kami, kayak dia tahu kami mulai nganggep pratinjau itu jawabannya.
 
 "Dia tahu kita menemukan jalur itu," kata Rina.
 
-"Ya," jawab LEAX. "Tapi kita belum tahu bagaimana."
+"Iya," kata gue. "Tapi tahunya dari mana, itu belum."
 
-Sabit mengangkat bilah. "Berarti dia mengawasi rapat?"
+"Berarti dia ngawasin rapat?" kata sabit.
 
 "Belum tentu."
 
-"Bisa membaca pikiran?"
+"Bisa baca pikiran?"
 
 "Belum tentu."
 
 "Bisa jadi salah satu dari kita?"
 
-LEAX menatap daftar peserta.
+Gue lihat daftar peserta lagi.
 
 "Juga belum tentu."
 
-Ia menyimpan pesan itu dan menambahkan catatan baru ke berkas investigasi: LEGACY-REVIEW, akun layanan lama dengan izin pratinjau yang belum sepenuhnya dijelaskan. Cache dokumen dibuat sebelum distribusi. Tidak ada log historis yang memastikan siapa yang melihat cache. Pengirim anonim mengetahui penyelidikan terhadap pratinjau, tapi sumber pengetahuannya belum diketahui.
+Pesan itu gue simpan. Catatan baru gue tambahin ke berkas: LEGACY-REVIEW, akun layanan lama, izin pratinjaunya belum jelas semua. Cache dokumen dibuat sebelum distribusi. Log lama enggak bisa pastiin siapa yang lihat cache. Pengirim anonim tahu kami lagi periksa pratinjau, sumber tahunya belum ketahuan.
 
-Rina menutup rapat dengan tiga tindak lanjut: audit konfigurasi lama, pemetaan jalur akses panel pratinjau, dan pemeriksaan perangkat serta kanal komunikasi yang digunakan dalam koordinasi. LEAX menyetujui semuanya.
+Tulisannya berantakan. Yang penting gue bisa baca lagi besok. Mudah-mudahan.
 
-Ia tidak meminta siapa pun membuka pintu CAM-02. Ia juga tidak meminta sabit kembali ke posisi itu.
+Rina nutup rapat pakai tiga tindak lanjut. Audit konfigurasi lama, pemetaan jalur akses panel pratinjau, sama pemeriksaan perangkat dan kanal komunikasi yang dipakai buat koordinasi. Gue setuju aja, tiga-tiganya memang perlu.
 
-"Untuk sekarang, kita berhenti di sini," katanya.
+Gue enggak minta siapa-siapa buka pintu CAM-02. Sabit juga enggak gue suruh balik ke posisi itu.
 
-Sabit menatap layar yang sudah gelap. "Gue punya satu pertanyaan."
+"Udah, berhenti di sini dulu," kata gue.
 
-"Apa?"
+Layarnya sudah gelap. Sabit masih ngelihatin.
 
-"Kalau cache bukan sumber, berarti apa?"
+"Gue mau nanya satu," katanya.
+
+"Apa."
+
+"Kalau cache bukan sumber, terus apa?"
 
 "Belum tahu."
 
@@ -250,22 +266,22 @@ Sabit menatap layar yang sudah gelap. "Gue punya satu pertanyaan."
 
 "Kalau dia tinggal di dalam server?"
 
-LEAX berdiri. "Lu kebanyakan nonton teori konspirasi."
+Gue berdiri. "Lu kebanyakan nonton teori konspirasi."
 
 "Gue belajar dari internet."
 
 "Itu masalahnya."
 
-Mereka meninggalkan ruang koordinasi dengan satu temuan yang lebih jelas, tapi bukan jawaban. Sebuah akun layanan lama memiliki izin pratinjau yang belum sepenuhnya dipahami. Sistem lama tidak mencatat siapa yang membaca cache.
+Kami keluar dari ruang koordinasi. Temuannya lebih jelas dikit dari kemarin, tapi jawabannya belum ada. Akun layanan lama punya izin pratinjau yang belum sepenuhnya kami ngerti. Sistem lama enggak nyatat siapa yang baca cache.
 
-Dan pengirim anonim tahu mereka sedang memeriksanya.
+Terus pengirim anonim tahu kami lagi periksa itu.
 
-Untuk pertama kalinya, LEAX mempertimbangkan bahwa penyelidikan ini mungkin bukan sekadar soal siapa yang membocorkan informasi. Mungkin ada seseorang — atau sesuatu — yang sengaja mengarahkan mereka agar tidak berhenti pada jawaban yang terlalu mudah.
+Gue sempat mikir, jangan-jangan ini bukan cuma soal siapa yang bocorin informasi. Ada orang, atau... entah apa, yang sengaja ngarahin kami biar enggak berhenti di jawaban yang gampang.
 
-Peringatan? Bantuan? Permainan?
+Peringatan? Bantuan? Main-main doang?
 
-Ia belum tahu.
+Enggak tahu gue.
 
-Malam itu, ia tidak membalas pesan tersebut.
+Malam itu pesan itu enggak gue balas.
 
-**Bersambung.**
+Bersambung.

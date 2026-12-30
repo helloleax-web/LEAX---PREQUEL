@@ -1,46 +1,48 @@
 # Chapter 19 — The Information Nobody Sent
 
-Pukul 04.36. LEAX membaca dua pesan anonim itu untuk kesekian kalinya.
+Gue itu kalau sudah kepikiran sesuatu, susah berhenti baca ulang. Pesan yang sama gue buka berkali-kali, seolah-olah hurufnya bakal berubah.
 
-**Jangan buka pintunya. Belum.**
+Jam 04.36 gue masih baca dua pesan anonim itu.
 
-**Kalau langkahnya berhenti, berarti ia tahu kalian sedang mendengarkan.**
+Jangan buka pintunya. Belum.
 
-Sabit tergeletak di sofa, bilahnya mengarah ke televisi. Di layar, video analisis karakter game HoYoverse diputar dengan kecepatan 1,5 kali.
+Kalau langkahnya berhenti, berarti ia tahu kalian sedang mendengarkan.
+
+Sabit tergeletak di sofa, bilahnya madep televisi. Di layar ada video analisis karakter game, diputar kecepatan satu setengah. Dia yang ngatur. Gue enggak ngerti dia dapat apa dari kecepatan segitu.
 
 "Gue punya teori," katanya.
 
 "Jangan."
 
-"Lu bahkan belum dengar."
+"Lu belum dengar."
 
-"Gue sedang menikmati ketenangan sebelum teori lu merusaknya."
+"Gue lagi nikmatin tenang sebelum teori lu ngerusak."
 
-"Pengirim itu mungkin pintunya."
+"Pengirimnya mungkin pintunya."
 
-LEAX menoleh. "Pintunya mengirim pesan?"
+Gue nengok. "Pintunya ngirim pesan?"
 
-"Bisa saja. Pintu zaman sekarang harus punya komunikasi dua arah."
+"Bisa aja. Pintu zaman sekarang harus— komunikasi dua arah gitu."
 
 "Lu mau gue blokir pintu?"
 
-"Kalau bisa, sekalian mute."
+"Kalau bisa sekalian mute."
 
-LEAX kembali menatap layar ponsel. Kali ini ia tidak berniat membalas pesan tersebut. Ia ingin tahu bagaimana informasi itu bisa sampai kepada pengirim.
+Gue balik lihat HP. Kali ini gue enggak berniat balas pesannya. Gue mau tahu informasinya sampai ke pengirim itu lewat mana.
 
-Ada tiga kemungkinan sederhana: seseorang memberi tahu, seseorang memperoleh akses ke catatan, atau pengirim memiliki cara mengamati kejadian yang tidak diketahui tim. Tidak satu pun terbukti.
+Kemungkinannya sederhana aja sebenarnya. Ada yang ngasih tahu dia. Ada yang dapat akses ke catatan. Atau dia punya cara ngamati kejadian yang enggak diketahui tim. Tiga-tiganya belum ada yang terbukti.
 
-Dan ada masalah tambahan: mereka belum pernah mempublikasikan laporan tentang langkah itu.
+Yang jelas, laporan soal langkah itu belum pernah kami publikasikan. Di mana pun.
 
-"Sab," kata LEAX.
+"Sab," kata gue.
 
 "Hm?"
 
-"Siapa yang tahu lu dengar langkah?"
+"Siapa aja yang tahu lu dengar langkah?"
 
-"Lu. Rina. Naufal. Orang-orang yang ada di ruang observasi."
+"Lu. Rina. Naufal. Orang-orang di ruang observasi."
 
-"Perangkat nggak merekam."
+"Perangkat enggak ngerekam."
 
 "Betul."
 
@@ -48,85 +50,81 @@ Dan ada masalah tambahan: mereka belum pernah mempublikasikan laporan tentang la
 
 "Betul."
 
-"Berarti kita mulai dari daftar orang yang tahu."
+"Berarti mulai dari daftar orang yang tahu."
 
-Sabit mengangguk. "Dan dari orang yang nggak tahu."
+Dia angguk. Entah gimana caranya, dia bisa. "Sama dari orang yang enggak tahu."
 
-LEAX berhenti. "Jelaskan."
+Gue berhenti. "Maksudnya?"
 
-"Kalau kita kasih informasi berbeda ke kelompok berbeda, nanti kelihatan informasi mana yang muncul lagi."
+"Kalau kita kasih informasi beda ke kelompok beda, nanti kelihatan informasi mana yang muncul lagi."
 
-LEAX tersenyum. "Wah. Lu baru saja mengusulkan eksperimen yang masuk akal."
+Gue senyum dikit. "Wah. Lu baru ngusulin eksperimen yang masuk akal."
 
-"Catat tanggalnya. Ini peristiwa langka."
+"Catat tanggalnya. Peristiwa langka ini."
 
-Rina menerima panggilan beberapa jam kemudian. Ia tidak langsung menyetujui metode LEAX, tapi meminta penjelasan lengkap.
+Beberapa jam kemudian gue telepon Rina. Dia enggak langsung setuju sama metodenya. Dia minta dijelasin lengkap dulu, dari awal.
 
-"Kita tidak sedang mencari tersangka," kata LEAX. "Kita sedang memetakan jalur informasi."
+"Kita enggak lagi nyari tersangka," kata gue. "Kita metain jalur informasi."
 
-"Dengan membagi informasi?"
+"Dengan ngebagi informasi?"
 
-"Informasi yang tidak berbahaya. Detail administratif, bukan isi pengamatan."
+"Informasi yang enggak berbahaya. Detail administratif aja, bukan isi pengamatan."
 
-Rina membuka daftar akses sesi sebelumnya: personel observasi, teknisi, koordinator lapangan, pencatat, dan beberapa pihak yang menerima ringkasan setelah kegiatan selesai. Naufal ikut bergabung lewat panggilan.
+Rina buka daftar akses sesi sebelumnya. Personel observasi, teknisi, koordinator lapangan, pencatat, sama beberapa pihak yang nerima ringkasan sesudah kegiatan selesai. Naufal ikut gabung lewat panggilan.
 
-"Log akses menunjukkan siapa yang membuka berkas," katanya. "Tapi itu tidak membuktikan siapa yang membaca, menyalin, atau membicarakannya."
+"Log akses nunjukin siapa yang buka berkas," kata Naufal. "Tapi itu enggak buktiin siapa yang baca, nyalin, atau ngomongin isinya."
 
-"Bagus," jawab LEAX. "Kita sepakat bahwa log bukan telepati."
+"Bagus," kata gue. "Kita sepakat log bukan telepati."
 
-"Sayang," sela sabit. "Padahal teknologi itu berguna buat tahu siapa yang nyolong camilan."
+"Sayang," sela sabit. "Padahal berguna buat tahu siapa yang nyolong camilan."
 
-Rina mengabaikannya. Mereka menyusun peta sederhana:
+Rina enggak nanggepin. Kami susun petanya pelan-pelan. Kelompok A personel yang di ruang observasi dan dengar laporan langsung. Kelompok B personel yang nerima ringkasan teknis sesudah sesi. Kelompok C pihak yang cuma tahu pengamatan CAM-02 dilakukan, tanpa rincian pengalaman sabit.
 
-- **Kelompok A:** personel yang berada di ruang observasi dan mendengar laporan langsung.
-- **Kelompok B:** personel yang menerima ringkasan teknis setelah sesi.
-- **Kelompok C:** pihak yang hanya mengetahui bahwa pengamatan CAM-02 dilakukan, tanpa rincian pengalaman sabit.
+Enggak ada nama yang dianggap mencurigakan cuma karena masuk salah satu kelompok. Itu gue tekankan ke Rina. Daftar aslinya dia simpan, tiap perubahan akses dicatat. Gue enggak mau penyelidikan ini berubah jadi tuduhan internal. Orang-orang itu kerja bareng gue kemarin malam.
 
-Tidak ada nama yang dianggap mencurigakan hanya karena masuk salah satu kelompok. LEAX meminta Rina menyimpan daftar asli dan mencatat setiap perubahan akses — ia tidak ingin penyelidikan berubah menjadi tuduhan internal.
+"Rekamannya gimana?" tanya Rina.
 
-"Bagaimana dengan rekaman?" tanya Rina.
+"Salinannya tetap di tempat. Jangan diunggah. Jangan dikirim ke akun pribadi."
 
-"Salinan tetap di tempat. Jangan unggah. Jangan kirim ke akun pribadi."
-
-"Dan pesan anonim?"
+"Pesan anonimnya?"
 
 "Jangan dibalas dulu."
 
-Sabit mengangkat bilah. "Kalau dia mengirim stiker?"
+Sabit ngangkat bilah. "Kalau dia ngirim stiker?"
 
-"Terutama jangan dibalas."
+"Apalagi itu jangan dibalas."
 
-Uji informasi itu dilakukan dengan cara yang sengaja membosankan. Setiap kelompok menerima satu detail administratif berbeda tentang jadwal pemeriksaan lanjutan yang belum ditetapkan. Tidak ada jadwal palsu yang diumumkan ke publik, tidak ada personel yang diarahkan ke lokasi berbahaya, dan tidak ada informasi keselamatan yang dipalsukan.
+Uji informasinya dilakukan dengan cara yang sengaja membosankan. Tiap kelompok nerima satu detail administratif beda soal jadwal pemeriksaan lanjutan yang belum ditetapkan. Enggak ada jadwal palsu yang diumumin ke publik. Enggak ada personel yang diarahkan ke lokasi berbahaya. Informasi keselamatan juga enggak ada yang dipalsukan. Rina yang mastiin bagian itu, dia baca ulang semuanya sebelum dikirim.
 
-Kelompok A menerima bahwa rapat evaluasi akan menggunakan nama berkas **ORBIT**. Kelompok B menerima nama **PAPERCLIP**. Kelompok C menerima nama **BLUE TEAPOT**.
+Kelompok A nerima nama berkas rapat evaluasinya ORBIT. Kelompok B PAPERCLIP. Kelompok C BLUE TEAPOT.
 
-Sabit membaca daftar itu. "Kenapa nama gue nggak dipakai?"
+Sabit baca daftarnya dari samping gue. "Kenapa nama gue enggak dipakai?"
 
 "Karena ini eksperimen, bukan pemilihan nama karakter."
 
 "BLUE TEAPOT keren."
 
-"Lu bahkan nggak tahu apa itu teapot."
+"Lu tahu teapot apaan?"
 
-"Gue tahu. Benda buat minum teh. Gue punya wawasan luas."
+"Tahu. Buat minum teh. Wawasan gue luas."
 
-Rina memastikan tidak ada dokumen resmi yang berubah. Ketiga label hanya dipakai pada salinan ringkasan yang dibagikan terbatas, dengan penanda bahwa itu bukan jadwal kegiatan.
+Rina mastiin enggak ada dokumen resmi yang berubah. Tiga label itu cuma dipakai di salinan ringkasan yang dibagikan terbatas, ada penandanya kalau itu bukan jadwal kegiatan.
 
-Mereka sepakat menunggu. Tidak ada yang menghubungi pengirim anonim, dan tidak ada yang mengirim umpan berisi detail pintu atau suara langkah.
+Terus kami nunggu. Enggak ada yang hubungi pengirim anonim. Enggak ada yang ngirim umpan isi detail pintu atau suara langkah.
 
-LEAX menutup rapat. "Sekarang kita tunggu apakah ada satu label yang muncul di luar jalur."
+"Sekarang kita tunggu ada label yang muncul di luar jalur atau enggak," kata gue pas nutup rapat.
 
 "Kalau muncul semua?" tanya sabit.
 
-"Berarti eksperimennya gagal atau ada jalur yang belum kita petakan."
+"Berarti eksperimennya gagal, atau ada jalur yang belum kepetakan."
 
-"Kalau muncul nama gue?"
+"Kalau yang muncul nama gue?"
 
-"Berarti lu terlalu sering ngomong."
+"Berarti lu kebanyakan ngomong."
 
-Menjelang malam, DUNGEON FILES menerima kiriman video baru. Bukan rekaman pintu, bukan rekaman CAM-02 — video itu memperlihatkan sebuah Threshold di area fasilitas logistik, direkam kamera pengawas bangunan. Pada bagian akhir, seorang petugas keamanan terlihat mundur ketika bayangan di lantai bergerak berlawanan arah dari sumber cahaya.
+Menjelang malam DUNGEON FILES nerima kiriman video baru. Bukan rekaman pintu. Bukan CAM-02 juga. Videonya nunjukin Threshold di area fasilitas logistik, direkam kamera pengawas bangunan. Di bagian akhir ada petugas keamanan mundur pas bayangan di lantai gerak berlawanan arah dari sumber cahaya.
 
-LEAX memutar video itu dua kali.
+Gue putar videonya dua kali.
 
 "Ini bukan kasus kita," kata sabit.
 
@@ -134,49 +132,49 @@ LEAX memutar video itu dua kali.
 
 "Terus kenapa lu nonton?"
 
-"Karena orang mengirimnya ke channel."
+"Karena orang ngirimnya ke channel."
 
 "Bisa jadi jebakan."
 
-"Bisa jadi rekaman biasa. Kita periksa dulu."
+"Bisa jadi rekaman biasa. Periksa dulu."
 
-LEAX menghubungi pengirim melalui jalur yang disediakan channel dan meminta sumber asli, waktu pengambilan, serta izin penggunaan. Ia tidak mengunggah potongan video itu atau menyebutnya fenomena baru.
+Pengirimnya gue hubungi lewat jalur yang disediakan channel. Gue minta sumber aslinya, waktu pengambilannya, sama izin pakainya. Potongan videonya enggak gue unggah. Enggak gue sebut fenomena baru juga. Belum tentu apa-apa itu.
 
-Sabit memperbesar satu frame. "Bayangannya telat."
+Sabit memperbesar satu frame pakai tangan manifestasinya. "Bayangannya telat."
 
 "Jangan simpulkan dari satu frame."
 
 "Gue cuma bilang telat."
 
-"Bagus. Pertahankan sampai ada data lain."
+"Bagus. Pertahanin sampai ada data lain."
 
-Mereka mengarsipkan kiriman itu sebagai UNVERIFIED. Di luar sana, dungeon tetap muncul dan orang-orang tetap membutuhkan informasi yang dapat dipercaya. Misteri CAM-02 tidak boleh membuat LEAX mengabaikan pekerjaan dokumentasi lainnya.
+Kiriman itu kami arsipkan sebagai belum terverifikasi. Di luar sana dungeon tetap muncul, orang tetap butuh informasi yang bisa dipercaya. Urusan CAM-02 enggak boleh bikin gue ngabaikan dokumentasi lain. Itu kerjaan gue dari awal, sebelum ada pintu-pintu aneh ini.
 
-Pukul 23.18, Rina menghubungi LEAX lagi. Sebuah pesan masuk ke alamat koordinasi yang biasa dipakai menerima laporan dari pihak luar. Pengirimnya tidak diketahui. Pesan itu tidak membahas pintu, langkah, atau Threshold.
+Jam 23.18 Rina hubungi gue lagi. Ada pesan masuk ke alamat koordinasi yang biasa dipakai nerima laporan dari pihak luar. Pengirimnya enggak diketahui. Pesannya enggak bahas pintu, enggak bahas langkah, enggak bahas Threshold.
 
-Isinya hanya satu kalimat:
+Isinya cuma satu kalimat.
 
-**PAPERCLIP bukan nama yang cocok untuk rapat evaluasi.**
+PAPERCLIP bukan nama yang cocok untuk rapat evaluasi.
 
-LEAX membaca pesan itu. Sabit perlahan mengangkat bilah.
+Gue baca pesan itu. Sabit pelan-pelan ngangkat bilahnya.
 
 "Wah."
 
-Rina terdengar menarik napas. "Label itu hanya diberikan kepada Kelompok B."
+Rina kedengaran narik napas di telepon. "Label itu cuma dikasih ke Kelompok B."
 
-"Berapa orang yang menerima salinan tersebut?" tanya LEAX.
+"Berapa orang yang nerima salinan itu?" tanya gue.
 
-"Empat orang. Dua staf teknis, satu analis, dan satu koordinator yang tidak hadir dalam sesi lapangan."
+"Empat orang. Dua staf teknis, satu analis, satu koordinator yang enggak hadir di sesi lapangan."
 
-"Apakah ada yang meneruskan dokumen?"
+"Ada yang nerusin dokumennya?"
 
 "Belum ada bukti."
 
-LEAX memperhatikan waktu pengirimannya. Pesan itu masuk tidak lama setelah salinan ringkasan dibagikan, tapi urutan waktu saja tidak membuktikan siapa yang mengirim atau bagaimana informasi itu diperoleh.
+Gue perhatiin waktu pengirimannya. Pesannya masuk enggak lama sesudah salinan ringkasan dibagikan. Tapi urutan waktu doang enggak buktiin siapa yang ngirim, atau informasinya didapat gimana. Gue enggak mau lompat.
 
-"Jangan hubungi empat orang itu secara mendadak," katanya. "Amankan salinan, catat waktu, dan periksa riwayat distribusi sesuai prosedur."
+"Jangan hubungi empat orang itu tiba-tiba," kata gue. "Salinannya diamankan, waktunya dicatat, riwayat distribusinya diperiksa sesuai prosedur."
 
-Rina setuju. Sabit mendekat.
+Rina setuju. Sabit mendekat ke gue.
 
 "Jadi pengirimnya orang Kelompok B?"
 
@@ -184,35 +182,19 @@ Rina setuju. Sabit mendekat.
 
 "Tapi PAPERCLIP."
 
-"Itu petunjuk tentang jalur informasi. Bukan identitas."
+"Itu petunjuk jalur informasi. Bukan identitas."
 
-"Kalau begitu kita punya sesuatu."
+"Kalau gitu kita punya sesuatu."
 
 "Iya. Sesuatu yang bisa diperiksa."
 
-LEAX menyusun catatan internal:
+Catatan internalnya gue susun malam itu juga. Pendek aja, enggak gue ulang semua kejadiannya. Intinya label PAPERCLIP muncul lagi di luar jalur, dan jangan simpulkan identitas dari satu penanda. Periksa kemungkinan diteruskan, akses enggak langsung, bocor dari salinan lain. Itu aja.
 
-**OBSERVED**
-- Tiga label administratif berbeda dibagikan kepada tiga kelompok dengan akses informasi berbeda.
-- Pesan anonim kemudian menyebut label PAPERCLIP.
-- Label tersebut hanya dicantumkan pada salinan ringkasan yang diberikan kepada Kelompok B.
-- Pesan masuk setelah distribusi dilakukan.
-
-**NOT CONFIRMED**
-- Pengirim pesan merupakan anggota Kelompok B.
-- Informasi bocor melalui salah satu dari empat penerima.
-- Pengirim memiliki akses langsung ke sistem koordinasi.
-- Pesan tentang langkah pada malam sebelumnya berasal dari jalur informasi yang sama.
-
-Ia menambahkan satu catatan lagi:
-
-**Jangan menyimpulkan identitas berdasarkan satu penanda. Periksa kemungkinan penerusan, akses tidak langsung, dan kebocoran dari salinan lain.**
-
-Sabit membaca dari samping. "Jadi kita belum tahu siapa dia."
+Sabit baca dari samping. "Jadi kita belum tahu siapa dia."
 
 "Belum."
 
-"Belum tahu dia melihat dari mana."
+"Belum tahu dia lihat dari mana."
 
 "Belum."
 
@@ -220,50 +202,52 @@ Sabit membaca dari samping. "Jadi kita belum tahu siapa dia."
 
 "Belum."
 
-Sabit diam beberapa detik. "Progress kita banyak juga."
+Dia diam beberapa detik. "Progress kita banyak juga."
 
 "Lu mau jawaban instan?"
 
 "Minimal pintunya kasih nomor antrean."
 
-LEAX tertawa. Ia menutup berkas, lalu membuka kembali daftar penerima ringkasan. Empat nama tercatat di sana, dan tidak ada satu pun yang langsung ia hubungi.
+Gue ketawa. Berkasnya gue tutup, terus daftar penerima ringkasannya gue buka lagi. Empat nama tercatat di situ. Enggak ada satu pun yang gue hubungi malam itu.
 
-Penyelidikan baru saja memperoleh jalur yang bisa ditelusuri. Merusaknya dengan tuduhan terburu-buru hanya akan membuat informasi berikutnya semakin sulit diperiksa.
+Baru dapat jalur yang bisa ditelusuri, sayang kalau dirusak pakai tuduhan buru-buru. Nanti informasi berikutnya malah makin susah diperiksa.
 
-Saat LEAX hendak mematikan layar, notifikasi baru muncul. Alamat anonim yang sama. Tidak ada salam, tidak ada penjelasan. Hanya satu kalimat:
+Pas gue mau matiin layar, notifikasi baru muncul. Alamat anonim yang sama. Enggak ada salam. Enggak ada penjelasan. Cuma satu kalimat.
 
-**Kalian sedang mencari orang yang menerima informasi. Seharusnya kalian mencari siapa yang sudah memilikinya sebelum informasi itu dibagikan.**
+Kalian sedang mencari orang yang menerima informasi. Seharusnya kalian mencari siapa yang sudah memilikinya sebelum informasi itu dibagikan.
 
-Sabit membaca pesan tersebut dua kali. "Lah. Berarti dia sudah tahu PAPERCLIP sebelum dikirim?"
+Sabit baca pesan itu dua kali. "Lah. Berarti dia sudah tahu PAPERCLIP sebelum dikirim?"
 
-"Belum tentu. Dia bisa saja tahu label itu setelah dibagikan."
+"Belum tentu. Dia bisa aja tahu label itu sesudah dibagikan."
 
 "Tapi kalimatnya bilang sebelum."
 
-"Kalimatnya mengklaim begitu. Klaim bukan bukti."
+"Kalimatnya ngklaim begitu. Klaim bukan bukti."
 
-LEAX menyimpan pesan tersebut bersama metadata yang tersedia. Ia tidak membalas.
+Pesan itu gue simpan bareng metadata yang tersedia. Enggak gue balas.
 
-Sabit menatap layar. "Gue nggak suka dia."
+"Gue enggak suka dia," kata sabit.
 
-"Lu juga nggak suka karakter tutorial yang ngomong terlalu lama."
+"Lu juga enggak suka karakter tutorial yang ngomong kelamaan."
 
-"Karena mereka menghalangi gue main."
+"Karena mereka ngalangin gue main."
 
 "Ini bukan game."
 
-"Justru itu masalahnya. Kalau game, gue bisa skip dialog."
+"Justru itu masalahnya. Kalau game gue bisa skip dialog."
 
-LEAX berdiri dan mengambil sabit itu. "Besok kita periksa asal salinan dan waktu distribusinya. Bukan pintunya."
+Gue berdiri, ngambil sabit. "Besok kita periksa asal salinannya sama waktu distribusinya. Bukan pintunya."
 
-"Dan kalau pengirimnya muncul?"
+"Kalau pengirimnya muncul?"
 
 "Kita dengarkan. Tapi kita verifikasi."
 
-Sabit mengangguk.
+Dia angguk.
 
-Di layar, tiga label administratif masih tersimpan dalam catatan uji. Satu di antaranya telah muncul kembali di luar jalur yang semestinya.
+Di layar, tiga label administratif itu masih kesimpan di catatan uji. Satu di antaranya sudah muncul lagi di luar jalur yang semestinya.
 
-Itu belum menunjukkan siapa pengirim anonim. Namun untuk pertama kalinya, mereka memiliki petunjuk yang dapat diuji tanpa mendekati pintu di CAM-02.
+Itu belum nunjukin siapa pengirim anonimnya. Tapi buat pertama kalinya kami punya petunjuk yang bisa diuji tanpa harus mendekati pintu di CAM-02.
 
-**Bersambung.**
+Gue matiin layarnya beneran kali ini.
+
+Bersambung.

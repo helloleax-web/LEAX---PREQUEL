@@ -1,52 +1,52 @@
 # Chapter 24 — The Shadow in the Maintenance Room
 
-Pukul 21.46. LEAX berdiri di depan gerbang fasilitas logistik dengan hoodie hitam, celana baggy, dan sepatu boots. Di sampingnya, sabit hidup itu dibungkus kain pelindung yang terlalu kecil untuk ukuran senjatanya.
+Jam 21.46 gue berdiri di depan gerbang fasilitas logistik. Hoodie hitam, celana baggy, sepatu boots. Di samping gue sabit dibungkus kain pelindung yang kekecilan buat ukuran dia.
 
-Petugas keamanan memandang mereka bergantian. "Nama pengunjung?"
+Petugas keamanan lihat kami bergantian. "Nama pengunjung?"
 
 "LEAX."
 
 "Dan barang bawaannya?"
 
-Sabit menjawab sendiri. "Saya konsultan."
+Sabit jawab sendiri. "Saya konsultan."
 
-Petugas itu menatap gagang sabit.
+Petugas itu lihat gagang sabit.
 
-LEAX mengangguk. "Konsultan."
+Gue angguk. "Konsultan."
 
 "Bidang?"
 
 "Bayangan."
 
-Sabit menyela, "Dan hiburan."
+Sabit nyela, "Dan hiburan."
 
-LEAX menepuk gagangnya. "Yang kedua tidak perlu dicantumkan."
+Gue tepuk gagangnya. "Yang kedua enggak usah dicantumkan."
 
-Mereka sudah memperoleh izin kunjungan dari pengelola fasilitas. Rina tidak ikut secara langsung, tapi mengirimkan salinan dokumen pemeriksaan dan menghubungkan LEAX dengan koordinator lapangan bernama Bima. Dua teknisi fasilitas, Sari dan Joko, akan mendampingi mereka.
+Izin kunjungannya sudah keluar dari pengelola fasilitas. Rina enggak ikut langsung, tapi dia kirim salinan dokumen pemeriksaan dan nyambungin gue ke koordinator lapangan namanya Bima. Dua teknisi fasilitas, Sari sama Joko, yang dampingi kami.
 
-Bima menyambut di pos keamanan. "Kami sudah mengamankan koridor. Tidak ada aktivitas operasional di sana malam ini."
+Bima nyambut di pos keamanan. "Kami sudah mengamankan koridor. Tidak ada aktivitas operasional di sana malam ini."
 
-"Bagus. Gue cuma mau lihat lokasi dan membandingkan posisi kamera."
+"Bagus. Gue cuma mau lihat lokasi sama bandingin posisi kamera."
 
 "Tidak ada yang masuk ke ruang pemeliharaan sebelum kita periksa bersama."
 
-LEAX mengangguk.
+Gue angguk.
 
-Sabit berbisik, "Mereka mengira kita bakal langsung masuk."
+Sabit bisik, "Mereka kira kita bakal langsung masuk."
 
-"Lu memang kelihatan seperti orang yang suka masuk ruangan tanpa izin."
+"Lu memang kelihatan kayak orang yang suka masuk ruangan tanpa izin."
 
-"Gue bahkan nggak punya kaki."
+"Gue bahkan enggak punya kaki."
 
 "Justru itu."
 
-Koridor logistik itu tidak tampak seperti lokasi kejadian aneh. Dindingnya dicat abu-abu, lantainya beton, dan beberapa rak peralatan berdiri di sisi kanan. Lampu utama menyala normal.
+Koridor logistiknya enggak kelihatan kayak lokasi kejadian aneh. Dindingnya dicat abu-abu, lantainya beton, rak peralatan di sisi kanan. Lampu utamanya nyala normal.
 
-Bima menunjukkan posisi kamera pertama. "Kamera ini merekam koridor dari ujung barat. Bayangan yang dilaporkan terlihat di dekat pintu ruang pemeliharaan."
+Bima tunjuk posisi kamera pertama. "Kamera ini merekam koridor dari ujung barat. Bayangan yang dilaporkan terlihat di dekat pintu ruang pemeliharaan."
 
-Ia lalu menunjuk kamera kedua yang dipasang di atas pintu tersebut. "Kamera ini menghadap ke arah sebaliknya. Rekamannya tidak memperlihatkan bayangan itu."
+Terus dia tunjuk kamera kedua yang dipasang di atas pintu itu. "Kamera ini menghadap ke arah sebaliknya. Rekamannya tidak memperlihatkan bayangan itu."
 
-LEAX memeriksa sudut pandang kedua kamera. Ia tidak menyentuh perangkat.
+Gue periksa sudut pandang dua kamera itu. Perangkatnya enggak gue sentuh.
 
 "Resolusinya beda?"
 
@@ -56,61 +56,61 @@ LEAX memeriksa sudut pandang kedua kamera. Ia tidak menyentuh perangkat.
 
 "Dua puluh lima frame per detik untuk keduanya."
 
-Sari membuka salinan rekaman yang sudah disiapkan. Pada layar pertama, koridor terlihat kosong. Lampu darurat berkedip, lalu sebuah bayangan panjang muncul di lantai. Bentuknya menyerupai seseorang yang berdiri di dekat pintu.
+Sari buka salinan rekaman yang sudah disiapkan. Di layar pertama koridornya kosong. Lampu darurat kedip, terus bayangan panjang muncul di lantai. Bentuknya mirip seseorang berdiri di dekat pintu.
 
-Namun tidak ada orang di sana.
+Orangnya enggak ada.
 
-Di rekaman kedua, lantai tetap kosong. Lampu berkedip pada waktu yang sama.
+Di rekaman kedua lantainya tetap kosong. Lampunya kedip di waktu yang sama.
 
-Sabit mendekat ke layar. "Wah. Ada orang tak kasatmata."
+Sabit dekat-dekat ke layar. "Wah. Ada orang tak kasatmata."
 
-"Belum tentu," kata LEAX.
+"Belum tentu," kata gue.
 
-"Kalau dia nggak kasatmata, berarti dia nggak bayar tiket."
+"Kalau dia enggak kasatmata, berarti dia enggak bayar tiket."
 
 "Lu jangan bikin teori dulu."
 
-Bima memperbesar gambar. "Tim kami juga belum punya penjelasan. Kami hanya bisa memastikan gangguan daya lampu darurat terjadi pada waktu yang sama."
+Bima besarin gambarnya. "Tim kami juga belum punya penjelasan. Kami hanya bisa memastikan gangguan daya lampu darurat terjadi pada waktu yang sama."
 
-LEAX meminta salinan kedua file asli, metadata, dan laporan teknis. Bima sudah menyiapkannya.
+Gue minta salinan dua file asli, metadata, sama laporan teknisnya. Bima sudah siapin.
 
-"Tidak ada pemrosesan tambahan?" tanya LEAX.
+"Enggak ada pemrosesan tambahan?" kata gue.
 
 "Salinan kerja dibuat untuk pemeriksaan. File asli tetap di sistem penyimpanan."
 
 "Bagus."
 
-Pintu ruang pemeliharaan berada tepat di bawah kamera kedua. Bima membuka kunci setelah memastikan area aman.
+Pintu ruang pemeliharaannya persis di bawah kamera kedua. Bima buka kuncinya sesudah pastiin area aman.
 
-Ruangan itu kecil. Ada panel listrik, rak perkakas, kotak kabel, dan meja lipat. Tidak ada jendela. Satu lampu plafon menerangi seluruh ruangan.
+Ruangannya kecil. Ada panel listrik, rak perkakas, kotak kabel, meja lipat. Enggak ada jendela. Satu lampu plafon nerangin seluruh ruangan.
 
-LEAX berdiri di ambang pintu. "Ini posisi kamera kedua?"
+Gue berdiri di ambang pintu. "Ini posisi kamera kedua?"
 
-"Benar," jawab Joko. "Kameranya berada di luar, tepat di atas kusen."
+"Benar," kata Joko. "Kameranya berada di luar, tepat di atas kusen."
 
-"Dari sini, kamera bisa melihat koridor. Tapi tidak seluruh bagian dalam ruangan."
+"Dari sini kamera bisa lihat koridor. Tapi enggak seluruh bagian dalam ruangan."
 
-Sari menunjukkan denah pemasangan. LEAX membandingkan denah dengan posisi kamera. Ada satu bagian dinding yang tidak masuk ke bidang pandang kamera mana pun.
+Sari tunjuk denah pemasangan. Gue bandingin denahnya sama posisi kamera. Ada satu bagian dinding yang enggak masuk bidang pandang kamera mana pun.
 
-"Di sini ada apa?"
+"Di sini ada apa?" kata gue.
 
-"Panel servis lama," jawab Joko. "Sudah tidak dipakai."
+"Panel servis lama," kata Joko. "Sudah tidak dipakai."
 
-Panel itu berupa pintu logam kecil yang tertanam di dinding bagian belakang. Catnya sama dengan dinding, tapi tepi engselnya terlihat.
+Panelnya pintu logam kecil yang tertanam di dinding belakang. Catnya sama kayak dinding, tapi tepi engselnya kelihatan.
 
-Sabit mengangkat bilah. "Pintu rahasia."
+Sabit angkat bilah. "Pintu rahasia."
 
 "Panel servis," kata Sari.
 
 "Pintu rahasia yang punya pekerjaan."
 
-LEAX memeriksa panel tanpa membukanya. "Ini tidak ada hubungannya dengan bayangan yang kita lihat, setidaknya belum ada bukti."
+Gue periksa panelnya tanpa buka. "Ini enggak ada hubungannya sama bayangan yang kita lihat, setidaknya belum ada buktinya."
 
-Bima mengangguk. "Kami belum pernah menemukan sesuatu di balik panel itu selain jalur kabel lama."
+Bima angguk. "Kami belum pernah menemukan sesuatu di balik panel itu selain jalur kabel lama."
 
 "Jangan dibuka dulu. Kita dokumentasikan posisinya."
 
-Sabit berbisik, "Lu takut ada harta karun?"
+Sabit bisik, "Lu takut ada harta karun?"
 
 "Gue takut lu masukin harta karun ke dimensi gue."
 
@@ -118,71 +118,71 @@ Sabit berbisik, "Lu takut ada harta karun?"
 
 "Bisa dipertimbangkan."
 
-Tim memasang kamera dokumentasi tambahan pada tripod. Mereka tidak mengubah lampu utama atau panel listrik. Sari mengatur lampu portabel di titik yang tercatat dalam denah, sedangkan Joko memantau indikator daya.
+Tim pasang kamera dokumentasi tambahan di tripod. Lampu utama sama panel listriknya enggak diubah. Sari atur lampu portabel di titik yang tercatat di denah, Joko pantau indikator daya.
 
-LEAX meminta semua orang berdiri di luar koridor selama pengujian awal. "Tidak perlu ada yang berdiri di lokasi bayangan muncul. Kita mulai dari kondisi kosong."
+Gue minta semua orang berdiri di luar koridor selama pengujian awal. "Enggak perlu ada yang berdiri di lokasi bayangan muncul. Kita mulai dari kondisi kosong."
 
-Bima menyetujui.
+Bima setuju.
 
-Lampu utama tetap menyala. Lampu portabel dinyalakan dan diarahkan ke lantai. Bayangan benda-benda di ruangan bergerak sesuai perubahan sudut cahaya.
+Lampu utama tetap nyala. Lampu portabel dinyalakan, diarahkan ke lantai. Bayangan benda-benda di ruangan gerak ngikutin perubahan sudut cahaya.
 
-Tidak ada yang aneh.
+Enggak ada yang aneh.
 
-Sabit melihat bayangannya sendiri. "Gue kelihatan keren."
+Sabit lihat bayangannya sendiri. "Gue kelihatan keren."
 
-"Lu kelihatan seperti alat kebersihan."
+"Lu kelihatan kayak alat kebersihan."
 
 "Alat kebersihan yang punya karakter."
 
-Sari menahan senyum.
+Sari tahan senyum. Kelihatan sih.
 
-Mereka kemudian mematikan lampu portabel. Lampu utama tetap menyala. Joko menjalankan pemeriksaan terkontrol pada rangkaian lampu darurat sesuai prosedur fasilitas. Indikator menunjukkan gangguan singkat. Lampu darurat berkedip sekali.
+Terus lampu portabelnya dimatikan. Lampu utama tetap nyala. Joko jalanin pemeriksaan terkontrol di rangkaian lampu darurat sesuai prosedur fasilitas. Indikatornya nunjukin gangguan singkat. Lampu darurat kedip sekali.
 
-Tidak ada bayangan tambahan.
+Enggak ada bayangan tambahan.
 
-Mereka mengulangi pemeriksaan setelah jeda. Kali ini lampu berkedip dua kali karena sistem masuk ke mode pengujian yang berbeda.
+Pemeriksaannya diulang sesudah jeda. Kali ini lampunya kedip dua kali, sistemnya masuk mode pengujian yang beda.
 
-Tetap tidak ada bayangan.
+Tetap enggak ada bayangan.
 
-Bima melihat LEAX. "Berarti rekaman awal mungkin artefak kamera?"
+Bima lihat gue. "Berarti rekaman awal mungkin artefak kamera?"
 
-"Mungkin. Tapi kita belum bisa menyimpulkan. Kondisi uji ini tidak sama persis dengan malam kejadian."
+"Mungkin. Tapi belum bisa disimpulkan. Kondisi uji ini enggak sama persis sama malam kejadian."
 
-LEAX meminta mereka tidak mencoba memaksa gangguan listrik yang lebih besar. Tujuan kunjungan adalah memeriksa, bukan menciptakan bahaya baru.
+Gue minta mereka jangan coba paksa gangguan listrik yang lebih besar. Tujuan kunjungan ini periksa, bukan bikin bahaya baru.
 
-Sabit mengangguk serius. "Benar. Jangan sampai kita bikin dungeon dari ruang panel."
+Sabit angguk serius. "Benar. Jangan sampai kita bikin dungeon dari ruang panel."
 
-"Untuk sekali ini, lu ngomong benar."
+"Untuk sekali ini lu ngomong benar."
 
-Saat mereka mengemas kamera tambahan, Sari memperhatikan layar monitor portabel.
+Pas kami lagi kemas kamera tambahan, Sari perhatiin layar monitor portabel.
 
 "Tunggu."
 
-Satu frame dari kamera dokumentasi memperlihatkan bayangan tipis di dekat pintu ruang pemeliharaan.
+Satu frame dari kamera dokumentasi nunjukin bayangan tipis di dekat pintu ruang pemeliharaan.
 
 Semua orang berhenti.
 
-Bayangan itu tidak menyerupai sosok manusia dengan jelas. Bentuknya memanjang dari bagian bawah pintu menuju lantai koridor, seperti garis gelap yang melebar di ujungnya.
+Bayangannya enggak mirip sosok manusia yang jelas. Bentuknya memanjang dari bagian bawah pintu ke lantai koridor, kayak garis gelap yang melebar di ujungnya.
 
-Joko menoleh ke arah pintu.
+Joko nengok ke pintu.
 
-Tidak ada apa-apa.
+Enggak ada apa-apa.
 
-Bima memeriksa lampu. Semuanya menyala normal.
+Bima periksa lampu. Semuanya nyala normal.
 
-"Rekam ulang," kata LEAX.
+"Rekam ulang," kata gue.
 
-Sari menyimpan frame tersebut dan menjalankan rekaman beberapa detik sebelum serta sesudahnya. Bayangan itu muncul selama kurang dari satu detik. Pada frame berikutnya, lantai kembali normal.
+Sari simpan frame itu, jalanin rekaman beberapa detik sebelum sama sesudahnya. Bayangannya muncul kurang dari satu detik. Frame berikutnya lantainya normal lagi.
 
-"Gerakan kamera?" tanya LEAX.
+"Gerakan kamera?" kata gue.
 
-"Tripod tidak bergerak," jawab Sari. "Tapi saya akan cek data sensor."
+"Tripod tidak bergerak," kata Sari. "Tapi saya akan cek data sensor."
 
-LEAX meminta file mentah. Ia membandingkan bayangan di frame tersebut dengan bayangan pintu, meja, dan rak.
+Gue minta file mentahnya. Bayangan di frame itu gue bandingin sama bayangan pintu, meja, rak.
 
-Arah gelapnya tidak cocok dengan sumber cahaya yang ada.
+Arah gelapnya enggak cocok sama sumber cahaya yang ada.
 
-Sabit mendekat. "Sekarang gue boleh bilang ada hantu?"
+Sabit dekat-dekat. "Sekarang gue boleh bilang ada hantu?"
 
 "Lu boleh bilang ada bentuk gelap yang belum bisa dijelaskan."
 
@@ -190,69 +190,69 @@ Sabit mendekat. "Sekarang gue boleh bilang ada hantu?"
 
 "Karena kita belum tahu itu apa."
 
-LEAX memperbesar frame. Bentuk tersebut tampak seolah keluar dari celah bawah pintu, tapi tidak ada perubahan pada pintu itu sendiri.
+Gue besarin frame-nya. Bentuknya kelihatan kayak keluar dari celah bawah pintu, tapi pintunya sendiri enggak ada perubahan.
 
-Ia tidak menyentuh gagang.
+Gagangnya enggak gue sentuh.
 
 "Jangan buka pintunya," kata Bima.
 
-"Gue nggak ada rencana."
+"Gue enggak ada rencana."
 
-Sabit berbisik, "Padahal pintunya kelihatan mengundang."
+Sabit bisik, "Padahal pintunya kelihatan mengundang."
 
-"Pintu nggak bisa mengundang."
+"Pintu enggak bisa mengundang."
 
 "Lu belum pernah ditolak pintu."
 
-Mereka memindahkan kamera dokumentasi ke sisi lain koridor. Sari mengatur ulang tripod, sementara Joko memastikan semua lampu berada dalam kondisi stabil.
+Kamera dokumentasinya kami pindah ke sisi lain koridor. Sari atur ulang tripod, Joko pastiin semua lampu stabil.
 
-LEAX meminta satu pengambilan gambar tanpa mengubah pencahayaan. Pada rekaman baru, pintu terlihat biasa. Tidak ada bayangan.
+Gue minta satu pengambilan gambar tanpa ubah pencahayaan. Di rekaman baru pintunya kelihatan biasa. Enggak ada bayangan.
 
-Mereka mengulang dari sudut pertama.
+Diulang dari sudut pertama.
 
-Bayangan itu tidak muncul.
+Bayangannya enggak muncul.
 
-Lalu mereka meninjau frame yang tersimpan. Bentuk gelap tersebut tetap ada pada file mentah, bukan hanya pada layar pratinjau. Metadata tidak menunjukkan perubahan waktu atau jeda rekaman.
+Terus frame yang tersimpan kami tinjau lagi. Bentuk gelapnya tetap ada di file mentah, bukan cuma di layar pratinjau. Metadatanya enggak nunjukin perubahan waktu atau jeda rekaman.
 
 "Setidaknya ini bukan sekadar tampilan monitor," kata Sari.
 
-"Benar," jawab LEAX. "Tapi satu frame belum menjelaskan sumbernya."
+"Benar," kata gue. "Tapi satu frame belum jelasin sumbernya."
 
-Joko menunjuk bagian bawah pintu. "Tidak ada celah cukup besar untuk sesuatu sebesar itu."
+Joko tunjuk bagian bawah pintu. "Tidak ada celah cukup besar untuk sesuatu sebesar itu."
 
-LEAX mengukur jarak dengan alat ukur milik fasilitas. Celah pintu memang sempit. Bayangan di frame tampak jauh lebih lebar daripada celah tersebut.
+Gue ukur jaraknya pakai alat ukur punya fasilitas. Celah pintunya memang sempit. Bayangan di frame kelihatan jauh lebih lebar dari celah itu.
 
-Sabit memiringkan gagang. "Jadi bayangannya lebih besar dari lubangnya."
+Sabit miringin gagang. "Jadi bayangannya lebih besar dari lubangnya."
 
 "Secara visual, iya."
 
 "Kayak gue kalau lagi lapar."
 
-"Lu nggak punya ukuran lapar."
+"Lu enggak punya ukuran lapar."
 
 "Gue punya standar."
 
-Bima meminta mereka menghentikan pemeriksaan malam itu. Tidak ada alasan untuk membuka pintu atau melanjutkan pengujian tanpa rencana keselamatan tambahan.
+Bima minta pemeriksaan malam itu dihentikan. Enggak ada alasan buka pintu atau lanjut pengujian tanpa rencana keselamatan tambahan.
 
-LEAX setuju.
+Gue setuju.
 
-Sebelum pulang, Sari mengirimkan satu perbandingan frame dari rekaman kejadian pertama dan frame baru yang baru mereka dapatkan. Ia menumpuk kedua gambar berdasarkan posisi pintu, garis lantai, dan baut pada kusen.
+Sebelum pulang, Sari kirim satu perbandingan frame dari rekaman kejadian pertama sama frame baru yang barusan kami dapat. Gambarnya dia tumpuk berdasarkan posisi pintu, garis lantai, sama baut di kusen.
 
 Ada perbedaan kecil.
 
-Bayangan dalam rekaman pertama berada di lantai koridor, seolah berdiri beberapa langkah dari pintu. Bayangan yang muncul dalam pengujian malam ini justru tampak berasal dari bawah pintu ruang pemeliharaan.
+Bayangan di rekaman pertama ada di lantai koridor, kayak berdiri beberapa langkah dari pintu. Bayangan yang muncul di pengujian malam ini malah kelihatan berasal dari bawah pintu ruang pemeliharaan.
 
-Namun keduanya memiliki satu kesamaan: bagian ujung bayangan mengarah ke kamera pertama.
+Tapi ada samanya satu. Bagian ujung bayangannya mengarah ke kamera pertama.
 
 Bukan ke sumber cahaya.
 
-LEAX memperhatikan gambar itu beberapa detik. "Ini menarik."
+Gue perhatiin gambar itu beberapa detik. "Ini menarik."
 
-"Apakah dua kejadian itu berhubungan?" tanya Bima.
+"Apakah dua kejadian itu berhubungan?" kata Bima.
 
-"Belum tahu. Bentuknya berbeda dan kondisi rekamannya juga berbeda. Tapi arah ujungnya sama."
+"Belum tahu. Bentuknya beda, kondisi rekamannya juga beda. Tapi arah ujungnya sama."
 
-Sabit mengangkat bilah. "Berarti bayangannya tahu kamera?"
+Sabit angkat bilah. "Berarti bayangannya tahu kamera?"
 
 "Jangan lompat ke kesimpulan."
 
@@ -260,47 +260,51 @@ Sabit mengangkat bilah. "Berarti bayangannya tahu kamera?"
 
 "Juga belum."
 
-Sari menambahkan satu catatan. Dalam rekaman baru, bayangan muncul ketika semua orang sedang berada di luar ruangan. Tidak ada orang yang berdiri di dekat pintu atau menghalangi cahaya. Itu mengurangi kemungkinan bayangan tersebut berasal dari petugas yang kebetulan lewat.
+Sari nambahin catatan. Di rekaman baru, bayangannya muncul waktu semua orang lagi di luar ruangan. Enggak ada orang berdiri di dekat pintu atau nghalangin cahaya. Jadi kemungkinan bayangan itu dari petugas yang kebetulan lewat lebih kecil.
 
-Namun sumbernya tetap tidak diketahui.
+Sumbernya tetap enggak ketahuan.
 
-Di perjalanan pulang, LEAX menyusun laporan singkat untuk DUNGEON FILES. Ia tidak mengunggah rekaman mentah atau denah fasilitas. Pengelola hanya mengizinkan publikasi ringkasan yang tidak mengungkap tata letak keamanan.
+Di perjalanan pulang gue susun laporan singkat buat DUNGEON FILES. Rekaman mentah sama denah fasilitasnya enggak gue unggah. Pengelola cuma izinin publikasi ringkasan yang enggak ungkap tata letak keamanan.
 
-Yang terkonfirmasi: gangguan lampu darurat terjadi pada waktu insiden awal, rekaman dua kamera memperlihatkan perbedaan pada area bayangan, dan dalam kunjungan terkoordinasi satu frame kamera dokumentasi menangkap bentuk gelap dekat pintu ruang pemeliharaan — tersimpan di file mentah, bukan sekadar artefak tampilan monitor. Yang teramati: bentuk gelap baru terlihat kurang dari satu detik, tidak cocok dengan arah sumber cahaya, ujungnya mengarah ke posisi kamera pertama, dan tidak ada petugas di dekat pintu ketika frame direkam. Yang belum terverifikasi: apakah bayangan dari dua kejadian berasal dari fenomena yang sama, apakah bentuk gelap berhubungan dengan ruang di balik pintu, dan apakah fenomena itu monster, efek lingkungan, atau sesuatu yang lain.
+Catatan gue berantakan, tapi isinya ini. Gangguan lampu darurat memang terjadi waktu insiden awal. Rekaman dua kamera nunjukin perbedaan di area bayangan. Di kunjungan terkoordinasi, satu frame kamera dokumentasi nangkap bentuk gelap dekat pintu ruang pemeliharaan, tersimpan di file mentah, bukan cuma artefak tampilan monitor.
 
-Sabit membaca laporan itu dari samping. "Judul videonya: BAYANGAN INI TAHU KAMERA KITA."
+Bentuk gelap barunya kelihatan kurang dari satu detik. Enggak cocok sama arah sumber cahaya. Ujungnya mengarah ke posisi kamera pertama. Enggak ada petugas di dekat pintu waktu frame itu direkam.
 
-"Tidak."
+Sisanya tanda tanya. Bayangan dua kejadian itu dari fenomena yang sama enggak. Bentuk gelapnya berhubungan sama ruang di balik pintu enggak. Fenomenanya monster, efek lingkungan, atau apa.
+
+Sabit baca laporan itu dari samping. "Judul videonya: BAYANGAN INI TAHU KAMERA KITA."
+
+"Enggak."
 
 "BAYANGAN MENGINTAI PETUGAS."
 
-"Tidak."
+"Enggak."
 
 "PINTU RUANG PEMELIHARAAN MENYIMPAN RAHASIA—"
 
 "Gue blokir lu dari channel."
 
-Sabit terdiam. "Boleh thumbnail-nya aja?"
+Dia diam. "Boleh thumbnail-nya aja?"
 
 "Enggak."
 
-LEAX mengirim laporan kepada Rina dan meminta salinan bukti disimpan bersama berkas asli fasilitas. Ia juga meminta pintu ruang pemeliharaan tidak dibuka untuk keperluan konten atau eksperimen spontan.
+Laporannya gue kirim ke Rina, minta salinan bukti disimpan bareng berkas asli fasilitas. Pintu ruang pemeliharaan juga gue minta jangan dibuka buat konten atau eksperimen spontan.
 
-Saat mereka hampir sampai rumah, sebuah notifikasi masuk ke ponselnya.
+Pas kami hampir sampai rumah, notif masuk ke HP gue.
 
 Nomor anonim.
 
 Pesannya singkat:
 
-**"Kalian akhirnya melihat bayangan yang kedua. Jangan samakan arahnya dengan arah datangnya."**
+"Kalian akhirnya melihat bayangan yang kedua. Jangan samakan arahnya dengan arah datangnya."
 
-LEAX berhenti berjalan.
+Gue berhenti jalan.
 
-Sabit membaca pesan itu dari layar. "Wah. Penonton kita muncul lagi."
+Sabit baca pesan itu dari layar. "Wah. Penonton kita muncul lagi."
 
-LEAX tidak langsung membalas. Pesan itu menyebut bayangan kedua, padahal laporan kunjungan belum dipublikasikan. Rekaman mentah hanya dibagikan kepada tim fasilitas dan Rina.
+Gue enggak langsung balas. Pesan itu nyebut bayangan kedua, padahal laporan kunjungannya belum dipublikasikan. Rekaman mentahnya cuma dibagi ke tim fasilitas sama Rina.
 
-Ia menyimpan pesan tersebut tanpa membuka tautan atau lampiran apa pun. Tidak ada tautan.
+Pesan itu gue simpan tanpa buka tautan atau lampiran apa pun. Tautannya memang enggak ada sih.
 
 "Berarti ada yang tahu kita ke sana," kata sabit.
 
@@ -312,20 +316,20 @@ Ia menyimpan pesan tersebut tanpa membuka tautan atau lampiran apa pun. Tidak ad
 
 "Bisa juga bayangannya punya akun."
 
-LEAX menghela napas. "Lu benar-benar ingin semua hal punya akun."
+Gue buang napas. "Lu benar-benar pengen semua hal punya akun."
 
-"Zaman sekarang, kalau nggak punya akun, lu nggak eksis."
+"Zaman sekarang, kalau enggak punya akun, lu enggak eksis."
 
-LEAX memasukkan ponsel ke saku.
+HP gue masukin saku.
 
-Mereka belum tahu apa yang menghasilkan bayangan itu. Mereka juga belum tahu siapa yang mengirim pesan, atau bagaimana orang tersebut mengetahui hasil kunjungan.
+Kami belum tahu apa yang bikin bayangan itu. Siapa yang kirim pesan juga belum. Dia tahunya hasil kunjungan dari mana, belum juga.
 
-Namun satu detail dari pesan itu tidak bisa diabaikan.
+Tapi satu detail dari pesan itu enggak bisa gue abaikan.
 
-Pengirim menyebutnya **bayangan yang kedua**.
+Dia nyebutnya bayangan yang kedua.
 
-Bukan bayangan kedua yang terlihat dalam rekaman.
+Bukan bayangan kedua yang kelihatan di rekaman.
 
-Seolah-olah ada bayangan lain yang sudah diketahui sebelumnya.
+Kayak ada bayangan lain yang sudah diketahui duluan.
 
-**Bersambung.**
+Bersambung.

@@ -1,28 +1,28 @@
 # Chapter 30 — A Route That Refused to End
 
-Pukul 21.26. LEAX membuka peta fasilitas versi lama. Bima mengirim salinan denah yang digunakan sebelum renovasi koridor.
+Jam 21.26 gue buka peta fasilitas versi lama. Bima kirim salinan denah yang dipakai sebelum renovasi koridor.
 
-Kode L-04B ditandai sebagai satu zona memanjang, bukan satu titik. Zona itu mencakup pintu ruang pemeliharaan MNT-04, lemari peralatan, persimpangan koridor, dan sebagian akses menuju ruang utilitas.
+Kode L-04B ditandai sebagai satu zona memanjang. Bukan satu titik. Zonanya mencakup pintu ruang pemeliharaan MNT-04, lemari peralatan, persimpangan koridor, sama sebagian akses ke ruang utilitas.
 
-"Jadi laporan Yuni belum tentu tentang pintu itu," kata LEAX.
+"Jadi laporan Yuni belum tentu soal pintu itu," kata gue.
 
-"Betul," jawab Rina melalui panggilan. "Alamat lokasinya hanya cukup untuk menentukan area, bukan objek yang tepat."
+"Betul," kata Rina lewat panggilan. "Alamat lokasinya cuma cukup buat menentukan area, bukan objek yang tepat."
 
 Sabit melayang di depan monitor. "Berarti kita punya alamat rumah, tapi nggak tahu rumah yang mana."
 
 "Kurang lebih."
 
-"Kalau begitu, kita harus mengetuk semua pintu."
+"Kalau begitu kita ketuk semua pintu."
 
-"Tidak."
+"Nggak."
 
 "Gue cuma menawarkan solusi."
 
 "Solusi lu berpotensi bikin kita diusir."
 
-LEAX menandai empat titik dalam zona L-04B. Ia meminta Nita mencari laporan operasional lama berdasarkan zona, bukan hanya kode MNT-04.
+Gue tandai empat titik di zona L-04B. Nita gue minta cari laporan operasional lama berdasarkan zona, bukan cuma kode MNT-04.
 
-Beberapa menit kemudian, hasil pencarian muncul.
+Beberapa menit kemudian hasil pencariannya muncul.
 
 Satu catatan lebih tua dari laporan Yuni.
 
@@ -30,61 +30,57 @@ Jauh lebih tua.
 
 Catatan itu dibuat tiga bulan sebelum tiket housekeeping Yuni.
 
-Kategori: **SECURITY SHIFT — ROUTINE OBSERVATION**.
+Kategorinya SECURITY SHIFT — ROUTINE OBSERVATION.
 
-Isi ringkasnya:
+Isinya ringkas.
 
-**Petugas melaporkan garis terang tipis di lantai zona L-04B saat patroli malam. Garis terlihat dari dekat persimpangan, tetapi tidak ditemukan saat pemeriksaan ulang. Tidak ada gangguan penerangan yang tercatat.**
+Petugas melaporkan garis terang tipis di lantai zona L-04B saat patroli malam. Garis terlihat dari dekat persimpangan, tetapi tidak ditemukan saat pemeriksaan ulang. Tidak ada gangguan penerangan yang tercatat.
 
-Tidak ada nama objek spesifik.
-
-Tidak ada foto.
-
-Tidak ada laporan kerusakan.
+Nggak ada nama objek spesifik. Nggak ada foto. Laporan kerusakan juga nggak ada.
 
 Statusnya ditutup sebagai observasi tanpa tindak lanjut.
 
-Sabit membaca catatan itu. "Garis terang. Yuni melihat garis gelap."
+Sabit baca catatan itu. "Garis terang. Yuni lihat garis gelap."
 
-"Dan kita belum tahu apakah keduanya berada di titik yang sama," kata LEAX.
+"Dan kita belum tahu dua-duanya di titik yang sama atau nggak," kata gue.
 
 "Bisa jadi satu garis ganti outfit."
 
 "Bisa jadi dua hal berbeda."
 
-Rina mengingatkan catatan keamanan itu hanya membuktikan seorang petugas pernah melaporkan garis terang di zona L-04B. Catatan itu tidak membuktikan pintu MNT-04 terlibat.
+Rina ingetin, catatan keamanan itu cuma membuktikan seorang petugas pernah lapor garis terang di zona L-04B. Catatan itu nggak membuktikan pintu MNT-04 terlibat.
 
-LEAX menambahkan satu entri baru ke kronologi. Yang terkonfirmasi: tiga bulan sebelum laporan Yuni, ada catatan patroli tentang garis terang di lantai zona L-04B. Yang belum terverifikasi: lokasi tepat garis, kondisi pencahayaan, dan hubungannya dengan laporan Yuni atau MNT-04.
+Gue tambahin satu entri ke kronologi. Tiga bulan sebelum laporan Yuni, ada catatan patroli soal garis terang di lantai zona L-04B. Lokasi tepat garisnya, kondisi pencahayaannya, hubungannya sama laporan Yuni atau MNT-04, itu semua belum jelas.
 
-Pesan anonim bahwa Yuni bukan orang pertama kini punya kecocokan sebagian dengan arsip. Namun mereka belum tahu apakah pengirim merujuk pada catatan ini.
+Pesan anonim yang bilang Yuni bukan orang pertama, sekarang ada kecocokan sebagiannya sama arsip. Pengirimnya ngerujuk catatan ini atau bukan, kami belum tahu.
 
-Panggilan dari Bima masuk sebelum LEAX sempat membuka dokumen berikutnya.
+Panggilan dari Bima masuk sebelum gue buka dokumen berikutnya.
 
-Threshold baru muncul di lorong pejalan kaki bawah tanah yang menghubungkan dua blok perkantoran. Sebagian jalur sudah ditutup. Empat orang belum ditemukan setelah laporan terakhir menyebut mereka masuk ke area penghubung.
+Threshold baru muncul di lorong pejalan kaki bawah tanah yang menghubungkan dua blok perkantoran. Sebagian jalurnya udah ditutup. Empat orang belum ketemu sesudah laporan terakhir bilang mereka masuk ke area penghubung.
 
-Tim tanggap lokal berada di lokasi, tapi akses ke lorong berubah-ubah. Dua petugas yang mencoba masuk dari sisi timur keluar kembali dari sisi yang sama, padahal mereka berjalan lurus selama beberapa menit.
+Tim tanggap lokal ada di lokasi, tapi akses ke lorongnya berubah-ubah. Dua petugas yang coba masuk dari sisi timur keluar lagi dari sisi yang sama, padahal mereka jalan lurus beberapa menit.
 
-LEAX menutup laptop.
+Laptop gue tutup.
 
-Sabit berputar cepat. "Dungeon?"
+Sabit muter cepat. "Dungeon?"
 
 "Dungeon."
 
-"AKHIRNYA."
+"Akhirnya."
 
 "Jangan bikin konferensi pers."
 
-Mereka berangkat.
+Kami berangkat.
 
-Threshold terlihat seperti pintu darurat biasa di antara dua panel beton. Di baliknya ada lorong bawah tanah dengan lampu putih panjang dan papan petunjuk arah.
+Threshold-nya kelihatan kayak pintu darurat biasa di antara dua panel beton. Di baliknya lorong bawah tanah, lampu putih panjang, papan petunjuk arah.
 
-Masalahnya, lorong itu tidak mengikuti ukuran bangunan di atasnya.
+Masalahnya lorong itu nggak ngikutin ukuran bangunan di atasnya.
 
-Tim telah memasang penanda di lantai setiap sepuluh meter. Beberapa penanda muncul kembali di depan mereka setelah perjalanan yang seharusnya membawa mereka jauh ke sisi lain.
+Tim udah pasang penanda di lantai tiap sepuluh meter. Beberapa penanda muncul lagi di depan mereka sesudah perjalanan yang harusnya bawa mereka jauh ke sisi lain.
 
-"Jadi jalurnya melingkar?" tanya LEAX.
+"Jadi jalurnya melingkar?" kata gue.
 
-Koordinator lapangan, Arman, menggeleng. "Belum bisa dipastikan. Jarak antarpenanda berubah. Kami belum menemukan pola yang konsisten."
+Koordinator lapangan, Arman, geleng. "Belum bisa dipastikan. Jarak antarpenanda berubah. Kami belum menemukan pola yang konsisten."
 
 "Empat orang yang hilang?"
 
@@ -92,15 +88,15 @@ Koordinator lapangan, Arman, menggeleng. "Belum bisa dipastikan. Jarak antarpena
 
 Sabit mendekat ke papan petunjuk.
 
-**EXIT — 120 M**
+EXIT — 120 M
 
-Ia melayang ke arah berlawanan, lalu kembali. "Gue punya kabar buruk."
+Dia melayang ke arah berlawanan, terus balik. "Gue punya kabar buruk."
 
 "Apa?"
 
 "Papan petunjuknya tidak membantu."
 
-"Terima kasih."
+"Makasih."
 
 "Gue juga punya kabar baik."
 
@@ -108,63 +104,63 @@ Ia melayang ke arah berlawanan, lalu kembali. "Gue punya kabar buruk."
 
 "Font-nya lumayan."
 
-Dari dalam lorong terdengar suara perempuan melalui pengeras yang tertanam di langit-langit.
+Dari dalam lorong kedengaran suara perempuan lewat pengeras di langit-langit.
 
 "Perhatian. Kereta tujuan—"
 
-Suara itu terputus.
+Suaranya putus.
 
-Lalu terdengar lagi. "Mohon berdiri di belakang garis aman."
+Terus kedengaran lagi. "Mohon berdiri di belakang garis aman."
 
-Arman menegang. "Ini suara yang sama dari komunikasi terakhir."
+Arman tegang. "Ini suara yang sama dari komunikasi terakhir."
 
-LEAX mengamati langit-langit. Tidak ada rel, tidak ada peron, dan tidak ada tanda lorong itu merupakan stasiun.
+Gue lihat langit-langitnya. Nggak ada rel. Nggak ada peron. Nggak ada tanda lorong ini stasiun.
 
-Sabit berbisik, "Dungeon ini cosplay transportasi umum."
+Sabit bisik, "Dungeon ini cosplay transportasi umum."
 
 "Jangan sentuh apa pun."
 
 "Gue bahkan nggak punya jari."
 
-LEAX memanifestasikan tiga penanda bercahaya dan menempatkannya pada dinding, lantai, serta langit-langit. Ia membuat masing-masing penanda memiliki pola visual berbeda agar mudah dikenali jika lorong berubah.
+Gue bikin tiga penanda bercahaya, taruh di dinding, lantai, sama langit-langit. Pola visualnya beda-beda, biar gampang dikenali kalau lorongnya berubah.
 
-Tim masuk dalam formasi pendek. Arman dan satu petugas mengikuti dari belakang. LEAX bergerak di depan, sementara sabit mengamati sisi lorong.
+Tim masuk formasi pendek. Arman sama satu petugas ikut dari belakang. Gue jalan di depan, sabit ngamatin sisi lorong.
 
-Mereka berjalan melewati dua belokan.
+Kami lewati dua belokan.
 
-Penanda pertama muncul kembali.
+Penanda pertama muncul lagi.
 
-Namun kali ini, penanda itu berada di langit-langit.
+Tapi kali ini penandanya ada di langit-langit.
 
 "Perubahan orientasi," kata Arman.
 
-"Bukan cuma orientasi," jawab LEAX. "Jarak antarpenanda juga berubah."
+"Bukan cuma orientasi," kata gue. "Jarak antarpenanda juga berubah."
 
-Pengeras suara berbunyi lagi. "Penumpang yang tertinggal dimohon segera menuju pintu keluar."
+Pengeras suara bunyi lagi. "Penumpang yang tertinggal dimohon segera menuju pintu keluar."
 
-Sabit tertawa pendek. "Bro, kita bahkan belum beli tiket."
+Sabit ketawa pendek. "Bro, kita bahkan belum beli tiket."
 
-Bentuk kecil bergerak di balik kisi-kisi ventilasi.
+Bentuk kecil gerak di balik kisi-kisi ventilasi.
 
 Satu.
 
-Lalu puluhan.
+Terus puluhan.
 
-Makhluk-makhluk itu keluar seperti serangga pucat berukuran telapak tangan. Tubuhnya bergetar, dan dari mulut kecil mereka muncul suara-suara yang saling bertumpuk.
+Makhluk-makhluk itu keluar kayak serangga pucat sebesar telapak tangan. Badannya bergetar. Dari mulut kecil mereka keluar suara-suara yang numpuk satu sama lain.
 
 Suara pengumuman tadi.
 
-Arman mengangkat alat komunikasi. "Kontak visual. Banyak target kecil."
+Arman angkat alat komunikasi. "Kontak visual. Banyak target kecil."
 
-LEAX mengangkat tangan. Sebuah kubah pelindung terbentuk di sekitar tim ketika makhluk-makhluk itu menyebar ke seluruh lorong.
+Gue angkat tangan. Kubah pelindung kebentuk di sekitar tim pas makhluk-makhluk itu nyebar ke seluruh lorong.
 
-"Choir Mites," kata LEAX setelah melihat bentuk dan pola suaranya. "Nama sementara dari katalog monster. Jangan anggap klasifikasinya final."
+"Choir Mites," kata gue sesudah lihat bentuk sama pola suaranya. "Nama sementara dari katalog monster. Jangan anggap klasifikasinya final."
 
 Sabit melayang ke depan kubah. "Jadi pengeras suara tadi ternyata mereka?"
 
-"Bisa jadi sumber suara yang kita dengar. Kita belum tahu apakah seluruh pengumuman berasal dari mereka."
+"Bisa jadi sumber suara yang kita dengar. Seluruh pengumumannya dari mereka atau bukan, kita belum tahu."
 
-Choir Mites menempel pada permukaan kubah. Suaranya berubah-ubah, meniru suara orang yang meminta tolong.
+Choir Mites nempel di permukaan kubah. Suaranya berubah-ubah, niruin suara orang minta tolong.
 
 "Di sini!"
 
@@ -172,9 +168,9 @@ Choir Mites menempel pada permukaan kubah. Suaranya berubah-ubah, meniru suara o
 
 "Jangan tinggalkan saya!"
 
-Arman bergerak refleks, tapi LEAX menahan langkahnya. "Jangan ikuti suara. Kita belum tahu sumbernya."
+Arman gerak refleks, tapi gue tahan langkahnya. "Jangan ikuti suara. Kita belum tahu sumbernya."
 
-Salah satu suara terdengar sangat dekat.
+Satu suara kedengaran dekat banget.
 
 "Pak Arman?"
 
@@ -182,41 +178,41 @@ Arman membeku.
 
 Itu suara salah satu petugas yang hilang.
 
-LEAX menatap makhluk-makhluk di permukaan kubah. "Sekarang kita punya alasan untuk mencari mereka. Tapi bukan dengan mengejar suara."
+Gue lihat makhluk-makhluk di permukaan kubah. "Sekarang kita punya alasan buat cari mereka. Tapi bukan dengan ngejar suara."
 
-LEAX membuat peta tiga dimensi dari lorong berdasarkan penanda yang sudah ia tempatkan. Ia tidak perlu mengandalkan papan petunjuk. Setiap perubahan ruang dicatat melalui posisi relatif penanda.
+Gue bikin peta tiga dimensi lorongnya dari penanda yang udah gue taruh. Papan petunjuk nggak gue pakai. Tiap perubahan ruang gue catat dari posisi relatif penanda.
 
-Pola itu memperlihatkan satu bagian lorong yang terus berulang, tapi ada celah kecil pada salah satu pengulangan.
+Polanya nunjukin satu bagian lorong terus berulang, tapi ada celah kecil di salah satu pengulangannya.
 
-"Di sana," kata LEAX.
+"Di sana," kata gue.
 
-Ia membuka jalur melalui dinding tanpa merusak struktur di sekitarnya. Di baliknya ada ruang servis kecil.
+Gue buka jalur lewat dinding tanpa ngerusak struktur di sekitarnya. Di baliknya ada ruang servis kecil.
 
-Empat orang berada di dalam.
+Empat orang ada di dalam.
 
-Dua pekerja kebersihan duduk bersandar pada dinding. Seorang pengunjung memegangi pergelangan kakinya. Pengunjung lainnya membantu menjaga mereka tetap tenang.
+Dua pekerja kebersihan duduk bersandar di dinding. Satu pengunjung megang pergelangan kakinya. Pengunjung satunya bantu jaga mereka tetap tenang.
 
-Mereka tidak diserang, tapi sudah kelelahan dan kebingungan.
+Mereka nggak diserang, tapi udah capek dan bingung.
 
-LEAX memeriksa kondisi mereka secara singkat. Luka pada pergelangan kaki tampak ringan. Ia membuat jalur keluar yang stabil dan mengawal mereka kembali ke titik aman.
+Gue periksa kondisi mereka sebentar. Luka di pergelangan kaki kelihatannya ringan. Gue bikin jalur keluar yang stabil, kawal mereka balik ke titik aman.
 
-Salah satu pekerja menunjuk lorong. "Suara itu terus memanggil kami. Kami pikir ada orang lain."
+Salah satu pekerja nunjuk lorong. "Suara itu terus memanggil kami. Kami pikir ada orang lain."
 
-"Jangan ikuti suara itu lagi," kata LEAX. "Untuk sekarang, keluar dulu."
+"Jangan ikuti suara itu lagi," kata gue. "Untuk sekarang keluar dulu."
 
 Sabit melayang di samping mereka. "Kalau ada suara yang bilang kalian harus bayar tiket, abaikan juga."
 
-Pengunjung yang cedera tertawa lemah. "Ini dungeon paling aneh."
+Pengunjung yang cedera ketawa lemah. "Ini dungeon paling aneh."
 
-"Belum tentu," jawab sabit. "Gue pernah lihat dungeon yang lebih nggak punya selera."
+"Belum tentu," kata sabit. "Gue pernah lihat dungeon yang lebih nggak punya selera."
 
-Setelah empat orang dievakuasi, LEAX meminta Arman membawa mereka ke tim medis. Ia kembali ke lorong bersama sabit untuk memastikan tidak ada orang lain yang tertinggal.
+Sesudah empat orang itu dievakuasi, gue minta Arman bawa mereka ke tim medis. Gue balik ke lorong sama sabit, pastikan nggak ada orang lain yang tertinggal.
 
-Choir Mites masih berkumpul di ventilasi.
+Choir Mites masih ngumpul di ventilasi.
 
-LEAX menciptakan medan penahanan yang memisahkan mereka dari jalur utama. Ia tidak membasmi seluruh koloni. Tim akan memerlukan sampel dan pengamatan untuk mengetahui perilakunya.
+Gue bikin medan penahanan yang misahin mereka dari jalur utama. Koloninya nggak gue basmi semua. Tim bakal perlu sampel dan pengamatan buat tahu perilakunya.
 
-Sabit mendekati salah satu kelompok. "Gue punya ide."
+Sabit mendekat ke salah satu kelompok. "Gue punya ide."
 
 "Jangan."
 
@@ -226,25 +222,25 @@ Sabit mendekati salah satu kelompok. "Gue punya ide."
 
 "Bagaimana kalau kita kasih mereka mikrofon?"
 
-"Tidak."
+"Nggak."
 
 "Bikin band dungeon."
 
-"Tidak."
+"Nggak."
 
 "Nama band: The Choir Mites."
 
-LEAX menatapnya. "Nama itu sudah terlalu jelas."
+Gue lihat dia. "Nama itu sudah terlalu jelas."
 
-Mereka keluar setelah memastikan jalur evakuasi tetap terbuka. Threshold masih aktif, tapi area sudah kosong dan berada di bawah pengawasan tim khusus.
+Kami keluar sesudah pastikan jalur evakuasi tetap kebuka. Threshold-nya masih aktif, tapi areanya udah kosong dan diawasi tim khusus.
 
-LEAX menyerahkan catatan lapangan: lorong mengalami pengulangan geometri, penanda fisik berubah posisi relatif, suara pengumuman berasal dari area yang belum dapat dipastikan, Choir Mites meniru suara manusia dan pengumuman, dan empat orang ditemukan di ruang servis yang tidak terlihat dari jalur utama.
+Catatan lapangan gue serahkan. Lorongnya mengalami pengulangan geometri. Penanda fisik berubah posisi relatif. Suara pengumuman berasal dari area yang belum bisa dipastikan. Choir Mites niruin suara manusia dan pengumuman. Empat orang ketemu di ruang servis yang nggak kelihatan dari jalur utama.
 
-Semua temuan diberi status sementara. Tidak ada klaim dungeon sudah dipahami sepenuhnya.
+Semua temuan statusnya sementara. Nggak ada klaim dungeon-nya udah dipahami sepenuhnya.
 
-Malam hampir berakhir ketika LEAX kembali membuka laptop.
+Malam hampir habis pas gue buka laptop lagi.
 
-Rina sudah mengirim salinan catatan keamanan lama. Tidak ada informasi tambahan tentang lokasi garis terang. Peta L-04B menunjukkan zona itu cukup luas untuk mencakup beberapa bagian lantai.
+Rina udah kirim salinan catatan keamanan lama. Informasi tambahan soal lokasi garis terang nggak ada. Peta L-04B nunjukin zonanya cukup luas buat mencakup beberapa bagian lantai.
 
 "Jadi kita punya tiga laporan dari waktu berbeda," kata Rina.
 
@@ -252,47 +248,47 @@ Rina sudah mengirim salinan catatan keamanan lama. Tidak ada informasi tambahan 
 
 "Tapi hanya dua yang menyebut garis secara langsung. Laporan MNT-04 mencatat pengamatan berbeda di pintu."
 
-LEAX mengangguk.
+Gue angguk.
 
-Sabit berbaring di atas meja. "Gue lebih suka Choir Mites. Mereka jelas-jelas monster."
+Sabit tiduran di atas meja. "Gue lebih suka Choir Mites. Mereka jelas-jelas monster."
 
-"Dan mereka meniru suara manusia."
+"Dan mereka niruin suara manusia."
 
 "Setidaknya mereka nggak kirim pesan anonim."
 
-Ponsel LEAX bergetar.
+HP gue getar.
 
 Pesan baru.
 
-**"Catatan patroli itu bukan yang kumaksud."**
+"Catatan patroli itu bukan yang kumaksud."
 
-LEAX membaca pesan tersebut.
+Gue baca pesan itu.
 
-Sabit mengangkat gagang. "Berarti masih ada orang sebelum petugas patroli."
+Sabit angkat gagangnya. "Berarti masih ada orang sebelum petugas patroli."
 
 "Bisa jadi."
 
-"Dan dia tahu kita menemukan catatan patroli."
+"Dan dia tahu kita nemu catatan patroli."
 
-"Ya."
+"Iya."
 
 Pesan kedua masuk beberapa detik kemudian.
 
-**"Cari laporan yang tidak pernah masuk sebagai laporan."**
+"Cari laporan yang tidak pernah masuk sebagai laporan."
 
-LEAX tidak langsung membalas.
+Gue nggak langsung balas.
 
-Ia menatap kalimat itu, lalu membuka kembali daftar kategori arsip.
+Kalimat itu gue lihat agak lama, terus gue buka lagi daftar kategori arsip.
 
 Laporan yang tidak pernah masuk sebagai laporan.
 
-Mungkin catatan pribadi. Mungkin pesan antarpetugas. Mungkin sesuatu yang tidak pernah dicatat sebagai insiden.
+Mungkin catatan pribadi. Mungkin pesan antarpetugas. Mungkin sesuatu yang nggak pernah dicatat sebagai insiden.
 
 Sabit melayang turun dari meja. "Gue harap bukan komentar di grup kerja."
 
-LEAX menutup laptop. "Besok kita cari sumber yang tidak dikategorikan sebagai laporan."
+Laptop gue tutup. "Besok kita cari sumber yang nggak dikategorikan sebagai laporan."
 
-"Dan kalau ketemu?"
+"Kalau ketemu?"
 
 "Kita baca dulu."
 
@@ -300,10 +296,10 @@ LEAX menutup laptop. "Besok kita cari sumber yang tidak dikategorikan sebagai la
 
 "Kita tetap baca."
 
-Sabit menghela napas panjang. "Investigasi ini benar-benar tidak menghargai hiburan."
+Dia hela napas panjang. "Investigasi ini benar-benar tidak menghargai hiburan."
 
-LEAX mengambil camilan dari ruang dimensinya. "Lu bisa makan sambil membaca."
+Gue ambil camilan dari ruang dimensi. "Lu bisa makan sambil membaca."
 
 "Sekarang lu bicara seperti pemimpin."
 
-**Bersambung.**
+Bersambung.

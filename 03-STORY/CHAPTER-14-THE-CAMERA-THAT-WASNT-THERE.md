@@ -1,34 +1,38 @@
 # Chapter 14 — The Camera That Wasn't There
 
-Pukul 03.08. Pesan terakhir masih terbuka di monitor.
+Gue sebenarnya bisa pergi ke mana aja.
 
-**Kalau kalian sudah melihat kamera kedua, berarti kalian sudah terlalu dekat.**
+Teleport, buka ruang, selesai. Yang gue enggak bisa itu bikin orang balas pesan lebih cepat. Itu di luar kemampuan gue. Sayangnya.
 
-LEAX mengetik balasan: **Dekat dengan apa?**
+Jam 03.08 pesan terakhir masih kebuka di monitor.
 
-Pesan terkirim. Tidak ada tanda dibaca.
+Kalau kalian sudah melihat kamera kedua, berarti kalian sudah terlalu dekat.
 
-Sabit hidupnya bersandar di meja, gagangnya menyilang di atas mousepad. "Coba tanya alamat."
+Gue ketik balasan: dekat dengan apa?
 
-"Orang anonim biasanya nggak mau kasih alamat."
+Kekirim. Enggak ada tanda dibaca.
+
+Sabit sandaran di meja, gagangnya nyilang di atas mousepad. Tangan transparannya lagi main HP gue, scroll sesuatu yang gue enggak lihat. "Coba tanya alamat."
+
+"Orang anonim biasanya enggak mau kasih alamat."
 
 "Ya tanya nomor rumah."
 
-"Itu alamat."
+"Itu alamat juga."
 
 "Pantes gue yang mikir."
 
-LEAX mengabaikannya. Ia membuka detail teknis email dan memeriksa informasi yang masih tersedia. Jalur pengirimannya melewati layanan perantara; tidak ada identitas yang bisa dipastikan, dan ia tidak akan menganggap satu petunjuk teknis sebagai bukti siapa pengirimnya.
+Gue abaikan dia. Detail teknis emailnya gue buka, info yang masih ada gue periksa. Jalur pengirimannya lewat layanan perantara. Identitasnya enggak bisa dipastikan dari situ, dan gue enggak akan anggap satu petunjuk teknis sebagai bukti siapa pengirimnya. Itu cara orang salah nuduh.
 
-Ia mencoba membalas dari alamat lain yang disediakan untuk korespondensi channel. Pesan itu masuk.
+Gue coba balas dari alamat lain yang memang gue sediakan buat korespondensi channel. Pesannya masuk.
 
-Lalu sebuah notifikasi muncul:
+Terus notifikasi muncul.
 
-**Jangan cari gue. Cari rekaman aslinya.**
+Jangan cari gue. Cari rekaman aslinya.
 
-Sabit langsung tegak. "Nah!"
+Sabit langsung tegak. HP gue ditaruh. "Nah!"
 
-LEAX membaca ulang. "Dia mau kita cari file asli."
+Gue baca ulang. "Dia mau kita cari file aslinya."
 
 "Berarti dia punya file asli."
 
@@ -36,35 +40,37 @@ LEAX membaca ulang. "Dia mau kita cari file asli."
 
 "Bisa juga dia pintu."
 
-"Lu masih dengan teori itu?"
+"Lu masih pakai teori itu?"
 
 "Belum ada yang membantah."
 
-LEAX membuka folder arsip. Tiga file anonim tadi sudah disalin ke penyimpanan terpisah. Ia menambahkan catatan baru: sumber belum diketahui, metadata tidak utuh, hubungan dengan rekaman lain belum terbukti.
+Folder arsip gue buka. Tiga file anonim kemarin sudah gue salin ke penyimpanan terpisah. Catatan baru gue tambahkan seadanya: sumber belum diketahui, metadata enggak utuh, hubungannya sama rekaman lain belum terbukti.
 
-"Kalau dia punya rekaman asli, harusnya dia bisa kirim."
+"Kalau dia punya rekaman asli, harusnya dia bisa kirim," kata gue.
 
-Sabit mengangkat bilahnya. "Kalau dia nggak mau?"
+Sabit angkat bilahnya dikit. "Kalau dia enggak mau?"
 
-"Berarti kita cari sumber lain."
+"Ya kita cari sumber lain."
 
-"Kalau sumber lain nggak ada?"
+"Kalau sumber lain enggak ada?"
 
-"Berarti kita nggak punya cukup data."
+"Berarti data kita kurang."
 
-Sabit terdiam. "Lu selalu punya jawaban yang menyebalkan."
+Dia diam. "Lu selalu punya jawaban yang menyebalkan."
 
-"Terima kasih."
+"Makasih."
 
 "Itu bukan pujian."
 
-"Gue terima."
+"Gue terima aja."
 
-Pukul 22.14, Rina mengirim satu pesan singkat. Tim dokumentasi menemukan arsip lama dari salah satu lokasi Threshold yang pernah diamati. Rekaman itu tidak termasuk materi publik karena berasal dari perangkat pemantauan sementara. Rina belum bisa mengirim file mentahnya, tapi ia menyampaikan satu detail yang boleh dibagikan:
+Jam 22.14 Rina kirim pesan singkat.
 
-**Dalam catatan sistem, pernah muncul sumber video bernama CAM-02.**
+Tim dokumentasi nemu arsip lama dari salah satu lokasi Threshold yang pernah diamati. Rekaman itu enggak termasuk materi publik, soalnya dari perangkat pemantauan sementara. File mentahnya belum bisa dia kirim, tapi ada satu detail yang boleh dibagikan.
 
-LEAX menatap layar. "Camera two."
+Dalam catatan sistem, pernah muncul sumber video bernama CAM-02.
+
+Gue lihat layar. "Camera two."
 
 Sabit mendekat. "Kamera kedua?"
 
@@ -74,26 +80,21 @@ Sabit mendekat. "Kamera kedua?"
 
 "Belum tentu."
 
-"Namanya kamera dua."
+"Namanya kamera dua, gimana sih."
 
-"Nama file juga bisa namanya final_beneran_fix_terakhir."
+"Nama file juga bisa namanya final_beneran_fix_terakhir. Isinya belum tentu final."
 
-Sabit berpikir. "Gue pernah punya folder bernama jangan_dibuka."
+Dia mikir sebentar. "Gue pernah punya folder namanya jangan_dibuka."
 
 "Isinya apa?"
 
-"Gue lupa."
+"Lupa gue."
 
-LEAX membalas Rina, meminta penjelasan apakah CAM-02 itu perangkat terdaftar atau hanya label sumber dalam sistem. Rina menjawab beberapa menit kemudian: belum ada perangkat kedua yang dapat dikonfirmasi. Label itu muncul dalam catatan, tapi inventaris perangkat yang tersedia hanya mencatat satu kamera aktif pada sesi tersebut. Tim sedang memeriksa apakah ada kesalahan konfigurasi, duplikasi sumber, atau gangguan pencatatan.
+Rina gue balas. Gue tanya CAM-02 itu perangkat terdaftar atau cuma label sumber di sistem. Beberapa menit kemudian dia jawab: belum ada perangkat kedua yang bisa dikonfirmasi. Label itu muncul di catatan, tapi inventaris perangkat yang ada cuma mencatat satu kamera aktif di sesi itu. Timnya lagi periksa ini kesalahan konfigurasi, duplikasi sumber, atau gangguan pencatatan.
 
-LEAX menyalin informasi itu ke dokumen kerja:
+Informasi itu gue salin ke dokumen kerja. Singkat aja. Catatan sistem di satu sesi mencantumkan sumber bernama CAM-02. Inventaris cuma mencatat satu kamera aktif. Belum ada bukti perangkat fisik kedua dipasang.
 
-**OBSERVED**
-- Catatan sistem pada satu sesi mencantumkan sumber bernama CAM-02.
-- Inventaris yang tersedia hanya mencatat satu kamera aktif.
-- Belum ada bukti bahwa perangkat fisik kedua dipasang.
-
-Sabit membaca dari samping. "Jadi kameranya nggak ada, tapi namanya ada."
+Sabit baca dari samping. "Jadi kameranya enggak ada, tapi namanya ada."
 
 "Kurang lebih."
 
@@ -103,65 +104,69 @@ Sabit membaca dari samping. "Jadi kameranya nggak ada, tapi namanya ada."
 
 "Buktinya?"
 
-LEAX menunjuk gagangnya. "Sayangnya."
+Gue tunjuk gagangnya. "Sayangnya."
 
-Sebuah pesan masuk pada pukul 23.02. Pengirim yang sama, satu kalimat:
+Jam 23.02 pesan masuk. Pengirim yang sama, satu kalimat lagi.
 
-**Cari petugas pencatat perangkat pada observasi pertama. Jangan cari operator kamera.**
+Cari petugas pencatat perangkat pada observasi pertama. Jangan cari operator kamera.
 
-Tidak ada nama. LEAX membuka kembali laporan observasi yang pernah dibagikan secara publik — nama petugas tidak tercantum di sana. Ia tidak akan mencoba menerobos data personel atau meminta informasi privat dari pihak lain.
+Enggak ada nama. Laporan observasi yang pernah dibagikan ke publik gue buka lagi, nama petugasnya enggak tercantum di sana. Gue enggak akan coba nerobos data personel atau minta info privat orang. Itu bukan cara gue, dan lagian ribet.
 
-Ia menghubungi Rina dan menjelaskan pesan tersebut. Rina tidak langsung menjawab. Beberapa menit kemudian, balasannya masuk:
+Rina gue hubungi, pesannya gue jelaskan. Dia enggak langsung jawab. Beberapa menit kemudian balasannya masuk.
 
-"Jika orang itu memang pernah bertugas dalam observasi resmi, saya bisa meneruskan permintaan Anda melalui jalur yang benar. Saya tidak bisa membagikan data personel tanpa persetujuan."
+Kalau orang itu memang pernah bertugas di observasi resmi, dia bisa meneruskan permintaan gue lewat jalur yang benar. Data personel enggak bisa dia bagikan tanpa persetujuan.
 
-"Boleh. Gue cuma mau verifikasi asal rekaman."
+"Boleh," kata gue. "Gue cuma mau verifikasi asal rekaman."
 
 "Jangan menghubungi orang yang belum terverifikasi lewat akun pribadi."
 
-"Gue nggak akan."
+"Gue enggak akan."
 
 "Padahal akun pribadi kita banyak," bisik sabit.
 
-LEAX menoleh. "Banyak?"
+Gue nengok. "Banyak?"
 
 "Bercanda."
 
-"Lu bahkan nggak punya akun."
+"Lu bahkan enggak punya akun."
 
 "Gue punya akun."
 
-"Namanya apa?"
+"Namanya apa."
 
-Sabit diam. "Lupa password."
+Dia diam. "...lupa password."
 
-Rina akhirnya mengabari bahwa ia akan meneruskan pesan kepada mantan petugas pencatat perangkat yang pernah membantu dokumentasi. Jika orang itu bersedia, mereka bisa mengatur percakapan resmi tanpa membagikan identitas atau detail yang tidak perlu.
+Rina akhirnya kabari dia akan meneruskan pesan ke mantan petugas pencatat perangkat yang pernah bantu dokumentasi. Kalau orangnya bersedia, percakapan resminya bisa diatur tanpa membagikan identitas atau detail yang enggak perlu.
 
-LEAX menutup laptop sebentar. "Sekarang tinggal nunggu."
+Laptop gue tutup sebentar. "Sekarang tinggal nunggu."
 
-Sabit berbaring di atas meja. "Benci banget bagian ini."
+Sabit rebahan di atas meja. "Benci banget bagian ini."
 
-"Bagian apa?"
+"Bagian apa."
 
-"Nunggu. Kita punya teleportasi, tapi tetap harus nunggu orang balas chat."
+"Nunggu. Kita punya teleportasi, tetap aja harus nunggu orang balas chat."
 
 "Selamat datang di kehidupan sosial."
 
-Dua hari kemudian, Rina mengatur panggilan dengan seorang mantan petugas pencatat perangkat. Ia memperkenalkan dirinya sebagai **Damar**, mantan staf dokumentasi teknis yang pernah membantu mencatat perangkat pada observasi Threshold.
+Dua hari kemudian Rina atur panggilan sama mantan petugas pencatat perangkat itu.
 
-Damar tidak ingin wajah atau suaranya dipublikasikan. Ia bersedia menjawab pertanyaan untuk keperluan verifikasi, tapi tidak memberi izin mengunggah rekaman percakapan. LEAX menyetujui.
+Namanya Damar. Mantan staf dokumentasi teknis, pernah bantu mencatat perangkat di observasi Threshold.
 
-"Gue cuma mau tanya soal label CAM-02."
+Dia enggak mau wajah atau suaranya dipublikasikan. Dia bersedia jawab pertanyaan buat verifikasi, tapi enggak kasih izin unggah rekaman percakapannya. Gue setuju. Itu hak dia.
 
-Damar terdiam sejenak. "Jadi Anda sudah melihat catatan itu."
+"Gue cuma mau tanya soal label CAM-02," kata gue.
+
+Dia diam sebentar. "Jadi Anda sudah melihat catatan itu."
 
 "Gue cuma tahu labelnya muncul, sementara inventaris cuma mencatat satu kamera."
 
 "Benar. Saya juga tidak pernah melihat kamera kedua dipasang."
 
-Sabit muncul dari sisi layar. "Kalau nggak ada, kenapa namanya ada?"
+Sabit muncul dari sisi layar. "Kalau enggak ada, kenapa namanya ada?"
 
-Damar tampak bingung. LEAX menjelaskan, "Itu sabit gue."
+Damar kelihatan bingung. "Itu..."
+
+"Sabit gue," kata gue.
 
 "Dia bicara?"
 
@@ -171,47 +176,47 @@ Damar tampak bingung. LEAX menjelaskan, "Itu sabit gue."
 
 "Dia sopan," bisik sabit.
 
-LEAX melanjutkan, "Anda ingat kapan label itu muncul?"
+"Anda ingat kapan label itu muncul?" kata gue.
 
 "Setelah perangkat kembali. Saya sedang menyusun daftar file. Ada satu sumber tambahan dalam catatan, tapi tidak ada perangkat yang cocok dengan nomor itu."
 
-"Apakah file CAM-02 bisa dibuka?"
+"File CAM-02-nya bisa dibuka?"
 
 "Tidak. Yang tersisa hanya catatan namanya. Tidak ada video yang berhasil diekspor."
 
-"Apakah ada orang lain yang melihatnya?"
+"Orang lain ada yang lihat?"
 
 "Operator di ruang pemantauan sempat melihat daftar sumber. Tapi saya tidak tahu apakah dia melihat isi video."
 
-LEAX mencatat jawaban itu. "Kenapa Anda tidak melaporkannya?"
+Jawabannya gue catat. "Kenapa enggak dilaporkan?"
 
 "Saya laporkan. Waktu itu dianggap kesalahan sinkronisasi atau konfigurasi. Tidak ada bukti lain."
 
-"Masuk akal."
+"Masuk akal sih."
 
-Damar menarik napas. "Lalu beberapa hari setelahnya, saya menerima salinan catatan yang sama dari perangkat lain. Label CAM-02 muncul lagi."
+Damar tarik napas. "Lalu beberapa hari setelahnya, saya menerima salinan catatan yang sama dari perangkat lain. Label CAM-02 muncul lagi."
 
-LEAX berhenti mengetik. "Perangkat lain?"
+Gue berhenti ngetik. "Perangkat lain?"
 
 "Bukan kamera kedua. Perangkat pencatat di lokasi berbeda. Nama sumber itu muncul di log-nya."
 
-Sabit perlahan mengangkat bilah. "Jadi bukan satu sistem?"
+Sabit pelan-pelan angkat bilah. "Jadi bukan satu sistem?"
 
 "Belum tentu. Saya tidak bisa memastikan apakah kedua catatan itu saling terhubung."
 
-Damar mengirim satu dokumen yang sudah disunting — tanpa nama personel, koordinat, atau informasi keamanan. Hanya potongan log dengan waktu dan nama sumber. LEAX mengucapkan terima kasih.
+Damar kirim satu dokumen yang sudah disunting. Enggak ada nama personel, enggak ada koordinat, enggak ada info keamanan. Cuma potongan log, ada waktu sama nama sumbernya. Gue bilang makasih.
 
-Sebelum panggilan ditutup, Damar menambahkan satu hal. "Saya bukan orang yang mengirim email anonim itu."
+Sebelum panggilan ditutup, dia nambah satu hal. "Saya bukan orang yang mengirim email anonim itu."
 
-LEAX menatap layar. "Gue belum bilang Anda pengirimnya."
+Gue lihat layar. "Gue belum bilang Anda pengirimnya."
 
 "Saya tahu. Tapi seseorang meminta saya mencari Anda."
 
 "Siapa?"
 
-Damar menggeleng. "Saya tidak tahu. Pesannya cuma bilang, kalau ada yang bertanya tentang CAM-02, jangan kirim file apa pun. Minta mereka memeriksa catatan sumber."
+Dia geleng. "Saya tidak tahu. Pesannya cuma bilang, kalau ada yang bertanya tentang CAM-02, jangan kirim file apa pun. Minta mereka memeriksa catatan sumber."
 
-Panggilan berakhir. Sabit menoleh ke LEAX.
+Panggilan selesai. Sabit nengok ke gue.
 
 "Jadi siapa yang ngirim email?"
 
@@ -227,71 +232,73 @@ Panggilan berakhir. Sabit menoleh ke LEAX.
 
 "Pintu?"
 
-LEAX menghela napas. "Gue mulai curiga lu sengaja bikin gue kesal."
+Gue hela napas. "Gue mulai curiga lu sengaja bikin gue kesal."
 
-LEAX memeriksa dokumen yang dikirim Damar. Isinya sederhana: dua catatan dari sesi berbeda, keduanya mencantumkan label CAM-02, tapi tidak ada data video yang dapat dibuka. Waktu pencatatannya berbeda. Perangkat pencatatnya berbeda. Lokasinya berbeda. Tidak ada bukti keduanya berasal dari satu sumber yang sama.
+Dokumen dari Damar gue periksa. Isinya sederhana: dua catatan dari sesi berbeda, dua-duanya mencantumkan label CAM-02, enggak ada data video yang bisa dibuka. Waktu pencatatannya beda. Perangkat pencatatnya beda. Lokasinya beda. Enggak ada bukti dua-duanya dari sumber yang sama.
 
-Ia membandingkan format log, nama kolom, dan urutan pencatatannya. Tidak ada kesalahan yang jelas — tapi dokumen itu juga tidak cukup lengkap untuk menyingkirkan kemungkinan kesalahan administratif.
+Format log-nya gue bandingkan, nama kolomnya, urutan pencatatannya. Enggak ada kesalahan yang jelas. Tapi dokumennya juga enggak cukup lengkap buat menyingkirkan kemungkinan kesalahan administratif. Ya sudah, segitu adanya.
 
-Sabit menatap layar cukup lama. "Kalau nggak ada videonya, berarti kita nggak bisa lihat kamera itu."
-
-"Betul."
-
-"Kalau nggak bisa lihat, kita nggak tahu apa yang direkam."
+Sabit lihat layar cukup lama. "Kalau enggak ada videonya, berarti kita enggak bisa lihat kamera itu."
 
 "Betul."
 
-"Kalau nggak tahu apa yang direkam, mungkin dia merekam kita."
+"Kalau enggak bisa lihat, kita enggak tahu apa yang direkam."
 
-LEAX menoleh. "Lu baru saja melompat tiga kesimpulan."
+"Betul."
+
+"Kalau enggak tahu apa yang direkam, mungkin dia ngerekam kita."
+
+Gue nengok. "Lu baru aja lompat tiga kesimpulan."
 
 "Gue punya bakat."
 
-LEAX membuka folder gambar anonim dan meletakkan potongan frame berbentuk menyerupai kamera itu di samping dua catatan CAM-02. Bentuk itu mungkin berkaitan. Mungkin juga tidak.
+Folder gambar anonim gue buka. Potongan frame yang bentuknya menyerupai kamera itu gue taruh di samping dua catatan CAM-02.
 
-Ia menulis satu baris baru:
+Bentuk itu mungkin nyambung. Mungkin juga enggak.
 
-**HYPOTHESIS — Label CAM-02 dan bentuk menyerupai kamera pada pantulan mungkin berhubungan. Belum ada bukti yang menghubungkan keduanya.**
+Satu baris baru gue tulis di dokumen: label CAM-02 dan bentuk menyerupai kamera di pantulan mungkin berhubungan, belum ada bukti yang menghubungkan keduanya.
 
-Sabit mengangguk. "Jadi kita punya petunjuk, bukan jawaban."
+Sabit angguk. "Jadi kita punya petunjuk, bukan jawaban."
 
 "Persis."
 
 "Boleh bikin thumbnail?"
 
-"Tidak."
+"Enggak."
 
-Pukul 04.37. LEAX hendak menyimpan semua dokumen ketika sebuah pesan masuk ke alamat pribadinya. Bukan alamat DUNGEON FILES. Bukan akun yang ia gunakan untuk korespondensi publik.
+Jam 04.37 gue sudah mau simpan semua dokumen. Terus pesan masuk ke alamat pribadi gue.
 
-Pesan itu tidak memiliki lampiran. Tidak ada salam. Hanya satu kalimat:
+Bukan alamat DUNGEON FILES. Bukan akun yang gue pakai buat korespondensi publik.
 
-**Kalian salah mengira CAM-02 sebagai kamera.**
+Enggak ada lampiran. Enggak ada salam. Cuma satu kalimat.
 
-LEAX membacanya tanpa bergerak. Sabit mendekat.
+Kalian salah mengira CAM-02 sebagai kamera.
 
-"Wah."
+Gue baca tanpa gerak. Sabit mendekat. Camilan yang lagi dia pegang pakai tangan transparannya enggak jadi dimasukin ke ruang kecil di sebelah dia.
 
-LEAX memeriksa informasi pesan itu. Tidak ada identitas yang dapat dipastikan. Ia tidak membalas.
+"Wah," kata dia.
 
-Sabit berkata pelan, "Kalau bukan kamera, terus apa?"
+Info pesannya gue periksa. Enggak ada identitas yang bisa dipastikan. Gue enggak balas.
 
-LEAX menutup jendela pesan. "Belum tahu."
+Dia ngomong pelan, "Kalau bukan kamera, terus apa?"
 
-"Lu nggak penasaran?"
+Jendela pesannya gue tutup. "Belum tahu."
 
-"Penasaran. Tapi gue nggak akan membiarkan orang asing menentukan apa yang harus gue percaya."
+"Lu enggak penasaran?"
 
-Sabit tertawa kecil. "Bagus. Sekarang kita cari tahu."
+"Penasaran. Tapi gue enggak akan biarin orang asing nentuin apa yang harus gue percaya."
 
-LEAX membuka dokumen catatan dan menyimpan pesan itu sebagai bukti komunikasi, bukan sebagai fakta tentang CAM-02.
+Dia ketawa kecil. "Bagus. Sekarang kita cari tahu."
 
-Di luar jendela, langit mulai berubah warna. LEAX melirik cahaya pagi.
+Dokumen catatan gue buka lagi, pesan itu gue simpan sebagai bukti komunikasi. Bukan sebagai fakta soal CAM-02. Bedanya penting, walau gue males jelaskan bedanya ke siapa-siapa jam segini.
+
+Di luar jendela langit mulai berubah warna. Gue lirik cahaya paginya.
 
 "Waktunya tidur."
 
-Sabit mengangguk. "Setuju. Misteri bisa menunggu."
+Sabit angguk. "Setuju. Misteri bisa menunggu."
 
-"Lu nggak tidur."
+"Lu enggak tidur."
 
 "Gue menemani."
 
@@ -299,8 +306,8 @@ Sabit mengangguk. "Setuju. Misteri bisa menunggu."
 
 "Gue menemani dengan suara."
 
-LEAX mematikan monitor. Di folder arsip, dua catatan CAM-02 tetap terbuka berdampingan.
+Monitor gue matikan. Di folder arsip, dua catatan CAM-02 itu masih kebuka berdampingan.
 
-Tidak ada video. Tidak ada perangkat kedua. Hanya sebuah nama sumber yang muncul di dua tempat berbeda — dan seseorang yang bersikeras bahwa mereka salah memahami namanya.
+Enggak ada video. Enggak ada perangkat kedua. Cuma nama sumber yang muncul di dua tempat berbeda, sama seseorang yang ngotot bilang kita salah memahami namanya.
 
-**Bersambung.**
+Bersambung.

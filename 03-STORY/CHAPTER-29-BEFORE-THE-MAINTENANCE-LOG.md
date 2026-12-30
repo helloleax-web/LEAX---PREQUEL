@@ -1,134 +1,136 @@
 # Chapter 29 — Before the Maintenance Log
 
-Pukul 00.46. LEAX membuka dua dokumen berdampingan.
+Jam 00.46 gue buka dua dokumen berdampingan.
 
-Di kiri: MNT-04 / PRELIMINARY OBSERVATION / 00.
+Kiri MNT-04 / PRELIMINARY OBSERVATION / 00. Kanan daftar pekerjaan penggantian lampu koridor.
 
-Di kanan: daftar pekerjaan penggantian lampu koridor.
+Sabit melayang di atas meja, megang bungkus keripik pakai ujung gagangnya. Entah gimana caranya, gue nggak lihat prosesnya.
 
-Sabit melayang di atas meja, memegang bungkus keripik dengan ujung gagangnya. "Gue punya kesimpulan."
+"Gue punya kesimpulan," kata dia.
 
 "Gue nggak minta."
 
 "Lampu diganti, terus ada garis. Jadi lampunya tersangka utama."
 
-"Bukan kesimpulan. Itu tuduhan tanpa bukti."
+"Itu bukan kesimpulan. Itu tuduhan tanpa bukti."
 
 "Gue belajar dari internet."
 
 "Pantes."
 
-LEAX menutup daftar pekerjaan lampu. Kalau pesan anonim benar bahwa penggantian lampu bukan awal kejadian, mereka perlu mencari catatan yang dibuat sebelum pekerjaan itu.
+Daftar pekerjaan lampunya gue tutup. Kalau pesan anonim itu bener, penggantian lampu bukan awal kejadian, berarti kami perlu cari catatan sebelum pekerjaan itu.
 
-Bukan hanya arsip pemeliharaan. Catatan shift malam, laporan kebersihan, dan keluhan operasional mungkin menyimpan sesuatu yang tidak pernah dianggap sebagai insiden teknis.
+Bukan cuma arsip pemeliharaan. Catatan shift malam, laporan kebersihan, keluhan operasional. Siapa tahu ada yang nyangkut di situ, yang waktu itu nggak dianggap insiden teknis.
 
-Ia mengirim permintaan pencarian terbatas kepada Bima dan Nita. Kata kuncinya bukan "bayangan". Mereka mencari laporan tentang pintu, garis di lantai, cahaya, pantulan, atau ketidaksesuaian visual.
+Gue kirim permintaan pencarian terbatas ke Bima dan Nita. Kata kuncinya jangan "bayangan". Cari laporan soal pintu, garis di lantai, cahaya, pantulan, ketidaksesuaian visual.
 
-Nita menemukan satu entri dari arsip operasional lama. Tanggalnya sembilan belas hari sebelum PRELIMINARY OBSERVATION / 00.
+Nita nemu satu entri dari arsip operasional lama. Tanggalnya sembilan belas hari sebelum PRELIMINARY OBSERVATION / 00.
 
-Kategori laporan: **HOUSEKEEPING — FLOOR MARKING**.
+Kategorinya HOUSEKEEPING — FLOOR MARKING.
 
-Pelapor: petugas kebersihan shift malam.
+Pelapornya petugas kebersihan shift malam. Lokasinya koridor dekat ruang pemeliharaan MNT-04.
 
-Lokasi: koridor dekat ruang pemeliharaan MNT-04.
+Deskripsinya pendek.
 
-Deskripsi singkatnya:
+Ada garis gelap tipis di lantai dekat pintu. Tidak hilang setelah dipel. Pelapor meminta pemeriksaan noda atau kerusakan permukaan.
 
-**Ada garis gelap tipis di lantai dekat pintu. Tidak hilang setelah dipel. Pelapor meminta pemeriksaan noda atau kerusakan permukaan.**
+Statusnya ditutup. Alasan penutupannya, tidak ditemukan noda atau kerusakan saat pemeriksaan pagi.
 
-Status: ditutup.
+Sabit mendekat ke layar. "Jadi yang pertama lapor malah petugas kebersihan."
 
-Alasan penutupan: **Tidak ditemukan noda atau kerusakan saat pemeriksaan pagi.**
-
-Sabit mendekat ke layar. "Jadi orang pertama yang melaporkan malah petugas kebersihan."
-
-"Dia melaporkan garis di lantai, bukan fenomena aneh."
+"Dia lapor garis di lantai, bukan fenomena aneh."
 
 "Terus laporannya ditutup."
 
-"Karena saat diperiksa, garisnya tidak ditemukan."
+"Karena pas diperiksa garisnya nggak ketemu."
 
-Sabit mengangguk. "Kasus selesai. Lantai menang."
+Dia angguk. "Kasus selesai. Lantai menang."
 
-LEAX membuka lampiran laporan. Tidak ada foto. Hanya nama pelapor dan nomor shift.
+Gue buka lampiran laporannya. Nggak ada foto. Cuma nama pelapor sama nomor shift.
 
-Nama itu: **Yuni Prasetya**.
+Namanya Yuni Prasetya.
 
-Bima membantu menghubungi Yuni melalui jalur administrasi. Ia masih bekerja di fasilitas yang sama, tapi kini bertugas pada jadwal siang.
+Bima bantu hubungi Yuni lewat jalur administrasi. Dia masih kerja di fasilitas yang sama, tapi sekarang jadwalnya siang.
 
-Yuni bersedia berbicara. Ia mengingat laporan tersebut setelah melihat tanggal dan nomor tiket.
+Yuni mau ngomong. Dia ingat laporan itu sesudah lihat tanggal sama nomor tiketnya.
 
-"Waktu itu saya pikir ada bekas karet atau noda dari troli," katanya. "Garisnya tipis. Panjangnya kira-kira satu meter lebih sedikit."
+"Waktu itu saya pikir ada bekas karet atau noda dari troli," kata dia. "Garisnya tipis. Panjangnya kira-kira satu meter lebih sedikit."
 
-"Di mana posisinya?" tanya LEAX.
+"Posisinya di mana?" kata gue.
 
 "Dekat pintu ruang pemeliharaan. Saya coba pel, tapi nggak hilang."
 
-"Apakah garis itu bergerak?"
+"Garisnya bergerak?"
 
-Yuni berpikir sebentar. "Saya tidak bilang bergerak. Saya cuma ingat garisnya terlihat berbeda ketika saya berdiri di sisi lain koridor."
+Dia mikir sebentar. "Saya nggak bilang bergerak. Saya cuma ingat garisnya terlihat berbeda ketika saya berdiri di sisi lain koridor."
 
-"Berbeda bagaimana?"
+"Bedanya gimana?"
 
-"Dari satu posisi, kelihatan seperti garis di lantai. Dari posisi lain, seperti garis itu masuk ke bawah pintu."
+"Dari satu posisi kelihatan seperti garis di lantai. Dari posisi lain seperti garis itu masuk ke bawah pintu."
 
-Sabit berbisik, "Nah."
+Sabit bisik, "Nah."
 
-LEAX mengangkat satu jari agar sabit diam.
+Gue angkat satu jari. Dia diam.
 
-Yuni melanjutkan, "Tapi saya tidak mendekat atau membuka pintu. Saya pikir mungkin cuma pantulan dari lampu."
+Yuni lanjut, "Tapi saya nggak mendekat atau membuka pintu. Saya pikir mungkin cuma pantulan dari lampu."
 
-"Apakah lampu saat itu berkedip?"
+"Lampu waktu itu berkedip nggak?"
 
-"Tidak ingat. Sudah lama."
+"Nggak ingat. Sudah lama."
 
-LEAX bertanya apakah Yuni pernah melihat hal serupa lagi.
+Gue tanya dia pernah lihat yang serupa lagi atau nggak.
 
-"Pernah sekali, beberapa hari setelahnya. Tapi saya tidak membuat laporan kedua. Saya kira itu cuma cara cahaya jatuh di lantai."
+"Pernah sekali, beberapa hari sesudahnya. Tapi saya nggak buat laporan kedua. Saya kira itu cuma cara cahaya jatuh di lantai."
 
-Setelah panggilan selesai, Rina meminta kesaksian Yuni dipisahkan dari catatan tertulis. "Laporan lama adalah bukti bahwa keluhan pernah diajukan. Penjelasan Yuni sekarang adalah ingatan tentang kejadian itu. Keduanya berguna, tapi statusnya berbeda."
+Panggilan selesai, Rina minta kesaksian Yuni dipisahkan dari catatan tertulis.
 
-LEAX menyetujui.
+"Laporan lama itu bukti keluhan pernah diajukan. Penjelasan Yuni sekarang ingatan tentang kejadian itu. Dua-duanya berguna, tapi statusnya berbeda."
 
-Ia menulis: yang terkonfirmasi, tiket housekeeping dibuat sembilan belas hari sebelum laporan MNT-04, tiket menyebut garis gelap di lantai dekat pintu ruang pemeliharaan, dan pemeriksaan pagi tidak menemukan noda atau kerusakan permukaan. Yang dilaporkan Yuni, garis tampak berbeda dari posisi pengamatan yang berbeda, ia pernah melihatnya sekali lagi beberapa hari kemudian, dan ia menduga saat itu garis tersebut mungkin pantulan cahaya. Yang belum terverifikasi, apakah garis pada laporan housekeeping merupakan fenomena yang sama dengan garis pada MNT-04, apakah garis benar-benar berada di lantai atau merupakan pantulan atau kesalahan persepsi, dan apakah pengamat lain pernah melihatnya sebelum laporan resmi.
+Gue setuju.
 
-Sabit membaca daftar itu. "Jadi sekarang kita punya saksi."
+Yang gue tulis sesudahnya begini. Tiket housekeeping dibuat sembilan belas hari sebelum laporan MNT-04. Tiketnya nyebut garis gelap di lantai dekat pintu ruang pemeliharaan. Pemeriksaan pagi nggak nemu noda atau kerusakan permukaan.
+
+Yang Yuni laporkan sekarang, garisnya kelihatan beda dari posisi pengamatan yang beda. Dia pernah lihat sekali lagi beberapa hari kemudian. Waktu itu dia duga mungkin pantulan cahaya.
+
+Sisanya belum jelas. Garis di laporan housekeeping itu fenomena yang sama dengan garis di MNT-04 atau bukan. Garisnya beneran di lantai, pantulan, atau kesalahan persepsi. Pengamat lain pernah lihat sebelum laporan resmi atau nggak.
+
+Sabit baca daftar itu. "Jadi sekarang kita punya saksi."
 
 "Kita punya pelapor dan kesaksian. Jangan dilebihkan."
 
 "Kalau gue bilang saksi VIP?"
 
-"Tidak."
+"Nggak."
 
 "Guest star?"
 
 "Jangan."
 
-Sebelum mereka bisa menelusuri nomor shift Yuni, ponsel Bima berbunyi.
+Sebelum kami telusuri nomor shift Yuni, HP Bima bunyi.
 
-Ada laporan darurat dari gedung parkir umum dua blok dari fasilitas. Sebuah Threshold muncul di lantai bawah tanah, dekat jalur keluar kendaraan.
+Ada laporan darurat dari gedung parkir umum dua blok dari fasilitas. Threshold muncul di lantai bawah tanah, dekat jalur keluar kendaraan.
 
-Tim tanggap lokal sudah mengevakuasi sebagian area. Dua kendaraan terjebak di belakang pembatas otomatis, sementara beberapa orang masih berada di lantai atas.
+Tim tanggap lokal udah evakuasi sebagian area. Dua kendaraan terjebak di belakang pembatas otomatis. Beberapa orang masih ada di lantai atas.
 
-LEAX berdiri.
+Gue berdiri.
 
-Sabit berputar antusias. "YES. Akhirnya ada kerjaan yang nggak pakai map."
+Sabit muter antusias. "Yes. Akhirnya ada kerjaan yang nggak pakai map."
 
 "Jangan terlalu senang. Ada orang di sana."
 
-Mereka tiba ketika petugas sedang mengarahkan pengunjung ke tangga darurat. Threshold terlihat seperti pintu lift yang berdiri di antara dua kolom beton. Permukaannya berdenyut seperti pantulan air.
+Kami sampai pas petugas lagi arahkan pengunjung ke tangga darurat. Threshold-nya kelihatan kayak pintu lift berdiri di antara dua kolom beton. Permukaannya berdenyut kayak pantulan air.
 
-Di baliknya terdengar suara logam diseret.
+Di baliknya kedengaran suara logam diseret.
 
-Petugas lapangan melaporkan satu makhluk telah keluar, tapi berhasil ditahan di area kosong. Bentuknya menyerupai anjing kurus dengan lapisan keras di punggung. Ia bergerak cepat, tapi belum mendekati warga.
+Petugas lapangan lapor satu makhluk udah keluar, tapi ketahan di area kosong. Bentuknya kayak anjing kurus, punggungnya ada lapisan keras. Geraknya cepat, tapi belum mendekati warga.
 
-LEAX melihat situasi beberapa detik. "Evakuasi lantai atas dulu. Jangan kirim siapa pun ke dekat pintu itu."
+Gue lihat situasinya beberapa detik. "Evakuasi lantai atas dulu. Jangan kirim siapa pun ke dekat pintu itu."
 
-Ia memanifestasikan beberapa penghalang tebal untuk memisahkan jalur warga dari area Threshold. Lalu ia berpindah ke sisi makhluk dan mengurungnya dalam konstruksi transparan yang cukup luas agar tidak terjepit.
+Gue bikin beberapa penghalang tebal buat misahin jalur warga dari area Threshold. Terus gue pindah ke sisi makhluk itu, ngurung dia di konstruksi transparan. Cukup luas, biar dia nggak kejepit.
 
-Makhluk itu menerjang dinding penjara.
+Makhluk itu nerjang dinding penjaranya.
 
-Tidak berhasil.
+Nggak berhasil.
 
 Sabit melayang di depan penghalang. "Bro, lu salah masuk server."
 
@@ -136,122 +138,120 @@ Sabit melayang di depan penghalang. "Bro, lu salah masuk server."
 
 "Gue sedang negosiasi."
 
-Makhluk itu menggeram.
+Makhluk itu nggeram.
 
 "Negosiasinya gagal," kata sabit.
 
-LEAX membuat jalur aman untuk dua petugas yang masih membantu pengunjung turun dari tangga. Setelah semua orang keluar dari zona bahaya, ia memindahkan makhluk tersebut ke ruang penahanan sementara yang disiapkan tim.
+Gue bikin jalur aman buat dua petugas yang masih bantu pengunjung turun dari tangga. Sesudah semua orang keluar dari zona bahaya, makhluk itu gue pindahkan ke ruang penahanan sementara yang disiapkan tim.
 
-Tidak ada korban jiwa. Dua orang mengalami luka ringan saat evakuasi dan langsung ditangani petugas medis.
+Nggak ada korban jiwa. Dua orang luka ringan pas evakuasi, langsung ditangani petugas medis.
 
-Threshold tetap aktif.
+Threshold-nya masih aktif.
 
-LEAX tidak menutupnya dengan paksa. Ia menyerahkan pengamatan lanjutan kepada tim khusus setelah area dipastikan kosong.
+Gue nggak tutup paksa. Pengamatan lanjutannya gue serahkan ke tim khusus sesudah areanya dipastikan kosong.
 
-Di luar gedung, seorang pengunjung mengenali LEAX. "Bang, itu yang suka bikin video monster, kan?"
+Di luar gedung ada pengunjung ngenalin gue. "Bang, itu yang suka bikin video monster, kan?"
 
-LEAX mengangguk.
+Gue angguk.
 
 "Bikin konten sekarang, Bang!"
 
-Sabit langsung menyahut, "Boleh. Judulnya: ANJING DARI PINTU LIFT MAU MAKAN PARKIRAN."
+Sabit langsung nyahut, "Boleh. Judulnya anjing dari pintu lift mau makan parkiran."
 
 "Jangan."
 
 "Thumbnail gue sudah kebayang."
 
-LEAX menjelaskan mereka belum punya data cukup untuk mengidentifikasi makhluk itu. Ia tidak akan membuat video penjelasan sebelum tim mengumpulkan bukti dan memeriksa karakteristiknya.
+Gue jelasin ke pengunjung itu, data kami belum cukup buat identifikasi makhluknya. Gue nggak akan bikin video penjelasan sebelum tim kumpulin bukti dan periksa karakteristiknya.
 
-Pengunjung itu tampak kecewa. "Padahal seru."
+Dia kelihatan kecewa. "Padahal seru."
 
 "Kalau lu mau konten, gue bisa bikin video cara evakuasi yang benar."
 
-Sabit mengangkat bilah. "Judulnya: JANGAN JADI ORANG PERTAMA YANG MASUK PINTU ANEH."
+Sabit angkat bilah. "Judulnya jangan jadi orang pertama yang masuk pintu aneh."
 
-"Itu justru judul bagus," kata LEAX.
+"Itu justru judul bagus," kata gue.
 
-Mereka merekam beberapa materi umum setelah mendapat izin pengelola gedung. Tidak ada wajah korban atau detail lokasi yang dapat mengganggu operasi.
+Kami rekam beberapa materi umum sesudah dapat izin pengelola gedung. Wajah korban nggak ada. Detail lokasi yang bisa ganggu operasi juga nggak.
 
-Untuk pertama kalinya dalam beberapa hari, DUNGEON FILES punya materi lapangan baru yang tidak berkaitan dengan pintu MNT-04.
+Baru kali ini lagi dalam beberapa hari DUNGEON FILES punya materi lapangan baru yang nggak ada hubungannya sama pintu MNT-04.
 
-Keesokan malamnya, Nita mengirim hasil pencarian nomor shift Yuni.
+Keesokan malamnya Nita kirim hasil pencarian nomor shift Yuni.
 
-Pada tanggal laporan housekeeping, dua petugas lain bertugas di koridor yang sama: seorang petugas keamanan yang melakukan patroli, dan seorang teknisi listrik yang memeriksa panel penerangan di ujung koridor.
+Di tanggal laporan housekeeping itu, dua petugas lain tugas di koridor yang sama. Petugas keamanan yang patroli, sama teknisi listrik yang periksa panel penerangan di ujung koridor.
 
-Catatan patroli tidak menyebut garis di lantai.
+Catatan patrolinya nggak nyebut garis di lantai.
 
-Namun catatan teknisi listrik mencantumkan satu pekerjaan kecil:
+Catatan teknisi listriknya ada satu pekerjaan kecil.
 
-**Pemeriksaan lampu indikator koridor — tidak ditemukan gangguan.**
+Pemeriksaan lampu indikator koridor — tidak ditemukan gangguan.
 
-Pekerjaan itu dilakukan tiga hari sebelum tiket housekeeping, bukan pada hari yang sama.
+Pekerjaan itu dilakukan tiga hari sebelum tiket housekeeping. Bukan hari yang sama.
 
-LEAX memperhatikan tanggalnya. "Berarti ada tiga catatan sebelum laporan MNT-04."
+Gue perhatiin tanggalnya. "Berarti ada tiga catatan sebelum laporan MNT-04."
 
-"Ya," kata Nita. "Tapi belum tentu saling berhubungan."
+"Iya," kata Nita. "Tapi belum tentu saling berhubungan."
 
-Sabit menghitung dengan ujung gagangnya. "Teknisi listrik, petugas kebersihan, lalu laporan pengamatan. Kita punya urutan."
+Sabit ngitung pakai ujung gagangnya. "Teknisi listrik, petugas kebersihan, lalu laporan pengamatan. Kita punya urutan."
 
 "Urutan waktu bukan bukti hubungan."
 
-"Gue tahu. Gue cuma menghitung."
+"Gue tahu. Gue cuma ngitung."
 
-LEAX membuka tiket housekeeping lagi. Pada bagian bawah ada nomor rujukan yang sebelumnya tidak mereka perhatikan:
+Gue buka tiket housekeeping lagi. Di bagian bawah ada nomor rujukan yang sebelumnya nggak kami perhatiin.
 
-**Related location code: L-04B**
+Related location code: L-04B
 
-Kode itu berbeda dari MNT-04.
+Kode itu beda dari MNT-04.
 
-Bima menjelaskan L-04B adalah kode area lantai, bukan nomor pintu. Kode itu digunakan untuk beberapa titik di koridor.
+Bima jelasin L-04B itu kode area lantai, bukan nomor pintu. Kode itu dipakai buat beberapa titik di koridor.
 
-Artinya, laporan housekeeping belum tentu secara spesifik mengacu pada pintu ruang pemeliharaan yang sama, meskipun lokasinya berdekatan. Mereka harus memeriksa peta kode area lama sebelum menyimpulkan.
+Artinya laporan housekeeping belum tentu spesifik soal pintu ruang pemeliharaan yang sama, walaupun lokasinya berdekatan. Peta kode area lamanya harus dicek dulu sebelum menyimpulkan apa-apa.
 
-Pukul 02.09. LEAX menerima pesan anonim.
+Jam 02.09 pesan anonim masuk.
 
-**"Yuni bukan orang pertama yang melihat garis itu."**
+"Yuni bukan orang pertama yang melihat garis itu."
 
 Sabit berhenti bercanda. "Dia tahu nama Yuni."
 
-"Nama Yuni tercatat dalam tiket arsip yang sedang kita telusuri."
+"Nama Yuni tercatat di tiket arsip yang lagi kita telusuri."
 
 "Berarti dia punya akses ke tiket?"
 
 "Atau dia sudah tahu laporan itu dari dulu."
 
-LEAX membalas satu kalimat:
+Gue balas satu kalimat.
 
-**"Siapa yang melihat lebih dulu?"**
+"Siapa yang melihat lebih dulu?"
 
 Pesan terkirim.
 
-Tidak ada jawaban.
+Nggak ada jawaban.
 
-Sabit memiringkan bilah. "Minimal sekarang kita punya nama orang yang bisa ditanya."
+Sabit miringin bilah. "Minimal sekarang kita punya nama orang yang bisa ditanya."
 
 "Yuni bukan orang pertama menurut pesan itu. Tapi pesan itu sendiri belum membuktikan klaimnya."
 
 "Jadi kita cari laporan sebelum laporan."
 
-"Dan kita verifikasi kode lokasi L-04B."
+"Dan verifikasi kode lokasi L-04B."
 
-Sabit menghela napas dramatis. "Gue rindu dungeon."
+Dia hela napas dramatis. "Gue rindu dungeon."
 
-"Baru saja kita menangani Threshold."
+"Baru aja kita tangani Threshold."
 
 "Yang itu ada monster. Yang ini monster-nya formulir."
 
-LEAX mengambil camilan dari ruang dimensinya. "Setidaknya formulir nggak bisa menggigit."
+Gue ambil camilan dari ruang dimensi. "Setidaknya formulir nggak bisa menggigit."
 
-Sabit tertawa.
+Dia ketawa.
 
-Di layar, pesan mereka masih menunggu balasan.
+Di layar pesan kami masih nunggu balasan.
 
-Untuk pertama kalinya, jejak kejadian itu muncul di luar arsip pemeliharaan. Tetapi bahkan laporan yang lebih tua belum tentu membuktikan semua orang melihat hal yang sama.
+Jejaknya sekarang muncul di luar arsip pemeliharaan. Tapi laporan yang lebih tua pun belum tentu membuktikan semua orang lihat hal yang sama.
 
-Mereka hanya tahu satu hal:
-
-**Sebelum MNT-04 dibuat, seseorang sudah pernah melaporkan garis yang tidak bisa dibersihkan.**
+Yang kami tahu cuma ini. Sebelum MNT-04 dibuat, seseorang udah pernah lapor garis yang nggak bisa dibersihkan.
 
 Dan menurut pengirim anonim, orang itu bukan yang pertama.
 
-**Bersambung.**
+Bersambung.

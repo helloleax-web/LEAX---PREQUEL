@@ -1,10 +1,12 @@
 # Chapter 17 — The Position Behind the Wall
 
-Pukul 21.06. Rina mengirim pesan kepada LEAX.
+Gue kalau disuruh datang ke tempat resmi malam-malam, biasanya gue mikir dulu. Bukan takut. Males aja, soalnya pasti ada formulir, ada orang nanya ini itu, terus gue harus jawab pakai bahasa yang bener.
 
-Arsip kertas yang diminta Dr. Satria ditemukan — bukan di ruang penyimpanan utama, melainkan di kotak dokumen lama yang belum dipindahkan ketika pusat dokumentasi berganti sistem. Isinya tiga lembar sketsa, satu halaman catatan, dan sebuah amplop berisi foto lokasi.
+Jam 21.06 Rina kirim pesan.
 
-LEAX membaca daftar berkasnya. Sabit mengintip dari belakang layar.
+Arsip kertas yang diminta Dr. Satria ketemu. Bukan di ruang penyimpanan utama, tapi di kotak dokumen lama yang belum dipindahin waktu pusat dokumentasi ganti sistem. Isinya tiga lembar sketsa, satu halaman catatan, sama amplop berisi foto lokasi.
+
+Gue baca daftar berkasnya. Sabit ngintip dari belakang layar.
 
 "Foto lokasi?"
 
@@ -14,15 +16,15 @@ LEAX membaca daftar berkasnya. Sabit mengintip dari belakang layar.
 
 "Foto lokasi."
 
-"Bisa jadi hantu sedang berlokasi."
+"Bisa jadi hantunya lagi berlokasi."
 
-"Lu bisa nggak sehari tanpa ngomong begitu?"
+Gue nengok. "Lu bisa enggak, sehari aja enggak ngomong begitu?"
 
 "Bisa. Tapi buat apa?"
 
-Rina meminta LEAX datang untuk memeriksa dokumen bersama. Dr. Satria juga akan hadir lewat panggilan video untuk membantu mengidentifikasi sketsa yang ia buat.
+Rina minta gue datang meriksa dokumennya bareng. Dr. Satria juga ikut lewat panggilan video, buat bantu ngenalin sketsa yang dia buat.
 
-LEAX mengambil hoodie hitamnya. Sabit ikut bergerak.
+Hoodie hitam gue ambil. Sabit ikut gerak.
 
 "Lu mau ke mana?"
 
@@ -36,45 +38,45 @@ LEAX mengambil hoodie hitamnya. Sabit ikut bergerak.
 
 "Lu partner berisik."
 
-"Dua jabatan bisa berjalan bersamaan."
+"Dua jabatan bisa jalan bareng."
 
-Dokumen itu lebih tua daripada template digital yang pernah mereka lihat. Kertasnya punya bekas lipatan dan beberapa catatan pensil.
+Dokumennya lebih tua dari template digital yang kemarin kami lihat. Kertasnya ada bekas lipatan, ada catatan pensil di beberapa tempat.
 
-Dr. Satria muncul di layar. "Ini sketsa pertama yang saya buat. Waktu itu kami belum punya prosedur observasi yang stabil."
+Satria muncul di layar. "Ini sketsa pertama yang saya buat. Waktu itu kami belum punya prosedur observasi yang stabil."
 
-Rina meletakkan tiga lembar di meja. Lembar pertama menunjukkan posisi Threshold dan satu titik pengamatan utama. Lembar kedua menambahkan beberapa sudut pembanding. Lembar ketiga memperlihatkan denah bangunan yang sama — tapi ada satu tanda kecil di balik dinding sebelah utara.
+Rina taruh tiga lembarnya di meja. Lembar pertama nunjukin posisi Threshold sama satu titik pengamatan utama. Lembar kedua nambah beberapa sudut pembanding. Lembar ketiga denah bangunan yang sama, tapi ada satu tanda kecil di balik dinding sebelah utara.
 
 CAM-02.
 
-LEAX memperhatikan tanda itu. "Ini posisi pembanding yang tadi?"
+Gue perhatiin tandanya. "Ini posisi pembanding yang kemarin?"
 
-"Betul," jawab Satria. "Tapi ada catatan tambahan yang tidak masuk ke template digital."
+"Betul," kata Satria. "Tapi ada catatan tambahan yang tidak masuk ke template digital."
 
-Rina membalik lembar kedua. Di bagian bawah, dengan tulisan tangan yang lebih kecil, terdapat kalimat:
+Rina balik lembar kedua. Di bagian bawah, tulisan tangan yang lebih kecil.
 
-**Jangan tempatkan operator di titik ini. Posisi hanya untuk pembanding.**
+Jangan tempatkan operator di titik ini. Posisi hanya untuk pembanding.
 
-Sabit mendekat. "Kenapa nggak boleh?"
+Sabit mendekat. "Kenapa enggak boleh?"
 
-Satria menggeleng. "Saya tidak ingat alasan lengkapnya. Catatan ini dibuat oleh orang lain. Saya hanya menyalin tanda posisi ke diagram."
+Satria geleng. "Saya tidak ingat alasan lengkapnya. Catatan ini dibuat oleh orang lain. Saya hanya menyalin tanda posisi ke diagram."
 
-"Siapa yang menulisnya?" tanya LEAX.
+"Siapa yang nulis?" kata gue.
 
 "Tidak ada nama. Tulisan itu bukan tulisan saya."
 
-Rina memeriksa bagian belakang kertas. Tidak ada tanda tangan, tanggal tambahan, atau identitas pembuat catatan.
+Rina periksa belakang kertasnya. Enggak ada tanda tangan, tanggal tambahan, atau identitas pembuat catatannya.
 
-LEAX membandingkan tiga sketsa itu. Titik CAM-02 selalu berada di balik dinding. Tidak ada jendela, pintu, atau celah pengamatan yang ditunjukkan pada denah.
+Gue bandingin tiga sketsa itu. Titik CAM-02 selalu di balik dinding. Enggak ada jendela, pintu, atau celah pengamatan yang ditunjukin di denah.
 
-"Kalau nggak ada garis pandang, apa yang dibandingkan?" tanya sabit.
+"Kalau enggak ada garis pandang, apa yang dibandingin?" kata sabit.
 
-Tidak ada yang langsung menjawab.
+Enggak ada yang langsung jawab.
 
-Foto dalam amplop menunjukkan bangunan yang sama dengan denah — fasilitas observasi sementara yang pernah digunakan pada awal kemunculan Threshold. Lokasinya kini tidak lagi menjadi pusat operasi. Threshold di sana telah dinyatakan tidak aktif, tapi area tetap berada dalam pengawasan berkala.
+Foto di amplop nunjukin bangunan yang sama kayak denah. Fasilitas observasi sementara yang dulu dipakai waktu awal-awal Threshold muncul. Lokasinya sekarang sudah bukan pusat operasi. Threshold di sana sudah dinyatakan enggak aktif, tapi areanya masih diawasi berkala.
 
-Rina mengatur pemeriksaan terbatas bersama petugas setempat. LEAX ikut sebagai pengamat independen, dan Naufal datang untuk mencocokkan denah dengan dokumentasi lama.
+Rina atur pemeriksaan terbatas bareng petugas setempat. Gue ikut sebagai pengamat independen. Naufal datang buat nyocokin denah sama dokumentasi lama.
 
-Sebelum berangkat, sabit membuka topik yang sama sekali tidak relevan. "Lu bawa camilan?"
+Sebelum berangkat sabit buka topik lain. "Lu bawa camilan?"
 
 "Bawa."
 
@@ -86,13 +88,13 @@ Sebelum berangkat, sabit membuka topik yang sama sekali tidak relevan. "Lu bawa 
 
 "Buat apa?"
 
-"Kalau kita harus menginap."
+"Kalau kita harus nginap."
 
 "Kita bukan mau liburan."
 
 "Investigasi tanpa camilan itu cuma kerja rodi."
 
-LEAX membuka ruang dimensinya dan mengeluarkan dua bungkus makanan ringan. Sabit terdiam.
+Gue buka ruang dimensi, keluarin dua bungkus makanan ringan. Sabit diam sebentar.
 
 "Gue bangga sama lu."
 
@@ -100,43 +102,43 @@ LEAX membuka ruang dimensinya dan mengeluarkan dua bungkus makanan ringan. Sabit
 
 "Lu akhirnya jadi orang yang bertanggung jawab."
 
-"Jangan dibiasakan."
+"Jangan dibiasain."
 
-Mereka tiba di bangunan menjelang tengah malam. Sebagian ruang sudah kosong. Bekas dudukan kamera dan jalur kabel masih terlihat, tapi tidak ada perangkat lama yang tersisa.
+Kami sampai di bangunan itu menjelang tengah malam. Sebagian ruangannya sudah kosong. Bekas dudukan kamera sama jalur kabel masih kelihatan, tapi perangkat lamanya sudah enggak ada.
 
-Naufal membuka denah. "CAM-01 seharusnya di ruang kontrol. CAM-02 berada di sisi luar dinding utara ini."
+Naufal buka denah. "CAM-01 seharusnya di ruang kontrol. CAM-02 berada di sisi luar dinding utara ini."
 
-LEAX berdiri di titik yang ditandai. Di depannya hanya dinding beton.
+Gue berdiri di titik yang ditandai. Di depan gue cuma dinding beton.
 
-Tidak ada jendela. Tidak ada celah. Tidak ada cara bagi seseorang di posisi itu untuk melihat Threshold yang berada di balik dua ruangan dan satu lorong.
+Enggak ada jendela. Enggak ada celah. Enggak ada cara orang di posisi itu bisa lihat Threshold yang ada di balik dua ruangan sama satu lorong.
 
-Sabit mengetuk dinding dengan gagangnya. Tok. Tok.
+Sabit ketuk dindingnya pakai gagang. Tok. Tok.
 
 "Kalau gue jadi dinding, gue tersinggung."
 
-LEAX meminta izin memeriksa struktur ruangan menggunakan kemampuan manipulasi ruangnya. Ia tidak membongkar dinding atau mengubah bangunan — ia hanya membandingkan posisi fisik ruang dengan denah dan dokumentasi.
+Gue minta izin meriksa struktur ruangannya pakai manipulasi ruang. Gue enggak bongkar dinding, enggak ngubah bangunan. Cuma bandingin posisi fisik ruangan sama denah dan dokumentasinya.
 
-Pada awalnya, semuanya cocok.
+Awalnya semua cocok.
 
-Kemudian ia menemukan sesuatu. Jarak antara ruang kontrol dan dinding utara pada kondisi sekarang sedikit berbeda dari denah lama. Bukan perbedaan besar, hanya cukup untuk menunjukkan bahwa ada bagian bangunan yang pernah direnovasi.
+Terus gue nemu sesuatu. Jarak antara ruang kontrol sama dinding utara di kondisi sekarang sedikit beda dari denah lama. Enggak besar bedanya. Cukup buat nunjukin ada bagian bangunan yang pernah direnovasi.
 
-Naufal membuka foto lokasi. "Dinding ini pernah diganti setelah insiden awal. Ada perbaikan struktur."
+Naufal buka foto lokasinya. "Dinding ini pernah diganti setelah insiden awal. Ada perbaikan struktur."
 
-Rina mengamati catatan renovasi. "Tidak ada informasi tentang ruang tambahan."
+Rina lihat catatan renovasinya. "Tidak ada informasi tentang ruang tambahan."
 
-LEAX memiringkan kepala. "Gue nggak bilang ada ruang tambahan."
+Gue miringin kepala. "Gue enggak bilang ada ruang tambahan."
 
-"Tapi lu mikir begitu," sela sabit.
+"Tapi lu mikir begitu," kata sabit.
 
-"Gue lagi memeriksa."
+"Gue lagi meriksa."
 
-LEAX mengamati sisi lain dinding. Dengan manipulasi ruang, ia melihat susunan bagian dalamnya tanpa merusak struktur. Di balik lapisan beton, ada rongga sempit yang tidak tercantum dalam denah terbaru — tidak cukup besar untuk menjadi ruangan, lebarnya hanya beberapa puluh sentimeter, memanjang mengikuti sebagian dinding. Di salah satu ujungnya terdapat bekas jalur kabel yang sudah diputus.
+Sisi lain dindingnya gue amati. Pakai manipulasi ruang gue lihat susunan bagian dalamnya tanpa ngerusak struktur. Di balik lapisan beton ada rongga sempit yang enggak tercantum di denah terbaru. Enggak cukup besar buat jadi ruangan. Lebarnya cuma beberapa puluh sentimeter, memanjang ngikutin sebagian dinding. Di salah satu ujungnya ada bekas jalur kabel yang sudah diputus.
 
-Naufal terkejut. "Ini tidak ada di gambar renovasi."
+Naufal kaget. "Ini tidak ada di gambar renovasi."
 
 "Bisa jadi saluran instalasi lama," kata Rina.
 
-"Bisa," jawab LEAX.
+"Bisa," kata gue.
 
 Sabit mendekat. "Bisa juga lorong rahasia."
 
@@ -144,21 +146,21 @@ Sabit mendekat. "Bisa juga lorong rahasia."
 
 "Lu belum lihat ujungnya."
 
-"Gue sudah melihat."
+"Gue sudah lihat."
 
 "Lorong rahasia yang pendek."
 
-Saat Naufal memotret bagian rongga dari sisi akses servis, perangkat pemantauan portabel mengeluarkan bunyi pendek. Satu indikator berubah.
+Naufal foto bagian rongganya dari sisi akses servis. Pas itu perangkat pemantauan portabelnya bunyi pendek. Satu indikator berubah.
 
-Rina langsung memeriksa panel. "Ada perubahan aktivitas di area Threshold."
+Rina langsung periksa panel. "Ada perubahan aktivitas di area Threshold."
 
-Petugas lapangan mengonfirmasi bahwa permukaan Threshold yang sebelumnya tidak aktif mulai menunjukkan perubahan visual. Tidak ada tanda kemunculan monster, tapi status area langsung dinaikkan dan pemeriksaan dihentikan.
+Petugas lapangan konfirmasi permukaan Threshold yang tadinya enggak aktif mulai nunjukin perubahan visual. Enggak ada tanda monster muncul, tapi status areanya langsung dinaikkan. Pemeriksaan dihentikan.
 
 "Semua keluar dari ruang utara," kata petugas.
 
-Naufal mengemas perangkat. LEAX tidak bergerak menuju Threshold — ia memastikan semua orang keluar lebih dulu.
+Naufal kemas perangkatnya. Gue enggak gerak ke arah Threshold. Gue pastiin semua orang keluar dulu.
 
-Sabit mengangkat bilah. "Jadi kita pulang?"
+Sabit angkat bilah. "Jadi kita pulang?"
 
 "Belum."
 
@@ -166,19 +168,19 @@ Sabit mengangkat bilah. "Jadi kita pulang?"
 
 "Ada orang di ruang servis sebelah."
 
-Rina memeriksa daftar personel. Seorang petugas pemeliharaan yang sedang memeriksa panel listrik belum memberikan konfirmasi evakuasi.
+Rina periksa daftar personel. Petugas pemeliharaan yang lagi meriksa panel listrik belum kasih konfirmasi evakuasi.
 
-LEAX menghilang dari tempatnya. Dalam sekejap ia sudah berada di lorong servis. Petugas itu terjebak di balik pintu yang macet karena rangka bangunan bergeser. Tidak ada monster yang menyerangnya, tapi jalur keluarnya terhalang.
+Gue hilang dari tempat gue. Sekejap gue sudah di lorong servis. Petugas itu kejebak di balik pintu yang macet, rangka bangunannya bergeser. Enggak ada monster yang nyerang dia, tapi jalur keluarnya kehalang.
 
-LEAX membuka ruang di antara kusen dan daun pintu. Celah itu melebar tanpa merusak struktur utama.
+Gue buka ruang di antara kusen sama daun pintunya. Celahnya melebar, struktur utamanya enggak gue rusak.
 
 "Keluar."
 
-Petugas itu terhuyung melewati celah. "Terima kasih—"
+Dia terhuyung lewat celah itu. "Terima kasih—"
 
 "Jangan balik lagi. Area dikosongkan."
 
-LEAX mengantarnya ke titik aman dan kembali ke sisi Rina. Sabit menyusul.
+Gue antar dia ke titik aman, terus balik ke sisi Rina. Sabit nyusul.
 
 "Gue belum sempat bilang kita harus bikin video evakuasi."
 
@@ -188,69 +190,69 @@ LEAX mengantarnya ke titik aman dan kembali ke sisi Rina. Sabit menyusul.
 
 "Baru kali ini."
 
-Setelah seluruh personel berada di luar, Threshold kembali menunjukkan perubahan. Permukaannya tampak seperti bidang gelap yang tidak memantulkan lampu ruangan.
+Sesudah semua personel di luar, Threshold-nya nunjukin perubahan lagi. Permukaannya kayak bidang gelap yang enggak mantulin lampu ruangan.
 
-LEAX berdiri di area aman. Ia tidak perlu masuk untuk memeriksa apa yang terjadi. Ia membandingkan posisi Threshold dengan titik CAM-02 pada denah.
+Gue berdiri di area aman. Gue enggak perlu masuk buat meriksa apa yang terjadi. Posisi Threshold-nya gue bandingin sama titik CAM-02 di denah.
 
-Titik itu bukan sekadar berada di balik dinding. Jika denah lama akurat, CAM-02 berada pada posisi yang secara geometris beririsan dengan sebagian ruang Threshold ketika fenomena tersebut aktif.
+Titik itu bukan cuma di balik dinding. Kalau denah lamanya akurat, CAM-02 ada di posisi yang secara geometris beririsan sama sebagian ruang Threshold waktu fenomena itu aktif.
 
-LEAX menatap tanda kecil itu. "Rina."
+Gue lihat tanda kecil itu. "Rina."
 
 "Ya?"
 
 "Kalau titik ini cuma posisi pembanding, kenapa catatannya bilang jangan tempatkan operator di sana?"
 
-Rina tidak menjawab. Naufal memeriksa denah sekali lagi.
+Rina enggak jawab. Naufal periksa denahnya sekali lagi.
 
 "Kalau posisi itu berada di dalam area yang sekarang ditempati Threshold..."
 
-"Berarti operator tidak akan berdiri di ruangan yang sama," kata LEAX.
+"Berarti operator enggak akan berdiri di ruangan yang sama," kata gue.
 
-"Atau berdiri di tempat yang bukan tempatnya," tambah sabit.
+"Atau berdiri di tempat yang bukan tempatnya," kata sabit.
 
-LEAX meliriknya. "Itu kalimat yang lumayan."
+Gue lirik dia. "Itu kalimat yang lumayan."
 
 "Gue punya bakat."
 
-Tidak ada yang mencoba menempatkan seseorang di titik tersebut. Tim sepakat menghentikan pemeriksaan dan mengamankan dokumen untuk analisis lebih lanjut.
+Enggak ada yang nyoba naruh orang di titik itu. Tim sepakat hentikan pemeriksaan, amankan dokumennya buat analisis lebih lanjut.
 
-Mereka belum tahu apakah CAM-02 pernah dipakai sebagai titik pengamatan nyata. Mereka juga belum tahu apakah rongga di balik dinding berkaitan dengan rancangan awal atau hanya sisa konstruksi bangunan.
+Kami belum tahu CAM-02 pernah dipakai sebagai titik pengamatan nyata apa enggak. Rongga di balik dinding itu nyambung ke rancangan awal atau cuma sisa konstruksi bangunan, juga belum tahu.
 
-Namun ada satu hal yang tidak bisa mereka abaikan: catatan larangan itu dibuat sebelum Threshold di lokasi tersebut dinyatakan tidak aktif.
+Tapi catatan larangan itu dibuat sebelum Threshold di lokasi tersebut dinyatakan enggak aktif. Itu yang enggak bisa kami abaikan.
 
-Pukul 03.51. LEAX sudah kembali ke rumah. Ia menyimpan foto denah dan catatan pemeriksaan dalam folder terpisah, sementara sabit menonton video kompilasi anime di layar kedua.
+Jam 03.51 gue sudah di rumah lagi. Foto denah sama catatan pemeriksaannya gue simpan di folder terpisah. Sabit nonton video kompilasi anime di layar kedua, tangan transparannya sesekali pencet pause sendiri.
 
-"Bagian ini keren," katanya.
+"Bagian ini keren," kata dia.
 
-"Lu udah nonton?"
+"Lu sudah nonton?"
 
-"Udah."
+"Sudah."
 
 "Terus kenapa ditonton lagi?"
 
 "Karena keren."
 
-LEAX membuka pesan baru dari alamat anonim:
+Pesan baru masuk dari alamat anonim.
 
-**Kalian menemukan rongganya. Bagus. Jangan pernah mengirim manusia ke titik CAM-02.**
+Kalian menemukan rongganya. Bagus. Jangan pernah mengirim manusia ke titik CAM-02.
 
-Sabit langsung berhenti menonton. "Dia tahu kita ke sana."
+Sabit langsung berhenti nonton. "Dia tahu kita ke sana."
 
-"Informasi pemeriksaan itu belum dipublikasikan."
+"Pemeriksaan itu belum dipublikasikan."
 
 "Berarti orang dalam?"
 
 "Bisa jadi. Atau dia punya sumber lain."
 
-Pesan kedua masuk:
+Pesan kedua masuk.
 
-**Kalau ingin tahu apa yang dilihat dari posisi itu, gunakan sesuatu yang bukan manusia.**
+Kalau ingin tahu apa yang dilihat dari posisi itu, gunakan sesuatu yang bukan manusia.
 
-LEAX membaca kalimat tersebut. Sabit perlahan menoleh ke arah dirinya sendiri.
+Gue baca kalimat itu. Sabit pelan-pelan nengok ke arah dirinya sendiri. Susah dijelasin gimana sabit nengok, tapi dia nengok.
 
 "Jangan lihat gue."
 
-LEAX diam.
+Gue diam.
 
 "Gue bukan manusia."
 
@@ -262,11 +264,11 @@ LEAX diam.
 
 "Gue bisa jadi kamera?"
 
-LEAX memandangnya beberapa detik. "Lu mau jadi alat dokumentasi?"
+Gue lihat dia beberapa detik. "Lu mau jadi alat dokumentasi?"
 
-Sabit mengangkat bilahnya dengan bangga. "Gue mau jadi kamera paling ganteng."
+Dia angkat bilahnya. Bangga banget kelihatannya. "Gue mau jadi kamera paling ganteng."
 
-LEAX menutup pesan. "Besok kita bahas."
+Pesan itu gue tutup. "Besok kita bahas."
 
 "Besok gue jadi kamera."
 
@@ -274,8 +276,8 @@ LEAX menutup pesan. "Besok kita bahas."
 
 "Diskriminasi profesi."
 
-LEAX mematikan lampu. Di layar yang mulai gelap, denah lama masih terlihat — titik CAM-02 di balik dinding, tepat pada bagian yang kini beririsan dengan ruang Threshold.
+Lampu gue matiin. Di layar yang mulai gelap, denah lamanya masih kelihatan. Titik CAM-02 di balik dinding, pas di bagian yang sekarang beririsan sama ruang Threshold.
 
-Untuk pertama kalinya, petunjuk anonim itu bukan sekadar meminta mereka mencari sesuatu. Ia menyarankan siapa yang harus dikirim untuk melihatnya.
+Petunjuk anonim itu kali ini bukan cuma minta kami nyari sesuatu. Dia nyaranin siapa yang harus dikirim buat melihatnya.
 
-**Bersambung.**
+Bersambung.
