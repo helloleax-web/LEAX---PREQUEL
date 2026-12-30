@@ -91,9 +91,9 @@ Nama final kekuatan, mekanisme manifestasi, jangkauan, biaya penggunaan, aturan 
 - Mekanisme teleportasi dan manipulasi ruang secara rinci juga masih OPEN QUESTION. Jangan menetapkan jarak maksimum, biaya, cooldown, atau batas lain tanpa dasar dari kreator.
 
 ## 6C. Senjata favorit
-- Senjata favorit LEAX adalah sabit besar (great scythe).
+- Senjata favorit LEAX adalah sabit besar (great scythe), dan nama sabit hidup tersebut adalah **Echo** (ditetapkan pemilik pada 2026-12-30).
 - Sabit tersebut hidup; ini merupakan fakta dari kreator. Sabit hidup itu adalah kesadaran IMAGINATION itu sendiri — rekan sabit yang berisik adalah kesadaran dari kekuatan LEAX. Karena itu sabit berbagi kepribadian dan selera dengan LEAX, dan mungkin mengingat loop-loop sebelumnya sementara ingatan LEAX sendiri tidak lengkap. Apakah dan bagaimana hal ini diungkapkan kepada pembaca tetap merupakan pilihan pengarang (dicatat 2026-12-30).
-- Desain visual, nama, material, ukuran, bentuk kehidupan/kesadaran, kepribadian, cara berkomunikasi, asal-usul, dan kemampuan khususnya belum ditentukan.
+- Desain visual, material, ukuran, bentuk kehidupan/kesadaran, kepribadian, cara berkomunikasi, asal-usul, dan kemampuan khususnya belum ditentukan.
 - Pengembangan detail sabit diserahkan kepada asisten sebagai proposal, tetapi sifatnya sebagai senjata hidup tidak boleh diubah.
 - Sabit ini dapat dikembangkan sebagai senjata ikonik yang sering ia pilih, tanpa menyiratkan bahwa ia membutuhkan senjata tersebut untuk menggunakan IMAGINATION.
 
