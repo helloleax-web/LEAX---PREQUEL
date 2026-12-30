@@ -37,18 +37,18 @@ Ia mengetuk nama pertama.
 
 Nama kedua ditulis dengan tinta berbeda. Lebih baru.
 
-"Renata Wijaya. Penyembuhan terbatas. Catat kata terbatasnya. Dia nggak bisa balikin yang sudah hilang. Dia mempercepat yang tubuh masih sanggup kerjakan. Di rumah sakit, dia kerja sampai mimisan, pingsan di lorong, bangun, kerja lagi. Dia masuk fasilitas bukan karena mau aman. Dia masuk karena di sini pasiennya nggak habis. Sekarang dia tabib kita. Kalau dia bilang 'duduk', duduk. Itu bukan saran."
+"Hikari Amane, penyanyi dan aktris terkenal Jepang yang sedang tur di Indonesia. Penyembuhan terbatas. Catat kata terbatasnya. Dia nggak bisa balikin yang sudah hilang. Dia mempercepat yang tubuh masih sanggup kerjakan. Di rumah sakit, dia kerja sampai mimisan, pingsan di lorong, bangun, kerja lagi. Dia masuk fasilitas bukan karena mau aman. Dia masuk karena di sini pasiennya nggak habis. Sekarang dia tabib kita. Kalau dia bilang 'duduk', duduk. Itu bukan saran."
 
 "Gue pernah dengar."
 
 "Dan lu nggak duduk. Dia catat. Dia catat semua."
 
 
-"Fajar Nugroho. Termal. Panas di telapak tangan, naik kalau dia panik, turun kalau dia fokus. Waktu Threshold pertama yang kami temukan mulai narik orang masuk, dia yang jalan duluan."
+"Rafael Duarte. Termal. Panas di telapak tangan, naik kalau dia panik, turun kalau dia fokus. Waktu Threshold pertama yang kami temukan mulai narik orang masuk, dia yang jalan duluan."
 
 LEAX menatap kolom statusnya. Kosong. Bukan kosong karena lupa. Kosongnya dijaga.
 
-"Dia masuk buat nutup dari dalam. Itu kata terakhir yang kami dengar langsung dari dia. Sesudah itu bunyi. Lalu nggak ada bunyi. Threshold-nya berhenti narik. Fajar nggak keluar."
+"Dia masuk buat nutup dari dalam. Itu kata terakhir yang kami dengar langsung dari dia. Sesudah itu bunyi. Lalu nggak ada bunyi. Threshold-nya berhenti narik. Rafael nggak keluar."
 
 "Jadi dia berhasil?"
 
@@ -58,7 +58,7 @@ Echo tidak bercanda.
 
 Nama keempat dicoret satu garis tipis. Bukan dicoret habis.
 
-"Dimas Aryo. Gravitasi lokal. Kecil-kecilan saja, bikin benda jatuh miring, bikin langkah orang berat sebelah. Kami panggil dia tiga kali. Dia nolak tiga kali."
+"Arjun Mehta. Gravitasi lokal. Kecil-kecilan saja, bikin benda jatuh miring, bikin langkah orang berat sebelah. Kami panggil dia tiga kali. Dia nolak tiga kali."
 
 "Pengecut?" tanya LEAX, lalu langsung menyesal.
 
@@ -96,11 +96,11 @@ Rina tidak memindahkan kalengnya.
 ## Catatan Kontinuitas
 
 **CONFIRMED (di dalam draft ini):**
-- Lima awakened sebelum LEAX: Mara Voss, Renata Wijaya, Fajar Nugroho, Dimas Aryo, Elias Grant, dengan kemampuan dan nasib sesuai daftar Rina.
-- Mara selamat pincang dan kehilangan kekuatan; Renata jadi tabib fasilitas; Fajar masuk Threshold menutup dari dalam dan tak kembali; Dimas menolak demi keluarga lalu hilang kontak; Elias memimpin penyintas di kota lain sebelum kontak putus.
+- Lima awakened sebelum LEAX: Mara Voss, Hikari Amane, Rafael Duarte, Arjun Mehta, Elias Grant, dengan kemampuan dan nasib sesuai daftar Rina.
+- Mara selamat pincang dan kehilangan kekuatan; Hikari jadi tabib fasilitas; Rafael masuk Threshold menutup dari dalam dan tak kembali; Arjun menolak demi keluarga lalu hilang kontak; Elias memimpin penyintas di kota lain sebelum kontak putus.
 - Rina menolak menulis seseorang mati tanpa bukti.
 
 **BELUM DIKETAHUI / TIDAK DIKONFIRMASI:**
-- Status Fajar: **UNVERIFIED** — berhasil atau tidak, hidup atau tidak.
-- Nasib akhir Dimas dan Elias sesudah kontak terputus.
+- Status Rafael: **UNVERIFIED** — berhasil atau tidak, hidup atau tidak.
+- Nasib akhir Arjun dan Elias sesudah kontak terputus.
 - Asal kekuatan, mekanisme Threshold, mekanisme perubahan/kehancuran dunia, dan jarak waktu persis ke kedatangan LEAX.
