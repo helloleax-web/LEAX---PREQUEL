@@ -1,116 +1,80 @@
 # Chapter 22 — The Room Wasn't Closed
 
-**Status: DRAFT / PROPOSAL.** Bab lanjutan Act II. Audit akun layanan, sistem transkripsi rapat, dan jalur informasi dalam bab ini merupakan rancangan cerita. Tidak ada identitas pengirim anonim atau hubungan pasti dengan CAM-02 yang ditetapkan sebagai canon.
+Pukul 01.19. LEAX menatap halaman konfigurasi LEGACY-REVIEW.
 
----
+Di sampingnya, sabit sedang mencoba menonton video di ponsel yang disandarkan pada gagang pintu kulkas.
 
-## 1. Akun hantu
+"Kenapa lu nonton di situ?" tanya LEAX.
 
-Pukul 01.19.
+"Sudutnya bagus."
 
-LEAX menatap halaman konfigurasi LEGACY-REVIEW.
+"Itu kulkas."
 
-Sabit berada di sampingnya, sedang mencoba menonton video di ponsel yang disandarkan pada gagang pintu kulkas.
+"Dia nggak pernah protes."
 
-“Kenapa lu nonton di situ?” tanya LEAX.
-
-“Sudutnya bagus.”
-
-“Itu kulkas.”
-
-“Dia nggak pernah protes.”
-
-LEAX kembali membaca hasil audit.
-
-Tim keamanan sudah menyalin konfigurasi lama dan memeriksa izin yang masih tercantum. LEGACY-REVIEW ternyata bukan akun yang bisa login. Ia adalah identitas layanan yang pernah digunakan saat migrasi arsip.
+LEAX kembali membaca hasil audit. Tim keamanan sudah menyalin konfigurasi lama dan memeriksa izin yang masih tercantum. LEGACY-REVIEW ternyata bukan akun yang bisa login. Ia adalah identitas layanan yang pernah digunakan saat migrasi arsip.
 
 Izin panel pratinjau yang tersisa hanya tercatat pada konfigurasi historis. Pada sistem yang sekarang berjalan, akun itu tidak memiliki token aktif dan tidak dapat meminta dokumen.
 
-“Jadi akun ini sudah mati?” tanya sabit.
+"Jadi akun ini sudah mati?" tanya sabit.
 
-“Secara fungsi, iya.”
+"Secara fungsi, iya."
 
-“Kasihan. Belum sempat punya channel YouTube.”
+"Kasihan. Belum sempat punya channel YouTube."
 
-“Lu mau bikin channel untuk akun mati?”
+"Lu mau bikin channel untuk akun mati?"
 
-“Kontennya pasti misterius.”
+"Kontennya pasti misterius."
 
-LEAX menyimpan hasil audit.
+LEAX menyimpan hasil audit itu. LEGACY-REVIEW tidak menjelaskan pesan anonim. Tapi audit ini penting juga: mereka tidak akan membiarkan akun lama jadi tersangka hanya karena namanya terdengar mencurigakan.
 
-LEGACY-REVIEW tidak menjelaskan pesan anonim. Namun, audit ini penting: mereka tidak akan membiarkan akun lama menjadi tersangka hanya karena namanya terdengar mencurigakan.
-
-Rina mengirim pesan bahwa ia ingin membahas hasilnya secara langsung. LEAX menerima undangan.
-
----
-
-## 2. Rapat tertutup
+Rina mengirim pesan. Ia ingin membahas hasilnya secara langsung. LEAX menerima undangannya.
 
 Ruang koordinasi kecil itu tidak memiliki jendela. Rina, Naufal, dan LEAX hadir. Sabit diletakkan di atas meja, tepat di samping gelas kopi Naufal.
 
-“Jangan dekat-dekat,” kata Naufal.
+"Jangan dekat-dekat," kata Naufal.
 
-“Gue nggak minum kopi.”
+"Gue nggak minum kopi."
 
-“Bilahmu hampir masuk gelas.”
+"Bilahmu hampir masuk gelas."
 
-“Dia penasaran.”
+"Dia penasaran."
 
-Rina membuka hasil audit.
+Rina membuka hasil audit. "LEGACY-REVIEW tidak memiliki akses aktif. Izin yang tersisa hanya metadata konfigurasi lama. Kita tidak menemukan bukti bahwa akun tersebut membaca cache PAPERCLIP."
 
-“LEGACY-REVIEW tidak memiliki akses aktif. Izin yang tersisa hanya metadata konfigurasi lama. Kita tidak menemukan bukti bahwa akun tersebut membaca cache PAPERCLIP.”
+"Berarti kita coret dari daftar jalur aktif," kata LEAX.
 
-“Berarti kita coret dari daftar jalur aktif,” kata LEAX.
+"Untuk sementara, iya."
 
-“Untuk sementara, iya.”
+Naufal membuka diagram sistem. "Masih ada hal lain yang perlu diperiksa. Panel pratinjau bukan satu-satunya tempat dokumen bisa muncul."
 
-Naufal membuka diagram sistem.
+LEAX menoleh. "Apa lagi?"
 
-“Masih ada hal lain yang perlu diperiksa. Panel pratinjau bukan satu-satunya tempat dokumen bisa muncul.”
+"Transkripsi rapat."
 
-LEAX menoleh.
-
-“Apa lagi?”
-
-“Transkripsi rapat.”
-
-Rina terdiam sejenak.
-
-“Ruang ini memakai perangkat transkripsi otomatis untuk membuat catatan rapat. Fitur itu biasanya aktif kalau rapat membutuhkan notulen cepat.”
+Rina terdiam sejenak. "Ruang ini memakai perangkat transkripsi otomatis untuk membuat catatan rapat. Fitur itu biasanya aktif kalau rapat membutuhkan notulen cepat."
 
 LEAX memandang perangkat kecil di tengah meja.
 
-“Rapat kita yang kemarin?”
+"Rapat kita yang kemarin?"
 
-Rina memeriksa jadwal.
+Rina memeriksa jadwal. "Seharusnya tidak. Kita tidak meminta transkripsi."
 
-“Seharusnya tidak. Kita tidak meminta transkripsi.”
+Naufal memperbesar catatan perangkat. "Permintaan transkripsi memang tidak tercatat sebagai permintaan manual. Tapi perangkat ruangan memiliki mode pencatatan otomatis untuk sesi koordinasi tertentu."
 
-Naufal memperbesar catatan perangkat.
+Sabit mengangkat bilah. "Jadi ruangan ini punya telinga?"
 
-“Permintaan transkripsi memang tidak tercatat sebagai permintaan manual. Tapi perangkat ruangan memiliki mode pencatatan otomatis untuk sesi koordinasi tertentu.”
+"Perangkat transkripsi merekam audio rapat," kata Naufal.
 
-Sabit mengangkat bilah.
+"Gue lebih suka istilah telinga. Lebih serem."
 
-“Jadi ruangan ini punya telinga?”
+Rina meminta tim fasilitas memeriksa konfigurasi ruang. Ternyata perangkat transkripsi itu telah diaktifkan sebagai bagian dari uji coba layanan notulensi otomatis. Sesi rapat sebelumnya masuk kategori rapat koordinasi teknis. Sistem membuat transkrip sementara dan menyimpannya di antrean pemrosesan sebelum notulen final disetujui.
 
-“Perangkat transkripsi merekam audio rapat,” kata Naufal.
+"Siapa yang bisa melihat antrean itu?" tanya LEAX.
 
-“Gue lebih suka istilah telinga. Lebih serem.”
+"Petugas notulensi dan administrator layanan," jawab Naufal. "Tapi aksesnya harus diperiksa."
 
----
-
-## 3. Catatan yang dibuat tanpa diminta
-
-Rina meminta tim fasilitas memeriksa konfigurasi ruang. Mereka menemukan bahwa perangkat transkripsi telah diaktifkan sebagai bagian dari uji coba layanan notulensi otomatis.
-
-Sesi rapat sebelumnya masuk dalam kategori rapat koordinasi teknis. Sistem membuat transkrip sementara dan menyimpannya di antrean pemrosesan sebelum notulen final disetujui.
-
-“Siapa yang bisa melihat antrean itu?” tanya LEAX.
-
-“Petugas notulensi dan administrator layanan,” jawab Naufal. “Tapi aksesnya harus diperiksa.”
-
-“Apakah transkrip rapat kemarin ada?”
+"Apakah transkrip rapat kemarin ada?"
 
 Naufal memeriksa daftar sesi.
 
@@ -120,47 +84,33 @@ Ada satu entri.
 
 Waktu selesai tercatat beberapa menit setelah rapat berakhir.
 
-Rina mengerutkan kening.
+Rina mengerutkan kening. "Tidak ada notulen yang kami minta untuk sesi itu."
 
-“Tidak ada notulen yang kami minta untuk sesi itu.”
+"Pekerjaan transkripsi tetap dibuat oleh konfigurasi otomatis," kata Naufal.
 
-“Pekerjaan transkripsi tetap dibuat oleh konfigurasi otomatis,” kata Naufal.
+Sabit berbisik kepada LEAX, "Berarti tadi kita punya podcast."
 
-Sabit berbisik kepada LEAX.
+"Podcast yang nggak ada yang subscribe."
 
-“Berarti tadi kita punya podcast.”
+"Belum. Kita perlu thumbnail."
 
-“Podcast yang nggak ada yang subscribe.”
+LEAX mengabaikannya. "Bisa kita lihat transkripnya?"
 
-“Belum. Kita perlu thumbnail.”
+"Bisa, lewat prosedur audit. Kita jangan ubah atau hapus apa pun dulu."
 
-LEAX mengabaikannya.
+Transkrip sementara itu dibuka oleh petugas yang berwenang, dengan salinan audit disimpan terpisah.
 
-“Bisa kita lihat transkripnya?”
+Isinya tidak lengkap. Beberapa bagian percakapan salah dikenali, nama orang berubah menjadi kata acak, dan suara sabit tercatat sebagai potongan audio yang tidak dapat diklasifikasikan.
 
-“Bisa, lewat prosedur audit. Kita jangan ubah atau hapus apa pun dulu.”
+Sabit tampak tersinggung. "Dia menulis gue sebagai suara tidak dikenal?"
 
----
+"Secara teknis, iya," kata Naufal.
 
-## 4. Kata yang ikut terekam
+"Gue punya nama."
 
-Transkrip sementara dibuka oleh petugas yang berwenang, dengan salinan audit disimpan terpisah.
+"Nama lu belum ditentukan," kata LEAX.
 
-Isinya tidak lengkap. Beberapa bagian percakapan salah dikenali, nama orang berubah menjadi kata acak, dan suara sabit tercatat sebagai beberapa potongan audio yang tidak dapat diklasifikasikan.
-
-Sabit tampak tersinggung.
-
-“Dia menulis gue sebagai suara tidak dikenal?”
-
-“Secara teknis, iya,” kata Naufal.
-
-“Gue punya nama.”
-
-“Nama lu belum ditentukan,” kata LEAX.
-
-Sabit terdiam.
-
-“Poin bagus.”
+Sabit terdiam. "Poin bagus."
 
 LEAX mencari bagian percakapan yang membahas cache.
 
@@ -168,43 +118,31 @@ Ada kalimatnya.
 
 **LEAX: Jangan anggap cache sebagai jawaban. Kita belum tahu siapa yang bisa melihatnya.**
 
-Transkrip itu tidak dikirim ke pengirim anonim. Namun, ia tersimpan dalam antrean notulensi yang memiliki daftar akses tersendiri.
+Transkrip itu tidak dikirim ke pengirim anonim. Tapi ia tersimpan dalam antrean notulensi yang memiliki daftar akses tersendiri.
 
-“Berarti seseorang yang punya akses ke antrean bisa tahu isi rapat,” kata Rina.
+"Berarti seseorang yang punya akses ke antrean bisa tahu isi rapat," kata Rina.
 
-“Bisa,” jawab Naufal. “Tapi kita belum tahu apakah transkrip itu pernah dibuka.”
+"Bisa," jawab Naufal. "Tapi kita belum tahu apakah transkrip itu pernah dibuka."
 
-Sabit mengangkat bilah.
+Sabit mengangkat bilah. "Jadi pengirimnya mungkin pendengar podcast kita."
 
-“Jadi pengirimnya mungkin pendengar podcast kita.”
+LEAX menutup pencarian. "Jangan sebut ini podcast."
 
-LEAX menutup pencarian.
+"Dokumenter audio?"
 
-“Jangan sebut ini podcast.”
+"Jangan."
 
-“Dokumenter audio?”
-
-“Jangan.”
-
----
-
-## 5. Siapa yang bisa mendengar?
-
-Tim keamanan memeriksa izin antrean transkripsi.
-
-Tidak semua staf koordinasi dapat membukanya. Ada tiga kategori akses: administrator sistem, petugas notulensi, dan penanggung jawab layanan transkripsi.
-
-Nama-nama individu belum dibagikan ke LEAX karena audit harus menjaga prosedur dan privasi staf.
+Tim keamanan memeriksa izin antrean transkripsi. Tidak semua staf koordinasi dapat membukanya. Ada tiga kategori akses: administrator sistem, petugas notulensi, dan penanggung jawab layanan transkripsi. Nama-nama individu belum dibagikan ke LEAX karena audit harus menjaga prosedur dan privasi staf.
 
 Rina menyampaikan satu fakta yang lebih penting: antrean transkripsi sementara tidak otomatis dibersihkan setelah rapat. File tetap ada sampai dipindahkan ke arsip final atau dihapus sesuai kebijakan retensi.
 
-“Berapa lama file ini tersimpan?” tanya LEAX.
+"Berapa lama file ini tersimpan?" tanya LEAX.
 
-“Untuk sesi uji coba, masa simpannya belum seragam. Tim sedang memeriksa konfigurasi yang berlaku saat itu.”
+"Untuk sesi uji coba, masa simpannya belum seragam. Tim sedang memeriksa konfigurasi yang berlaku saat itu."
 
-“Apakah ada catatan siapa yang membuka transkrip?”
+"Apakah ada catatan siapa yang membuka transkrip?"
 
-“Layanan ini mencatat permintaan akses, tapi belum tentu mencatat apakah isi file dibaca sampai selesai.”
+"Layanan ini mencatat permintaan akses, tapi belum tentu mencatat apakah isi file dibaca sampai selesai."
 
 Naufal membuka log.
 
@@ -216,150 +154,106 @@ Waktunya tercatat pukul 03.11.
 
 Rapat berlangsung pada malam sebelumnya. Akses tersebut dilakukan melalui akun petugas notulensi, bukan akun anonim.
 
-“Siapa pemilik akun?” tanya LEAX.
+"Siapa pemilik akun?" tanya LEAX.
 
-“Tim audit akan mencocokkan pemegang akun dan perangkat yang digunakan. Kita belum bisa menyimpulkan orangnya dari nama akun saja.”
+"Tim audit akan mencocokkan pemegang akun dan perangkat yang digunakan. Kita belum bisa menyimpulkan orangnya dari nama akun saja."
 
-“Bagus.”
+"Bagus."
 
-Sabit menghela napas.
+Sabit menghela napas. "Kenapa semua petunjuk selalu punya bagian 'belum bisa disimpulkan'?"
 
-“Kenapa semua petunjuk selalu punya bagian ‘belum bisa disimpulkan’?”
+"Karena kita sedang menyelidiki, bukan mengarang."
 
-“Karena kita sedang menyelidiki, bukan mengarang.”
+"Gue merasa disindir."
 
-“Gue merasa disindir.”
-
-“Memang.”
-
----
-
-## 6. Waktu pesan
+"Memang."
 
 LEAX membandingkan waktu akses transkrip dengan waktu pesan anonim yang memperingatkan mereka agar tidak menganggap cache sebagai sumber.
 
-Pesan anonim masuk tidak lama setelah permintaan akses transkrip tercatat.
+Pesan anonim masuk tidak lama setelah permintaan akses transkrip tercatat. Jarak waktunya cukup dekat untuk diperhatikan.
 
-Jarak waktunya cukup dekat untuk diperhatikan.
+Tapi itu bukan bukti bahwa orang yang membuka transkrip mengirim pesan. Bisa jadi akses dilakukan untuk pekerjaan rutin. Bisa juga pengirim mengetahui isi rapat dari jalur lain.
 
-Namun, itu bukan bukti bahwa orang yang membuka transkrip mengirim pesan. Bisa jadi akses dilakukan untuk pekerjaan rutin. Bisa juga pengirim mengetahui isi rapat dari jalur lain.
+Rina meminta mereka tidak menyebarkan informasi tentang permintaan akses itu di luar tim audit. "Kalau kita menyebut ada satu akses, orang bisa langsung menuduh pemilik akun."
 
-Rina meminta mereka tidak menyebarkan informasi tentang permintaan akses itu di luar tim audit.
+"Gue nggak akan menyebut nama," jawab LEAX.
 
-“Kalau kita menyebut ada satu akses, orang bisa langsung menuduh pemilik akun,” katanya.
+Sabit mengangkat bilah. "Kalau gue menyebutnya 'si pembuka transkrip'?"
 
-“Gue nggak akan menyebut nama,” jawab LEAX.
+"Jangan."
 
-Sabit mengangkat bilah.
+"'Sang pendengar'?"
 
-“Kalau gue menyebutnya ‘si pembuka transkrip’?”
+"Juga jangan."
 
-“Jangan.”
+"'Admin podcast'?"
 
-“‘Sang pendengar’?”
-
-“Juga jangan.”
-
-“‘Admin podcast’?”
-
-LEAX menunjuknya.
-
-“Lu diam lima menit.”
+LEAX menunjuknya. "Lu diam lima menit."
 
 Sabit terdiam.
 
 Dua detik.
 
-“Bisa empat?”
+"Bisa empat?"
 
----
+Sebelum rapat selesai, tim audit mengirim pembaruan awal. Permintaan akses pukul 03.11 berasal dari akun petugas notulensi yang memang memiliki tugas memeriksa antrean transkripsi. Perangkat yang digunakan tercatat sebagai terminal kantor yang dipakai bergantian oleh beberapa petugas.
 
-## 7. Satu permintaan, bukan satu pelaku
+Tidak ada bukti akun itu disalahgunakan. Tidak ada bukti pengguna terminal tersebut adalah pengirim anonim.
 
-Sebelum rapat selesai, tim audit mengirim pembaruan awal.
+Namun permintaan itu membuktikan satu hal: transkrip rapat tidak hanya dibuat. Setidaknya satu kali, file tersebut diminta melalui jalur akses yang sah.
 
-Permintaan akses pukul 03.11 berasal dari akun petugas notulensi yang memang memiliki tugas memeriksa antrean transkripsi. Perangkat yang digunakan tercatat sebagai terminal kantor yang dipakai bergantian oleh beberapa petugas.
+"Jadi seseorang bisa mengetahui pembahasan kita dari transkrip," kata Naufal.
 
-Tidak ada bukti bahwa akun itu disalahgunakan.
+"Bisa," kata LEAX. "Tapi belum tentu orang yang sama dengan pengirim."
 
-Tidak ada bukti bahwa pengguna terminal tersebut adalah pengirim anonim.
+Rina mengangguk. "Kita perlu tahu siapa yang menggunakan terminal pada waktu itu, dan apakah transkrip sempat diekspor atau diteruskan."
 
-Namun, permintaan itu membuktikan bahwa transkrip rapat tidak hanya dibuat. Setidaknya satu kali, file tersebut diminta melalui jalur akses yang sah.
+"Periksa juga apakah ada salinan otomatis," tambah LEAX.
 
-“Jadi seseorang bisa mengetahui pembahasan kita dari transkrip,” kata Naufal.
+Sabit mengangkat bilah. "Kalau ternyata yang mengirim pesan adalah orang yang cuma mau mengoreksi istilah?"
 
-“Bisa,” kata LEAX. “Tapi belum tentu orang yang sama dengan pengirim.”
+"Bisa saja."
 
-Rina mengangguk.
+"Kalau dia penggemar kita?"
 
-“Kita perlu tahu siapa yang menggunakan terminal pada waktu itu, dan apakah transkrip sempat diekspor atau diteruskan.”
+"Bisa saja."
 
-“Periksa juga apakah ada salinan otomatis,” tambah LEAX.
+"Kalau dia mau kolaborasi?"
 
-Sabit mengangkat bilah.
-
-“Kalau ternyata yang mengirim pesan adalah orang yang cuma mau mengoreksi istilah?”
-
-“Bisa saja.”
-
-“Kalau dia penggemar kita?”
-
-“Bisa saja.”
-
-“Kalau dia mau kolaborasi?”
-
-LEAX berdiri.
-
-“Lu terlalu cepat cari sponsor.”
-
----
-
-## 8. Ruangan yang masih mendengar
+LEAX berdiri. "Lu terlalu cepat cari sponsor."
 
 Mereka keluar dari ruang koordinasi. Di koridor, LEAX berhenti dan menoleh ke perangkat transkripsi yang masih berada di atas meja.
 
-“Matikan mode otomatis untuk sesi berikutnya,” katanya kepada Rina. “Sampai audit selesai.”
+"Matikan mode otomatis untuk sesi berikutnya," katanya kepada Rina. "Sampai audit selesai."
 
-“Sudah saya minta tim fasilitas menonaktifkannya.”
+"Sudah saya minta tim fasilitas menonaktifkannya."
 
-Sabit mengangkat bilah.
+Sabit mengangkat bilah. "Kalau begitu, mulai sekarang kita rapat di luar."
 
-“Kalau begitu, mulai sekarang kita rapat di luar.”
+"Kenapa?"
 
-“Kenapa?”
+"Biar nggak ada yang dengar."
 
-“Biar nggak ada yang dengar.”
+LEAX menatapnya. "Kalau rapat di luar, orang tetap bisa dengar."
 
-LEAX menatapnya.
+"Berarti rapat di dimensi lu."
 
-“Kalau rapat di luar, orang tetap bisa dengar.”
+"Lu mau rapat sambil dikelilingi stok makanan?"
 
-“Berarti rapat di dimensi lu.”
+"Gue bisa fokus."
 
-“Lu mau rapat sambil dikelilingi stok makanan?”
+"Lu bakal menghabiskan semuanya."
 
-“Gue bisa fokus.”
+"Gue bisa multitasking."
 
-“Lu bakal menghabiskan semuanya.”
+LEAX tertawa dan berjalan menuju lift. Di ponselnya, pesan anonim lama masih terbuka.
 
-“Gue bisa multitasking.”
+Satu petunjuk baru telah ditemukan: rapat yang dianggap tertutup ternyata menghasilkan transkrip otomatis, dan transkrip itu sempat diminta melalui akun resmi. Itu menjelaskan satu kemungkinan bagaimana pembahasan mereka dapat diketahui.
 
-LEAX tertawa dan berjalan menuju lift.
+Namun belum menjelaskan siapa yang membaca, apakah informasi diteruskan, atau apakah pembaca itu pengirim anonim. Mereka juga belum tahu apakah pengirim sengaja memanfaatkan jalur tersebut, atau hanya mengetahui sistem yang digunakan.
 
-Di ponselnya, pesan anonim lama masih terbuka. Satu petunjuk baru telah ditemukan: rapat yang dianggap tertutup ternyata menghasilkan transkrip otomatis, dan transkrip itu sempat diminta melalui akun resmi.
-
-Itu menjelaskan satu kemungkinan bagaimana pembahasan mereka dapat diketahui.
-
-Namun, belum menjelaskan siapa yang membaca, apakah informasi diteruskan, atau apakah pembaca itu pengirim anonim.
-
-Mereka juga belum tahu apakah pengirim sengaja memanfaatkan jalur tersebut atau hanya mengetahui sistem yang digunakan.
-
-Satu hal kini jelas: rapat tertutup tidak selalu berarti percakapannya hanya diketahui orang yang hadir.
+Satu hal kini jelas. Rapat tertutup tidak selalu berarti percakapannya hanya diketahui orang yang hadir.
 
 Dan mereka baru saja mempelajarinya dengan cara yang cukup memalukan.
 
----
-
-**Akhir Chapter 22**
-
-*Audit LEGACY-REVIEW memastikan akun layanan lama itu tidak memiliki akses aktif. Namun, pemeriksaan menemukan perangkat transkripsi otomatis di ruang rapat membuat transkrip sementara dari diskusi tertutup tentang cache. Satu permintaan akses terhadap antrean transkrip tercatat setelah rapat, melalui akun petugas notulensi dan terminal bersama. Ini membuka jalur kebocoran yang masuk akal, tetapi belum membuktikan siapa yang membaca atau siapa pengirim anonim. Tim menonaktifkan transkripsi otomatis sementara dan melanjutkan audit akses.*
+**Bersambung.**

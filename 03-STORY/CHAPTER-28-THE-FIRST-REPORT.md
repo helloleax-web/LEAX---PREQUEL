@@ -1,73 +1,48 @@
 # Chapter 28 — The First Report
 
-**Status: DRAFT / PROPOSAL.** Bab lanjutan Act II. Dokumen pendahulu MNT-04, revisi prosedur, dan konteks posisi ketiga dalam bab ini merupakan rancangan cerita. Fenomena bayangan tetap belum terjelaskan dan hubungannya dengan insiden masa kini belum terbukti.
+Pukul 01.12. LEAX menatap katalog arsip di layar.
 
----
+Sabit melayang terbalik di atas sofa. "Gue punya pertanyaan."
 
-## 1. Nomor sebelum nomor
+"Kalau pertanyaannya kenapa kita belum tidur, jawabannya karena lu terus ngomong."
 
-Pukul 01.12.
-
-LEAX menatap katalog arsip di layar.
-
-Sabit melayang terbalik di atas sofa.
-
-“Gue punya pertanyaan.”
-
-“Kalau pertanyaannya kenapa kita belum tidur, jawabannya karena lu terus ngomong.”
-
-“Bukan. Kenapa dokumen pertama selalu punya nomor yang lebih jelek?”
+"Bukan. Kenapa dokumen pertama selalu punya nomor yang lebih jelek?"
 
 LEAX menunjuk daftar hasil pencarian.
 
-MNT-04 / INCIDENT NOTE / 03 tercatat sebagai lampiran. Dokumen utama yang mereka temukan hanya memiliki sebagian halaman. Namun, pada katalog lama terdapat satu referensi yang belum pernah dibuka:
+MNT-04 / INCIDENT NOTE / 03 tercatat sebagai lampiran. Dokumen utama yang mereka temukan hanya memiliki sebagian halaman. Namun pada katalog lama terdapat satu referensi yang belum pernah dibuka:
 
 **MNT-04 / PRELIMINARY OBSERVATION / 00**
 
-“Nomor nol,” kata LEAX.
+"Nomor nol," kata LEAX.
 
-“Dokumen tutorial.”
+"Dokumen tutorial."
 
-“Bukan game.”
+"Bukan game."
 
-“Semua hal bisa jadi game kalau ada tutorial.”
+"Semua hal bisa jadi game kalau ada tutorial."
 
 LEAX membuka metadata. Dokumen itu dibuat dua hari sebelum prosedur resmi MNT-04 disusun. Statusnya: **superseded**, dengan catatan pemindahan ke arsip teknis.
 
-“Berarti ada pengamatan sebelum prosedur,” kata LEAX.
+"Berarti ada pengamatan sebelum prosedur," kata LEAX.
 
-“Laporan pertama.”
+"Laporan pertama."
 
-“Bisa jadi. Kita perlu lihat isinya.”
+"Bisa jadi. Kita perlu lihat isinya."
 
----
+Nita mengonfirmasi dokumen PRELIMINARY OBSERVATION / 00 disimpan dalam map teknis yang berbeda. Ia mengajukan permintaan pengambilan kepada pengelola arsip.
 
-## 2. Minta akses, bukan menebak
+Sambil menunggu, Rina memeriksa katalog revisi prosedur. Ada tiga versi. Rev. 0 adalah pengamatan awal, dua hari sebelum prosedur formal. Rev. 1 pemeriksaan posisi pintu dari dua sisi. Rev. 2 penambahan instruksi pencatatan garis bayangan dan larangan membuka pintu selama pemeriksaan.
 
-Nita mengonfirmasi bahwa dokumen PRELIMINARY OBSERVATION / 00 disimpan dalam map teknis yang berbeda. Ia mengajukan permintaan pengambilan kepada pengelola arsip.
+LEAX memperhatikan perubahan dari Rev. 1 ke Rev. 2. "Berarti larangan membuka pintu baru muncul setelah ada hasil pengamatan."
 
-Sambil menunggu, Rina memeriksa katalog revisi prosedur. Ada tiga versi:
-- Rev. 0 — pengamatan awal, dua hari sebelum prosedur formal.
-- Rev. 1 — pemeriksaan posisi pintu dari dua sisi.
-- Rev. 2 — penambahan instruksi pencatatan garis bayangan dan larangan membuka pintu selama pemeriksaan.
+"Ya," kata Rina. "Tapi kita belum tahu apakah perubahan itu disebabkan oleh garis bayangan atau pertimbangan keselamatan lain."
 
-LEAX memperhatikan perubahan dari Rev. 1 ke Rev. 2.
+Sabit mengangkat gagang. "Gue suka revisi. Kalau salah, tinggal update."
 
-“Berarti larangan membuka pintu baru muncul setelah ada hasil pengamatan.”
+"Kalau prosedur keselamatan salah, konsekuensinya bukan sekadar patch."
 
-“Ya,” kata Rina. “Tapi kita belum tahu apakah perubahan itu disebabkan oleh garis bayangan atau pertimbangan keselamatan lain.”
-
-Sabit mengangkat gagang.
-
-“Gue suka revisi. Kalau salah, tinggal update.”
-
-“Kalau prosedur keselamatan salah, konsekuensinya bukan sekadar patch.”
-
-“Makanya jangan skip tutorial.”
-
----
-
-## 3. Laporan pendahulu
+"Makanya jangan skip tutorial."
 
 Dokumen fisik tiba keesokan malamnya.
 
@@ -79,9 +54,7 @@ Judulnya:
 
 **MNT-04 / PRELIMINARY OBSERVATION / 00**
 
-Tanggalnya dua hari lebih awal dari pemeriksaan formal.
-
-Penyusunnya tercatat sebagai teknisi pemeliharaan yang sama dengan salah satu nama pada formulir berikutnya. Di bagian tujuan tertulis:
+Tanggalnya dua hari lebih awal dari pemeriksaan formal. Penyusunnya tercatat sebagai teknisi pemeliharaan yang sama dengan salah satu nama pada formulir berikutnya. Di bagian tujuan tertulis:
 
 **Menindaklanjuti laporan ketidaksesuaian indikator pintu dan keluhan visual dari petugas shift malam.**
 
@@ -93,15 +66,13 @@ LEAX membaca bagian pengamatan.
 
 **Visual note: A second floor line observed beyond the lower door edge.**
 
-Sabit mendekat.
+Sabit mendekat. "Second floor line?"
 
-“Second floor line?”
+"Garis lantai kedua, atau garis lain yang terlihat seperti garis lantai."
 
-“Garis lantai kedua, atau garis lain yang terlihat seperti garis lantai.”
+"Di balik pintu?"
 
-“Di balik pintu?”
-
-“Catatan ini tidak bilang di balik pintu. Hanya beyond the lower door edge.”
+"Catatan ini tidak bilang di balik pintu. Hanya beyond the lower door edge."
 
 LEAX melanjutkan.
 
@@ -109,165 +80,107 @@ LEAX melanjutkan.
 
 **No access to room performed.**
 
-Di bawahnya ada catatan: pengamatan berakhir ketika lampu koridor berkedip. Tidak ada keterangan bahwa pintu bergerak.
+Di bawahnya ada catatan: pengamatan berakhir ketika lampu koridor berkedip. Tidak ada keterangan pintu bergerak.
 
----
-
-## 4. Posisi ketiga
-
-Halaman kedua berisi sketsa kasar koridor.
-
-Ada tiga tanda posisi:
-- A — Corridor observation.
-- B — Room-side observation.
-- C — Offset observation.
+Halaman kedua berisi sketsa kasar koridor. Ada tiga tanda posisi: A untuk pengamatan koridor, B untuk pengamatan sisi ruangan, dan C untuk pengamatan menyamping.
 
 Posisi C digambar menyamping dari pintu, sekitar beberapa langkah dari garis kusen. Di sampingnya ada tulisan:
 
 **Not used — visibility obstructed.**
 
-LEAX memperbesar sketsa.
+LEAX memperbesar sketsa. "Jadi posisi ketiga bukan titik di balik pintu."
 
-“Jadi posisi ketiga bukan titik di balik pintu.”
+"Bukan," kata Nita. "Itu titik di koridor, tetapi terhalang sebagian oleh struktur dinding."
 
-“Bukan,” kata Nita. “Itu titik di koridor, tetapi terhalang sebagian oleh struktur dinding.”
+Sabit berputar. "Berarti orang ketiga nggak bisa melihat pintunya secara langsung?"
 
-Sabit berputar.
+"Tidak sepenuhnya," jawab LEAX. "Sketsa menunjukkan garis pandangnya terhalang."
 
-“Berarti orang ketiga nggak bisa melihat pintunya secara langsung?”
+Rina memeriksa dokumen. "Ini menjelaskan kenapa posisi ketiga tidak digunakan. Bukan karena ada larangan khusus. Pengamat dari titik itu tidak mendapat pandangan yang cukup."
 
-“Tidak sepenuhnya,” jawab LEAX. “Sketsa menunjukkan garis pandangnya terhalang.”
+"Berarti catatan itu bukan petunjuk tentang orang ketiga," kata LEAX.
 
-Rina memeriksa dokumen.
+"Belum ada bukti bahwa orang ketiga pernah ditempatkan di sana."
 
-“Ini menjelaskan kenapa posisi ketiga tidak digunakan. Bukan karena ada larangan khusus. Pengamat dari titik itu tidak mendapat pandangan yang cukup.”
+Sabit menghela napas. "Gue sudah menyiapkan teori konspirasi."
 
-“Berarti catatan itu bukan petunjuk tentang orang ketiga,” kata LEAX.
+"Masukkan ke tempat sampah."
 
-“Belum ada bukti bahwa orang ketiga pernah ditempatkan di sana.”
+Mereka membandingkan sketsa awal dengan sketsa pada lampiran MNT-04. Posisi A dan B sama-sama dipertahankan. Posisi C dihapus dari prosedur revisi berikutnya karena garis pandangnya tidak memadai.
 
-Sabit menghela napas.
-
-“Gue sudah menyiapkan teori konspirasi.”
-
-“Masukkan ke tempat sampah.”
-
----
-
-## 5. Apa yang sebenarnya dilihat?
-
-Mereka membandingkan sketsa awal dengan sketsa pada lampiran MNT-04.
-
-Posisi A dan B sama-sama dipertahankan. Posisi C dihapus dari prosedur revisi berikutnya karena garis pandangnya tidak memadai.
-
-Namun, satu detail berubah.
+Namun satu detail berubah.
 
 Dalam laporan awal, garis tambahan hanya dicatat dari sisi koridor.
 
 Dalam lampiran pemeriksaan berikutnya, dua pengamat melaporkan garis bayangan pada kedua sisi pintu.
 
-Perubahan itu menunjukkan bahwa fenomena yang dilaporkan berkembang dari satu pengamatan menjadi dua pengamatan yang tidak cocok dengan kondisi pencahayaan yang tercatat.
+Perubahan itu menunjukkan fenomena yang dilaporkan berkembang dari satu pengamatan menjadi dua pengamatan yang tidak cocok dengan kondisi pencahayaan yang tercatat.
 
-Tetapi ada masalah.
+Tetapi ada masalah. Laporan awal tidak menyertakan diagram lampu lengkap. Tidak ada pengukuran intensitas. Tidak ada foto asli.
 
-Laporan awal tidak menyertakan diagram lampu lengkap. Tidak ada pengukuran intensitas. Tidak ada foto asli.
+"Bisa saja garis itu pantulan atau celah cahaya," kata Joko setelah membaca salinan dokumen.
 
-“Bisa saja garis itu pantulan atau celah cahaya,” kata Joko setelah membaca salinan dokumen.
+"Bisa," jawab LEAX.
 
-“Bisa,” jawab LEAX.
+"Dan pemeriksaan berikutnya bisa saja dipengaruhi perubahan lampu."
 
-“Dan pemeriksaan berikutnya bisa saja dipengaruhi perubahan lampu.”
+"Bisa juga."
 
-“Bisa juga.”
+Sabit melayang di antara mereka. "Kesimpulannya: bisa."
 
-Sabit melayang di antara mereka.
+LEAX menunjuknya. "Untuk sekali ini, itu ringkasan yang benar."
 
-“Kesimpulannya: bisa.”
-
-LEAX menunjuknya.
-
-“Untuk sekali ini, itu ringkasan yang benar.”
-
----
-
-## 6. Revisi yang mengubah aturan
-
-Rina menemukan catatan perubahan dari Rev. 1 ke Rev. 2.
-
-Ada tiga tambahan:
-1. Pengamat harus mencatat hasil secara terpisah.
-2. Sumber cahaya dan status lampu harus didokumentasikan sebelum observasi.
-3. Pintu tidak boleh dibuka selama perbedaan visual masih tercatat.
+Rina menemukan catatan perubahan dari Rev. 1 ke Rev. 2. Ada tiga tambahan: pengamat harus mencatat hasil secara terpisah, sumber cahaya dan status lampu harus didokumentasikan sebelum observasi, dan pintu tidak boleh dibuka selama perbedaan visual masih tercatat.
 
 Alasan perubahan ditulis singkat:
 
 **To prevent confirmation bias and preserve the original observation conditions.**
 
-“Jadi mereka tidak mau pengamat saling memengaruhi,” kata Rina.
+"Jadi mereka tidak mau pengamat saling memengaruhi," kata Rina.
 
-“Dan tidak mau kondisi berubah sebelum hasil dicatat,” tambah LEAX.
+"Dan tidak mau kondisi berubah sebelum hasil dicatat," tambah LEAX.
 
-Sabit mengangguk.
+Sabit mengangguk. "Masuk akal. Kalau pintunya dibuka, kita nggak tahu lagi apa yang dilihat sebelum dibuka."
 
-“Masuk akal. Kalau pintunya dibuka, kita nggak tahu lagi apa yang dilihat sebelum dibuka.”
+LEAX menatap sabit. "Lu baru saja memahami metode ilmiah."
 
-LEAX menatap sabit.
+"Gue selalu ilmiah. Cuma suka bercanda."
 
-“Lu baru saja memahami metode ilmiah.”
-
-“Gue selalu ilmiah. Cuma suka bercanda.”
-
-“Dua hal bisa benar bersamaan.”
+"Dua hal bisa benar bersamaan."
 
 Sabit tertawa.
 
----
-
-## 7. DUNGEON FILES dan satu koreksi
-
 LEAX memutuskan membuat video baru untuk DUNGEON FILES. Bukan tentang MNT-04 secara spesifik, melainkan tentang dokumentasi kejadian yang tidak dapat direproduksi.
 
-Ia menjelaskan bahwa laporan awal hanya mencatat satu garis tambahan dari sisi koridor. Pemeriksaan berikutnya mencatat perbedaan dari dua sisi. Posisi ketiga tidak digunakan karena garis pandangnya terhalang.
+Ia menjelaskan laporan awal hanya mencatat satu garis tambahan dari sisi koridor. Pemeriksaan berikutnya mencatat perbedaan dari dua sisi. Posisi ketiga tidak digunakan karena garis pandangnya terhalang. Ia juga menegaskan catatan historis bukan bukti adanya entitas di balik pintu.
 
-Ia juga menegaskan bahwa catatan historis bukan bukti adanya entitas di balik pintu.
+Sabit masuk ke frame sambil membawa bungkus camilan. "Kalau kalian menemukan pintu yang indikatornya bilang tertutup tapi kelihatannya beda, jangan langsung jadi protagonis anime horor."
 
-Sabit masuk ke frame sambil membawa bungkus camilan.
+LEAX menoleh. "Kenapa?"
 
-“Kalau kalian menemukan pintu yang indikatornya bilang tertutup tapi kelihatannya beda, jangan langsung jadi protagonis anime horor.”
+"Karena protagonis anime horor selalu buka pintu."
 
-LEAX menoleh.
+"Kadang mereka juga punya soundtrack bagus."
 
-“Kenapa?”
-
-“Karena protagonis anime horor selalu buka pintu.”
-
-“Kadang mereka juga punya soundtrack bagus.”
-
-“Dan biasanya nggak punya sabit yang bisa ngomel.”
+"Dan biasanya nggak punya sabit yang bisa ngomel."
 
 LEAX mengakhiri rekaman.
 
 Video itu tidak menampilkan dokumen arsip atau identitas teknisi. Ia hanya membahas prinsip pencatatan dan pentingnya memisahkan observasi dari teori.
 
----
-
-## 8. Ada tanggal yang tidak cocok
-
 Sebelum mereka meninggalkan ruang arsip, Nita mengirim satu hasil pemeriksaan tambahan.
 
-Tanggal pada laporan PRELIMINARY OBSERVATION / 00 cocok dengan katalog. Namun, catatan pemeliharaan lampu koridor menunjukkan penggantian salah satu lampu utama dilakukan pada hari yang sama, beberapa jam sebelum pengamatan.
+Tanggal pada laporan PRELIMINARY OBSERVATION / 00 cocok dengan katalog. Namun catatan pemeliharaan lampu koridor menunjukkan penggantian salah satu lampu utama dilakukan pada hari yang sama, beberapa jam sebelum pengamatan.
 
-Sabit membaca hasil itu.
+Sabit membaca hasil itu. "Berarti lampunya baru diganti."
 
-“Berarti lampunya baru diganti.”
+"Ya."
 
-“Ya.”
+"Bisa jadi itu penyebab garisnya?"
 
-“Bisa jadi itu penyebab garisnya?”
+"Bisa jadi. Tapi kita belum tahu posisi lampu sebelum dan sesudah penggantian, jenis lampunya, atau apakah catatan waktunya akurat sampai menit."
 
-“Bisa jadi. Tapi kita belum tahu posisi lampu sebelum dan sesudah penggantian, jenis lampunya, atau apakah catatan waktunya akurat sampai menit.”
-
-Rina menambahkan bahwa penggantian lampu tersebut tercatat sebagai pekerjaan rutin, bukan perbaikan darurat.
+Rina menambahkan penggantian lampu tersebut tercatat sebagai pekerjaan rutin, bukan perbaikan darurat.
 
 LEAX membuka ulang laporan awal.
 
@@ -281,40 +194,32 @@ Ponsel LEAX bergetar.
 
 Pesan anonim.
 
-**“Kalian sudah menemukan pengamatan pertama. Jangan anggap lampu yang diganti sebagai awal kejadian.”**
+**"Kalian sudah menemukan pengamatan pertama. Jangan anggap lampu yang diganti sebagai awal kejadian."**
 
-Sabit langsung mendekat.
+Sabit langsung mendekat. "Dia tahu kita menemukan laporan nol."
 
-“Dia tahu kita menemukan laporan nol.”
+"Pesannya memang merujuk ke sana."
 
-“Pesannya memang merujuk ke sana.”
+"Dan dia bilang lampunya bukan awal."
 
-“Dan dia bilang lampunya bukan awal.”
-
-“Bisa berarti ada pengamatan yang lebih tua. Bisa juga dia mengacu pada hal lain.”
+"Bisa berarti ada pengamatan yang lebih tua. Bisa juga dia mengacu pada hal lain."
 
 LEAX menyimpan pesan itu.
 
 Sekarang mereka tahu posisi ketiga hanya titik observasi yang tidak digunakan karena terhalang. Mereka juga tahu laporan pertama mencatat satu garis tambahan dari sisi koridor sebelum prosedur dua sisi dibuat.
 
-Namun, satu pertanyaan baru muncul.
+Namun satu pertanyaan baru muncul.
 
 **Apakah ada laporan tentang pintu itu sebelum MNT-04 / PRELIMINARY OBSERVATION / 00?**
 
-Sabit melayang ke arah pintu keluar.
+Sabit melayang ke arah pintu keluar. "Gue berharap laporan berikutnya punya gambar."
 
-“Gue berharap laporan berikutnya punya gambar.”
+"Kenapa?"
 
-“Kenapa?”
+"Biar kita nggak cuma baca tulisan."
 
-“Biar kita nggak cuma baca tulisan.”
+"Lu bisa baca?"
 
-“Lu bisa baca?”
+"Gue bisa menghakimi font."
 
-“Gue bisa menghakimi font.”
-
----
-
-**Akhir Chapter 28**
-
-*Dokumen PRELIMINARY OBSERVATION / 00 ditemukan sebagai pengamatan pendahulu dua hari sebelum prosedur formal. Laporan itu mencatat satu garis tambahan di lantai yang terlihat dari sisi koridor selama sekitar sebelas detik. Sketsa memperlihatkan posisi C sebagai titik observasi alternatif yang tidak digunakan karena garis pandangnya terhalang, sehingga catatan “Third position not used” bukan bukti adanya pengamat ketiga. Revisi prosedur kemudian menambahkan pencatatan terpisah, dokumentasi sumber cahaya, dan larangan membuka pintu selama perbedaan visual tercatat. Arsip menunjukkan lampu koridor diganti beberapa jam sebelum pengamatan awal, tetapi pengirim anonim memperingatkan agar penggantian lampu tidak dianggap sebagai awal kejadian.*
+**Bersambung.**

@@ -1,32 +1,24 @@
 # Chapter 23 — The Part That Appeared on Screen
 
-**Status: DRAFT / PROPOSAL.** Bab lanjutan Act II. Mekanisme notifikasi antrean transkripsi dan distribusi pratinjau dalam bab ini merupakan rancangan cerita. Jalur tersebut belum membuktikan identitas pengirim anonim atau hubungannya dengan CAM-02.
+Pukul 02.07. LEAX duduk di lantai, bersandar pada sofa. Di depannya ada laptop, dua bungkus camilan, dan sabit yang sedang menonton video teori lore game.
 
----
+"Menurut lu, kalau karakter ini ternyata saudara kembarnya—"
 
-## 1. Tidak ada file yang keluar
+"Enggak."
 
-Pukul 02.07.
+"Gue belum selesai."
 
-LEAX sedang duduk di lantai, bersandar pada sofa. Di depannya ada laptop, dua bungkus camilan, dan sabit yang sedang menonton video teori lore game.
+"Gue sudah tahu arahnya."
 
-“Menurut lu, kalau karakter ini ternyata saudara kembarnya—”
+"Lu merusak teori gue."
 
-“Enggak.”
+"Teori lu sudah rusak dari thumbnail."
 
-“Gue belum selesai.”
+Sabit memutar gagangnya. "Thumbnail-nya bagus."
 
-“Gue sudah tahu arahnya.”
+"Judulnya 'SEMUA KARAKTER TERNYATA SATU KELUARGA'."
 
-“Lu merusak teori gue.”
-
-“Teori lu sudah rusak dari thumbnail.”
-
-Sabit memutar gagangnya. “Thumbnail-nya bagus.”
-
-“Judulnya ‘SEMUA KARAKTER TERNYATA SATU KELUARGA’.”
-
-“Itu judul yang menarik klik.”
+"Itu judul yang menarik klik."
 
 Notifikasi dari Rina muncul sebelum LEAX sempat membalas.
 
@@ -34,318 +26,219 @@ Notifikasi dari Rina muncul sebelum LEAX sempat membalas.
 
 Tim audit sudah menyelesaikan pemeriksaan awal terhadap permintaan akses pukul 03.11. Tidak ditemukan ekspor file, unduhan, atau pengiriman lampiran dari antrean transkripsi pada sesi tersebut.
 
-LEAX membaca ulang.
+LEAX membaca ulang. "Jadi nggak ada yang mengunduh transkrip."
 
-“Jadi nggak ada yang mengunduh transkrip,” katanya.
+Sabit mendekat. "Berarti aman?"
 
-Sabit mendekat. “Berarti aman?”
+"Belum tentu."
 
-“Belum tentu.”
+"Kenapa?"
 
-“Kenapa?”
+"Karena file bisa kelihatan tanpa harus diunduh."
 
-“Karena file bisa kelihatan tanpa harus diunduh.”
+Sabit diam sebentar. "Benar juga. Gue sering lihat spoiler tanpa mengunduh apa pun."
 
-Sabit diam sebentar.
+"Pengalaman lu tidak membantu penyelidikan."
 
-“Benar juga. Gue sering lihat spoiler tanpa mengunduh apa pun.”
-
-“Pengalaman lu tidak membantu penyelidikan.”
-
-“Pengalaman gue sangat luas.”
+"Pengalaman gue sangat luas."
 
 LEAX membalas Rina, meminta pemeriksaan diperluas ke notifikasi dan panel pemantauan yang terhubung dengan antrean.
 
----
-
-## 2. Bukan akses ke file
-
 Pagi menjelang siang ketika mereka bergabung dalam panggilan dengan Rina dan Naufal. Transkripsi otomatis masih dinonaktifkan. Pemeriksaan dilakukan pada salinan konfigurasi dan catatan layanan, bukan dengan mengaktifkan kembali fitur tersebut.
 
-Naufal membagikan satu diagram.
+Naufal membagikan satu diagram. "Tidak ada ekspor file. Tapi antrean ini punya notifikasi status untuk petugas operasional."
 
-“Tidak ada ekspor file. Tapi antrean ini punya notifikasi status untuk petugas operasional.”
+"Notifikasi status seperti apa?" tanya LEAX.
 
-“Notifikasi status seperti apa?” tanya LEAX.
+"Pekerjaan selesai, gagal, perlu ditinjau, atau menunggu persetujuan. Biasanya hanya metadata."
 
-“Pekerjaan selesai, gagal, perlu ditinjau, atau menunggu persetujuan. Biasanya hanya metadata.”
+"Biasanya?"
 
-“Biasanya?”
+Naufal membuka dokumentasi konfigurasi yang berlaku pada masa uji coba. "Pada versi yang dipakai saat rapat itu, panel notifikasi punya fitur pratinjau. Tujuannya supaya petugas bisa melihat potongan awal catatan tanpa membuka dokumen penuh."
 
-Naufal membuka dokumentasi konfigurasi yang berlaku pada masa uji coba.
+Rina menambahkan, "Fitur itu digunakan untuk mempercepat pemeriksaan. Tidak semua jenis dokumen menampilkan isi. Tapi transkrip rapat masuk kategori yang bisa menghasilkan pratinjau."
 
-“Pada versi yang dipakai saat rapat itu, panel notifikasi punya fitur pratinjau. Tujuannya supaya petugas bisa melihat potongan awal catatan tanpa membuka dokumen penuh.”
+LEAX menggeser kursinya. "Jadi orang nggak perlu membuka antrean?"
 
-Rina menambahkan, “Fitur itu digunakan untuk mempercepat pemeriksaan. Tidak semua jenis dokumen menampilkan isi. Tapi transkrip rapat masuk kategori yang bisa menghasilkan pratinjau.”
+"Betul. Pratinjau bisa muncul di panel operasional."
 
-LEAX menggeser kursinya.
+Sabit mengangkat bilah. "Jadi spoiler-nya muncul otomatis?"
 
-“Jadi orang nggak perlu membuka antrean?”
+"Kurang lebih," jawab Naufal.
 
-“Betul. Pratinjau bisa muncul di panel operasional.”
+"Gue benci sistem spoiler."
 
-Sabit mengangkat bilah.
+LEAX menatapnya. "Lu nonton anime yang sudah tamat tiga kali."
 
-“Jadi spoiler-nya muncul otomatis?”
+"Beda. Itu riset."
 
-“Kurang lebih,” jawab Naufal.
+Panel tersebut tidak hanya tersedia di komputer petugas notulensi. Selama masa uji coba, ringkasan status antrean juga ditampilkan pada layar pemantauan di ruang operasi fasilitas. Layar itu digunakan petugas bergiliran untuk memantau layanan yang berjalan. Bukan layar publik, tapi bukan pula perangkat pribadi satu orang.
 
-“Gue benci sistem spoiler.”
+"Siapa yang bisa melihatnya?" tanya LEAX.
 
-LEAX menatapnya. “Lu nonton anime yang sudah tamat tiga kali.”
+"Petugas yang sedang bertugas di ruang itu. Ada daftar jadwal, tapi kita perlu mencocokkannya dengan tanggal kejadian."
 
-“Beda. Itu riset.”
+"Apakah pratinjau transkrip muncul di layar?"
 
----
+Naufal memperbesar konfigurasi. "Ya. Untuk pekerjaan yang selesai, panel menampilkan cuplikan awal. Panjangnya dibatasi."
 
-## 3. Layar bersama
+"Berapa panjang?"
 
-Panel tersebut tidak hanya tersedia di komputer petugas notulensi. Selama masa uji coba, ringkasan status antrean juga ditampilkan pada layar pemantauan di ruang operasi fasilitas.
+"Seratus delapan puluh karakter pada konfigurasi saat itu."
 
-Layar itu digunakan oleh petugas bergiliran untuk memantau layanan yang berjalan. Bukan layar publik, tetapi bukan pula perangkat pribadi satu orang.
+Sabit mengeluarkan suara seperti orang baru menemukan rahasia besar. "Seratus delapan puluh karakter. Cukup buat satu tweet."
 
-“Siapa yang bisa melihatnya?” tanya LEAX.
+"Bukan Twitter," kata LEAX.
 
-“Petugas yang sedang bertugas di ruang itu. Ada daftar jadwal, tapi kita perlu mencocokkannya dengan tanggal kejadian.”
+"X."
 
-“Apakah pratinjau transkrip muncul di layar?”
-
-Naufal memperbesar konfigurasi.
-
-“Ya. Untuk pekerjaan yang selesai, panel menampilkan cuplikan awal. Panjangnya dibatasi.”
-
-“Berapa panjang?”
-
-“Seratus delapan puluh karakter pada konfigurasi saat itu.”
-
-Sabit mengeluarkan suara seperti orang baru menemukan rahasia besar.
-
-“Seratus delapan puluh karakter. Cukup buat satu tweet.”
-
-“Bukan Twitter,” kata LEAX.
-
-“X.”
-
-“Jangan mulai.”
+"Jangan mulai."
 
 Rina mengingatkan bahwa keberadaan fitur itu belum membuktikan pratinjau untuk rapat mereka benar-benar tampil. Mereka harus mencari catatan tampilan panel atau salinan arsip notifikasi.
 
-Naufal menemukan satu rekaman status yang tersimpan sebagai bagian dari pemantauan layanan.
-
-Pekerjaan transkripsi MEETING-ROOM-03 tercatat selesai.
+Naufal menemukan satu rekaman status yang tersimpan sebagai bagian dari pemantauan layanan. Pekerjaan transkripsi MEETING-ROOM-03 tercatat selesai.
 
 Di bawah status itu ada penanda:
 
 **PREVIEW GENERATED — DISPLAY QUEUE: OPS-FLOOR**
 
-LEAX membaca baris tersebut dua kali.
+LEAX membaca baris tersebut dua kali. "Ini berarti pratinjau dibuat untuk layar ruang operasi?"
 
-“Ini berarti pratinjau dibuat untuk layar ruang operasi?”
-
-“Benar,” jawab Naufal. “Tapi kita belum tahu apakah layar sedang aktif atau ada orang di depannya pada saat itu.”
-
----
-
-## 4. Seratus delapan puluh karakter
+"Benar," jawab Naufal. "Tapi kita belum tahu apakah layar sedang aktif atau ada orang di depannya pada saat itu."
 
 Rina meminta tim audit mengambil salinan pratinjau dari arsip notifikasi. Mereka tidak membuka ulang transkrip penuh. Yang diperiksa hanya teks pendek yang memang pernah dikirim ke panel.
 
 Beberapa menit kemudian, hasilnya muncul.
 
-Cuplikan itu dimulai dari bagian rapat yang membahas cache.
+Cuplikan itu dimulai dari bagian rapat yang membahas cache. Sebagian kalimat terpotong karena batas karakter. Ada kesalahan pengenalan suara. Nama pembicara tidak tercantum.
 
-Sebagian kalimat terpotong karena batas karakter. Ada kesalahan pengenalan suara. Nama pembicara tidak tercantum.
-
-Namun, satu baris masih terbaca:
+Namun satu baris masih terbaca:
 
 **...jangan anggap cache sebagai jawaban. Kita belum tahu siapa yang bisa melihatnya...**
 
-LEAX bersandar.
+LEAX bersandar. "Jadi kalimat itu pernah muncul di layar operasional."
 
-“Jadi kalimat itu pernah muncul di layar operasional.”
+"Ya," kata Rina. "Setidaknya sistem membuat pratinjau dan mengarahkannya ke panel tersebut."
 
-“Ya,” kata Rina. “Setidaknya sistem membuat pratinjau dan mengarahkannya ke panel tersebut.”
+"Bukan berarti ada orang yang membacanya," tambah Naufal.
 
-“Bukan berarti ada orang yang membacanya,” tambah Naufal.
+"Betul."
 
-“Betul.”
+Sabit berputar kecil di atas meja. "Kalau gue lewat depan layar dan baca, berarti gue sudah ikut rapat?"
 
-Sabit berputar kecil di atas meja.
+"Tidak," jawab LEAX.
 
-“Kalau gue lewat depan layar dan baca, berarti gue sudah ikut rapat?”
+"Kalau gue baca sambil makan?"
 
-“Tidak,” jawab LEAX.
+"Tidak."
 
-“Kalau gue baca sambil makan?”
+"Kalau gue baca sambil makan dan mengangguk?"
 
-“Tidak.”
-
-“Kalau gue baca sambil makan dan mengangguk?”
-
-“Lu cuma makan.”
+"Lu cuma makan."
 
 Sabit tampak kecewa.
 
----
+Tim audit mencocokkan waktu pembuatan pratinjau dengan jadwal ruang operasi. Pada rentang waktu itu, layar pemantauan berada dalam jadwal penggunaan normal. Beberapa petugas tercatat bertugas secara bergantian. Ada pula jeda pergantian shift.
 
-## 5. Daftar orang bukan daftar pembaca
+Namun sistem tidak menyimpan rekaman visual siapa yang berdiri di depan layar. Tidak ada sensor yang mencatat apakah seseorang benar-benar membaca teks pratinjau. Daftar jadwal hanya menunjukkan siapa yang mungkin berada di ruangan.
 
-Tim audit mencocokkan waktu pembuatan pratinjau dengan jadwal ruang operasi.
+"Kalau kita punya daftar ini, kita bisa mulai bertanya," kata LEAX.
 
-Pada rentang waktu itu, layar pemantauan berada dalam jadwal penggunaan normal. Beberapa petugas tercatat bertugas secara bergantian. Ada pula jeda pergantian shift.
+"Kita bisa memeriksa prosedur dan mengonfirmasi siapa yang bertugas," jawab Rina. "Tapi kita tidak akan memperlakukan semua nama sebagai tersangka."
 
-Namun, sistem tidak menyimpan rekaman visual siapa yang berdiri di depan layar. Tidak ada sensor yang mencatat apakah seseorang benar-benar membaca teks pratinjau.
+"Gue setuju."
 
-Daftar jadwal hanya menunjukkan siapa yang mungkin berada di ruangan.
+Sabit mengangkat bilah. "Gimana kalau kita tanya satu-satu: 'Apakah Anda membaca spoiler rapat?'"
 
-“Kalau kita punya daftar ini, kita bisa mulai bertanya,” kata LEAX.
+"Jangan."
 
-“Kita bisa memeriksa prosedur dan mengonfirmasi siapa yang bertugas,” jawab Rina. “Tapi kita tidak akan memperlakukan semua nama sebagai tersangka.”
+"'Apakah Anda melihat cuplikan episode sebelumnya?'"
 
-“Gue setuju.”
+"Jangan."
 
-Sabit mengangkat bilah.
+"'Apakah Anda penggemar transkrip?'"
 
-“Gimana kalau kita tanya satu-satu: ‘Apakah Anda membaca spoiler rapat?’”
+LEAX menutup laptop setengah. "Lu sedang dilarang membuat daftar pertanyaan."
 
-“Jangan.”
+"Demokrasi mati."
 
-“‘Apakah Anda melihat cuplikan episode sebelumnya?’”
-
-“Jangan.”
-
-“‘Apakah Anda penggemar transkrip?’”
-
-LEAX menutup laptop setengah.
-
-“Lu sedang dilarang membuat daftar pertanyaan.”
-
-“Demokrasi mati.”
-
-“Demokrasi tidak pernah memberi lu hak untuk interogasi orang pakai istilah spoiler.”
-
----
-
-## 6. Pesan yang datang terlalu dekat
+"Demokrasi tidak pernah memberi lu hak untuk interogasi orang pakai istilah spoiler."
 
 LEAX meminta Rina membandingkan waktu pembuatan pratinjau, jadwal panel, permintaan akses pukul 03.11, dan waktu pesan anonim yang pernah mereka terima.
 
-Ada kedekatan waktu antara beberapa peristiwa itu. Tetapi urutannya tidak cukup untuk membuktikan hubungan sebab-akibat.
+Ada kedekatan waktu antara beberapa peristiwa itu. Tetapi urutannya tidak cukup untuk membuktikan hubungan sebab-akibat. Pratinjau dibuat setelah pekerjaan transkripsi selesai. Permintaan akses tercatat pada waktu yang berbeda. Pesan anonim masuk setelah rangkaian peristiwa tersebut, tapi mereka belum tahu jam persis ketika seseorang melihat panel.
 
-Pratinjau dibuat setelah pekerjaan transkripsi selesai. Permintaan akses tercatat pada waktu yang berbeda. Pesan anonim masuk setelah rangkaian peristiwa tersebut, tetapi mereka belum tahu jam persis ketika seseorang melihat panel.
+"Kalau pengirim membaca pratinjau, dia bisa tahu kalimat yang kita ucapkan," kata Naufal.
 
-“Kalau pengirim membaca pratinjau, dia bisa tahu kalimat yang kita ucapkan,” kata Naufal.
+"Bisa," jawab LEAX. "Tapi itu baru satu jalur yang masuk akal."
 
-“Bisa,” jawab LEAX. “Tapi itu baru satu jalur yang masuk akal.”
+Rina menambahkan, "Dan pratinjau itu tidak memuat seluruh rapat. Hanya potongan awal dari bagian yang dikenali sistem."
 
-Rina menambahkan, “Dan pratinjau itu tidak memuat seluruh rapat. Hanya potongan awal dari bagian yang dikenali sistem.”
+LEAX membuka kembali pesan anonim. Pengirim pernah menulis bahwa mereka salah mengira cache sebagai sumber informasi. Kalimat itu bisa saja muncul setelah seseorang melihat pratinjau. Namun pesan-pesan lain yang menyebut detail berbeda belum tentu berasal dari jalur yang sama.
 
-LEAX membuka kembali pesan anonim.
+Sabit mencondongkan gagangnya ke layar. "Jadi pengirimnya mungkin orang yang baca layar, mungkin orang yang diberi tahu, atau mungkin orang lain."
 
-Pengirim pernah menulis bahwa mereka salah mengira cache sebagai sumber informasi. Kalimat itu bisa saja muncul setelah seseorang melihat pratinjau. Namun, pesan-pesan lain yang menyebut detail berbeda belum tentu berasal dari jalur yang sama.
+"Ya."
 
-Sabit mencondongkan gagangnya ke layar.
+"Bisa juga layar itu sendiri."
 
-“Jadi pengirimnya mungkin orang yang baca layar, mungkin orang yang diberi tahu, atau mungkin orang lain.”
+LEAX menatap sabit. "Jangan mulai."
 
-“Ya.”
+"Gue cuma bilang. Layar punya banyak waktu kosong. Mungkin dia kesepian."
 
-“Bisa juga layar itu sendiri.”
+Sebelum mereka menutup panggilan, pesan lain masuk ke kanal DUNGEON FILES. Pengirimnya petugas tanggap darurat dari fasilitas logistik yang pernah mengirim rekaman bayangan bergerak berlawanan dengan arah cahaya.
 
-LEAX menatap sabit.
+Ia menyertakan laporan pemeriksaan lampu darurat dan rekaman dari kamera pemeliharaan yang berbeda. Kali ini ada perkembangan yang bisa diverifikasi.
 
-“Jangan mulai.”
-
-“Gue cuma bilang. Layar punya banyak waktu kosong. Mungkin dia kesepian.”
-
----
-
-## 7. DUNGEON FILES: koreksi lapangan
-
-Sebelum mereka menutup panggilan, pesan lain masuk ke kanal DUNGEON FILES.
-
-Pengirimnya adalah petugas tanggap darurat dari fasilitas logistik yang pernah mengirim rekaman bayangan bergerak berlawanan dengan arah cahaya.
-
-Ia menyertakan laporan pemeriksaan lampu darurat dan rekaman dari kamera pemeliharaan yang berbeda.
-
-Kali ini ada perkembangan yang bisa diverifikasi.
-
-Lampu darurat di koridor memang mengalami gangguan daya selama beberapa detik. Namun, rekaman baru menunjukkan bahwa bayangan yang terlihat pada video pertama tidak muncul pada rekaman kamera kedua, meskipun kedua kamera merekam koridor yang sama dari sudut berbeda.
+Lampu darurat di koridor memang mengalami gangguan daya selama beberapa detik. Namun rekaman baru menunjukkan bayangan yang terlihat pada video pertama tidak muncul pada rekaman kamera kedua, meskipun kedua kamera merekam koridor yang sama dari sudut berbeda.
 
 Petugas itu juga mengirim denah posisi kamera dan lampu. Tidak ada orang yang tercatat memasuki koridor pada rentang waktu tersebut.
 
-LEAX membaca laporan itu.
+LEAX membaca laporan itu. "Ini belum membuktikan ada monster."
 
-“Ini belum membuktikan ada monster,” katanya.
+Rina mengangguk. "Tapi gangguan lampunya terkonfirmasi."
 
-Rina mengangguk. “Tapi gangguan lampunya terkonfirmasi.”
+"Dan perbedaan rekamannya juga terkonfirmasi."
 
-“Dan perbedaan rekamannya juga terkonfirmasi.”
+Sabit bersemangat. "Episode baru!"
 
-Sabit bersemangat.
+"Ini bukan episode."
 
-“Episode baru!”
+"Kasus baru?"
 
-“Ini bukan episode.”
-
-“Kasus baru?”
-
-“Itu lebih baik.”
+"Itu lebih baik."
 
 LEAX menyimpan semua berkas asli, meminta izin untuk mengutip bagian yang sudah diverifikasi, dan menandai fenomena bayangan sebagai **UNVERIFIED**. Ia tidak akan mengunggah dugaan sebagai fakta.
 
 Satu hal menarik dari denah itu: kamera kedua menghadap ke arah koridor dari balik pintu ruang pemeliharaan. Saat kejadian, pintu tersebut dilaporkan tertutup.
 
-“Lu mau ke sana?” tanya sabit.
+"Lu mau ke sana?" tanya sabit.
 
-“Setelah kita dapat izin dan orang fasilitas mendampingi.”
+"Setelah kita dapat izin dan orang fasilitas mendampingi."
 
-“Bawa camilan?”
+"Bawa camilan?"
 
-“Pasti.”
+"Pasti."
 
-“Berarti investigasi resmi.”
+"Berarti investigasi resmi."
 
----
+Menjelang sore, LEAX menyusun catatan untuk dirinya sendiri. Yang terkonfirmasi: sistem transkripsi menghasilkan pratinjau singkat dari rapat MEETING-ROOM-03, pratinjau diarahkan ke panel layar ruang operasi, dan potongan kalimat tentang cache termasuk dalam teksnya. Yang teramati: panel berada di ruang yang digunakan petugas bergantian, dan jadwal menunjukkan beberapa petugas mungkin berada di area itu. Yang belum terverifikasi: apakah seseorang membaca pratinjau, apakah pembaca menyimpan atau meneruskan informasi, apakah pembaca itu pengirim anonim, dan apakah seluruh pesan anonim berasal dari satu sumber.
 
-## 8. Apa yang sebenarnya terlihat
+Sabit membaca daftar itu dari samping. "Kesimpulannya, layar itu bisa jadi saksi."
 
-Menjelang sore, LEAX menyusun catatan untuk dirinya sendiri.
+"Bisa jadi sumber paparan informasi."
 
-**CONFIRMED**
-- Sistem transkripsi menghasilkan pratinjau singkat dari rapat MEETING-ROOM-03.
-- Pratinjau diarahkan ke panel layar ruang operasi.
-- Potongan kalimat tentang cache termasuk dalam teks pratinjau.
+"Bahasa lu nggak seru."
 
-**OBSERVED**
-- Panel berada di ruang yang digunakan petugas secara bergantian.
-- Jadwal menunjukkan beberapa petugas mungkin berada di area tersebut.
+"Bahasa lu nggak akurat."
 
-**UNVERIFIED**
-- Apakah seseorang membaca pratinjau.
-- Apakah pembaca menyimpan atau meneruskan informasi.
-- Apakah pembaca itu pengirim anonim.
-- Apakah seluruh pesan anonim berasal dari satu sumber.
+Sabit diam sejenak, lalu menunjuk bagian terakhir. "Kalau kita mau tahu siapa yang baca, kita perlu tanya orang yang bertugas."
 
-Sabit membaca daftar itu dari samping.
+"Dengan prosedur yang benar."
 
-“Kesimpulannya, layar itu bisa jadi saksi.”
+"Dan jangan tanya apakah mereka suka spoiler."
 
-“Bisa jadi sumber paparan informasi.”
-
-“Bahasa lu nggak seru.”
-
-“Bahasa lu nggak akurat.”
-
-Sabit diam sejenak, lalu menunjuk bagian terakhir.
-
-“Kalau kita mau tahu siapa yang baca, kita perlu tanya orang yang bertugas.”
-
-“Dengan prosedur yang benar.”
-
-“Dan jangan tanya apakah mereka suka spoiler.”
-
-“Terutama jangan itu.”
+"Terutama jangan itu."
 
 LEAX mengirim pembaruan kepada Rina: minta tim audit mengamankan konfigurasi historis panel, mempertahankan jadwal petugas yang relevan, dan memeriksa apakah pratinjau serupa pernah muncul pada rapat lain. Ia tidak meminta daftar nama untuk diumumkan atau menuduh siapa pun.
 
@@ -353,34 +246,24 @@ Setelah itu, ia membuka pesan petugas fasilitas logistik dan mengonfirmasi jadwa
 
 Ada dua pekerjaan yang menunggu: memahami bagaimana satu potongan rapat bisa terlihat oleh orang di luar ruangan, dan memeriksa bayangan yang tidak cocok dengan rekaman kamera lain.
 
-Untuk sementara, mereka punya satu bukti baru.
-
-Bukan bukti siapa pengirim anonim.
+Untuk sementara, mereka punya satu bukti baru. Bukan bukti siapa pengirim anonim.
 
 Bukti bahwa sesuatu yang dianggap percakapan tertutup pernah muncul sebagai teks pendek di layar bersama.
 
-Sabit menutup video teorinya.
+Sabit menutup video teorinya. "Besok kita ke fasilitas logistik?"
 
-“Besok kita ke fasilitas logistik?”
+"Kalau izinnya keluar."
 
-“Kalau izinnya keluar.”
+"Gue siap."
 
-“Gue siap.”
+"Lu bahkan belum siap berdiri."
 
-“Lu bahkan belum siap berdiri.”
+"Gue siap secara spiritual."
 
-“Gue siap secara spiritual.”
+LEAX mengambil camilan dari dimensi pribadinya dan melempar satu bungkus ke arah sabit. "Siapkan diri secara fisik juga."
 
-LEAX mengambil camilan dari dimensi pribadinya dan melempar satu bungkus ke arah sabit.
+"Tidak bisa. Gue senjata."
 
-“Siapkan diri secara fisik juga.”
+"Alasan."
 
-“Tidak bisa. Gue senjata.”
-
-“Alasan.”
-
----
-
-**Akhir Chapter 23**
-
-*Pemeriksaan audit menemukan bahwa transkrip rapat MEETING-ROOM-03 menghasilkan pratinjau sepanjang 180 karakter yang diarahkan ke layar pemantauan bersama di ruang operasi. Potongan yang tampil memuat kalimat tentang cache. Jadwal menunjukkan beberapa petugas mungkin berada di area itu, tetapi tidak ada bukti siapa yang membaca atau meneruskan pratinjau. Jalur paparan informasi kini lebih konkret, namun identitas pengirim anonim tetap belum diketahui. Di sisi lain, laporan fasilitas logistik memberikan bahan investigasi baru: bayangan yang muncul pada satu rekaman tidak tampak pada kamera kedua, sementara gangguan lampu darurat berhasil dikonfirmasi.*
+**Bersambung.**

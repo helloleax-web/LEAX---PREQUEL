@@ -1,337 +1,237 @@
 # Chapter 33 — The Person Behind the Instruction
 
-**Status: DRAFT / PROPOSAL.** Bab lanjutan Act II. Identitas petugas, wawancara, dan rincian operasional dalam bab ini merupakan rancangan cerita. Kesaksian tidak otomatis membuktikan sifat atau asal fenomena garis.
-
----
-
-## 1. Dua nama, satu paraf
-
-Pukul 21.08.
-
-LEAX menatap dua nama di layar.
+Pukul 21.08. LEAX menatap dua nama di layar.
 
 R. Kurniawan.
 
 R. Kusuma.
 
-Keduanya pernah tercatat dalam daftar personel lama. Keduanya memiliki paraf yang mirip dengan tulisan pada buku serah-terima. Perbedaan format administrasi membuat pencocokan awal belum cukup kuat.
+Keduanya pernah tercatat dalam daftar personel lama. Keduanya punya paraf yang mirip dengan tulisan pada buku serah-terima. Perbedaan format administrasi membuat pencocokan awal belum cukup kuat — yang artinya, untuk kesekian kalinya, jawabannya adalah "belum tahu".
 
-Sabit melayang di depan monitor.
+Sabit itu melayang di depan monitor. "Pilih yang namanya lebih keren."
 
-“Pilih yang namanya lebih keren.”
+"Ini bukan pemilihan karakter."
 
-“Ini bukan pemilihan karakter.”
+"R. Kurniawan terdengar kayak karakter yang punya skill pasif."
 
-“R. Kurniawan terdengar seperti karakter yang punya skill pasif.”
+"Skill pasif apa?"
 
-“Skill pasif apa?”
+"Selalu datang tepat waktu."
 
-“Selalu datang tepat waktu.”
+"Lu bahkan nggak tahu cara baca jadwal shift."
 
-“Lu bahkan tidak tahu cara membaca jadwal shift.”
+"Gue tahu. Kalau ada tulisan malam, berarti gue belum perlu bangun."
 
-“Gue tahu. Kalau ada tulisan malam, berarti gue belum perlu bangun.”
-
-LEAX membuka salinan jadwal asli yang telah disediakan pengelola fasilitas. Kali ini mereka tidak hanya membandingkan paraf. Mereka mencocokkan kode personel, tanggal, lokasi penugasan, dan tanda tangan penerimaan shift.
+LEAX membuka salinan jadwal asli yang sudah disediakan pengelola fasilitas. Kali ini mereka tidak cuma membandingkan paraf. Mereka mencocokkan kode personel, tanggal, lokasi penugasan, dan tanda tangan penerimaan shift.
 
 Hasilnya jelas.
 
-Catatan itu ditulis oleh **Raka Kurniawan**, petugas patroli malam yang bertugas di zona L-04B pada tanggal tersebut.
-
-R. Kusuma tercatat bekerja di fasilitas berbeda.
+Catatan itu ditulis oleh **Raka Kurniawan**, petugas patroli malam yang bertugas di zona L-04B pada tanggal tersebut. R. Kusuma tercatat bekerja di fasilitas berbeda.
 
 Rina mengirim pesan.
 
 **RINA:** Kode personel dan jadwal cocok. Raka Kurniawan sudah pensiun. Pengelola fasilitas berhasil menghubungi beliau. Beliau bersedia bicara.
 
-Sabit mengangkat gagangnya.
+Sabit itu mengangkat gagangnya. "Quest marker ditemukan."
 
-“Quest marker ditemukan.”
+"Jangan senang dulu."
 
-“Jangan senang dulu.”
+"Kenapa?"
 
-“Kenapa?”
+"Kita baru tahu siapa yang nulis catatan. Belum tahu dia lihat garisnya atau nggak."
 
-“Kita baru tahu siapa yang menulis catatan. Belum tahu apakah dia melihat garisnya.”
+Sabit itu diam.
 
-Sabit terdiam.
+"...Quest marker palsu."
 
-“...Quest marker palsu.”
+Raka Kurniawan datang ke ruang pertemuan membawa kacamata baca dan sebuah map tipis. Ia mengenali buku serah-terima yang ditampilkan Rina.
 
----
+"Ini tulisan saya," katanya setelah membaca halaman itu.
 
-## 2. Orang yang menulis, bukan orang yang melihat
+LEAX tidak langsung bertanya soal garis. "Bapak masih ingat malam itu?"
 
-Raka Kurniawan datang ke ruang pertemuan dengan membawa kacamata baca dan sebuah map tipis. Ia mengenali buku serah-terima yang ditampilkan Rina.
+"Tidak semuanya. Tapi saya ingat catatan ini."
 
-“Ini tulisan saya,” katanya setelah membaca halaman tersebut.
+"Bapak yang lihat garisnya?"
 
-LEAX tidak langsung bertanya tentang garis.
+Raka menggeleng. "Bukan."
 
-“Bapak masih ingat malam itu?”
+Rina berhenti menulis. "Bapak menuliskan laporan orang lain?"
 
-“Tidak semuanya. Tapi saya ingat catatan ini.”
+"Bukan laporan resmi. Ada petugas kebersihan malam yang menyampaikan sesuatu saat pergantian shift. Saya menuliskannya di buku supaya petugas pagi tahu."
 
-“Bapak yang melihat garisnya?”
+"Bapak ingat siapa petugasnya?"
 
-Raka menggeleng.
+"Namanya Aini. Saya tidak ingat nama lengkapnya."
 
-“Bukan.”
+LEAX memperhatikan halaman yang sudah mereka dokumentasikan. "Jadi kalimat 'jangan tandai sebagai noda' itu dari Aini?"
 
-Rina berhenti menulis.
+Raka membaca ulang catatan itu. "Ya. Itu kata-katanya. Saya cuma merapikan kalimat agar muat di kolom."
 
-“Bapak menuliskan laporan orang lain?”
+Sabit itu melayang mendekat. "Berarti penulis catatan bukan saksi pertama."
 
-“Bukan laporan resmi. Ada petugas kebersihan malam yang menyampaikan sesuatu saat pergantian shift. Saya menuliskannya di buku supaya petugas pagi tahu.”
+"Benar," jawab Raka.
 
-“Bapak ingat siapa petugasnya?”
+"Dan kita selama ini ngejar orang yang megang pulpen."
 
-“Namanya Aini. Saya tidak ingat nama lengkapnya.”
+LEAX mengangguk. "Sekarang kita tahu ada orang lain sebelum dia."
 
-LEAX memperhatikan halaman yang sudah mereka dokumentasikan.
+Rina menandai perubahan itu di kronologi. Yang sudah pasti: Raka Kurniawan menulis catatan serah-terima berdasarkan informasi lisan dari petugas kebersihan malam bernama Aini. Raka sendiri tidak melihat garis itu, dan ia ingat instruksi untuk tidak menandainya sebagai noda berasal dari Aini. Yang belum diketahui: identitas lengkap Aini, lokasi pengamatannya, dan apa yang sebenarnya ia lihat.
 
-“Jadi kalimat ‘jangan tandai sebagai noda’ berasal dari Aini?”
+Rina menunjukkan foto kartu rute pribadi milik S. Wicaksono. "Pak Wicaksono mengingat instruksi untuk melihat dari atas dan tidak turun mengejar garis. Apakah itu juga berasal dari Aini?"
 
-Raka membaca ulang catatan itu.
+Raka membaca tulisan itu cukup lama. "Sepertinya iya. Saya ingat Aini meminta agar orang tidak menyalakan lampu tambahan sebelum melihat dari bordes."
 
-“Ya. Itu kata-katanya. Saya cuma merapikan kalimat agar muat di kolom.”
+"Kenapa?"
 
-Sabit melayang mendekat.
+"Saya tidak tahu. Dia tidak menjelaskan panjang lebar. Katanya, kalau lampu tambahan dinyalakan, garisnya tidak terlihat."
 
-“Berarti penulis catatan bukan saksi pertama.”
+LEAX sedikit mengubah posisi duduknya. "Bapak sendiri pernah nyoba?"
 
-“Benar,” jawab Raka.
+"Pernah melihat dari bordes. Saya tidak melihat apa-apa yang bisa saya pastikan sebagai garis. Saya tidak menyalakan lampu tambahan karena Aini sudah meminta begitu."
 
-“Dan kita selama ini mengejar orang yang memegang pulpen.”
+"Apakah dia bilang garisnya muncul saat lampu mati?"
 
-LEAX mengangguk.
+"Tidak. Lampu utama masih menyala. Yang dimaksud lampu tambahan itu lampu portabel yang biasa dibawa petugas untuk memeriksa sudut gelap."
 
-“Sekarang kita tahu ada orang lain sebelum dia.”
+Rina mencatat dengan hati-hati. Instruksi itu bukan larangan mematikan semua penerangan. Itu permintaan agar lampu portabel tidak dipakai sebelum pengamatan dari bordes. Bedanya kecil, tapi bedanya penting — seperti kebanyakan hal dalam investigasi ini, menyebalkannya.
 
-Rina menandai perubahan status dalam kronologi.
+Sabit itu mengangguk. "Jadi bukan gelap total. Cuma jangan nambah cahaya."
 
-**CONFIRMED:** Raka Kurniawan menulis catatan serah-terima berdasarkan informasi lisan dari seorang petugas kebersihan malam bernama Aini.
+"Betul," kata LEAX.
 
-**WITNESS ACCOUNT:** Raka tidak melihat garis itu sendiri. Ia mengingat bahwa instruksi untuk tidak menandainya sebagai noda berasal dari Aini.
+"Gue hampir aja nyimpulin mereka harus lihat dalam kegelapan."
 
-**UNVERIFIED:** identitas lengkap Aini, lokasi pengamatan, dan apa yang sebenarnya dilihatnya.
+"Makanya jangan nyimpulin dulu."
 
----
+Raka menambahkan satu detail. "Aini bilang jangan turun karena dari bawah orang akan mencari sesuatu yang berbeda. Saya tidak tahu maksudnya."
 
-## 3. Kalimat yang tidak ditulis
+"Dia menjelaskan apa yang berbeda?" tanya Rina.
 
-Rina menunjukkan foto kartu rute pribadi milik S. Wicaksono.
+"Tidak."
 
-“Pak Wicaksono mengingat instruksi untuk melihat dari atas dan tidak turun mengejar garis. Apakah itu juga berasal dari Aini?”
+Sabit itu menatap LEAX. "Kalimat itu terdengar kayak orang yang udah nyoba."
 
-Raka membaca tulisan tersebut cukup lama.
+"Bisa jadi. Tapi kita belum tahu."
 
-“Sepertinya iya. Saya ingat Aini meminta agar orang tidak menyalakan lampu tambahan sebelum melihat dari bordes.”
-
-“Kenapa?”
-
-“Saya tidak tahu. Dia tidak menjelaskan panjang lebar. Katanya, kalau lampu tambahan dinyalakan, garisnya tidak terlihat.”
-
-LEAX sedikit mengubah posisi duduk.
-
-“Bapak sendiri pernah mencoba?”
-
-“Pernah melihat dari bordes. Saya tidak melihat apa-apa yang bisa saya pastikan sebagai garis. Saya tidak menyalakan lampu tambahan karena Aini sudah meminta begitu.”
-
-“Apakah dia bilang garisnya muncul saat lampu mati?”
-
-“Tidak. Lampu utama masih menyala. Yang dimaksud lampu tambahan itu lampu portabel yang biasa dibawa petugas untuk memeriksa sudut gelap.”
-
-Rina mencatat dengan hati-hati.
-
-Instruksi tersebut bukan larangan mematikan semua penerangan. Itu permintaan agar lampu portabel tidak digunakan sebelum pengamatan dari bordes.
-
-Sabit mengangguk.
-
-“Jadi bukan gelap total. Cuma jangan menambah cahaya.”
-
-“Betul,” kata LEAX.
-
-“Gue hampir saja menyimpulkan mereka harus melihat dalam kegelapan.”
-
-“Makanya jangan menyimpulkan dulu.”
-
-Raka menambahkan satu detail.
-
-“Aini bilang jangan turun karena dari bawah orang akan mencari sesuatu yang berbeda. Saya tidak tahu maksudnya.”
-
-“Dia menjelaskan apa yang berbeda?” tanya Rina.
-
-“Tidak.”
-
-Sabit menatap LEAX.
-
-“Kalimat itu terdengar seperti orang yang sudah mencoba.”
-
-“Bisa jadi. Tapi kita belum tahu.”
-
----
-
-## 4. Jadwal yang menyisakan satu nama
-
-Pengelola fasilitas membantu mencocokkan jadwal petugas kebersihan malam pada tanggal tersebut. Mereka menggunakan daftar penugasan dan catatan operasional yang masih disimpan secara resmi.
+Pengelola fasilitas membantu mencocokkan jadwal petugas kebersihan malam pada tanggal tersebut, memakai daftar penugasan dan catatan operasional yang masih disimpan secara resmi.
 
 Hasilnya menyisakan satu nama yang cocok dengan area dan waktu kerja:
 
 **Nur Aini.**
 
-Nama lengkap itu tercatat pada jadwal kebersihan malam. Tidak ada alamat pribadi atau informasi non-operasional yang diperlukan. Pengelola fasilitas bersedia meneruskan permintaan wawancara melalui jalur resmi.
+Nama lengkap itu tercatat pada jadwal kebersihan malam. Tidak ada alamat pribadi atau informasi non-operasional yang diperlukan — dan memang tidak akan mereka cari. Pengelola fasilitas bersedia meneruskan permintaan wawancara lewat jalur resmi.
 
-Rina menghubungi Aini dan menjelaskan tujuan pemeriksaan. Aini tidak langsung menerima.
+Rina menghubungi Aini dan menjelaskan tujuan pemeriksaan. Aini tidak langsung menerima. Ia meminta waktu untuk membaca ringkasan catatan lama terlebih dahulu.
 
-Ia meminta waktu untuk membaca ringkasan catatan lama terlebih dahulu.
+"Wajar," kata Rina setelah panggilan berakhir. "Dia tidak punya kewajiban untuk langsung mengingat sesuatu yang sudah lama."
 
-“Wajar,” kata Rina setelah panggilan berakhir. “Dia tidak punya kewajiban untuk langsung mengingat sesuatu yang sudah lama.”
+Sabit itu melayang di dekat layar. "Kalau dia nolak?"
 
-Sabit melayang di dekat layar.
+"Kita hormati."
 
-“Kalau dia menolak?”
+"Kalau dia lupa?"
 
-“Kita hormati.”
+"Kita catat dia lupa."
 
-“Kalau dia lupa?”
+"Kalau dia ingat tapi nggak mau cerita?"
 
-“Kita catat bahwa dia lupa.”
+"Kita nggak maksa."
 
-“Kalau dia ingat tapi tidak mau cerita?”
+Sabit itu memiringkan gagangnya. "Lu ternyata punya banyak jawaban buat pertanyaan yang belum gue tanyakan."
 
-“Kita tidak memaksanya.”
+"Karena gue udah tahu arah pertanyaan lu."
 
-Sabit memiringkan gagang.
-
-“Lu ternyata punya banyak jawaban untuk pertanyaan yang belum gue tanyakan.”
-
-“Karena gue sudah tahu arah pertanyaan lu.”
-
-“Menyeramkan. Kita sudah terlalu lama bersama.”
-
----
-
-## 5. Satu pesan, satu perubahan
+"Menyeramkan. Kita udah terlalu lama bareng."
 
 Sebelum mereka menutup berkas, pesan anonim masuk.
 
-**“Raka tidak pernah melihatnya.”**
+**"Raka tidak pernah melihatnya."**
 
 LEAX menatap layar.
 
-Sabit mendekat.
-
-“Benar. Baru saja kita dengar sendiri.”
+Sabit itu mendekat. "Benar. Baru aja kita dengar sendiri."
 
 Pesan kedua muncul.
 
-**“Aini bukan orang pertama yang memberi instruksi itu.”**
+**"Aini bukan orang pertama yang memberi instruksi itu."**
 
-Rina yang masih terhubung melalui panggilan langsung terdiam.
+Rina, yang masih terhubung lewat panggilan, langsung terdiam.
 
 LEAX membaca pesan itu sekali lagi.
 
-Mereka belum mewawancarai Aini. Mereka belum mengirim ringkasan hasil wawancara Raka ke luar tim terbatas. Namun, pengirim anonim sudah mengantisipasi langkah berikutnya dan menyatakan bahwa Aini pun bukan sumber awal instruksi.
+Mereka belum mewawancarai Aini. Mereka belum mengirim ringkasan hasil wawancara Raka ke luar tim terbatas. Tapi pengirim anonim itu sudah mengantisipasi langkah berikutnya, dan menyatakan Aini pun bukan sumber awal instruksi.
 
-“Berarti ada orang sebelum Aini,” kata Rina.
+"Berarti ada orang sebelum Aini," kata Rina.
 
-“Bisa jadi,” jawab LEAX. “Atau instruksi itu sudah beredar sebelum dia bekerja di sana.”
+"Bisa jadi," jawab LEAX. "Atau instruksi itu udah beredar sebelum dia kerja di sana."
 
-Sabit berputar.
+Sabit itu berputar. "Jadi kita bukan nyari orang pertama yang lihat garis?"
 
-“Jadi kita bukan mencari orang pertama yang melihat garis?”
+"Kita nyari dari mana instruksi itu berasal."
 
-“Kita mencari dari mana instruksi itu berasal.”
+"Dan garisnya?"
 
-“Dan garisnya?”
-
-“Masih penting. Tapi sekarang kita tahu ada aturan pengamatan yang diwariskan.”
+"Masih penting. Tapi sekarang kita tahu ada aturan pengamatan yang diwariskan."
 
 LEAX membuka ulang foto kartu rute.
 
 **Lihat dari atas. Jangan turun untuk mengejar garis.**
 
-Ia menambahkan satu baris ke kronologi:
+Ia menambahkan satu baris ke kronologi: Aini menerima atau meneruskan instruksi yang sudah ada sebelum catatan Raka. Sumber awalnya belum diketahui.
 
-**NEW LEAD —** Aini menerima atau meneruskan instruksi yang sudah ada sebelum catatan Raka. Sumber awal instruksi belum diketahui.
+Sabit itu menatap tulisan itu. "Gue mulai curiga ini bukan sekadar orang salah lihat."
 
-Sabit menatap tulisan itu.
+LEAX menutup dokumen. "Curiga boleh. Kesimpulan jangan."
 
-“Gue mulai curiga ini bukan sekadar orang salah lihat.”
+"Kalau begitu, kapan kita bisa nyimpulin?"
 
-LEAX menutup dokumen.
+"Kalau bukti cukup."
 
-“Curiga boleh. Kesimpulan jangan.”
+Sabit itu menghela napas. "Gue lebih suka sistem pity."
 
-“Kalau begitu, kapan kita bisa menyimpulkan?”
+"Investigasi bukan gacha."
 
-“Kalau bukti cukup.”
+"Harusnya."
 
-Sabit menghela napas.
+Malam semakin larut. LEAX akhirnya membuka game yang sejak tadi tertunda. Sabit itu ikut menonton dari samping, seperti penonton yang tidak membayar tiket tapi punya banyak komentar.
 
-“Gue lebih suka sistem pity.”
+"Lu mau lanjut quest atau daily dulu?" tanya sabit itu.
 
-“Investigasi bukan gacha.”
+"Daily."
 
-“Harusnya.”
+"Prioritas yang benar."
 
----
+"Besok kita mungkin ketemu Aini."
 
-## 6. Waktu istirahat yang tertunda
+"Kalau dia cerita, kita dapat petunjuk baru."
 
-Malam semakin larut. LEAX akhirnya membuka game yang sejak tadi tertunda. Sabit ikut menonton dari samping.
+"Kalau nggak, kita tetap hormati keputusannya."
 
-“Lu mau lanjut quest atau daily dulu?” tanya sabit.
+Sabit itu diam beberapa detik. "Gue tahu."
 
-“Daily.”
+Layar menampilkan notifikasi pembaruan. LEAX membacanya, lalu menghela napas. "Update lagi."
 
-“Prioritas yang benar.”
+Sabit itu langsung tegak. "Berapa giga?"
 
-“Besok kita mungkin ketemu Aini.”
+"Belum tahu."
 
-“Kalau dia cerita, kita dapat petunjuk baru.”
+"Jangan bilang kita harus hapus game lain."
 
-“Kalau tidak, kita tetap menghormati keputusannya.”
+LEAX menatapnya. "Jangan mulai."
 
-Sabit diam beberapa detik.
-
-“Gue tahu.”
-
-Layar menampilkan notifikasi pembaruan. LEAX membacanya, lalu menghela napas.
-
-“Update lagi.”
-
-Sabit langsung tegak.
-
-“Berapa giga?”
-
-“Belum tahu.”
-
-“Jangan bilang kita harus menghapus game lain.”
-
-LEAX menatapnya.
-
-“Jangan mulai.”
-
-“Gue cuma mengingatkan. Dunia boleh punya dungeon, monster, dan garis misterius. Tapi storage penuh adalah ancaman nyata.”
+"Gue cuma ngingetin. Dunia boleh punya dungeon, monster, dan garis misterius. Tapi storage penuh adalah ancaman nyata."
 
 LEAX tertawa.
 
-Untuk beberapa menit, tidak ada buku serah-terima, catatan patroli, atau pesan anonim.
+Untuk beberapa menit, tidak ada buku serah-terima, catatan patroli, atau pesan anonim. Hanya dua makhluk yang berdebat soal ruang penyimpanan, yang entah kenapa terasa jauh lebih manusiawi daripada semua dokumen yang mereka baca hari ini.
 
-Hanya dua makhluk yang berdebat tentang ruang penyimpanan.
-
-Namun, sebelum LEAX benar-benar berhenti bekerja, ia menyimpan satu catatan terakhir:
+Tapi sebelum LEAX benar-benar berhenti bekerja, ia menyimpan satu catatan terakhir:
 
 **Raka menulis. Aini menyampaikan. Sumber instruksi masih lebih awal dari keduanya.**
 
-Misteri itu kini memiliki urutan manusia yang lebih jelas.
+Misteri itu kini punya urutan manusia yang lebih jelas.
 
 Dan urutannya belum mencapai awal.
 
----
-
-**Akhir Chapter 33**
-
-*Jadwal resmi memastikan catatan serah-terima ditulis oleh Raka Kurniawan. Dalam wawancara, Raka mengungkap bahwa ia tidak melihat garis tersebut; ia hanya menuliskan informasi yang disampaikan petugas kebersihan malam bernama Nur Aini. Raka juga mengingat bahwa Aini meminta agar lampu portabel tidak dinyalakan sebelum pengamatan dari bordes. Jadwal kerja menguatkan identitas Aini, tetapi wawancara dengannya belum berlangsung. Pengirim anonim menyatakan bahwa Aini bukan orang pertama yang memberi instruksi tersebut. Sumber awal aturan pengamatan masih belum diketahui.*
+**Bersambung.**

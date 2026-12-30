@@ -1,281 +1,191 @@
 # Chapter 36 — The Relay at the Service Desk
 
-**Status: DRAFT / PROPOSAL.** Bab lanjutan Act II. Wawancara Bima, konfigurasi meja teknisi, dan catatan gangguan dalam bab ini merupakan rancangan cerita. Tidak ada satu pun temuan yang dengan sendirinya mengidentifikasi suara di radio.
-
----
-
-## 1. Teknisi bukan penyiar
-
 Bima Santoso datang dengan satu tas perkakas kecil dan ekspresi orang yang sudah terlalu sering diminta menjelaskan perangkat lama.
 
-“Jadi kalian mau tanya soal radio?” katanya.
+"Jadi kalian mau tanya soal radio?" katanya.
 
-“Dan meja teknisi,” jawab Rina.
+"Dan meja teknisi," jawab Rina.
 
-“Kalau soal radio, saya bisa jelaskan. Kalau soal ingatan kejadian dua tahun lalu, mungkin tidak banyak.”
+"Kalau soal radio, saya bisa jelaskan. Kalau soal ingatan kejadian dua tahun lalu, mungkin tidak banyak."
 
-Sabit melayang di samping LEAX.
+Sabit itu melayang di samping LEAX. "Bagus. Kami juga nggak punya ekspektasi berlebihan."
 
-“Bagus. Kami juga tidak punya ekspektasi berlebihan.”
+LEAX meliriknya. "Lu bisa jangan jadi pembuka wawancara?"
 
-LEAX meliriknya.
+"Gue bantu cairin suasana."
 
-“Lu bisa jangan jadi pembuka wawancara?”
-
-“Gue membantu mencairkan suasana.”
-
-“Lu bikin suasana bingung.”
+"Lu bikin suasana bingung."
 
 Bima tersenyum tipis.
 
-Rina menjelaskan bahwa mereka sedang menelusuri komunikasi kanal tiga pada malam ketika Nur Aini menerima instruksi tentang garis di koridor servis. Bima diminta menjelaskan fungsi meja teknisi, bukan diminta menebak siapa yang berbicara.
+Rina menjelaskan mereka sedang menelusuri komunikasi kanal tiga pada malam ketika Nur Aini menerima instruksi tentang garis di koridor servis. Bima diminta menjelaskan fungsi meja teknisi, bukan diminta menebak siapa yang berbicara.
 
-“Meja itu bukan pusat siaran,” kata Bima. “Kami menangani sambungan yang bermasalah. Kalau radio dari area tertentu tidak tembus ke pos, kami bisa bantu meneruskan.”
+"Meja itu bukan pusat siaran," kata Bima. "Kami menangani sambungan yang bermasalah. Kalau radio dari area tertentu tidak tembus ke pos, kami bisa bantu meneruskan."
 
-“Apakah teknisi bisa berbicara langsung ke perangkat petugas?” tanya LEAX.
+"Teknisi bisa bicara langsung ke perangkat petugas?" tanya LEAX.
 
-“Bisa, kalau menggunakan perangkat radio yang terdaftar. Tapi itu berbeda dengan meneruskan komunikasi dari orang lain.”
+"Bisa, kalau menggunakan perangkat radio yang terdaftar. Tapi itu berbeda dengan meneruskan komunikasi dari orang lain."
 
-“Apakah meja bisa menyamarkan asal pesan?”
+"Meja bisa nyamarin asal pesan?"
 
-Bima berpikir sejenak.
+Bima berpikir sejenak. "Bukan menyamarkan. Tetapi kalau sambungan diteruskan, orang yang menerima bisa mendengar suara dari jalur perantara tanpa tahu perangkat awalnya. Tergantung konfigurasi dan cara sambungannya."
 
-“Bukan menyamarkan. Tetapi kalau sambungan diteruskan, orang yang menerima bisa mendengar suara dari jalur perantara tanpa tahu perangkat awalnya. Tergantung konfigurasi dan cara sambungannya.”
+Rina mencatat. Jadi, menurut teknisi yang memang menjaga meja itu: meja teknisi bisa meneruskan komunikasi dari jalur lain, dan penerima belum tentu bisa mengidentifikasi perangkat asal hanya dari suara yang diterima.
 
-Rina mencatat.
+Sabit itu mengangguk. "Jadi meja itu semacam kurir."
 
-**CONFIRMED BY TECHNICIAN INTERVIEW:** meja teknisi dapat meneruskan komunikasi dari jalur lain. Penerima belum tentu dapat mengidentifikasi perangkat asal hanya dari suara yang diterima.
+"Kurang lebih," kata Bima.
 
-Sabit mengangguk.
+"Kurir yang nggak tahu isi paket?"
 
-“Jadi meja itu semacam kurir.”
+"Kalau hanya meneruskan sambungan, bisa begitu."
 
-“Kurang lebih,” kata Bima.
+Sabit itu menoleh ke LEAX. "Gue suka pekerjaan yang nggak perlu tahu isi paket."
 
-“Kurir yang tidak tahu isi paket?”
+"Lu bahkan sering nggak tahu isi kulkas."
 
-“Kalau hanya meneruskan sambungan, bisa begitu.”
+"Itu karena isinya berubah."
 
-Sabit menoleh ke LEAX.
+Bima meminta izin memeriksa salinan catatan teknis yang sudah disimpan pengelola. Ia mengenali format lembar tersebut.
 
-“Gue suka pekerjaan yang tidak perlu tahu isi paket.”
+Pada tanggal kejadian, ada catatan singkat mengenai gangguan komunikasi kanal tiga. Salah satu baris menyebut **jalur servis S-2** sebagai titik sambungan yang perlu diperiksa.
 
-“Lu bahkan sering tidak tahu isi kulkas.”
+"Ini apa?" tanya Rina.
 
-“Itu karena isinya berubah.”
+"Label jalur komunikasi di area tangga servis. S-2 adalah titik sambungan kabel atau perangkat panggil di area itu. Bukan nama orang."
 
----
+LEAX memperhatikan waktu yang tercatat. "S-2 yang hubungin suara ke radio Aini?"
 
-## 2. Catatan gangguan yang tidak lengkap
+"Tidak bisa dipastikan dari lembar ini. Catatannya hanya menyebut jalur itu diperiksa. Tidak ada rekaman percakapan atau nomor perangkat asal."
 
-Bima meminta izin memeriksa salinan catatan teknis yang telah disimpan pengelola. Ia mengenali format lembar tersebut.
+"S-2 masih ada?"
 
-Pada tanggal kejadian, terdapat catatan singkat mengenai gangguan komunikasi kanal tiga. Salah satu baris menyebut **jalur servis S-2** sebagai titik sambungan yang perlu diperiksa.
+"Perangkatnya sudah diganti saat renovasi. Label lama mungkin masih ada di dokumen pemeliharaan."
 
-“Ini apa?” tanya Rina.
+Sabit itu mengangkat gagangnya. "Jadi ada titik sambungan di dekat tangga yang sama."
 
-“Label jalur komunikasi di area tangga servis. S-2 adalah titik sambungan kabel atau perangkat panggil di area itu. Bukan nama orang.”
+"Dekat area tangga servis," koreksi Bima. "Saya tidak bisa memastikan posisi fisiknya sama dengan tempat Aini melihat garis."
 
-LEAX memperhatikan waktu yang tercatat.
+Rina menambahkan batas itu ke catatan. Catatan teknis malam itu memang menyebut jalur servis S-2 sebagai titik yang diperiksa. Apakah S-2 terlibat dalam komunikasi yang diterima Aini, belum terbukti. Perangkat atau orang yang menjadi sumber panggilan lewat jalur itu, belum diketahui.
 
-“Apakah S-2 yang menghubungkan suara ke radio Aini?”
+Bima menggambar alur sederhana pada kertas. Perangkat lapangan bisa berkomunikasi lewat jaringan radio. Kalau sambungan bermasalah, meja teknisi bisa menerima laporan, memeriksa jalur, lalu meneruskan komunikasi ke pos atau kanal yang sesuai.
 
-“Tidak bisa dipastikan dari lembar ini. Catatannya hanya menyebut jalur itu diperiksa. Tidak ada rekaman percakapan atau nomor perangkat asal.”
+"Jadi teknisi bisa dengar komunikasi yang lewat?" tanya LEAX.
 
-“Apakah S-2 masih ada?”
+"Dalam kondisi tertentu, ya. Tetapi bukan berarti semua komunikasi otomatis direkam."
 
-“Perangkatnya sudah diganti saat renovasi. Label lama mungkin masih ada di dokumen pemeliharaan.”
+"Ada log siapa yang nekan tombol bicara?"
 
-Sabit mengangkat gagangnya.
+"Perangkat lama tidak menyimpan informasi sedetail itu. Ada catatan gangguan dan penugasan, bukan rekaman aktivitas tiap perangkat."
 
-“Jadi ada titik sambungan di dekat tangga yang sama.”
+"Kalau ada panggilan masuk dari S-2?"
 
-“Dekat area tangga servis,” koreksi Bima. “Saya tidak bisa memastikan posisi fisiknya sama dengan tempat Aini melihat garis.”
+"Meja bisa menerima atau meneruskannya, tergantung sambungan dan konfigurasi saat itu."
 
-Rina menambahkan batas tersebut ke catatan.
+Rina melihat kembali catatan. "Bapak ingat menerima panggilan dari S-2?"
 
-**CONFIRMED:** catatan teknis malam itu menyebut jalur servis S-2 sebagai titik yang diperiksa.
+Bima menggeleng. "Saya tidak ingat. Dan catatan ini tidak menyebut nama operator yang memeriksanya."
 
-**UNVERIFIED:** apakah S-2 terlibat dalam komunikasi yang diterima Aini.
+Sabit itu berputar. "Kalau begitu kita belum bisa bilang Bima yang nerima."
 
-**UNKNOWN:** perangkat atau orang yang menjadi sumber panggilan melalui jalur tersebut.
+"Betul," kata LEAX.
 
----
+"Belum bisa bilang Bima yang ngirim."
 
-## 3. Apa yang dilakukan meja teknisi?
+"Betul."
 
-Bima menggambar alur sederhana pada kertas.
+"Belum bisa bilang S-2 sumber suaranya."
 
-Perangkat lapangan dapat berkomunikasi melalui jaringan radio. Jika sambungan bermasalah, meja teknisi dapat menerima laporan, memeriksa jalur, lalu meneruskan komunikasi ke pos atau kanal yang sesuai.
+"Betul."
 
-“Jadi teknisi bisa mendengar komunikasi yang lewat?” tanya LEAX.
+Sabit itu berhenti. "Gue mulai paham kenapa investigasi lama."
 
-“Dalam kondisi tertentu, ya. Tetapi bukan berarti semua komunikasi otomatis direkam.”
+Bima memperhatikan kode S-2 lebih lama. "Sebentar. Ini bukan format nomor ekstensi telepon."
 
-“Apakah ada log siapa yang menekan tombol bicara?”
+Rina menoleh. "Lalu?"
 
-“Perangkat lama tidak menyimpan informasi sedetail itu. Ada catatan gangguan dan penugasan, bukan rekaman aktivitas tiap perangkat.”
+"Ini label jalur servis. Biasanya dipakai untuk menandai titik sambungan atau panel komunikasi di area operasional. Kalau kalian ingin tahu perangkat apa yang terhubung ke S-2 pada malam itu, kalian perlu daftar pemetaan jalur, bukan daftar ekstensi."
 
-“Kalau ada panggilan masuk dari S-2?”
+"Daftar pemetaan itu masih ada?" tanya LEAX.
 
-“Meja bisa menerima atau meneruskannya, tergantung sambungan dan konfigurasi saat itu.”
+"Seharusnya ada salinan di arsip pemeliharaan. Tapi saya tidak tahu apakah versi tanggal tersebut masih disimpan."
 
-Rina melihat kembali catatan.
+Rina meminta pengelola fasilitas memeriksa arsip yang sesuai. Mereka tidak akan membongkar panel atau mencoba mengaktifkan perangkat lama tanpa izin dan pemeriksaan keselamatan — kalimat yang membuat sabit itu terlihat sangat kecewa.
 
-“Bapak ingat menerima panggilan dari S-2?”
+Bima menyetujui pendekatan itu. "Kalau perangkat sudah diganti, jangan coba sambungkan langsung. Diagram lama belum tentu sesuai kondisi sekarang."
 
-Bima menggeleng.
+Sabit itu berbisik. "Dia baru aja mencegah kita melakukan side quest berbahaya."
 
-“Saya tidak ingat. Dan catatan ini tidak menyebut nama operator yang memeriksanya.”
+"Bagus," kata LEAX.
 
-Sabit berputar.
+"Padahal gue udah bayangin kita buka panel rahasia."
 
-“Kalau begitu kita belum bisa bilang Bima yang menerima.”
+"Lu kebanyakan main game."
 
-“Betul,” kata LEAX.
-
-“Belum bisa bilang Bima yang mengirim.”
-
-“Betul.”
-
-“Belum bisa bilang S-2 sumber suaranya.”
-
-“Betul.”
-
-Sabit berhenti.
-
-“Gue mulai paham kenapa investigasi lama.”
-
----
-
-## 4. Bukan nomor ekstensi biasa
-
-Bima memperhatikan kode S-2 lebih lama.
-
-“Sebentar. Ini bukan format nomor ekstensi telepon.”
-
-Rina menoleh.
-
-“Lalu?”
-
-“Ini label jalur servis. Biasanya dipakai untuk menandai titik sambungan atau panel komunikasi di area operasional. Kalau kalian ingin tahu perangkat apa yang terhubung ke S-2 pada malam itu, kalian perlu daftar pemetaan jalur, bukan daftar ekstensi.”
-
-“Daftar pemetaan itu masih ada?” tanya LEAX.
-
-“Seharusnya ada salinan di arsip pemeliharaan. Tapi saya tidak tahu apakah versi tanggal tersebut masih disimpan.”
-
-Rina meminta pengelola fasilitas memeriksa arsip yang sesuai. Mereka tidak akan membongkar panel atau mencoba mengaktifkan perangkat lama tanpa izin dan pemeriksaan keselamatan.
-
-Bima menyetujui pendekatan itu.
-
-“Kalau perangkat sudah diganti, jangan coba sambungkan langsung. Diagram lama belum tentu sesuai kondisi sekarang.”
-
-Sabit berbisik.
-
-“Dia baru saja mencegah kita melakukan side quest berbahaya.”
-
-“Bagus,” kata LEAX.
-
-“Padahal gue sudah membayangkan kita membuka panel rahasia.”
-
-“Lu kebanyakan main game.”
-
-“Dan lu terlalu sedikit menghargai eksplorasi.”
-
----
-
-## 5. Satu dokumen yang tidak ikut pindah
+"Dan lu terlalu sedikit menghargai eksplorasi."
 
 Pengelola menemukan daftar pemetaan jalur dalam arsip pemeliharaan. Dokumen itu bukan rekaman komunikasi. Isinya hanya daftar kode, lokasi panel, dan tujuan sambungan pada periode tertentu.
 
-Baris S-2 menunjukkan bahwa jalur tersebut terhubung ke **panel panggil servis di landing tangga**, lalu menuju meja teknisi internal jika sambungan dialihkan.
+Baris S-2 menunjukkan jalur tersebut terhubung ke **panel panggil servis di landing tangga**, lalu menuju meja teknisi internal kalau sambungan dialihkan.
 
-Rina membandingkan keterangan itu dengan ingatan Aini.
+Rina membandingkan keterangan itu dengan ingatan Aini. "Dia melihat garis dari bordes."
 
-“Dia melihat garis dari bordes,” katanya.
+"Dan nerima instruksi lewat radio," jawab LEAX. "Tapi belum tentu suara itu berasal dari panel panggil."
 
-“Dan menerima instruksi lewat radio,” jawab LEAX. “Tapi belum tentu suara itu berasal dari panel panggil.”
+Bima memeriksa salinan dokumen. "Benar. Panel itu bisa menjadi salah satu titik masuk komunikasi. Tapi untuk tahu apakah dipakai malam itu, kita perlu log sambungan yang lebih rinci. Dokumen ini hanya menunjukkan pemetaan jalur."
 
-Bima memeriksa salinan dokumen.
-
-“Benar. Panel itu bisa menjadi salah satu titik masuk komunikasi. Tapi untuk tahu apakah dipakai malam itu, kita perlu log sambungan yang lebih rinci. Dokumen ini hanya menunjukkan pemetaan jalur.”
-
-Ada catatan kecil di bagian bawah halaman: **pemetaan lama berlaku sampai penggantian panel tahap dua**.
-
-Tidak ada tanggal penggantian pada salinan tersebut.
+Ada catatan kecil di bagian bawah halaman: **pemetaan lama berlaku sampai penggantian panel tahap dua**. Tidak ada tanggal penggantian pada salinan tersebut.
 
 Rina menambahkan permintaan arsip lanjutan, kali ini khusus dokumen perubahan panel dan daftar pekerjaan pemeliharaan.
 
-Sabit memandang LEAX.
+Sabit itu memandang LEAX. "Jadi kita punya panel di landing."
 
-“Jadi kita punya panel di landing.”
+"Punya petunjuk jalur S-2 terhubung ke panel panggil di landing."
 
-“Punya petunjuk bahwa jalur S-2 terhubung ke panel panggil di landing.”
+"Lu benar-benar nggak mau mempersingkat kalimat."
 
-“Lu benar-benar tidak mau mempersingkat kalimat.”
-
-“Tidak kalau maknanya berubah.”
-
----
-
-## 6. Pesan anonim mengoreksi arah
+"Nggak kalau maknanya berubah."
 
 Pesan masuk beberapa menit setelah mereka menerima pemetaan jalur.
 
-**“S-2 bukan tempat suara itu berasal.”**
+**"S-2 bukan tempat suara itu berasal."**
 
 LEAX membacanya.
 
-Sabit mendekat.
-
-“Wah. Cepat sekali.”
+Sabit itu mendekat. "Wah. Cepat sekali."
 
 Pesan kedua menyusul.
 
-**“S-2 hanya titik tempat panggilan masuk ke jaringan.”**
+**"S-2 hanya titik tempat panggilan masuk ke jaringan."**
 
-Rina membaca pesan itu melalui layar bersama.
+Rina membaca pesan itu lewat layar bersama. "Kalau informasi ini benar, panel panggil bukan sumber awal."
 
-“Kalau informasi ini benar, panel panggil bukan sumber awal.”
+"Belum tentu benar," kata LEAX. "Tapi cocok sama fungsi jalur yang dijelasin Bima."
 
-“Belum tentu benar,” kata LEAX. “Tapi cocok dengan fungsi jalur yang dijelaskan Bima.”
+Sabit itu mengayunkan tubuhnya. "Jadi siapa pun yang bicara mungkin pakai titik lain, lalu panggilannya masuk lewat S-2."
 
-Sabit mengayunkan tubuhnya.
+"Atau komunikasi diteruskan lewat jalur lain. Kita belum tahu."
 
-“Jadi siapa pun yang bicara mungkin menggunakan titik lain, lalu panggilannya masuk lewat S-2.”
-
-“Atau komunikasi diteruskan melalui jalur lain. Kita belum tahu.”
-
-Rina menutup dokumen.
-
-“Berarti langkah berikutnya mencari pemetaan perangkat yang terhubung sebelum S-2.”
+Rina menutup dokumen. "Berarti langkah berikutnya mencari pemetaan perangkat yang terhubung sebelum S-2."
 
 LEAX mengangguk.
 
-Mereka akhirnya memiliki satu perbedaan yang penting: **titik masuk ke jaringan bukan otomatis titik asal pesan**.
+Mereka akhirnya punya satu perbedaan yang penting: **titik masuk ke jaringan bukan otomatis titik asal pesan**.
 
 Bima bukan sumber suara hanya karena ia menjaga meja teknisi. S-2 juga bukan sumber suara hanya karena jalurnya muncul dalam catatan.
 
-Sabit menatap layar yang mulai gelap.
+Sabit itu menatap layar yang mulai gelap. "Gue mau mengajukan satu teori."
 
-“Gue mau mengajukan satu teori.”
+"Apa?"
 
-“Apa?”
+"Suara itu berasal dari seseorang yang nggak mau namanya masuk laporan."
 
-“Suara itu berasal dari seseorang yang tidak mau namanya masuk laporan.”
+LEAX berdiri. "Itu bukan teori. Itu cuma deskripsi orang anonim."
 
-LEAX berdiri.
+"Yah. Gue harus belajar bikin teori."
 
-“Itu bukan teori. Itu cuma deskripsi orang anonim.”
+"Mulai dengan bukti."
 
-“Yah. Gue harus belajar bikin teori.”
+"Besok."
 
-“Mulai dengan bukti.”
-
-“Besok.”
-
----
-
-**Akhir Chapter 36**
-
-*Wawancara Bima Santoso menjelaskan bahwa meja teknisi dapat meneruskan komunikasi dari jalur lain, tanpa selalu menyimpan identitas perangkat asal. Catatan teknis malam kejadian menyebut jalur servis S-2 sebagai titik yang diperiksa. Pemetaan pemeliharaan menunjukkan S-2 terhubung ke panel panggil servis di landing tangga dan dapat menuju meja teknisi ketika sambungan dialihkan. Dokumen tersebut tidak membuktikan bahwa pesan yang didengar Aini melewati S-2, apalagi bahwa panel itu merupakan sumber suara. Pengirim anonim menegaskan bahwa S-2 hanya titik masuk panggilan ke jaringan. Daftar perangkat atau jalur asal sebelum S-2 belum ditemukan.*
+**Bersambung.**
