@@ -1,7 +1,7 @@
 # Story Bible — PREQUEL LEAX
 
 **Versi:** 0.2 | **Status:** fondasi kerja; belum mengesahkan canon baru  
-**Judul kerja:** *The Last Human Era* (PROPOSAL)
+**Judul resmi:** *The Last Human Era* (disahkan pemilik pada 2026-12-30)
 
 ## Identitas
 Prekuel ini mengembangkan kisah LEAX di Bumi modern, ketika dungeon misterius muncul dan mengubah kehidupan manusia. Cerita harus berdiri sebagai kisah utuh sekaligus memperkaya *The Dancing Demon*, tanpa mengunci misteri seri utama yang masih terbuka.
