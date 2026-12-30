@@ -1,6 +1,4 @@
-## Chapter 57 — The Quiet Between Thresholds
-
-**Status: DRAFT / PROPOSAL**
+# Chapter 57 — The Quiet Between Thresholds
 
 Threshold berikutnya datang empat hari kemudian, dan kali ini tidak ada yang berpura-pura itu kejadian kecil.
 
@@ -190,14 +188,4 @@ Kali ini, LEAX tidak bertanya ia menghitung apa.
 
 Ia hanya berharap, ketika waktunya tiba, jumlahnya cukup.
 
----
-
-## Catatan kontinuitas
-
-- **CONFIRMED (dalam draft ini):** dua Threshold aktif bersamaan di satu lokasi untuk pertama kalinya dalam data mereka; tidak ada korban jiwa. LEAX memakai IMAGINATION untuk membuat jalur penyelamatan yang bertahan lebih lama dari biasanya.
-- **OBSERVED:** Echo memperingatkan soal Threshold kedua sebelum alarm berbunyi, menghitung jalan keluar, dan secara terbuka mengakui dirinya takut. Ia meminta LEAX berjanji akan lari tanpa bertanya jika Echo menyuruhnya.
-- **OBSERVED:** pola dari bab sebelumnya berlanjut — Threshold makin sering, makin besar, dan kini bisa muncul lebih dari satu.
-- **BELUM DIKETAHUI:** apa yang sebenarnya ditakuti Echo, bagaimana ia merasakan Threshold berikutnya, apakah kekuatan LEAX benar-benar bertambah, dan ke mana pola ini menuju.
-- **PENTING:** bab ini tidak mengonfirmasi loop, akumulasi kekuatan, mekanisme kehancuran, entitas, atau asal kekuatan. Petunjuk soal pengetahuan Echo tetap samar dan bisa dibaca sebagai intuisi, pengalaman, atau hal lain.
-- **Untuk publikasi DUNGEON FILES:** dokumentasi diunggah dengan label OBSERVED/THEORY/UNVERIFIED sesuai standar bukti channel; jembatan LEAX tercatat UNVERIFIED secara prosedural.
-- Semua nama, tempat, angka, dan detail teknis baru dalam bab ini tetap **DRAFT / PROPOSAL**.
+**Bersambung.**

@@ -1,6 +1,4 @@
-## Chapter 59 — Not Everyone Came Back
-
-**Status: DRAFT / PROPOSAL**
+# Chapter 59 — Not Everyone Came Back
 
 LEAX memilih lokasi tiga.
 
@@ -14,7 +12,7 @@ Threshold muncul di lantai tiga. Bukan di depan gedung, bukan di jalan — di da
 
 LEAX tiba dan langsung membayangkan tangga.
 
-Tangga itu ada — tangga cahaya yang salah? Tidak. Ia membayangkan tangga biasa, tangga beton yang membosankan dan kokoh, menempel di sisi gedung dari lantai empat sampai ke tanah. Orang-orang mulai turun. Ia membayangkan lantai yang retak menjadi utuh cukup lama untuk dilewati. Ia membayangkan asap menjauh dari jalur keluar. Satu per satu, dua per dua, orang-orang keluar: karyawan dengan laptop masih di pelukan, petugas kebersihan yang menangis sambil tertawa, seorang perempuan yang terus berkata "saya cuma lembur, saya cuma lembur" seperti mantra.
+Tangga itu ada — tangga biasa, tangga beton yang membosankan dan kokoh, menempel di sisi gedung dari lantai empat sampai ke tanah. Orang-orang mulai turun. Ia membayangkan lantai yang retak menjadi utuh cukup lama untuk dilewati. Ia membayangkan asap menjauh dari jalur keluar. Satu per satu, dua per dua, orang-orang keluar: karyawan dengan laptop masih di pelukan, petugas kebersihan yang menangis sambil tertawa, seorang perempuan yang terus berkata "saya cuma lembur, saya cuma lembur" seperti mantra.
 
 "Hitung," kata Echo. "Lu selalu—" Ia berhenti.
 
@@ -138,14 +136,4 @@ Echo melayang ke bahunya, seperti biasa, seperti selalu. "Itu kalimat paling ngg
 
 "Jangan biasain."
 
----
-
-## Catatan kontinuitas
-
-- **CONFIRMED (dari bab-bab sebelumnya):** LEAX adalah awakened keenam dengan kekuatan IMAGINATION; Echo adalah sabit hidupnya dan pengirim anonim CAM-02 yang menolak menjelaskan alasannya.
-- **DRAFT / PROPOSAL:** Threshold yang muncul di dalam gedung perkantoran, pilihan LEAX untuk memprioritaskan lokasi tiga di atas lokasi empat, dan dua puluh satu orang yang berhasil dievakuasi.
-- **DRAFT / PROPOSAL:** Pak Darma, satpam yang naik memastikan tidak ada yang tertinggal, adalah orang pertama yang gagal diselamatkan LEAX; kegagalan ini adalah titik balik nada cerita.
-- **DRAFT / PROPOSAL:** awakened pertama ditemukan pingsan tetapi hidup; lokasi satu dan empat berakhir tanpa korban pada malam yang sama.
-- **BELUM DIKETAHUI:** mengapa IMAGINATION LEAX tidak menurut di dalam gedung itu, apakah kegagalan itu berkaitan dengan Threshold, kelelahan, atau hal lain, dan apa yang sebenarnya Echo tahan untuk tidak katakan.
-- **PENTING:** bab ini tidak mengonfirmasi mekanisme kehancuran, entitas apa pun, asal kekuatan, atau pengetahuan Echo tentang kejadian yang berulang; petunjuk soal kebiasaan LEAX menghitung nama tetap samar dan tidak dikonfirmasi sebagai ingatan loop.
-- Semua nama, lokasi, kode, dan detail teknis baru dalam bab ini tetap **DRAFT / PROPOSAL**.
+**Bersambung.**

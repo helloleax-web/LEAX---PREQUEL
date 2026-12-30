@@ -1,10 +1,8 @@
-## Chapter 55 — The Observer Was Never a Camera
-
-**Status: DRAFT / PROPOSAL**
+# Chapter 55 — The Observer Was Never a Camera
 
 Mereka bicara di apartemen LEAX, pukul sembilan pagi.
 
-Pukul sembilan pagi adalah pengorbanan besar bagi LEAX. Tirai ditutup rapat, lampu dinyalakan, dan LEAX duduk di sofa dengan hoodie menutupi kepala seperti makhluk yang sedang dihukum oleh konsep siang hari.
+Pukul sembilan pagi adalah pengorbanan besar bagi LEAX. Tirai ditutup rapat, lampu dinyalakan, dan ia duduk di sofa dengan hoodie menutupi kepala seperti makhluk yang sedang dihukum oleh konsep siang hari.
 
 Rina datang membawa map, tabel, dan kopi. Sabit melayang di tengah ruangan, tidak menempel di bahu LEAX seperti biasanya.
 
@@ -78,7 +76,7 @@ Ia berhenti.
 
 "Dari sudut yang salah, apa?" desak LEAX.
 
-Sabit diam. Dan kali ini, diamnya bukan diam orang yang keceplosan. Diamnya adalah diam orang yang memutuskan.
+Sabit diam. Dan kali ini diamnya bukan diam orang yang keceplosan. Diamnya adalah diam orang yang memutuskan.
 
 "Gue nggak akan jelasin alasannya," katanya. "Belum. Mungkin nggak akan pernah. Kalau gue jelasin sekarang, lu bakal nyoba benerin sesuatu yang belum rusak, dan itu... itu cara tercepat buat ngerusaknya beneran."
 
@@ -149,16 +147,3 @@ Di suatu tempat di kota itu, sebuah Threshold mungkin sedang terbuka. Di suatu t
 Misteri CAM-02 sudah tertutup.
 
 Misteri yang lebih besar baru saja membuka pintunya — dan kali ini, LEAX tahu persis dari sudut mana ia tidak boleh melihatnya.
-
----
-
-## Catatan kontinuitas
-
-- **CONFIRMED melalui pengakuan sabit:** pengirim anonim selama ini adalah sabit hidup LEAX, termasuk pesan-pesan peringatan, catatan margin Attachment 04, dan suara instruksi di radio Nur Aini.
-- **CONFIRMED:** CAM-02 adalah posisi pengamat sabit — titik yang tidak tercatat di perangkat mana pun dan tidak boleh diisi manusia. Istilah Comparative Angle Marker adalah nama teknis yang diberikan manusia pada sesuatu yang tidak mereka pahami.
-- **CONFIRMED:** sabit menuntun penelusuran lewat dokumen agar LEAX sampai pada kesimpulan dengan kepalanya sendiri, karena LEAX tidak akan percaya peringatan langsung.
-- **BELUM DIKETAHUI:** alasan sabit mengawasi LEAX, sejak kapan ia melakukannya, apa yang terjadi jika LEAX mengetahui alasannya, dan apa sebenarnya sabit itu.
-- **PENTING:** sabit menolak menjelaskan alasannya; bab ini tidak mengonfirmasi mekanisme apa pun di balik pengetahuannya. Petunjuk soal pengetahuannya yang mendahului kejadian tetap samar.
-- **Perkembangan utama:** misteri CAM-02 tertutup; hubungan LEAX dan sabit berubah karena LEAX kini tahu sabit menyimpan rahasia besar.
-- **Untuk publikasi DUNGEON FILES:** temuan ini tercatat UNVERIFIED karena tidak ada bukti yang dapat diverifikasi publik.
-- Semua nama, dokumen, kode, dan detail teknis baru dalam bab ini tetap **DRAFT / PROPOSAL**.

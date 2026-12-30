@@ -1,14 +1,12 @@
-## Chapter 56 — Normal Was a Limited-Time Event
-
-**Status: DRAFT / PROPOSAL**
+# Chapter 56 — Normal Was a Limited-Time Event
 
 Tiga hari setelah pengakuan itu, LEAX mengumumkan Minggu Normal.
 
-Ia mengumumkannya pukul dua pagi, berdiri di atas sofa, sambil menunjuk kalender dinding dengan sendok.
+Pengumumannya dilakukan pukul dua pagi. Ia berdiri di atas sofa sambil menunjuk kalender dinding dengan sendok, seperti seorang jenderal yang sedang menjelaskan rencana perang kepada pasukan yang tidak ada.
 
-"Mulai hari ini," katanya, "gue hidup normal. Main game. Upload konten. Belanja kebutuhan. Tidur dengan jadwal manusia yang... oke, manusia nokturnal. Tidak ada arsip. Tidak ada koridor. Tidak ada pintu yang menatap balik."
+"Mulai hari ini," katanya, "gue hidup normal. Main game. Upload konten. Belanja kebutuhan. Tidur dengan jadwal manusia yang... oke, manusia nokturnal. Nggak ada arsip. Nggak ada koridor. Nggak ada pintu yang menatap balik."
 
-Echo, sabitnya, melayang di dekat lampu. Biasanya pada momen seperti ini Echo akan mengomentari setidaknya tiga hal: sendoknya, sofanya, dan fakta bahwa LEAX baru saja bangun sehingga Minggu Normal secara teknis dimulai dengan kegagalan jadwal.
+Echo melayang di dekat lampu. Biasanya, pada momen seperti ini, sabit itu akan mengomentari setidaknya tiga hal: sendoknya, sofanya, dan fakta bahwa LEAX baru saja bangun sehingga Minggu Normal secara teknis sudah dimulai dengan kegagalan jadwal.
 
 Kali ini Echo hanya berkata, "Oke."
 
@@ -38,7 +36,7 @@ Rina, yang datang membawa laptop dan tiga map, langsung membuka spreadsheet baru
 
 Echo tidak tertawa.
 
-LEAX pura-pura tidak memperhatikan. Echo menyimpan rahasia. Baik. Kepercayaan bukan berarti semua pintu harus dibuka sekaligus — apalagi mengingat riwayat mereka dengan pintu.
+LEAX pura-pura tidak memperhatikan. Echo menyimpan rahasia, baiklah. Kepercayaan bukan berarti semua pintu harus dibuka sekaligus — apalagi mengingat riwayat mereka dengan pintu.
 
 Jadi ia main game.
 
@@ -232,14 +230,4 @@ Minggu Normal resmi berakhir di hari ketiga.
 
 Yang membuat LEAX gelisah bukan kegagalannya. Yang membuatnya gelisah adalah perasaan bahwa Echo sudah tahu minggu itu akan berakhir — dan sedang menunggu sesuatu yang lebih besar daripada sekadar Threshold di gang minimarket.
 
----
-
-## Catatan kontinuitas
-
-- **CONFIRMED (dalam draft ini):** LEAX berusaha kembali hidup normal setelah pengakuan Echo — main game, membuat konten DUNGEON FILES, belanja kebutuhan — dan usaha itu gagal oleh Threshold yang muncul di dekatnya.
-- **OBSERVED:** data laporan yang dikumpulkan Rina menunjukkan Threshold makin sering dan makin besar dalam tiga bulan terakhir, dengan jeda antar kejadian makin pendek. Penyebab pola ini **BELUM DIKETAHUI**.
-- **OBSERVED:** Echo makin sering diam, berhenti di tengah kalimat, dan memperingatkan LEAX sebelum alarm Threshold berbunyi. Alasannya tidak dijelaskan.
-- **BELUM DIKETAHUI:** apakah kemampuan IMAGINATION LEAX benar-benar bertambah kuat, dan apa maksud ucapan Echo soal "dulu". Petunjuk ini sengaja samar dan tidak mengonfirmasi mekanisme apa pun.
-- **PENTING:** bab ini tidak mengonfirmasi loop, akumulasi kekuatan, mekanisme kehancuran, entitas, atau asal kekuatan. Semua tetap misteri.
-- **Untuk publikasi DUNGEON FILES:** video standar bukti CONFIRMED/OBSERVED/THEORY/UNVERIFIED tayang; kejadian minimarket beredar sebagai video amatir di luar kendali mereka.
-- Semua nama, tempat, angka, dan detail teknis baru dalam bab ini tetap **DRAFT / PROPOSAL**.
+**Bersambung.**

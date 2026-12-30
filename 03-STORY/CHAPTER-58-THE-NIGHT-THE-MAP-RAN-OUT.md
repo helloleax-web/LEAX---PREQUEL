@@ -1,6 +1,4 @@
-## Chapter 58 — The Night the Map Ran Out
-
-**Status: DRAFT / PROPOSAL**
+# Chapter 58 — The Night the Map Ran Out
 
 Peta di ruang koordinasi itu sudah tidak muat.
 
@@ -128,15 +126,4 @@ LEAX menatap pintu raksasa di ujung gang. Dinding penahannya masih berdiri. Evak
 
 "Iya," kata Echo. "Dan lu benci milih. Gue tahu. Pilih juga."
 
----
-
-## Catatan kontinuitas
-
-- **CONFIRMED (dari bab-bab sebelumnya):** LEAX adalah awakened keenam dari The First Six; kerja samanya dengan lembaga koordinasi pemerintah bersifat sukarela, bukan personel, dan hal yang sama berlaku bagi awakened lain.
-- **CONFIRMED (dari bab-bab sebelumnya):** Echo adalah sabit hidup LEAX dan pengirim anonim CAM-02; ia tetap menolak menjelaskan alasannya.
-- **DRAFT / PROPOSAL:** frekuensi dan ukuran Threshold yang terus meningkat hingga empat kemunculan dalam satu malam, peta ruang koordinasi yang kehabisan tempat, dan prosedur lama yang tidak lagi cukup.
-- **DRAFT / PROPOSAL:** awakened pertama dan ketiga berada di lokasi lain, awakened kedua menolak panggilan, dan awakened pertama kemudian tidak dapat dihubungi — status mereka belum dikonfirmasi.
-- **DRAFT / PROPOSAL:** batas IMAGINATION LEAX yang ditunjukkan lewat kegagalan membelah diri secara berguna dan keharusan memilih satu lokasi di antara beberapa lokasi yang sama-sama darurat.
-- **BELUM DIKETAHUI:** mengapa Threshold makin sering dan besar, apa bentuk salah di gang itu, dan apa yang Echo ketahui tentang ukuran Threshold yang lebih besar.
-- **PENTING:** bab ini tidak mengonfirmasi mekanisme kehancuran, entitas apa pun, atau asal kekuatan; petunjuk soal pengetahuan Echo yang mendahului kejadian tetap samar.
-- Semua nama, lokasi, kode, dan detail teknis baru dalam bab ini tetap **DRAFT / PROPOSAL**.
+**Bersambung.**

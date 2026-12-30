@@ -1,6 +1,4 @@
-## Chapter 60 — The Pattern He Had Never Seen
-
-**Status: DRAFT / PROPOSAL**
+# Chapter 60 — The Pattern He Had Never Seen
 
 Tiga hari setelah dungeon terakhir, LEAX masih belum bercanda soal apa pun.
 
@@ -118,16 +116,4 @@ Dan ia juga tahu ia tidak boleh menghitungnya.
 
 Ia memalingkan wajah sebelum pintu kedua bergerak.
 
----
-
-## Catatan kontinuitas
-
-- **CONFIRMED:** tiga hari setelah dungeon terakhir di mana LEAX untuk pertama kalinya gagal menyelamatkan semua orang, muncul laporan aneh di distrik gudang tanpa Threshold dan tanpa dungeon.
-- **CONFIRMED:** tanda-tanda kejadian mengikuti urutan yang konsisten menurut laporan para satpam: suara berhenti, lampu padam satu per satu, bayangan bergerak mendahului pemiliknya, jam mundur, lalu suara seseorang terdengar dari ruangan kosong.
-- **CONFIRMED:** LEAX mengetahui urutan kejadian sebelum Rina membacakannya, padahal ia belum pernah melihat pola ini sebelumnya; ia mengenalinya seperti déjà vu.
-- **CONFIRMED:** sisa kejadian berupa benda-benda mustahil yang dibuat dengan ketelitian dingin — tangga yang terus naik ke langit, pintu-pintu tanpa ruangan di baliknya, hujan yang membeku di udara — menyerupai cara LEAX memakai IMAGINATION, tetapi tanpa rem dan tanpa komedi.
-- **CONFIRMED:** Echo menolak menjelaskan, terlihat takut, dan keceplosan menyebut "dia"; Echo memperingatkan bahwa jika LEAX mencari entitas itu dengan pola yang ia hafal, entitas itu akan tahu.
-- **BELUM DIKETAHUI:** apa atau siapa entitas itu, mengapa LEAX mengenal polanya, dari mana pengetahuan urutan itu berasal, dan apa hubungan Echo dengannya.
-- **PENTING:** bab ini tidak mengonfirmasi identitas entitas, mekanisme kehancuran, asal kekuatan, maupun jarak waktu apa pun. Petunjuk hanya berupa kemiripan pola dan ketakutan Echo.
-- **Perkembangan utama:** nada berubah serius; untuk pertama kalinya Echo yang takut dan LEAX yang menuntut jawaban.
-- Semua nama, lokasi, dan detail teknis baru dalam bab ini tetap **DRAFT / PROPOSAL**.
+**Bersambung.**

@@ -1,12 +1,10 @@
-## Chapter 53 — The Answer Before the Question
-
-**Status: DRAFT / PROPOSAL**
+# Chapter 53 — The Answer Before the Question
 
 Rina membuat tabel.
 
-Tentu saja Rina membuat tabel. Kalau dunia kiamat pun, Rina kemungkinan akan membuat tabel tentang urutan kiamatnya, lengkap dengan kolom sumber dan tingkat kepastian.
+Tentu saja Rina membuat tabel. Kalau dunia kiamat pun, ia kemungkinan akan membuat tabel urutan kiamatnya, lengkap dengan kolom sumber dan tingkat kepastian.
 
-Mereka berkumpul di apartemen LEAX lewat tengah malam, karena LEAX menolak rapat di jam yang menurutnya "jam manusia normal yang menyiksa". Di meja ada foto-foto margin Attachment 04, salinan pesan anonim yang selama ini diterima LEAX, dan tiga bungkus mi instan yang belum dibuka karena sabit bersikeras mi instan adalah makanan rapat yang sah.
+Mereka berkumpul di apartemen LEAX lewat tengah malam, karena LEAX menolak rapat di jam yang menurutnya "jam manusia normal yang menyiksa". Di meja ada foto-foto margin Attachment 04, salinan pesan-pesan anonim yang selama ini diterima LEAX, dan tiga bungkus mi instan yang belum dibuka karena sabit bersikeras mi instan adalah makanan rapat yang sah.
 
 "Lu nggak makan," kata LEAX.
 
@@ -36,7 +34,7 @@ Peringatan setelah mereka menemukan rongga di balik dinding. Setelah itu sabit y
 
 Baris keempat: *PAPERCLIP.*
 
-Label yang hanya dibagikan ke Kelompok B, disebut pengirim anonim sebelum distribusinya bisa mereka buktikan.
+Label yang hanya dibagikan ke Kelompok B. Disebut pengirim anonim sebelum distribusinya bisa mereka buktikan.
 
 Baris kelima: *bayangan yang kedua.*
 
@@ -52,7 +50,7 @@ Rina berhenti menulis.
 
 Ia mengetuk kertas itu dengan spidol.
 
-"Tiga-tiganya adalah ringkasan dari informasi yang tersebar di pesan anonim dan kesaksian Aini. Tapi dokumen ini dipindahkan ke Instrument Bench 2 pada bulan September. Sebelum kita menerima pesan pertama."
+"Tiga-tiganya ringkasan dari informasi yang tersebar di pesan anonim dan kesaksian Aini. Tapi dokumen ini dipindahkan ke Instrument Bench 2 pada bulan September. Sebelum kita menerima pesan pertama."
 
 "Berarti penulis marginnya sudah tahu duluan," kata LEAX.
 
@@ -102,7 +100,7 @@ LEAX menatapnya. "Lu dari kemarin diam terus kalau topiknya ini."
 
 "Gue punya prinsip."
 
-Rina kembali ke tabelnya, mungkin karena ia tahu kalau ia membiarkan dua makhluk itu berdebat, rapat ini akan berakhir dengan diskusi soal baterai sabit.
+Rina kembali ke tabelnya. Kalau dua makhluk itu dibiarkan berdebat, rapat ini akan berakhir dengan diskusi soal baterai sabit.
 
 "Ada pola lain," katanya. "Perhatikan urutan pesan anonimnya. Setiap pesan tidak pernah memberi jawaban. Pesan itu selalu menunjuk ke dokumen berikutnya. Jangan lihat dari depan — kita periksa rekaman. CAM-02 bukan kamera — kita cari pemberi namanya. PAPERCLIP — kita telusuri distribusi. Bayangan kedua — kita periksa frame. Setiap kali, pengirimnya tahu persis dokumen atau istilah apa yang akan kita temukan selanjutnya."
 
@@ -112,7 +110,7 @@ Rina kembali ke tabelnya, mungkin karena ia tahu kalau ia membiarkan dua makhluk
 
 Ruangan menjadi sunyi.
 
-Di luar jendela, kota masih hidup dengan cara kota yang tidak tahu ada dungeon di dunia ini. Klakson jauh. Sirene yang tidak jelas dari mana. Seseorang tertawa di jalan bawah.
+Di luar jendela, kota masih hidup dengan cara kota yang tidak tahu ada dungeon di dunia ini. Klakson jauh. Sirene entah dari mana. Seseorang tertawa di jalan bawah.
 
 LEAX memandang tabel di dinding.
 
@@ -128,11 +126,11 @@ Ia berhenti.
 
 Lalu, pelan-pelan, ia menoleh ke arah sabit.
 
-Sabit melayang sedikit lebih tinggi, seperti refleks.
+Sabit melayang sedikit lebih tinggi. Refleks.
 
 "Apa?" katanya. "Kenapa lihat-lihat? Gue cantik ya malam ini?"
 
-"Di Bab— maksud gue, waktu itu," kata Rina, "kita menempatkan lu di titik CAM-02. Lu melaporkan ada pintu dan langkah. LEAX tidak bisa mereplikasinya. Perangkat tidak merekam apa-apa."
+"Waktu itu," kata Rina, "kita menempatkan lu di titik CAM-02. Lu melaporkan ada pintu dan langkah. LEAX tidak bisa mereplikasinya. Perangkat tidak merekam apa-apa."
 
 "Terus?"
 
@@ -161,16 +159,3 @@ Sabit melayang turun sedikit. Bilahnya memantulkan cahaya lampu apartemen.
 Itu bukan jawaban.
 
 Dan mereka bertiga tahu itu bukan jawaban.
-
----
-
-## Catatan kontinuitas
-
-- **CONFIRMED melalui inventaris kotak penyimpanan:** map Attachment 04 masuk kotak penyimpanan sementara dan kotak disegel pada 25 September; nomor segel cocok dengan yang dibuka saat pemeriksaan, sehingga catatan margin kemungkinan besar sudah ada sebelum tanggal tersebut.
-- **CONFIRMED pola pesan anonim:** setiap pesan menunjuk ke dokumen atau istilah berikutnya yang akan ditemukan tim, tanpa pernah memberi jawaban langsung.
-- **CONFIRMED:** tiga catatan margin merangkum informasi yang tersebar di pesan anonim dan kesaksian Nur Aini, padahal dokumennya tersimpan sebelum penelusuran dimulai.
-- **BELUM DIKETAHUI:** siapa penulis catatan margin, siapa pengirim anonim, dan apakah keduanya pihak yang sama.
-- **PENTING:** kemungkinan segel dipalsukan atau catatan ditambahkan belakangan tidak dapat disingkirkan sepenuhnya, tetapi tidak ada motif atau bukti yang mendukungnya.
-- **Perkembangan utama:** Rina menyadari hanya sabit yang pernah benar-benar menempati posisi pengamat CAM-02 dan melaporkan pengalaman yang tidak dapat direplikasi.
-- **Petunjuk berikutnya:** LEAX mulai memperhatikan hal-hal yang diketahui sabit sebelum seharusnya ia ketahui.
-- Semua nama, dokumen, kode, dan detail teknis baru dalam bab ini tetap **DRAFT / PROPOSAL**.

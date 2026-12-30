@@ -1,12 +1,12 @@
-## Chapter 54 — The Scythe Said Too Much
-
-**Status: DRAFT / PROPOSAL**
+# Chapter 54 — The Scythe Said Too Much
 
 Setelah malam itu, LEAX mulai memperhatikan.
 
-Bukan dengan cara detektif di film yang menempelkan foto di dinding dan menarik benang merah. LEAX terlalu malas untuk itu, dan Rina sudah mengambil alih urusan dinding.
+Bukan cara detektif film yang menempelkan foto di dinding dan menarik benang merah. LEAX terlalu malas untuk itu, dan urusan dinding sudah diambil alih Rina.
 
-Ia memperhatikan dengan cara yang lebih sederhana: ia mendengarkan sabitnya.
+Ia memperhatikan dengan cara yang lebih sederhana.
+
+Ia mendengarkan sabitnya.
 
 Sabit itu berisik. Itu fakta kehidupan, sama seperti matahari terbit dan LEAX membencinya. Sabit mengomentari makanan yang tidak ia makan, game yang tidak ia mainkan dengan tangan, dan keputusan fashion LEAX yang menurutnya "hoodie yang sama tiga hari itu bukan gaya, itu kemalasan yang konsisten".
 
@@ -16,7 +16,7 @@ Seperti pagi itu — pagi menurut jadwal LEAX, yaitu pukul sebelas malam — ket
 
 LEAX membuka ponselnya.
 
-Pesan dari moderator channel-nya: klip Threshold stasiun lama yang sama, diunggah ulang oleh akun lain dengan judul SUARA DARI STASIUN TERLARANG?!?!
+Pesan dari moderator channel-nya: klip Threshold stasiun lama yang sama, diunggah ulang akun lain dengan judul SUARA DARI STASIUN TERLARANG?!?!
 
 LEAX menatap sabit.
 
@@ -42,7 +42,7 @@ Itu masih bisa dijelaskan.
 
 Ada juga kejadian soal game.
 
-Malam sebelumnya mereka bermain game HoYoverse seperti biasa, LEAX dengan kontroler, sabit dengan komentar yang tidak diminta siapa pun. Di tengah pertarungan bos yang sudah mereka ulang tiga kali, sabit berkata, "Jangan pakai jurus itu sekarang. Simpan buat fase kedua, bosnya bakal manggil anak buah dari kiri."
+Malam sebelumnya mereka bermain game HoYoverse seperti biasa. LEAX dengan kontroler, sabit dengan komentar yang tidak diminta siapa pun. Di tengah pertarungan bos yang sudah mereka ulang tiga kali, sabit berkata, "Jangan pakai jurus itu sekarang. Simpan buat fase kedua, bosnya bakal manggil anak buah dari kiri."
 
 LEAX, yang memang berniat memakai jurus itu sekarang, berhenti.
 
@@ -98,7 +98,7 @@ LEAX menoleh perlahan.
 
 Sabit diam.
 
-Rina menurunkan kameranya. Ia tidak berkata apa-apa, tetapi LEAX tahu ia mendengarkan. Rina selalu mendengarkan. Itu pekerjaannya dan juga kutukannya.
+Rina menurunkan kameranya. Ia tidak berkata apa-apa, tetapi LEAX tahu ia mendengarkan. Rina selalu mendengarkan. Itu pekerjaannya, dan juga kutukannya.
 
 "Sabit," kata LEAX pelan. "Jawab gue. Lu kenal tulisan tangan di margin Attachment 04?"
 
@@ -106,7 +106,7 @@ Rina menurunkan kameranya. Ia tidak berkata apa-apa, tetapi LEAX tahu ia mendeng
 
 "Dan gue sudah bilang itu bukan jawaban."
 
-Sabit melayang menjauh sedikit, ke arah bordes, ke titik tempat Nur Aini dulu berdiri memandang garis di lantai yang tidak hilang setelah dipel.
+Sabit melayang menjauh sedikit, ke arah bordes. Ke titik tempat Nur Aini dulu berdiri memandang garis di lantai yang tidak hilang setelah dipel.
 
 "Lu tahu nggak," kata sabit akhirnya, "kenapa gue selalu bilang jangan lihat dari sudut depan?"
 
@@ -120,7 +120,7 @@ Rina melangkah maju. "Posisi pengamat. CAM-02."
 
 Ia berhenti lagi. Kali ini bukan karena keceplosan. Kali ini karena ia memutuskan untuk berhenti.
 
-LEAX merasakan sesuatu yang tidak enak di dadanya. Bukan takut. LEAX jarang takut; kekuatannya terlalu absurd untuk takut pada kebanyakan hal. Ini rasa yang berbeda. Rasa seperti menyadari bahwa orang yang selama ini tidur di ruangan yang sama denganmu ternyata menyimpan sesuatu yang besar, dan kamu tidak tahu apakah kamu ingin mendengarnya.
+Ada rasa tidak enak di dada LEAX. Bukan takut — LEAX jarang takut, kekuatannya terlalu absurd untuk takut pada kebanyakan hal. Ini rasa yang berbeda. Seperti menyadari orang yang selama ini tidur di ruangan yang sama denganmu ternyata menyimpan sesuatu yang besar, dan kamu tidak tahu apakah kamu ingin mendengarnya.
 
 "Posisi itu apa?" tanyanya.
 
@@ -128,7 +128,7 @@ Sabit tidak menjawab.
 
 Ponsel LEAX bergetar.
 
-Ia mengeluarkannya. Pesan anonim. Nomor yang tidak dikenal, format yang sama seperti pesan-pesan sebelumnya.
+Ia mengeluarkannya. Pesan anonim. Nomor tidak dikenal, format yang sama seperti pesan-pesan sebelumnya.
 
 **KALIAN SUDAH TERLALU DEKAT DENGAN JAWABANNYA. BERHENTI DI SINI.**
 
@@ -154,23 +154,10 @@ Rina memotret layar ponsel LEAX untuk arsip, dengan tangan yang sedikit gemetar,
 
 "Bagus," kata Rina. "Biar tidak ada yang kabur dari pembicaraan ini."
 
-Sabit akhirnya bersuara, kecil sekali, tidak seperti biasanya.
+Sabit akhirnya bersuara. Kecil sekali. Tidak seperti biasanya.
 
 "...Gue nggak akan kabur."
 
 Itu pertama kalinya sabit terdengar seperti itu.
 
 Dan entah kenapa, itu yang paling menakutkan dari seluruh malam itu.
-
----
-
-## Catatan kontinuitas
-
-- **CONFIRMED:** sabit beberapa kali mengetahui isi pesan dan telepon sebelum LEAX membukanya; sebagian masih dapat dijelaskan sebagai tebakan, sebagian tidak.
-- **CONFIRMED:** di koridor fasilitas logistik, sabit keceplosan berkata "terakhir kali" soal melihat garis dari bordes, padahal yang mengalami itu adalah Nur Aini bertahun-tahun sebelumnya.
-- **CONFIRMED:** sabit menyatakan dari posisi pengamat seseorang dapat melihat siapa yang sedang melihat pintu, lalu berhenti sebelum menyelesaikan penjelasannya.
-- **CONFIRMED:** pesan anonim baru diterima LEAX di koridor itu juga, memperingatkan mereka sudah terlalu dekat dengan jawabannya.
-- **BELUM DIKETAHUI:** apakah sabit pengirim pesan anonim, dan apa yang sebenarnya ia ketahui tentang posisi pengamat CAM-02.
-- **Perkembangan utama:** LEAX dan Rina secara terbuka mulai mencurigai sabit; sabit berjanji tidak akan kabur dari pembicaraan.
-- **Petunjuk berikutnya:** konfrontasi bertiga dengan semua catatan di meja.
-- Semua nama, dokumen, kode, dan detail teknis baru dalam bab ini tetap **DRAFT / PROPOSAL**.
