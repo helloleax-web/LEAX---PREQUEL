@@ -1,6 +1,6 @@
 # Model Bootstrap Paradox Kekuatan LEAX
 
-**Status:** KONSEP YANG DIADOPSI KREATOR (2026-12-30) — cerita utama (sekuel) dan prekuel adalah satu cerita besar dengan konsep multiverse yang berputar (loop); asal-usul kekuatan LEAX sengaja tidak dijelaskan secara jelas. Rincian mekanismenya tetap belum ditentukan.  
+**Status:** KONSEP YANG DIADOPSI KREATOR (2026-12-30) — cerita utama (sekuel) dan prekuel adalah satu cerita besar dengan konsep multiverse yang berputar (loop); asal-usul kekuatan LEAX sengaja tidak dijelaskan secara jelas. Loop ini bersifat ayam-telur: kebangkitan kekuatan LEAX di Bumi dan keberadaannya di Avarran tidak ada yang lebih dulu; tidak ada pemicu pertama. Rincian mekanismenya tetap belum ditentukan.  
 **Tanggal pencatatan:** 2026-11-30  
 **Ruang lingkup:** Referensi lintas proyek *The Dancing Demon* dan *LEAX - PREQUEL*.
 
