@@ -577,3 +577,9 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Keputusan pemilik: entitas kosmik yang menghancurkan Bumi lama adalah LEAX lain yang tidak memiliki moral.
 - Status: RAHASIA PENULIS — tidak pernah dikonfirmasi kepada pembaca; dalam cerita hanya petunjuk samar, dan canon seri utama tetap menjaga entitas tersebut misterius.
 - File: `99-ADMIN/OPEN-QUESTIONS.md` (bagian Multiverse dan LEAX alternatif diperbarui dari konsep parkir menjadi konsep penulis yang diadopsi).
+
+
+## 2026-12-30 — Nama sabit hidup: Echo
+- Keputusan pemilik: nama sabit hidup LEAX adalah **Echo** (ditetapkan 2026-12-30).
+- File: `01-CHARACTERS/LEAX.md` dan `99-ADMIN/PROJECT-STATUS.md` diperbarui.
+- Chapter yang sudah ditulis tidak ditulis ulang.
