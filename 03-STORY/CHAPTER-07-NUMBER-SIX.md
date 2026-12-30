@@ -1,353 +1,213 @@
 # Chapter 07 — Number Six
 
-Pukul 21.48.
+Malam itu gue lagi baca forum.
 
-LEAX baru saja memutuskan malam ini akan menjadi malam yang produktif. Produktif, dalam definisi LEAX, berarti menyelesaikan satu video, makan sesuatu, lalu bermain game sampai lupa waktu.
+Orang-orang masih nyusun lima awakened itu kayak tim. Ada yang gambar mereka pakai kostum seragam. Gue zoom gambarnya. Mukanya enggak mirip, tapi niat juga yang gambar.
 
-Ia duduk di depan komputer dengan hoodie hitam, celana baggy, dan sepatu boots yang sebenarnya tidak perlu dipakai di dalam rumah. Di layar, video rekaman dungeon diputar berulang kali. Di tab sebelahnya game HoYoverse masih terbuka, dan di tab berikutnya sebuah forum sedang memperdebatkan apakah lima orang dalam laporan Awakened bisa dianggap tim pertama.
+Gue lagi makan camilan. Tab sebelah game gue masih kebuka. Daily belum gue kerjain.
 
-LEAX membaca komentar itu.
+Terus HP gue bunyi. Bukan notif biasa, bunyinya yang buat peringatan darurat. Gue sampai kaget sendiri.
 
-*Kalau mereka berlima dikumpulin, mungkin bisa jadi unit penyerbu dungeon.*
+Threshold terbuka di gedung parkir. Area komersial, enggak jauh dari tempat gue. Di siaran langsungnya orang-orang lari keluar, petugas teriak-teriak, ada yang masih manggil nama keluarganya di dekat garis polisi.
 
-*Harus ada leader.*
+Pembawa beritanya bilang masih ada warga yang belum ditemukan.
 
-*Yang punya shield jadi leader.*
+Gue lihat siarannya sebentar. Kameranya goyang terus. Di lantai atas ada suara benturan, terus orang-orang di bawah ikut mundur.
 
-*Enggak, yang bisa dengar dari jauh. Strategi lebih penting.*
+Gue tutup game.
 
-*Healer harus dilindungi. Dia artis, bro.*
+Daily-nya besok aja.
 
-*Yang termal pasti DPS.*
+Gue pakai hoodie, ambil sepatu boots di dekat pintu. Gue sempat berdiri di depan pintu kamar. Ngapain juga gue ke sana. Gue bukan petugas. Gue bukan awakened. Di daftar itu nama gue enggak ada.
 
-LEAX mengunyah camilan. "Belum ada yang nanya mereka mau atau enggak."
+Terus di siaran ada anak kecil nangis, suaranya kedengaran sampai kamera.
 
-Ia menggulir halaman. Seseorang mengunggah fan art kelima individu itu dengan kostum seragam. LEAX memperbesar gambarnya. "Wah. Belum kenal udah dibikinin merchandise."
+Ya sudah. Gue keluar.
 
-Notifikasi baru muncul di layar.
+Jalanan ke gedung parkir itu sudah ditutup sebagian. Mobil-mobil berhenti enggak beraturan. Ada orang jalan cepat sambil gendong tas, ada yang masih pakai sandal. Gue jalan di pinggir, lawan arah sama orang-orang yang keluar.
 
-**LAPORAN DARURAT — THRESHOLD TERBUKA DI AREA KOMERSIAL.**
+Petugas di dekat pintu masuk lihat gue.
 
-LEAX berhenti mengunyah. Ia membuka siaran langsung dari salah satu akun berita lokal.
+"Mas, mundur! Area ditutup!"
 
-Gambar berguncang. Suara sirene terdengar. Di belakang garis polisi, celah gelap berdiri di tengah bangunan parkir bertingkat — bentuknya seperti pintu yang salah ditempatkan: terlalu tinggi, terlalu gelap, dan tidak memantulkan cahaya dari lampu di sekitarnya. Orang-orang berlarian menjauh. Di bagian bawah layar, pembawa berita menyebutkan sejumlah warga masih belum ditemukan.
+"Iya, gue tahu."
 
-LEAX menatap siaran itu beberapa detik, lalu menutup game-nya.
+"Terus kenapa maju?"
 
-"Yah. Daily belum."
+Gue enggak jawab. Soalnya gue juga enggak tahu mau jawab apa. Bilang mau lihat pintunya kedengaran tolol. Bilang mau bantu juga, bantu pakai apa.
 
-Ia berdiri. "Prioritas berubah."
+Di dalam ada suara benturan lagi. Lantai di bawah kaki gue getar dikit. Debu jatuh dari atas.
 
----
+Petugas itu pegang lengan gue. "Di dalam ada makhluk. Senjata kami enggak mempan. Mas keluar sekarang."
 
-Pukul 22.06, di area parkir.
+Gue lihat tangannya. Terus gue lihat lorong di belakang dia. Di ujung lorong ada tangga ke lantai dua, lampunya kedip-kedip.
 
-Tim tanggap darurat telah membuat perimeter di sekitar bangunan. Kendaraan evakuasi berjajar di jalan, petugas mengarahkan warga menjauh, sementara beberapa orang masih berusaha mencari anggota keluarga mereka.
+Gue mikir gue harus ada di sana.
 
-Di lantai tiga, sesuatu bergerak di balik Threshold. Makhluk itu keluar dengan empat kaki yang terlalu panjang untuk ukuran tubuhnya; permukaan tubuhnya menyerupai lapisan hitam mengilap, tetapi bentuknya berubah setiap kali terkena cahaya.
+Terus gue sudah di sana.
 
-Petugas bersenjata mengarahkan senapan. Tembakan terdengar. Tidak ada hasil berarti.
+Gue diam. Petugasnya enggak ada. Lorongnya beda. Di belakang gue tangga yang tadi gue lihat dari jauh.
 
-Makhluk itu menerjang. Salah satu kendaraan darurat terlempar ke samping, petugas berhamburan mencari perlindungan, dan di lantai bawah orang-orang yang belum sempat dievakuasi terjebak di antara kendaraan dan tangga darurat.
+"...Hah?"
 
-Laporan radio terdengar putus-putus: "Tim lantai tiga mundur. Ulangi, mundur. Ada warga di sisi timur—"
+Gue lihat tangan gue. Biasa aja. Gue lihat kaki gue, masih pakai boots yang sama. Gue enggak lari. Gue yakin gue enggak lari.
 
-Suara benturan memotong komunikasi.
+Dari lantai atas ada suara orang teriak. Gue naik tangga pelan-pelan. Tangan gue pegangan railing, takutnya gue pindah lagi entah ke mana.
 
-Di lantai dua, seorang anak menangis di dekat mobil yang pintunya terjepit. Seorang pria berusaha mengangkat bagian kendaraan yang menimpa kaki perempuan di sampingnya.
+Di lantai tiga ada makhluk gede, kakinya panjang-panjang, badannya hitam mengkilap. Dia lagi nabrak-nabrak penghalang transparan yang sudah retak. Di belakang penghalang ada dua petugas sama warga yang luka, lagi dibantu jalan ke pintu darurat.
 
-Petugas meminta mereka menjauh. "Tidak bisa! Istri saya—"
+Salah satu petugas lihat gue. "Siapa Anda?"
 
-"Pak, kita harus pindah sekarang!"
+"Gue... lewat."
 
-"Saya tidak akan meninggalkan dia!"
+"Lewat dari mana? Tangga ditutup!"
 
-Makhluk itu terdengar bergerak dari lantai atas. Waktu mereka hampir habis.
+Gue tunjuk ke bawah. "Dari situ."
 
-Lalu seseorang muncul di ujung lorong parkir. Bukan petugas, bukan anggota tim penyelamat — seorang pria berhoodie hitam, baggy jeans, dan sepatu boots gelap, berjalan santai sambil melihat sekeliling. Ia tampak seperti orang yang salah masuk gedung.
+Dia enggak sempat nanya lagi. Makhluk itu nabrak penghalang sekali lagi, retaknya nambah. Petugas yang satu lagi teriak nyuruh warga cepat keluar.
 
-Seorang petugas mengangkat tangan. "Berhenti! Area ini ditutup!"
+Gue angkat tangan. Enggak tahu juga kenapa. Di telapak tangan gue ada garis-garis yang sebelumnya enggak ada. Bentuknya enggak jelas. Gue lihat lebih dekat, garisnya kayak berubah, atau mata gue yang capek.
 
-Pria itu menoleh. "Gue tahu."
-
-"Keluar dari sini sekarang!"
-
-"Gue lagi nyari jalan masuk."
-
-Petugas itu terdiam sesaat. "APA?"
-
-"Pintu dungeon-nya di mana?"
-
-Petugas tersebut menatapnya seolah mencoba memutuskan apakah pria itu bercanda atau mengalami gangguan kesadaran. "Ini bukan tempat wisata!"
-
-"Ya, kelihatan."
-
-Dentuman mengguncang lantai. Debu jatuh dari langit-langit. Pria berhoodie itu melihat ke atas. "Wah. Berisik juga."
-
-Petugas menarik lengannya. "Dengar! Ada makhluk di dalam. Senjata kami tidak bisa menghentikannya. Anda harus pergi!"
-
-Pria itu melihat tangan petugas yang memegang lengannya. "Tenang. Gue nggak mau ganggu kerjaan lu." Ia mengangkat tangan satunya dan menunjuk ke arah lorong. "Cuma mau lewat."
-
-"Tidak ada yang boleh lewat!"
-
-Pria itu menghela napas.
-
-Kemudian ia menghilang. Bukan berlari, bukan melompat — ia hanya tidak ada lagi di tempat itu.
-
-Petugas membeku. "...Apa?"
-
----
-
-Di lantai tiga, makhluk itu sedang menghantam penghalang transparan. Penghalang tersebut bukan dinding bangunan; bentuknya melengkung, retak di beberapa bagian, dan menahan serangan makhluk itu dengan susah payah. Di belakangnya, dua petugas membantu seorang warga yang terluka.
-
-Seseorang berdiri beberapa meter dari mereka: pria berhoodie hitam tadi.
-
-Ia memandang makhluk itu. "Jadi ini yang bikin semua orang panik?"
-
-Salah satu petugas menoleh. "Siapa Anda? Bagaimana Anda bisa sampai di sini?"
-
-"Teleport."
-
-"Apa?"
-
-"Bercanda." Ia menunjuk ke arah penghalang. "Yang bikin itu siapa?"
-
-"Jangan mendekat! Penghalangnya bisa runtuh!"
-
-LEAX melihat permukaan penghalang, lalu makhluk itu, kemudian seorang petugas yang sedang menahan pintu darurat agar warga dapat keluar.
-
-"Hmm."
-
-Ia mengangkat tangan. Pada telapak tangannya, sebuah tanda muncul — bentuknya tidak sama dengan tanda milik Mara, Arjun, Rafael, Hikari, atau Elias. Garisnya terlihat seperti simbol yang belum selesai digambar, bentuk yang sulit ditangkap mata, seolah susunannya berubah ketika diperhatikan. Cahaya muncul dari tanda itu.
-
-Petugas yang melihatnya mundur setengah langkah. "Lagi...?"
-
-LEAX memiringkan kepala. "Lagi apaan?"
-
-"Tanda itu. Anda Awakened?"
+Petugas di sebelah gue mundur selangkah. "Anda awakened?"
 
 "Kayaknya."
 
-"Kayaknya?"
+"Kayaknya gimana?"
 
-"Gue belum dapet kartu member."
+"Baru sekarang ini."
 
-Makhluk itu menghantam penghalang sekali lagi. Retakan menyebar.
+Makhluk itu mundur sedikit, siap nabrak lagi. Gue lihat dia. Gue mikir, kalau dia bisa dipindah ke tempat kosong di tengah lantai, jauh dari orang, enak juga.
 
-LEAX melihatnya, lalu mengangkat telapak tangan ke arah makhluk itu. "Udah, sini."
+Terus dia sudah di tengah lantai.
 
-Tidak ada mantra. Tidak ada lingkaran sihir. Tidak ada prosedur yang dapat dicatat oleh petugas.
+Bukan jalan. Bukan lompat. Dia pindah begitu aja, masih dalam posisi mau nabrak, terus bingung sendiri muter-muter.
 
-Udara di sekitar makhluk itu berubah. Lantai parkir bergeser dalam perspektif yang mustahil; ruang di antara makhluk dan dinding seolah dilipat, lalu makhluk itu berpindah ke ruang kosong yang muncul beberapa meter di atas lantai. Sebelum makhluk itu sempat bergerak, tangan raksasa yang terbuat dari cahaya padat muncul dan menggenggam tubuhnya.
+Gue juga bingung.
 
-LEAX menatap hasilnya. "Kurang lebih gitu."
+Di atas makhluk itu muncul tangan gede. Beneran tangan, dari cahaya, jari-jarinya lengkap. Tangan itu turun, megang badan makhluknya. Makhluknya meronta, kakinya nendang-nendang udara.
 
-Makhluk itu meronta. Tangan raksasa tersebut mengangkatnya, lalu meletakkannya di tengah ruang terbuka yang tidak berisi warga maupun kendaraan.
+Gue lihat tangan gue sendiri. Kecil. Yang di sana gede banget.
 
-LEAX menggerakkan jari. Di belakang makhluk itu muncul palu raksasa.
+"Oke," kata gue pelan. "Oke oke oke."
 
-Palu itu jatuh. Satu benturan. Makhluk tersebut hancur menjadi serpihan gelap yang kemudian menghilang seperti asap tertiup angin.
+Gue mikir palu. Entah kenapa palu. Mungkin karena di game gue lagi pakai palu.
 
-Sunyi. Petugas menatap tempat makhluk itu tadi berada. Seseorang menjatuhkan radio.
+Palu gede muncul di belakang makhluk itu. Jatuh sekali. Bunyinya keras banget, lantai sampai getar. Makhluknya hancur jadi serpihan hitam, terus serpihannya hilang kayak asap kena angin.
 
-LEAX mengamati lantai. "Untung nggak kena mobil orang."
+Sepi.
 
-Ia menoleh kepada para petugas. "Masih ada?"
+Salah satu petugas radionya jatuh ke lantai. Dia enggak langsung ambil.
 
-Tidak ada yang menjawab.
+Gue lihat sekeliling. Mobil-mobil di lantai itu masih utuh. Ada satu yang alarmnya bunyi terus.
 
-"Monster lain maksud gue."
+"Untung enggak kena mobil orang," kata gue.
 
-Salah satu petugas akhirnya menunjuk ke arah Threshold. "Di dalam... masih ada kemungkinan."
+Petugas yang tadi nanya gue siapa masih lihat gue. "Masih ada warga di dalam Threshold," katanya. "Kami belum bisa masuk."
 
-LEAX melihat celah gelap itu. "Ya udah."
+Gue lihat pintu kembar gede di ujung lantai tiga. Daun pintunya kebuka sedikit. Di celahnya gelap, enggak kelihatan apa-apa.
 
-Ia melangkah ke arahnya. Petugas buru-buru menghadang. "Tunggu! Anda tidak bisa masuk sendirian!"
+"Ya udah, gue masuk."
 
-LEAX menatapnya. "Kenapa?"
+"Tunggu, Anda enggak bisa sendirian—"
 
-"Karena kami tidak tahu apa yang ada di dalam!"
+"Lu mau ikut?"
 
-"Gue juga belum tahu."
+Dia diam. Temannya yang lagi bantu warga luka juga diam.
 
-"Itu justru masalahnya!"
+Gue jalan ke pintu itu. Makin dekat makin kerasa dinginnya. Bukan dingin AC. Gue berhenti sebentar di depannya. Di dalam gelap banget.
 
-LEAX tersenyum. "Berarti kita sama-sama penasaran."
+Terus gue masuk.
 
-Ia melangkah melewati Threshold.
+Di dalam bukan gedung parkir lagi. Tempatnya mirip stasiun bawah tanah lama. Langit-langitnya tinggi banget, relnya jalan ke arah yang aneh, lampunya kedip padahal enggak jelas listriknya dari mana.
 
----
+Ada papan petunjuk di dinding. Tulisannya gue baca, terus gue kedip, tulisannya berubah. Gue baca lagi. Berubah lagi.
 
-Bagian dalam dungeon menyerupai stasiun bawah tanah yang sudah lama ditinggalkan. Namun langit-langitnya terlalu tinggi, rel kereta membentang ke arah yang tidak mungkin, dan lampu-lampu tua berkedip meskipun tidak ada sumber listrik yang terlihat. Beberapa makhluk kecil bergerak di sepanjang dinding.
+"Apaan sih ini."
 
-LEAX mengamati sekeliling. "Tempatnya lumayan."
+Sesuatu jatuh dari langit-langit ke arah gue. Makhluk kecil, kakinya banyak. Gue enggak sempat minggir.
 
-Ia menoleh ke sebuah papan petunjuk. Tulisan di papan itu berubah setiap kali ia mengedip.
+Dia lewat menembus badan gue.
 
-"Desain interiornya agak sakit."
+Gue pegang dada gue. Masih ada. Makhluk itu nabrak lantai di belakang gue, terus bangkit, muter, nerjang lagi. Lewat lagi.
 
-Sebuah makhluk melompat dari langit-langit. LEAX tidak bergerak. Makhluk itu menembus tubuhnya seperti menabrak bayangan, lalu menghantam lantai di belakangnya.
+"Lah."
 
-LEAX menoleh. "Lah. Lewat." Ia memandang makhluk itu yang berusaha bangkit. "Lu nggak bisa lihat gue?"
+Dia coba sekali lagi. Sama.
 
-Makhluk tersebut kembali menerjang. Serangannya melewati tubuh LEAX.
+Gue angkat jari. Di bawah makhluk itu muncul lubang hitam kecil. Dia jatuh ke dalam, lubangnya nutup. Enggak ada suara.
 
-Ia mengangkat alis. "Oke. Kita udah saling kenal."
+Gue lihat jari gue. "Bisa gitu ternyata."
 
-LEAX mengangkat satu jari. Di bawah makhluk itu muncul lubang hitam kecil; makhluk tersebut jatuh ke dalamnya, lalu lubang itu menutup tanpa suara.
+Dari lorong sebelah ada suara orang minta tolong. Gue jalan ke sana, terus gue mikir tempatnya, dan gue sudah sampai. Ruangan gede, ada warga sama petugas kejebak di balik reruntuhan. Seorang perempuan meluk anak kecil. Petugasnya lagi coba ngangkat balok, mukanya merah, baloknya enggak gerak.
 
-Ia melihat ke lorong berikutnya. Ada suara manusia.
+Di sisi lain ruangan ada dua makhluk jalan mendekat pelan-pelan.
 
-"...tolong!"
+Gue angkat tangan. Reruntuhannya naik sendiri, geser ke dekat dinding, turun lagi pelan-pelan. Petugas yang tadi ngangkat balok mundur sampai nabrak tembok.
 
-LEAX langsung bergerak. Ia muncul di ruangan yang lebih luas: beberapa warga dan petugas terjebak di balik reruntuhan, salah satu petugas berusaha mengangkat balok besar, seorang perempuan memeluk anak kecil. Di sisi lain ruangan, dua makhluk bergerak mendekat.
+"Keluar aja dulu," kata gue. "Lewat sini."
 
-LEAX mengangkat tangannya. Reruntuhan terangkat dengan sendirinya, melayang ke samping dan tersusun rapi di dekat dinding.
+Gue mikir jalan pulang ke pintu tadi. Di depan kami ruangannya kebuka jadi jalur lurus, ujungnya langsung kelihatan cahaya gedung parkir. Petugasnya lihat jalur itu, terus lihat gue, terus lihat jalur itu lagi.
 
-Petugas yang tadi berusaha mengangkatnya mundur. "Bagaimana—"
+"Ini jalan pintas," kata gue. "Jangan berhenti di tengah ya."
 
-"Jangan dipikirin dulu. Keluar aja."
+Mereka jalan. Perempuan yang meluk anak itu lewat paling depan, petugasnya di belakang sambil terus lihat ke belakang.
 
-LEAX menjentikkan jari. Sebuah jalur terbuka dari ruangan itu sampai ke Threshold — bukan lorong yang digali, melainkan ruang yang dilipat hingga dua tempat saling terhubung.
+Dua makhluk tadi sudah dekat. Salah satunya lompat ke arah jalur.
 
-Petugas menatap jalur tersebut. "Ini... bagaimana caranya?"
+Di belakang gue muncul naga mekanis. Gede banget, badannya memenuhi ruangan, sayapnya kebuka nutup jalur. Matanya nyala. Dia bunyi, berat banget suaranya.
 
-"Shortcut."
+Gue kaget sendiri. "Eh, jangan gede-gede. Nyangkut nanti."
 
-"Tidak mungkin."
+Naga itu mengecil. Jadi seukuran anjing. Dia duduk di sebelah gue, ekornya gerak-gerak.
 
-"Kalau muter jauh, capek."
+Makhluk yang lompat tadi berhenti. Dia lihat naga kecil itu. Naga kecil itu lihat dia.
 
-Salah satu makhluk menerjang dari belakang. LEAX bahkan tidak menoleh.
+Terus bilah-bilah cahaya muncul di udara di sekitar gue. Banyak. Gue enggak ngitung. Bilah itu gerak sendiri, ngejar makhluk-makhluk yang mendekat, berhentiin mereka sebelum sampai ke jalur.
 
-Sebuah bentuk seperti naga mekanis muncul di belakangnya, ukurannya memenuhi sebagian ruangan, matanya menyala, dan satu sayapnya menutup jalur serangan makhluk itu. Naga itu mengeluarkan suara berat.
+Gue cuma berdiri di situ. Tangan gue masih keangkat, padahal gue enggak tahu harus ngapain lagi.
 
-LEAX menatapnya. "Eh, jangan gede-gede. Nanti nyangkut."
+Warga terakhir lewat jalur itu. Petugasnya nengok ke gue. "Anda enggak ikut?"
 
-Naga tersebut mengecil. Menjadi seukuran anjing.
+"Gue lihat-lihat dulu bentar."
 
-LEAX mengangguk. "Nah. Gitu."
+Dia kelihatan mau protes. Terus dia jalan juga, nyusul yang lain.
 
-Petugas yang menyaksikan kejadian itu tidak tahu harus bereaksi bagaimana. Makhluk-makhluk lain mencoba mendekat; LEAX mengangkat tangan sekali lagi, dan puluhan bilah cahaya muncul di udara, bergerak serentak, menghentikan setiap monster sebelum menyentuh para korban.
+Jalurnya nutup pelan-pelan di belakang mereka. Naga kecil di sebelah gue masih duduk. Gue jongkok, lihat dia dari dekat. Sisiknya logam, ada baut-baut kecil di lehernya.
 
-Tidak ada satu pun serangan yang mengenai LEAX. Tidak ada satu pun monster yang berhasil mendekatinya. Ia dapat membuat senjata, makhluk, struktur, atau apa pun yang terlintas dalam imajinasinya. Ia tidak perlu mencari senjata yang tepat, tidak perlu menunggu bantuan, tidak perlu menguji apakah tubuhnya bisa bertahan.
+"Lu dari mana sih," kata gue.
 
-Pertanyaan yang tersisa hanya apa yang ingin ia lakukan. Dan saat itu, ia ingin semua orang keluar hidup-hidup.
+Dia enggak jawab. Ya iyalah.
 
-"Semua udah siap?"
+Gue berdiri. Di ruangan itu sudah enggak ada makhluk yang gerak. Jauh di lorong lain masih ada suara-suara kecil. Gue jalan sebentar, lihat-lihat. Relnya beneran enggak masuk akal arahnya.
 
-Seorang petugas mengangguk.
+Terus gue pulang. Gue mikir kamar gue, dan gue sudah di kamar. Naga kecilnya enggak ikut. Sayang juga.
 
-"Bawa mereka lewat jalur itu. Jangan berhenti di tengah."
+Jam di monitor sudah lewat tengah malam. Camilan gue masih ada di meja. Gue duduk, buka HP.
 
-"Bagaimana dengan Anda?"
+Video gue sudah nyebar.
 
-LEAX menunjuk dirinya sendiri. "Gue?"
+Ada yang ngerekam dari lantai tiga. Gambarnya goyang, tapi tangan gede sama palunya kelihatan. Ada juga yang ngerekam naga kecil jalan di sebelah gue. Komentarnya rame. Orang nanya gue siapa, dari organisasi mana, bisa bikin uang atau enggak.
 
-"Ya!"
+Yang nanya bisa bikin uang itu yang paling banyak disukai. Gue baca sambil makan camilan.
 
-"Gue masih mau lihat-lihat."
+Tab arsip komunitas gue buka. Halaman lima kasus itu sudah diperbarui. Di bawah Elias ada baris baru.
 
-Petugas itu tampak ingin protes. LEAX sudah menghilang.
+Case 06. Identitas belum dikonfirmasi. Laki-laki pakaian gelap. Manipulasi ruang dan manifestasi objek atau entitas. Tanda fisik di telapak tangan.
 
----
+Gue baca itu dua kali.
 
-Pukul 23.19.
+"Manifestasi objek atau entitas," kata gue. "Formal banget bahasanya."
 
-Warga yang terjebak berhasil keluar dari bangunan parkir. Tim medis menangani korban, petugas mengamankan perimeter dan memastikan tidak ada lagi makhluk yang keluar dari Threshold.
+Gue lihat telapak tangan gue. Garis-garisnya masih ada. Gue gosok pakai jempol, enggak hilang.
 
-Beberapa orang bersaksi melihat pria berhoodie hitam. Ada yang menyebutnya penyihir, ada yang menyebutnya monster, ada yang bersikeras ia hasil eksperimen militer. Salah satu rekaman ponsel memperlihatkan sosok naga mekanis kecil berjalan di sampingnya sebelum menghilang; rekaman lain menunjukkan jalur yang melipat ruang, tetapi kualitas videonya terlalu buruk untuk memastikan apa yang terjadi. Satu hal yang terlihat jelas dalam beberapa rekaman adalah tanda di telapak tangannya.
+Di folder arsip gue, baris kosong di bawah lima nama itu masih ada. Gue ketik di situ.
 
-Seseorang mengunggah potongan video itu ke internet, berjudul:
+06 — gue.
 
-**AWAKENED KEENAM? PRIA MISTERIUS MENGHANCURKAN MONSTER DENGAN TANGAN KOSONG**
+Terus gue hapus lagi. Belum. Nanti aja.
 
-Video tersebut menyebar dalam hitungan menit. Komentar berdatangan.
+Gue tutup laptop. Di luar sirene lewat, jauh, terus hilang.
 
-*Itu orang yang sama dari video sebelumnya?*
-
-*Dia bisa teleport?*
-
-*Itu naga kecil apaan?*
-
-*Kenapa dia malah ngobrol sama monsternya?*
-
-*Bro literally spawn item.*
-
-*Apakah dia bisa bikin uang?*
-
-Komentar terakhir mendapat banyak tanda suka.
-
----
-
-Pukul 00.07.
-
-LEAX sudah kembali ke rumah, duduk di depan komputer dengan segelas minuman dan camilan yang tadi belum sempat ia habiskan. Di layar, video dirinya sendiri sedang diputar.
-
-Ia menonton dari awal. "Anjir. Angle-nya jelek."
-
-Ia memutar bagian ketika naga mekanis muncul. "Yang ini lumayan."
-
-Ia membuka kolom komentar.
-
-*Siapa nama orang ini?*
-
-*Dia dari organisasi mana?*
-
-*Apakah dia bekerja untuk pemerintah?*
-
-*Apakah kekuatannya sama seperti lima Awakened sebelumnya?*
-
-LEAX membaca pertanyaan terakhir. Ia melihat telapak tangannya. Tanda itu masih ada. Ia tidak tahu kenapa tanda tersebut muncul, juga tidak tahu apakah tanda itu berhubungan dengan kekuatan yang dimilikinya.
-
-Namun ia tahu satu hal: ia tidak pernah meminta menjadi bagian dari daftar siapa pun.
-
-Sebuah tab baru terbuka. Arsip komunitas yang sebelumnya mencatat lima kasus telah memperbarui halaman mereka.
-
-**AWAKENED CASE 06 — IDENTITAS BELUM DIKONFIRMASI**
-
-Di bawahnya terdapat cuplikan video dan deskripsi singkat: *Individu laki-laki, menggunakan pakaian gelap. Memperlihatkan kemampuan manipulasi ruang dan manifestasi objek atau entitas. Tanda fisik terlihat pada telapak tangan. Identitas dan asal kemampuan belum diketahui.*
-
-LEAX membaca deskripsi itu. "Manifestasi objek atau entitas." Ia mengangguk. "Bahasanya formal banget."
-
-Ia membuka kolom komentar dan mengetik: **Bisa bikin ayam geprek?**
-
-Ia menatap kalimat itu, lalu menghapusnya. "Jangan. Nanti dikira akun palsu."
-
-Ia menutup halaman. Beberapa detik kemudian, layar komputernya berkedip. Sebuah tulisan muncul di atas semua jendela:
-
-**CASE 06 — PENDING CONFIRMATION**
-
-LEAX menatap layar. Ia tidak sedang mengetik.
-
-Ia menyeringai. "Ya udah. Nomor enam."
-
-Ia mengambil camilan terakhir. "Lumayan. Ada konten baru."
-
----
-
-Di tempat lain, sebuah ruang rapat darurat dipenuhi orang-orang yang berusaha memahami rekaman kejadian malam itu. Video diputar berulang kali: tangan raksasa muncul, monster menghilang, ruang terlipat, makhluk mekanis muncul, dan pria itu berjalan pergi seolah baru selesai membeli makanan.
-
-Seorang analis menghentikan video. "Apakah kita tahu batas kemampuannya?"
-
-Tidak ada jawaban.
-
-"Apakah kita tahu apakah dia bisa dikendalikan?"
-
-Masih tidak ada jawaban.
-
-Seorang pejabat melihat daftar lima kasus sebelumnya, lalu melihat label baru di layar.
-
-**CASE 06.**
-
-"Cari identitasnya."
-
-Di layar, rekaman berhenti pada satu frame: LEAX sedang menoleh ke arah kamera, dengan ekspresi seolah baru menyadari dirinya sedang direkam. Di bawah frame itu, seseorang menambahkan catatan:
-
-**SUBJEK BELUM TERKLASIFIKASI.**
-
-Dunia baru saja menemukan bahwa daftar mereka memiliki nomor enam. Mereka belum sadar masalahnya bukan bagaimana mengukur kekuatan orang itu.
-
-Masalahnya adalah orang itu sama sekali tidak peduli pada sistem pengukuran mereka.
+Daily gue belum dikerjain juga akhirnya.
 
 **Bersambung.**
