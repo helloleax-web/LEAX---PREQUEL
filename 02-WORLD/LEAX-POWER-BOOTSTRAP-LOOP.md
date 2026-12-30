@@ -32,3 +32,7 @@
 - Apakah loop memiliki struktur waktu tertentu atau hanya hubungan kausal yang tertutup?
 
 Tidak satu pun pertanyaan di atas boleh dijawab dengan asumsi sebelum ada keputusan kreator.
+
+## Konsep pengarang: akumulasi kekuatan per loop
+
+**Pedoman isyarat (hint) untuk pengarang — bukan konfirmasi dalam cerita:** IMAGINATION pada dasarnya tidak sekuat itu; kekuatannya terakumulasi sedikit demi sedikit pada setiap iterasi loop, dan setelah loop yang tak terhitung jumlahnya, kekuatan LEAX telah menjadi luar biasa kuat. Pembaca hanya menerima isyarat samar tentang hal ini; akumulasi tersebut tidak pernah dikonfirmasi secara jelas dalam cerita.
