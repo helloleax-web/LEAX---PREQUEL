@@ -188,7 +188,7 @@ Arah yang dapat dieksplorasi:
 - Prinsip ekonomi dan progresi game ini adalah **fair-play**: tidak ada pembelian dengan uang nyata yang memberi keunggulan kekuatan atau progresi kompetitif.
 - Tidak ada sistem top-up untuk menjadi lebih kuat (**no pay-to-win**).
 - Pemain harus memperoleh kekuatan melalui aktivitas di dalam game, terutama eksplorasi dan usaha bermain. Kekuatan bukan sesuatu yang dapat dibeli dengan dompet tebal.
-- Nama dunia di dalam MMORPG tersebut adalah **Avarra**.
-- Dunia game tersebut ternyata sama persis dengan dunia Avarra yang sebenarnya. Kesamaan ini merupakan fakta dari kreator; alasan, mekanisme, hubungan antara game dan dunia nyata, serta bagaimana LEAX dapat membuat game yang cocok dengan dunia tersebut belum ditetapkan.
-- Jangan menyatakan LEAX sengaja menyalin Avarra, menciptakan Avarra, atau mengetahui bahwa Avarra benar-benar ada sebelum ada keputusan kreator.
+- Nama dunia di dalam MMORPG tersebut adalah **Avarran**.
+- Dunia game tersebut ternyata sama persis dengan dunia Avarran yang sebenarnya. Kesamaan ini merupakan fakta dari kreator; alasan, mekanisme, hubungan antara game dan dunia nyata, serta bagaimana LEAX dapat membuat game yang cocok dengan dunia tersebut belum ditetapkan.
+- Jangan menyatakan LEAX sengaja menyalin Avarran, menciptakan Avarran, atau mengetahui bahwa Avarran benar-benar ada sebelum ada keputusan kreator.
 - Detail nama game, genre turunan, sistem kelas, combat, leveling, crafting, ekonomi, PvP/PvE, dungeon, server, teknologi pengembangan, waktu perilisan, jumlah pemain, dan respons publik masih OPEN QUESTION.
