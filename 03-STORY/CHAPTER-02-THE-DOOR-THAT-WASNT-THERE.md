@@ -1,216 +1,154 @@
 # Chapter 02 — The Door That Wasn't There
 
-Pukul 19.36.
+Gue bangun jam setengah delapan malam.
 
-LEAX bangun dengan ekspresi seseorang yang baru saja dipaksa kembali ke dunia nyata. Ia menatap langit-langit kamar beberapa detik, lalu meraih ponselnya.
+HP gue baterainya 12 persen. Gue lupa ngecas lagi. Kemarin juga lupa, sebenarnya. Kabelnya ada di lantai, tinggal colok doang, tapi ya gitu.
 
-Baterai: 12%.
+Gue duduk di kasur agak lama. Kepala masih berat. Di luar sudah gelap, untungnya.
 
-"Pengkhianatan."
+Siang tadi gue tidur terus. Sempat kebangun sekali, jam berapa gue enggak tahu, ada suara orang di luar. Gue lihat HP, ada notif, terus gue tidur lagi. Notifnya apa juga gue lupa.
 
-Ia duduk, mengusap wajah, dan menarik tirai sedikit. Matahari sudah tidak ada. Dunia kembali bisa ditoleransi.
+Perut gue bunyi. Terakhir makan kapan ya. Camilan semalam itu dihitung makan enggak sih. Kayaknya enggak.
 
-"Ah. Malam."
+Gue ke dapur dulu, minum air langsung dari botol di kulkas. Airnya dingin banget, gigi gue ngilu. Terus gue berdiri di dapur sebentar, enggak ngapa-ngapain, lihat wastafel yang piringnya belum gue cuci dari kemarin.
 
-Sendi-sendinya berbunyi kecil saat ia meregangkan tubuh. Ia berjalan ke meja, menyalakan monitor, dan mengambil camilan sisa malam sebelumnya. Sebelum membuka game, ia memeriksa video pintu yang tadi siang ia simpan.
+Nanti aja. Selalu nanti aja.
 
-Penontonnya sudah naik jauh. Ada unggahan ulang berkualitas lebih buruk, potongan video dengan musik dramatis, sampai thumbnail berlingkaran merah besar dan tiga tanda seru.
+Terus gue ingat video pintu itu.
 
-LEAX mengerutkan dahi. "Kenapa semua orang kalau bikin thumbnail harus ada lingkaran merah?"
+Awalnya gue cuma mau cek sebentar sambil nyalain monitor. Sebentar itu ternyata enggak sebentar. Videonya sudah nyebar ke mana-mana. Ada yang upload ulang, kualitasnya lebih jelek. Ada yang dikasih musik dramatis. Ada thumbnail lingkaran merah gede banget, pintunya sampai ketutup lingkaran.
 
-Ia membuka salah satunya. Tulisan besar memenuhi layar:
+Judulnya juga macam-macam. Yang paling gue ingat: PORTAL DIMENSI DITEMUKAN?!
 
-**PORTAL DIMENSI DITEMUKAN?!**
+Gue lagi ngunyah camilan sisa semalam pas baca itu. Camilannya sudah melempem.
 
-LEAX mengunyah camilannya. "Belum tentu portal, Bang."
+"Portal apaan," kata gue. Ke monitor. Sendirian.
 
-Di video aslinya, kolom komentar sudah penuh. Ada yang mengaku mengenali areanya, ada yang bilang itu proyek seni, ada yang bersikeras itu promosi film, ada pula yang mengaku melihat pintu serupa di tempat lain.
+Komentar di video aslinya sudah ribuan. Ada yang bilang itu proyek seni. Ada yang bilang promosi film. Ada yang ngaku lihat pintu kayak gitu juga di tempat lain, tapi pas ditanya di mana, dia enggak jawab lagi.
 
-*Gue mau coba buka. Kalau isinya harta karun, gue resign.*
+Ada komentar yang bilang mau buka pintunya, kalau isinya harta karun dia resign.
 
-LEAX tertawa kecil. "Prioritas hidupnya jelas."
+Di bawahnya ada yang nanya kalau isinya setan gimana.
 
-*Kalau isinya setan gimana?*
+Dijawab: ya resign juga.
 
-*Ya gue resign juga.*
+Gue ketawa dikit. Itu orang gue paham banget pikirannya.
 
-"Fair."
+Awalnya gue pikir ya sudah, ada orang naruh properti di lahan kosong. Difoto, viral, selesai. Orang iseng mah banyak.
 
-Ia membuka tab baru dan mencari lokasi yang disebut-sebut di komentar. Beberapa unggahan memperlihatkan area terbuka yang sama. Pintu itu memang berdiri sendirian di sana, tidak menempel pada bangunan apa pun.
+Terus gue lihat foto yang ada orangnya berdiri di sebelah pintu itu buat perbandingan. Orang itu cuma sampai setengahnya. Pintunya kembar, dua daun gede yang ketemu di tengah, kayak gerbang istana di film-film. Warnanya gelap, hampir hitam, permukaannya penuh ukiran yang bentuknya enggak enak dilihat. Ada yang mirip wajah, ada yang mirip tangan, gue enggak yakin, fotonya buram. Di tengahnya ada dua gagang gede, satu di tiap daun pintu, posisinya lebih tinggi dari kepala orang.
 
-Lalu satu hal membuatnya berhenti menggulir.
+Ternyata dari siang orang sudah pada datang ke situ. Ada video orang dorong pintunya pakai bahu. Enggak gerak. Ada lagi yang goyang-goyangin dari samping, mukanya sudah merah, pintunya tetap diam aja. Yang nonton di video itu ketawa, terus ada bapak-bapak ikut bantu dorong. Tetap enggak gerak juga.
 
-Tidak ada engsel yang terlihat. Tidak ada kusen yang tampak menancap ke tanah. Pintu itu berdiri seolah seseorang mengambil satu bagian dari rumah, lalu menaruhnya begitu saja di tengah lahan kosong.
+Gue ulang video itu. Bukan karena seru, gue lagi lihat bawah pintunya.
 
-"Hmm."
+Enggak ada penyangga. Enggak ada kusen. Engsel juga enggak ada, padahal daun pintu segede itu engselnya harusnya gede banget dan kelihatan. Tanah di bawahnya rata aja, rumputnya masih utuh. Kalau orang ngangkut gerbang segede itu ke lahan kosong, bekas roda truknya pasti ada. Ini enggak ada bekas apa-apa.
 
-LEAX memperbesar gambarnya. "Desainnya jelek juga." Ia memperhatikan gagang pintunya. "Minimal kasih karpet."
+Ada postingan orang yang pegang permukaannya. Katanya dingin. Bukan dingin biasa, tangannya sampai dia tarik lagi. Terus dia ketuk-ketuk, bunyinya bukan bunyi kayu kosong. Gue dengerin pakai earphone sebelah, soalnya yang sebelah lagi gue cari-cari di meja enggak ketemu. Bunyinya pendek. Tok, terus hilang. Kayak yang diketuk bukan pintu doang.
 
-Ponselnya bergetar. Sebuah siaran langsung baru muncul, dari akun lokal yang sedang berada di sekitar lokasi.
+Yang bikin orang makin rame, bayangannya.
 
-LEAX menekan layar.
+Di foto sore, bayangan pintu itu jatuh ke arah yang salah. Matahari dari kanan, bayangannya malah... gue lihat fotonya lama juga. Mungkin editan. Foto di internet mah gampang. Tapi video orang dorong-dorong itu susah dipalsuin, mukanya capek beneran.
 
----
+Pantesan orang datang. Gerbang kerajaan segede itu muncul di lahan kosong, enggak bisa digerakin siapa-siapa dari siang, terus enggak ada yang tahu nempelnya di mana. Gue yang cuma lihat dari monitor aja penasaran, apalagi yang rumahnya deket situ.
 
-Di lokasi, orang-orang sudah berkumpul. Sebagian menjaga jarak, sebagian lain berdiri terlalu dekat sambil mengarahkan kamera ponsel. Ada yang merekam untuk diunggah, ada yang siaran langsung, ada pula yang cuma datang karena mendengar keramaian.
+Gue hampir tutup tab-nya juga sih, sebenarnya. Sudah malam, perut gue masih bunyi.
 
-Pintu itu tetap diam.
+Terus ada notif live. Akun lokal, lagi di lokasi pintunya katanya.
 
-Seorang pria mengangkat ponselnya lebih tinggi. "Guys, ini bukan editan. Gue udah di sini. Nih, lihat."
+Gue klik. Penasaran doang ini. Bukan apa-apa.
 
-Kamera bergoyang saat ia berjalan. "Ini pintunya. Beneran berdiri sendiri. Nggak ada tembok, nggak ada rumah. Gue juga nggak ngerti."
+Di live itu orang sudah rame. Ada yang jaga jarak, ada yang deket banget sambil angkat HP. Yang pegang kamera ngomong terus, "Guys ini bukan editan, gue udah di sini nih, lihat sendiri."
 
-Dari belakang kamera, seseorang menyahut, "Coba ketuk."
+Kameranya goyang-goyang. Dia jalan muterin pintu itu. Belakangnya kosong. Beneran kosong, cuma lahan sama rumput.
 
-"Lu aja."
+Ada yang nyuruh dia ketuk pintunya.
 
-"Gue yang nyuruh, bukan berarti gue yang harus."
+Dia jawab, "Lu aja."
 
-"Konten lu, Bang."
+Yang nyuruh enggak mau. Alasannya dia cuma nyuruh, bukan berarti dia yang harus.
 
-Orang yang memegang kamera mendekat beberapa langkah. Ia mengangkat tangan, ragu-ragu, lalu mengetuk permukaan pintu.
+Akhirnya yang pegang kamera juga yang maju. Pelan-pelan. Tangannya naik, turun lagi, naik lagi.
 
 Tok. Tok. Tok.
 
-Bunyinya normal.
+Bunyinya pendek, sama kayak di video siang tadi. Yang pegang kamera langsung mundur dikit. Enggak tahu kenapa, dia yang ketuk sendiri padahal.
 
-Terlalu normal.
+Ada ibu-ibu di belakang bilang itu paling properti syuting. Yang lain langsung nanya properti siapa, tapi enggak ada yang jawab, orang-orang malah lanjut foto-foto.
 
-Seorang perempuan di belakangnya menyilangkan tangan. "Ya paling properti."
+Gue ngunyah lagi. Camilan melempem ini lama-lama enak juga, aneh.
 
-"Kalau properti, siapa yang naruh?"
+Petugas keamanan datang enggak lama kemudian. Dia nyuruh orang-orang mundur, terus ngomong di radio. Gue enggak dengar jelas dia ngomong apa, suaranya ketutup suara kerumunan. Dia jalan muterin pintu itu juga, lihat tanah di sekitarnya. Enggak ada bekas roda katanya. Enggak ada bekas apa-apa.
 
-"Orang."
+Ada yang nanya boleh foto bareng pintunya enggak.
 
-"Terima kasih. Sangat membantu."
+Petugasnya diam sebentar. Gue enggak lihat mukanya, kameranya lagi goyang, tapi diamnya lama.
 
-Beberapa orang tertawa.
+Di kolom komentar live, isinya orang nyuruh buka pintu sama orang nyuruh jangan dibuka. Dua kubu itu berantem sendiri, yang live malah enggak dibaca komentarnya.
 
-Petugas keamanan setempat datang dan meminta warga mundur. Ia berbicara lewat radio, menjelaskan ada benda mencurigakan di area itu, dan tidak ada yang tahu siapa pemiliknya. Ia mencoba memeriksa bagian belakang pintu.
+Petugas lain datang, mereka pasang pembatas. Tali gitu, seadanya. Orang-orang disuruh jangan deket-deket dulu.
 
-Tidak ada apa-apa.
+Terus ada bapak-bapak yang tetap maju lewatin pembatas.
 
-Ia berjalan mengelilinginya. Pintu itu tetap berdiri.
+Ditegur petugas. Dia bilang cuma mau lihat. Petugas bilang dari situ juga kelihatan. Bapaknya bilang beda, kalau deket lebih jelas.
 
-"Pak, jangan-jangan pintu gaib," kata seseorang dari kerumunan.
+Ya... enggak salah sih. Tapi tetap aja dia disuruh mundur, dan dia mundur sambil mukanya enggak terima.
 
-Petugas itu menoleh. "Kalau gaib, kenapa kamu bisa lihat?"
+Gue sebenarnya mau tutup live-nya di situ. Sudah lihat pintunya, sudah lihat orang rame, cukup. Besok juga paling ketahuan itu properti film atau apa.
 
-Orang itu terdiam. "...Masuk akal juga, Pak."
+Tapi ada yang aneh di permukaan pintunya.
 
-Petugas kembali bekerja. Ia mengamati tanah di sekitar pintu: tidak ada bekas roda, tidak ada jejak alat berat, tidak ada tanda benda itu baru dipasang. Ia menghubungi atasannya.
+Kadang di kamera kelihatan ada celah gelap di tengah, di antara dua daun pintunya. Kadang enggak ada. Gue mundurin live-nya beberapa detik, putar lagi. Celahnya muncul, terus hilang.
 
-"Benda menyerupai pintu. Tidak ditemukan struktur pendukung. Belum diketahui asalnya."
+Mungkin kameranya. HP orang itu kameranya juga goyang terus, kualitasnya pas-pasan. Bisa aja itu cuma gambar yang rusak.
 
-Radio menjawab dengan instruksi menjaga jarak sampai petugas tambahan datang. Petugas itu mengangguk.
+Gue putar sekali lagi. Tetap muncul sebentar.
 
-Lalu seseorang di kerumunan bertanya apakah mereka boleh foto bersama pintu.
+"Hmm."
 
-Petugas memijat pangkal hidungnya.
+Gue sempat mau ngetik komentar nanya rekaman dari sudut belakang. Enggak jadi. Malas, nanti dibalas orang aneh-aneh. Gue tonton aja.
 
----
+Di komentar ada orang yang katanya di lokasi juga. Belakangnya kosong, tulis dia. Tapi tadi dia lihat bayangan lewat di permukaan pintu.
 
-Di kamar, LEAX menonton siaran langsung itu sambil duduk bersila di kursi.
+Gue baca dua kali.
 
-"Wah, rame."
+Bayangan apa.
 
-Ia membuka kolom komentar.
+Gue mau nanya bayangan apa, tapi sebelum sempat ngetik, suara di live berubah. Orang-orang yang tadi berisik tiba-tiba diam semua.
 
-*Buka pintunya.*
+Enggak ada yang teriak. Petugas juga enggak ngomong apa-apa.
 
-*Jangan dibuka.*
+Diamnya itu yang bikin gue berhenti ngunyah.
 
-*Buka dikit aja.*
-
-*Kalau ada hantu, tanya password Wi-Fi.*
-
-LEAX berhenti pada komentar terakhir dan menunjuk layar. "Ini orang punya tujuan."
-
-Siaran langsung berpindah sudut. Petugas lain baru tiba; mereka berbicara sebentar, lalu memasang pembatas sementara agar warga tidak mendekat.
-
-LEAX mengambil camilan. "Ya, bagus. Jangan disentuh dulu."
-
-Seorang pria di lokasi justru melangkah melewati pembatas.
-
-"Pak, mundur," tegur petugas.
-
-"Saya cuma mau lihat."
-
-"Dari sini juga kelihatan."
-
-"Beda, Pak. Kalau dekat lebih jelas."
-
-"Kalau dekat lebih berbahaya."
-
-Pria itu mengangkat kedua tangan dan mundur, meski wajahnya menunjukkan ia belum sepenuhnya puas.
-
-LEAX tertawa. "Orang kalau penasaran suka lupa punya tulang."
-
-Ia kembali memperhatikan pintu itu. Ada sesuatu yang mengganggunya — bukan bentuknya, bukan juga kenyataan bahwa pintu itu berdiri tanpa dinding. Melainkan bagian tengah permukaannya.
-
-Kamera beberapa kali menangkap gambar yang sedikit berbeda. Pada satu sudut, pintu itu tampak memiliki celah gelap di tepinya. Pada sudut lain, permukaannya rata dan utuh.
-
-LEAX memundurkan siaran beberapa detik. Memutar ulang. Memperbesar.
-
-"...Loh?"
-
-Ia mencoba lagi. Celah itu muncul sebentar, lalu hilang. Bukan karena kamera bergerak — setidaknya, tidak terlihat begitu.
-
-LEAX mengusap dagunya. "Entah kameranya rusak atau pintunya yang aneh."
-
-Ia mulai mengetik komentar: *Ada yang punya rekaman dari sudut belakang?* Sebelum mengirim, ia membaca ulang kalimatnya.
-
-"Kurang sopan."
-
-Ia mengubahnya: *Bang, ada footage dari belakang pintunya?*
-
-Kirim.
-
-Balasan datang hampir seketika, dari pengguna lain yang mengaku berada di lokasi: *Belakangnya kosong, tapi sumpah tadi gue lihat bayangan lewat di permukaan pintu.*
-
-LEAX membaca pesan itu dua kali. "Bayangan?"
-
-Ia hendak membalas ketika suara dari siaran langsung berubah.
-
-Semua orang di lokasi mendadak diam. Bukan karena ada yang berteriak. Bukan karena petugas memberi perintah.
-
-Mereka diam karena pintu itu baru saja mengeluarkan suara.
+Terus pintunya bunyi.
 
 Krek.
 
-Kecil. Seperti kayu tua yang bergerak setelah lama tidak dibuka.
+Kecil suaranya. Kayak kayu tua gerak.
 
-Petugas yang berdiri paling dekat langsung mundur selangkah. "Semua mundur!"
+Petugas yang paling deket langsung mundur. Dia teriak nyuruh semua mundur. Kerumunan langsung kacau, ada yang lari, ada yang malah angkat HP lebih tinggi. Ada botol minum jatuh, gue dengar bunyinya di live.
 
-Kerumunan bergerak kacau. Ada yang berlari, ada yang malah mengangkat ponsel lebih tinggi. Satu orang menjatuhkan botol minumnya.
+Pintunya bunyi lagi, lebih panjang.
 
-Pintu itu bergerak lagi.
+Dua gagang gede di tengah itu gerak sendiri. Pelan, muter ke bawah, dua-duanya barengan.
 
-Kreeeek.
+Gue nurunin camilan gue ke meja. Pelan-pelan, enggak tahu kenapa.
 
-Gagangnya berputar perlahan.
+Dua daun pintunya kebuka dikit, ke arah dalam.
 
-LEAX menurunkan camilannya. "...Oh."
+Di baliknya gelap. Bukan gelap ruangan enggak ada lampu. Ini gelapnya... gue enggak tahu cara jelasinnya. Kamera ngarah ke situ dan enggak ada apa-apa yang bisa dilihat. Kayak jaraknya enggak ada.
 
-Di lokasi, petugas mengangkat tangan memberi isyarat agar semua orang menjauh. Radio berbunyi bertumpuk. Seseorang meminta bantuan tambahan.
+Petugas nyorot pakai senter. Cahayanya masuk ke celah di antara dua daun pintu itu.
 
-Pintu terbuka sedikit.
+Terus hilang. Enggak mantul ke mana-mana.
 
-Tidak ada ruangan di baliknya. Tidak ada halaman rumah. Tidak ada dinding bagian dalam. Yang terlihat hanyalah kegelapan — bukan gelap seperti ruangan tanpa lampu, melainkan kegelapan yang terlalu dalam, seolah kamera mengarah ke tempat yang tidak memiliki jarak.
+Ada yang bisik-bisik, "Enggak mungkin..."
 
-Seorang petugas mengarahkan senter. Cahayanya masuk.
+Gue deketin muka ke monitor. Kursi gue bunyi.
 
-Lalu menghilang.
+Live-nya mulai patah-patah. Ada suara angin di mikrofon, kencang. Padahal pohon di sekitar lokasi enggak gerak sama sekali, gue lihat sendiri di gambarnya.
 
-"Tidak mungkin..." seseorang berbisik.
-
-LEAX mendekat ke monitor. "Wah."
-
-Siaran langsung mulai patah-patah. Suara angin terdengar dari mikrofon, padahal pepohonan di sekitar lokasi tidak bergerak.
-
-Dari balik pintu terdengar sesuatu.
-
-Tiga ketukan.
+Terus dari balik pintu ada bunyi.
 
 Tok.
 
@@ -218,32 +156,36 @@ Tok.
 
 Tok.
 
-Semua orang membeku.
+Tiga kali. Dari dalam.
 
-"MUNDUR! SEKARANG!" teriak seorang petugas.
+Orang-orang di live langsung teriak. Petugas teriak mundur sekarang juga. Kamera goyang parah, gambarnya muter, langit, tanah, sepatu orang lari.
 
-Kamera berguncang hebat. Gambar berputar — langit, tanah, sepatu orang-orang yang berlari. Lalu sebuah suara muncul dari balik pintu. Bukan suara manusia. Bukan pula suara hewan yang dikenal.
+Ada suara lain dari balik pintu itu sebelum live-nya putus. Gue enggak bisa jelasin suaranya kayak apa. Bukan orang. Bukan hewan yang gue kenal juga.
 
-Siaran terputus.
+Live putus.
 
-Layar LEAX kembali ke halaman utama aplikasi. Ia diam. Beberapa detik kemudian ia menekan tombol putar ulang.
+Layar gue balik ke halaman utama aplikasi. Gue diam lihat monitor. Camilan gue masih di meja, belum gue sentuh lagi.
 
-Video tidak tersedia.
+Gue pencet putar ulang. Videonya enggak tersedia.
 
-Ia membuka unggahan lain. Beberapa akun mengunggah rekaman yang sama; sebagian sudah dihapus, sebagian lagi hanya memperlihatkan orang-orang berlari.
+Gue cari upload lain. Ada beberapa, isinya sama, orang lari-lari. Sebagian sudah dihapus. Gue refresh pencarian, kata kunci pintu itu lagi naik banget. Semua orang ngomongin itu sekarang.
 
-LEAX menggeser kursinya ke belakang. "...Oke."
+Terus ada video baru. Pendek, buram, diambil dari seberang jalan. Yang ngerekam tangannya gemetar, gambarnya goyang terus.
 
-Ia mengambil ponsel dan membuka pencarian terbaru. Kata kunci pintu misterius melonjak. Di antara ratusan unggahan, sebuah video baru muncul — pendek, buram, diambil dari seberang jalan.
+Dua daun pintunya masih kebuka dikit di video itu.
 
-Pintu itu masih terbuka.
+Dan di baliknya ada sesuatu yang berdiri.
 
-Dan sesuatu sedang berdiri di baliknya.
+Belum keluar. Cuma berdiri di celah gelap itu. Bentuknya enggak jelas, videonya buram banget.
 
-LEAX memperbesar layar. Sosok itu belum keluar. Namun kepalanya perlahan menoleh ke arah kamera.
+Terus kepalanya nengok. Pelan, ke arah kamera.
 
-LEAX berhenti mengunyah.
+Gue berhenti ngunyah. Dari tadi sebenarnya gue sudah berhenti, mulut gue kosong.
 
-Untuk pertama kalinya malam itu, ia tidak punya komentar.
+Video itu selesai. Gue putar lagi dari awal. Sampai bagian kepala itu nengok, gue pause.
+
+Gue lihat layar lama.
+
+Enggak ada komentar yang keluar dari mulut gue. Biasanya ada aja. Kali ini enggak.
 
 **Bersambung.**

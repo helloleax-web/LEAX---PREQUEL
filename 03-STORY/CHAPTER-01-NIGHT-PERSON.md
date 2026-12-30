@@ -116,7 +116,7 @@ Ada video pendek di beranda. Judulnya:
 
 **ADA PINTU DI TENGAH LAHAN KOSONG. KATANYA KEMARIN BELUM ADA.**
 
-Gue zoom. Satu pintu, berdiri sendiri di lahan kosong. Enggak ada dindingnya.
+Gue zoom. Itu bukan pintu rumah orang. Itu pintu kembar gede banget, dua daun, tingginya jauh di atas orang yang ngerekam. Gelap warnanya, ada ukiran-ukiran di permukaannya yang gue enggak bisa lihat jelas dari thumbnail. Berdiri sendiri di lahan kosong. Enggak ada dindingnya, enggak ada bangunannya.
 
 "...Hah?"
 
