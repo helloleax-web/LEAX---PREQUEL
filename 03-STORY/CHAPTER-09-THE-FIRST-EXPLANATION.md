@@ -1,287 +1,267 @@
 # Chapter 09 — The First Explanation
 
-Pukul 01.26.
+Jam 01.26 gue masih ngedit.
 
-LEAX sudah menatap timeline penyuntingan selama hampir dua jam. Di layar ada rekaman Threshold, potongan berita, video warga, dan beberapa frame dari insiden parkir. Ia sudah menghapus bagian yang tidak relevan, menyamarkan wajah korban, serta memotong suara yang memuat informasi pribadi.
+Timeline-nya berantakan. Rekaman Threshold, potongan berita, video warga, frame dari gedung parkir. Wajah korban gue samarkan satu-satu. Suara yang nyebut alamat orang gue potong.
 
-Ia menambahkan judul.
+Judulnya sudah gue tulis dari kemarin.
 
-**DUNGEON FILES — EPISODE 001**
-**THRESHOLD: APA YANG KITA TAHU SEJAUH INI?**
+DUNGEON FILES — EPISODE 001
 
-Di bawahnya ia mengetik: *Video ini berisi dokumentasi awal berdasarkan rekaman publik dan pengamatan yang tersedia. Informasi dapat berubah jika ditemukan bukti baru.*
+Di bawahnya gue tambahin keterangan kecil. Isinya dokumentasi awal, informasi bisa berubah kalau ada bukti baru.
 
-LEAX membaca kalimat itu. "Bagus. Kedengeran kayak orang pinter."
+Gue baca lagi. "Kedengeran pinter juga."
 
-Ia memutar video dari awal. Layar gelap, lalu muncul suara LEAX.
+Gue putar dari awal buat ngecek.
 
-"Yo. Jadi, beberapa hari terakhir internet isinya monster, pintu aneh, orang teriak, sama teori yang dibuat orang sambil tiduran."
+Di video gue muncul pakai hoodie hitam. Rambut gue berantakan. Gue sendiri lihatnya agak males.
 
-Ia muncul di depan kamera — hoodie hitam, rambut sedikit berantakan, ekspresi orang yang belum sepenuhnya memutuskan apakah ia ingin berada di depan kamera.
+"Yo. Beberapa hari ini internet isinya monster, pintu aneh, orang teriak-teriak."
 
-"Gue mau bikin arsip sederhana. Kita pisahin mana yang kelihatan, mana yang udah bisa dipastikan, dan mana yang masih teori. Karena kalau semua hal disebut fakta, nanti orang bisa mati gara-gara percaya video tiga puluh detik."
+Gue di video nunjuk layar di sebelah gue.
 
-Ia menunjuk ke layar. "Dan jangan masuk dungeon cuma karena lihat orang di internet masuk. Lu bukan karakter game yang bisa respawn."
+"Kita pisahin mana yang kelihatan di rekaman, mana yang sudah bisa dipastikan, mana yang masih teori. Jangan semua disebut fakta."
 
-LEAX menghentikan video dan mengangguk. "Lumayan."
+Terus gue bilang jangan masuk dungeon cuma karena lihat orang di internet masuk.
 
-Ia melanjutkan. Bagian berikutnya menampilkan bentuk Threshold dari beberapa rekaman berbeda. Ia tidak menyebut semua pintu memiliki bentuk sama; ia menunjukkan beberapa tampak seperti pintu, beberapa seperti retakan, dan beberapa rekaman terlalu buruk untuk memastikan bentuknya. Label muncul:
+"Lu enggak bisa respawn."
 
-**OBSERVED — Beberapa rekaman menunjukkan akses anomali yang muncul pada lokasi berbeda. Bentuk dan kondisi tiap kemunculan tidak selalu sama.**
+Gue pause videonya. "Lumayan."
 
-Kemudian ia menampilkan rekaman makhluk yang keluar dari salah satu Threshold.
+Bagian berikutnya rekaman Threshold dari beberapa tempat. Bentuknya enggak semuanya sama. Ada yang kayak pintu kembar gede, ada yang cuma retakan gelap di dinding, ada rekaman yang gambarnya hancur banget sampai gue enggak berani bilang itu apa.
 
-**OBSERVED — Makhluk terlihat keluar dari akses anomali dalam rekaman ini. Asal dan mekanisme kemunculannya belum diketahui.**
+Labelnya gue kasih OBSERVED.
 
-Ia menambahkan satu bagian tentang senjata. "Dalam beberapa insiden yang terdokumentasi, senjata konvensional tidak memberi efek yang diharapkan. Tapi jangan bikin kesimpulan ngawur bahwa semua senjata selalu gagal dalam semua kondisi. Kita belum punya data sebanyak itu."
+Terus rekaman makhluk keluar dari salah satunya. Labelnya juga OBSERVED. Asalnya dari mana, gue tulis belum tahu.
 
-Ia berhenti. "Dan jangan coba ngetes sendiri."
+Bagian senjata gue putar dua kali.
 
-Video berlanjut ke bagian akhir. "Untuk sekarang, kalau kalian melihat sesuatu seperti ini, jangan mendekat. Jauhkan diri, cari jalur aman, dan ikuti arahan petugas. Jangan menyentuh benda yang muncul dari lokasi anomali. Jangan masuk buat bikin konten. Jangan ngajak teman buat bikin konten."
+"Di beberapa kejadian yang terekam, senjata biasa enggak ngasih efek yang diharapkan. Tapi jangan langsung simpulin semua senjata selalu gagal. Datanya belum sebanyak itu."
 
-Ia menatap kamera. "Serius. Gue nggak mau nanti ada berita: 'Tiga orang hilang setelah mencoba challenge dungeon.'"
+Di video gue berhenti sebentar.
 
-Ia mengangkat jempol. "Jaga diri. Jangan jadi konten."
+"Dan jangan ngetes sendiri."
 
-Video selesai. LEAX melihat durasinya: empat belas menit, tiga puluh dua detik.
+Bagian akhir gue ngomong soal jangan mendekat, jangan sentuh benda dari lokasi aneh, jangan masuk buat konten.
 
-Ia menekan tombol unggah. Judul, deskripsi, dan thumbnail sudah siap. Sebelum mengonfirmasi, ia melihat satu kolom:
+"Serius. Gue enggak mau baca berita orang hilang gara-gara challenge dungeon."
 
-**Made for kids?**
+Terus gue angkat jempol. "Jaga diri. Jangan jadi konten."
 
-Ia mengernyit. "Lah, monster makan orang."
+Durasinya empat belas menit tiga puluh dua detik.
 
-Ia memilih opsi yang sesuai, lalu menekan tombol terakhir.
+Gue klik unggah. Judul, deskripsi, thumbnail sudah siap. Ada kolom made for kids.
 
-**PUBLISH.**
+Gue lihat kolom itu. "Monster makan orang, masa buat anak."
 
-Video pertama DUNGEON FILES resmi tayang.
+Gue pilih yang bukan, terus publish.
 
----
+Selesai. Video pertama DUNGEON FILES tayang.
 
-Pukul 01.51.
+Jam 01.51 gue buka lagi halamannya. Dua puluh tiga penonton. Tiga komentar. Satu like.
 
-LEAX membuka halaman video. Dua puluh tiga penonton. Tiga komentar. Satu like.
+"Wah. Pecah rekor."
 
-Ia menatap angka itu. "Wah. Pecah rekor."
+Komentar pertama bilang akhirnya ada yang jelasin tanpa teriak.
 
-Komentar pertama: *akhirnya ada yang jelasin tanpa teriak*
+Komentar kedua nanya monster di menit enam namanya apa.
 
-Komentar kedua: *Bang, itu monster yang di video menit 6 namanya apa?*
+Komentar ketiga bilang AI generated, pintu begitu mah editan.
 
-Komentar ketiga: *AI generated. Pintu begitu mah editan.*
+Gue balas yang kedua. Belum ada identifikasi yang bisa gue pastikan, nanti kalau datanya lebih jelas gue update.
 
-LEAX mengangguk. "Ya, mulai."
-
-Ia membalas komentar kedua: **Belum ada identifikasi spesies yang bisa gue pastikan. Nanti kalau ada data lebih jelas, gue update.**
-
-Pada komentar ketiga ia tidak membalas; ia hanya menyimpan tautan sumber rekaman asli di deskripsi. Kemudian ia menutup halaman.
+Yang ketiga gue biarin. Di deskripsi sudah ada tautan rekaman aslinya.
 
 "Udah. Tidur."
 
-Ia baru saja hendak mematikan komputer ketika notifikasi muncul: **Video Anda mendapat 100 penayangan.**
+Gue baru mau matiin komputer, notif masuk. Seratus penayangan.
 
-LEAX melihatnya. "Cepet juga."
+"Cepet juga."
 
-Lima menit kemudian: **500 penayangan.** Sepuluh menit kemudian: **1.400 penayangan.**
+Lima menit kemudian lima ratus. Sepuluh menit kemudian seribu empat ratus.
 
-Sebuah akun berita membagikan tautan video tersebut dengan judul: **KREATOR INDEPENDEN RANGKUM FAKTA DUNGEON, BUKAN SEKADAR TEORI**
+Akun berita ada yang bagiin tautannya. Judulnya kreator independen rangkum fakta dungeon.
 
-LEAX bersandar. "Lah. Gue belum terkenal, jangan bikin judul begitu."
+Gue sandaran. "Gue belum terkenal, jangan bikin judul begitu."
 
-Ia membaca komentar yang mulai bertambah.
+Komentarnya nambah terus. Ada yang bilang penjelasannya enak dipahami. Ada yang nanya ini orang yang di parkiran bukan. Ada yang minta video cara ngalahin monster. Ada yang nanya bisa masuk dungeon bareng enggak.
 
-*Penjelasannya enak dipahami.*
+Gue tunjuk layar. "Yang terakhir jangan."
 
-*Ini orang yang muncul di parkiran, kan?*
+Notif gue matiin. Gue tidur.
 
-*Berarti dia punya channel dari dulu?*
+Besok malamnya gue nemu potongan video gue yang dipotong orang.
 
-*Bang, bikin video cara ngalahin monster.*
+Bagian yang diambil cuma waktu gue bilang senjata biasa enggak ngasih efek yang diharapkan. Sesudahnya dipotong. Judulnya bilang gue ngomong senjata biasa enggak berguna lawan monster.
 
-*Bang, bisa masuk dungeon bareng nggak?*
+Potongan itu dibagikan ribuan kali.
 
-LEAX menunjuk layar. "Yang terakhir ini jangan."
+Di komentarnya ada yang bilang berarti bawa senjata api percuma, mending alat berat. Ada yang bilang monster cuma bisa dikalahin awakened.
 
-Ia mematikan notifikasi, lalu tidur.
+Terus ada video lain. Judulnya rahasia monster dungeon, mereka takut suara frekuensi tinggi.
 
----
+Isinya orang muter suara melengking dari speaker. Enggak ada monsternya. Lokasinya juga enggak jelas di mana.
 
-Keesokan malamnya, LEAX menemukan sesuatu yang tidak ia sukai. Sebuah video pendek telah dipotong dari penjelasannya — bagian yang diambil hanya ketika ia berkata: "Dalam beberapa insiden yang terdokumentasi, senjata konvensional tidak memberi efek yang diharapkan."
+Gue lihat videonya sampai habis. "Ini apaan."
 
-Judul video itu: **LEAX BILANG SENJATA BIASA NGGAK BERGUNA LAWAN MONSTER!**
+Sumber yang dia klaim gue buka. Tautannya ke video lama. Isinya enggak ada monster sama sekali.
 
-Potongan tersebut dibagikan ribuan kali. Di kolom komentar seseorang menulis: *Berarti kalau bawa senjata api nggak ada gunanya. Mending bawa alat berat.*
+Gue usap muka. "Itu suara alarm mobil, bro."
 
-Komentar lain: *Katanya monster cuma bisa dikalahkan pakai kekuatan Awakened.*
+Gue buka halaman komunitas channel gue, nulis koreksi.
 
-Ada pula yang mengklaim telah menemukan kelemahan semua monster. Sebuah akun mengunggah video berjudul:
+Video gue enggak bilang semua senjata biasa selalu enggak berguna. Belum ada bukti monster takut frekuensi tinggi. Jangan ngetes klaim itu dekat Threshold.
 
-**RAHASIA MONSTER DUNGEON: MEREKA TAKUT SUARA FREKUENSI TINGGI**
+Di bawahnya gue tambahin, kalau sumbernya enggak nunjukin monster, lokasi, sama kondisi pengujiannya, jangan anggap itu bukti.
 
-Video itu memperlihatkan seseorang memutar suara melengking dari pengeras suara. Tidak ada monster dalam rekaman, tidak ada lokasi yang dapat diverifikasi, tidak ada pengujian.
+Terus gue bikin video pendek. Myth Check #001.
 
-LEAX menatapnya. "Ini apaan?"
+Gue hadap kamera. "Jawabannya belum ada bukti. Video yang beredar bahkan enggak ada monsternya. Itu bukan pengujian, itu orang muter suara dari speaker."
 
-Ia membuka sumber yang diklaim akun tersebut. Tautannya mengarah ke video lama yang sama sekali tidak menunjukkan monster.
+Gue berhenti sebentar.
 
-LEAX mengusap wajah. "Bro, itu suara alarm mobil."
+"Gue tahu kalian pengen cara gampang. Tapi pengen banget bukan berarti jadi benar."
 
-Ia menutup video, lalu membuka halaman komunitas DUNGEON FILES yang baru ia buat dan menulis:
+"Jangan bawa speaker ke dungeon. Lu bukan DJ."
 
-**KOREKSI:**
-- Video saya tidak menyatakan bahwa semua senjata konvensional selalu tidak berguna.
-- Belum ada bukti terverifikasi bahwa semua monster takut pada frekuensi tinggi.
-- Jangan menguji klaim tersebut dengan mendekati Threshold atau membawa pengeras suara ke lokasi berbahaya.
+Video selesai, gue unggah.
 
-Ia menambahkan satu kalimat: **Kalau sumbernya tidak menunjukkan monster, lokasi, dan kondisi pengujian, jangan anggap itu bukti kelemahan monster.**
+Dua hari sesudah video pertama tayang, ada penonton ngirim tautan siaran langsung.
 
-Ia memublikasikan koreksi tersebut, kemudian membuat video pendek berjudul:
+Tiga orang berdiri dekat bangunan yang sudah dipasang garis pembatas. Di belakang mereka ada Threshold kecil, gelap, di antara dua dinding beton.
 
-**MYTH CHECK #001 — MONSTER TAKUT SUARA TINGGI?**
+Judul siarannya tes teori suara.
 
-LEAX menatap kamera. "Jawabannya: belum ada bukti. Video yang beredar bahkan nggak memperlihatkan monster. Itu bukan pengujian. Itu orang muter suara dari speaker."
+Gue buka. "Jangan bilang mereka beneran—"
 
-Ia berhenti. "Gue tahu kalian pengen punya cara gampang buat ngelawan monster. Tapi pengen banget bukan berarti sesuatu jadi benar."
+Salah satu dari mereka ngeluarin speaker portabel. Temannya ketawa, bilang kalau teori ini benar mereka yang pertama nemuin kelemahannya.
 
-Ia menunjuk layar. "Jangan bawa speaker ke dungeon. Lu bukan DJ."
+Yang megang kamera bilang gas, biar viral.
 
-Ia mengakhiri video.
+Suara tinggi dinyalain. Enggak terjadi apa-apa.
 
----
+Salah satu ketawa. "Wah, hoaks nih."
 
-Dua hari setelah video pertama tayang, sebuah siaran langsung muncul di salah satu platform. Tiga orang berdiri di dekat bangunan yang telah dipasangi garis pembatas; di belakang mereka terlihat Threshold kecil, menyerupai pintu gelap di antara dua dinding beton. Judul siarannya:
+Terus pintunya bergerak.
 
-**TES TEORI SUARA — APA MONSTER TAKUT FREKUENSI TINGGI?**
-
-LEAX menemukannya dari kiriman penonton. Ia langsung membuka siaran itu. "Jangan bilang mereka beneran—"
-
-Salah satu orang mengeluarkan pengeras suara portabel. Temannya tertawa. "Kalau teori ini benar, kita bisa jadi yang pertama nemuin kelemahannya."
-
-Orang ketiga memegang kamera. "Gas. Biar viral."
-
-Mereka menyalakan suara bernada tinggi. Tidak terjadi apa-apa.
-
-Salah satu dari mereka tertawa. "Wah, hoaks, nih."
-
-Lalu pintu itu bergerak. Sesuatu muncul dari baliknya — bentuknya rendah, panjang, dan bergerak dengan cara yang tidak wajar. Siaran langsung bergetar. Salah satu orang menjatuhkan pengeras suara.
+Sesuatu keluar dari baliknya. Badannya rendah, panjang, geraknya aneh. Siarannya goyang. Speakernya jatuh.
 
 "WOI!"
 
-Mereka mundur. Makhluk itu bergerak melewati ambang. Kamera terjatuh; siaran masih berjalan, tetapi gambar hanya memperlihatkan lantai dan kaki orang-orang yang berlari.
+Mereka mundur. Kamera jatuh ke lantai. Gambarnya cuma lantai sama kaki orang lari.
 
-LEAX berdiri. Ia tidak tertawa.
+Gue berdiri.
 
-Ia membuka siaran lain dari akun warga di sekitar lokasi. Ada orang yang sudah menghubungi layanan darurat, dan petugas mulai bergerak ke area tersebut. LEAX memperbesar gambar; ia mengenali bentuk Threshold itu, tetapi tidak tahu jenis makhluknya. Ia tidak akan mengarang kelemahannya.
+Gue buka siaran warga lain di sekitar lokasi. Ada yang sudah nelpon layanan darurat. Petugas lagi bergerak ke sana. Gue perbesar gambarnya. Threshold-nya gue kenali bentuknya, makhluknya gue enggak tahu jenis apa.
 
-Ia membuka siaran pertama lagi. Salah satu orang terdengar berteriak bahwa temannya terjatuh.
+Di siaran pertama ada yang teriak temannya jatuh.
 
-LEAX menghilang dari kamarnya.
+Gue hilang dari kamar.
 
----
+Di lokasi sudah kacau. Dua orang berhasil keluar dari area pembatas. Satu lagi jatuh beberapa meter dari pintu bangunan. Makhluknya bergerak dekat dia. Petugas belum bisa mendekat, posisinya terlalu dekat sama korban.
 
-Di lokasi, suasana sudah kacau. Dua orang berhasil keluar dari area pembatas; orang ketiga terjatuh beberapa meter dari pintu bangunan, dan makhluk itu bergerak di dekatnya. Petugas belum dapat mendekat karena posisi makhluk dan warga terlalu berdekatan.
+Gue muncul di antara mereka.
 
-LEAX muncul di antara mereka. Salah satu petugas mengangkat senjata. "Siapa—"
+Petugas angkat senjata. "Siapa—"
 
 "Gue yang kemarin."
 
-LEAX mengangkat tangan. Makhluk itu menerjang; serangannya melewati tubuh LEAX.
+Makhluknya nerjang gue. Lewat menembus badan gue.
 
-Ia menoleh ke arah orang yang terjatuh. "Bisa berdiri?"
+Gue nengok ke orang yang jatuh. "Bisa berdiri?"
 
-Orang itu menggeleng. LEAX mengangkat satu jari, dan ruang di bawah tubuh korban berubah — ia berpindah ke sisi aman, tepat di dekat petugas medis.
+Dia geleng.
+
+Gue angkat satu jari. Badannya pindah ke sisi aman, dekat petugas medis.
 
 "Ambil."
 
-Petugas medis langsung menarik korban menjauh. Makhluk itu berbalik ke arah LEAX.
+Petugas medis langsung narik dia menjauh. Makhluknya muter ke arah gue lagi.
 
 "Lu bikin masalah buat banyak orang, ya."
 
-LEAX mengangkat tangannya. Di belakang makhluk itu muncul beberapa struktur berbentuk bilah yang menahannya di tempat. Makhluk tersebut meronta, tetapi tidak bisa mendekati siapa pun.
+Di belakang makhluk itu muncul bilah-bilah yang nahan dia di tempat. Dia meronta, enggak bisa mendekat ke siapa pun.
 
-LEAX memandang Threshold. Ia tidak tahu apakah masih ada makhluk lain di dalam, dan ia juga tidak akan menganggap satu makhluk yang terlihat sebagai seluruh ancaman.
+Gue lihat Threshold-nya. Di dalam masih ada apa lagi, gue enggak tahu.
 
 "Semua orang keluar dulu."
 
-Petugas memberi aba-aba evakuasi. LEAX membuat penghalang besar di antara Threshold dan jalur warga — bukan untuk mengklaim seluruh dungeon sudah aman, melainkan memberi waktu agar area sekitar dapat dikosongkan. Setelah jalur evakuasi bersih, ia memindahkan makhluk yang tertahan ke ruang kosong yang jauh dari warga.
+Petugas kasih aba-aba evakuasi. Gue bikin penghalang gede antara Threshold sama jalur warga. Bukan berarti dungeon-nya aman. Cuma biar orang bisa keluar.
 
-Satu gerakan. Makhluk itu lenyap dari lokasi.
+Jalur evakuasi bersih, makhluk yang ketahan gue pindahin jauh dari warga.
 
-Petugas menoleh. "Apakah sudah selesai?"
+Satu gerakan. Dia hilang dari lokasi.
+
+Petugas nengok. "Sudah selesai?"
 
 "Yang ini."
 
 "Berarti—"
 
-"Gue nggak bilang semuanya." LEAX menunjuk Threshold. "Jangan masuk. Belum tahu ada apa di dalam."
+"Gue enggak bilang semuanya." Gue tunjuk Threshold-nya. "Jangan masuk. Belum tahu di dalam ada apa."
 
-Petugas itu mengangguk. Untuk pertama kalinya malam itu, tidak ada yang meminta LEAX menjelaskan bagaimana ia melakukan sesuatu.
+Petugasnya angguk.
 
-Mereka sibuk menyelamatkan orang.
+Jam 02.38 gue sudah di rumah lagi.
 
----
+Rekaman siaran langsungnya gue buka. Wajah korban gue samarkan. Rekaman mentahnya enggak gue unggah.
 
-Pukul 02.38.
+Gue bikin video singkat. Pembukaannya enggak ada lelucon.
 
-LEAX kembali ke rumah. Ia membuka rekaman siaran langsung yang telah disimpan penonton; wajah para korban disamarkan, dan ia tidak mengunggah rekaman mentah. Ia membuat video singkat. Kali ini tidak ada lelucon pada pembukaan.
+"Gue mau bahas kejadian barusan. Ada orang ngetes klaim suara frekuensi tinggi dekat Threshold. Enggak ada bukti, enggak ada prosedur aman, lokasinya area yang sudah ditutup."
 
-"Gue mau bahas kejadian yang baru terjadi. Ada orang yang mencoba menguji klaim soal suara frekuensi tinggi di dekat Threshold. Mereka tidak punya bukti, tidak punya prosedur aman, dan melakukannya di area yang sudah ditutup."
+Potongan gambar yang sudah disamarkan gue tampilkan.
 
-Ia menampilkan potongan gambar yang sudah disamarkan. "Ini bukan eksperimen. Ini tindakan berbahaya."
+"Ini bukan eksperimen. Ini berbahaya."
 
-Ia berhenti sebentar. "Dua orang berhasil keluar. Satu orang mengalami cedera dan sedang ditangani. Gue nggak akan menyebut identitas mereka atau menyebarkan wajahnya."
+Gue berhenti sebentar.
 
-Ia menatap kamera. "Dan satu hal lagi. Jangan jadikan video gue sebagai izin buat masuk dungeon. Gue bikin dokumentasi supaya orang punya informasi, bukan supaya kalian punya ide buat cari masalah."
+"Dua orang berhasil keluar. Satu orang luka, lagi ditangani. Identitasnya enggak gue sebut, wajahnya enggak gue sebar."
 
-Ia menampilkan teks besar:
+"Jangan jadikan video gue izin buat masuk dungeon. Gue bikin dokumentasi biar orang punya informasi. Bukan biar kalian punya ide cari masalah."
 
-**UNVERIFIED ≠ SAFE TO TEST**
+Di layar gue kasih teks gede.
 
-"Kalau sesuatu belum terbukti, itu bukan berarti kalian harus membuktikannya sendiri."
+UNVERIFIED BUKAN BERARTI AMAN BUAT DITES
 
-Video selesai. LEAX mengunggahnya. Kali ini ia tidak memeriksa jumlah penonton. Ia membuka halaman deskripsi episode pertama dan menambahkan catatan:
+"Kalau sesuatu belum terbukti, bukan berarti kalian yang harus buktiin sendiri."
 
-**UPDATE:** Klaim bahwa monster takut pada frekuensi tinggi belum memiliki bukti yang dapat diverifikasi. Percobaan yang meniru klaim tersebut telah berujung pada insiden dan korban luka. Jangan mengulangi tindakan tersebut.
+Video gue unggah. Jumlah penontonnya enggak gue cek.
 
-Ia menyimpan perubahan.
+Deskripsi episode pertama gue buka, gue tambahin update. Klaim monster takut frekuensi tinggi belum ada buktinya. Percobaan niru klaim itu sudah bikin orang luka. Jangan diulangi.
 
----
+Gue simpan.
 
-Beberapa hari berlalu. Video pertama DUNGEON FILES terus ditonton, dan video koreksi mendapat perhatian lebih besar daripada yang diperkirakan LEAX. Ada yang menyukai gaya penjelasannya, ada yang menganggap ia terlalu berhati-hati, ada yang meminta daftar monster, ada yang mengirim rekaman dari lokasi berbeda, ada yang meminta LEAX membuat tier list monster.
+Beberapa hari kemudian video pertama masih ditonton orang. Video koreksinya juga. Ada yang suka gaya penjelasannya, ada yang bilang gue terlalu hati-hati, ada yang minta daftar monster, ada yang ngirim rekaman dari tempat lain.
 
-LEAX membaca permintaan itu. "Tier list?"
+Ada yang minta tier list monster.
 
-Ia membuka dokumen baru dan mengetik:
+"Tier list?"
 
-**MONSTER TIER LIST — BELUM BISA.**
+Dokumen baru gue buka, gue ketik judulnya. Monster tier list — belum bisa.
 
-Ia menambahkan catatan: *Data ancaman belum cukup konsisten untuk membuat peringkat universal. Kondisi dungeon, jumlah monster, lingkungan, dan kemampuan individu dapat mengubah risiko.*
+Di bawahnya gue tulis data ancamannya belum konsisten buat bikin peringkat. Dungeon-nya beda, jumlah monsternya beda, lingkungannya beda.
 
-Ia menatap layar. "Wah. Gue jadi orang serius."
+Gue lihat tulisan itu. "Wah. Gue jadi orang serius."
 
-Ia menyandarkan tubuh. Kemudian sebuah email masuk, subjeknya:
+Email masuk. Subjeknya kiriman rekaman, mohon identifikasi.
 
-**KIRIMAN REKAMAN — MOHON IDENTIFIKASI**
+Pengirimnya ngasih beberapa video, waktu kejadian, lokasi perkiraan. Satu video nunjukin bagian dalam dungeon, pola ruangannya beda dari rekaman yang pernah gue lihat.
 
-Pengirim menyertakan beberapa video, waktu kejadian, dan lokasi perkiraan. Ada satu video yang memperlihatkan bagian dalam dungeon dengan pola ruangan yang berbeda dari semua rekaman sebelumnya.
+Gue putar. Sekali. Dua kali. Terus gue pause.
 
-LEAX membuka file itu dan memutar rekamannya. Sekali. Dua kali. Lalu menghentikannya.
+Di bagian paling belakang, kurang dari satu detik, ada bentuk yang enggak cocok sama ruangan di sekitarnya. Gue perbesar. Gambarnya pecah.
 
-Di bagian paling belakang, selama kurang dari satu detik, terlihat sebuah bentuk yang tidak cocok dengan lingkungan sekitarnya. LEAX memperbesar gambar. Resolusinya pecah. Ia tidak dapat memastikan apa yang dilihatnya.
+Gue enggak bisa pastiin itu apa.
 
-Ia membuat folder baru:
+Folder baru gue bikin. UNVERIFIED — REVIEW NEEDED.
 
-**UNVERIFIED — REVIEW NEEDED**
+Di dalamnya gue tulis, jangan simpulkan dulu, cari rekaman pembanding.
 
-Lalu menulis: **Jangan simpulkan dulu. Cari rekaman pembanding.**
+Emailnya gue tutup. Halaman DUNGEON FILES masih kebuka, jumlah penontonnya nambah terus.
 
-Ia menutup email. Di layar, halaman DUNGEON FILES menampilkan jumlah penonton yang terus bertambah. LEAX tidak lagi melihatnya sebagai angka semata — setiap orang yang menonton mungkin akan membuat keputusan berdasarkan informasi yang ia berikan, dan setiap kesalahan bisa berakibat pada seseorang yang tidak pernah ia temui.
+Gue lihat jam. 03.14.
 
-Ia menghela napas. "Berarti harus lebih teliti."
-
-Ia melihat jam. Pukul 03.14.
-
-"Besok." Ia menutup laptop. "Sekarang makan."
+"Besok." Laptop gue tutup. "Sekarang makan."
 
 **Bersambung.**
