@@ -30,19 +30,19 @@ LEAX disebut awakened keenam, dan Bab 58 menyebut awakened lain tersebar, menola
 Beri kelimanya nama, kekuatan yang terbatas dan spesifik, dan nasib yang berbeda-beda — tidak semuanya mati heroik, tidak semuanya selamat. Perbedaan nasib itulah yang membuat dunia terasa nyata dan memberi benih bagi pemukiman serta budaya Avarran kelak, tanpa mengunci garis keturunan atau institusi apa pun.
 
 1. **Mara Voss — penghalang (barrier).** Bertahan menahan reruntuhan selama evakuasi agar orang bisa lewat di bawahnya. Penghalangnya pecah permanen akibat beban itu — kekuatannya hilang untuk selamanya. Ia selamat, pincang, sampai ke fasilitas penyintas, dan karena tidak lagi bisa bertarung ia menjadi penjaga pintu dan penjaga arsip: orang yang memutuskan siapa masuk, dan yang menjaga daftar nama tetap utuh. Kekuatan yang hilang membuatnya bukti hidup bahwa awakened bukan dewa.
-2. **Renata Wijaya — penyembuhan terbatas.** Ia bisa menstabilkan: menghentikan pendarahan, menahan syok, memberi tubuh waktu untuk pulih sendiri. Ia **tidak** bisa menghidupkan yang sudah mati, dan batas itu ditunjukkan, bukan hanya dikatakan. Ia berada di rumah sakit pada Bab 63, masuk ke fasilitas, menjadi tabib para penyintas, lalu melatih tabib keliling yang berpindah antar kelompok. Ini benih samar budaya penyembuhan yang kelak diasosiasikan dengan Mira — benih budaya, **bukan** garis darah yang dikunci.
-3. **Fajar Nugroho — termal / api terkendali.** Masuk ke Threshold dan menutupnya dari dalam. Ia tidak kembali. Nasibnya dicatat Rina sebagai **UNVERIFIED** — tidak ada saksi, tidak ada jenazah, tidak ada konfirmasi. Pembaca dibiarkan tidak tahu apakah ia mati, terjebak, atau sesuatu yang lain.
-4. **Dimas Aryo — gravitasi lokal.** Menolak panggilan berkumpul demi keluarganya sendiri. Setelah itu hilang kontak. Nasibnya tidak diketahui, dan Rina secara eksplisit **menolak menulisnya mati tanpa bukti** — di tabelnya kolom status Dimas dibiarkan kosong / UNVERIFIED, dan kekosongan itu sendiri menjadi adegan karakter bagi Rina.
+2. **Hikari Amane — penyembuhan terbatas.** Ia bisa menstabilkan: menghentikan pendarahan, menahan syok, memberi tubuh waktu untuk pulih sendiri. Ia **tidak** bisa menghidupkan yang sudah mati, dan batas itu ditunjukkan, bukan hanya dikatakan. Ia berada di rumah sakit pada Bab 63, masuk ke fasilitas, menjadi tabib para penyintas, lalu melatih tabib keliling yang berpindah antar kelompok. Ini benih samar budaya penyembuhan yang kelak diasosiasikan dengan Mira — benih budaya, **bukan** garis darah yang dikunci.
+3. **Rafael Duarte — termal / api terkendali.** Masuk ke Threshold dan menutupnya dari dalam. Ia tidak kembali. Nasibnya dicatat Rina sebagai **UNVERIFIED** — tidak ada saksi, tidak ada jenazah, tidak ada konfirmasi. Pembaca dibiarkan tidak tahu apakah ia mati, terjebak, atau sesuatu yang lain.
+4. **Arjun Mehta — gravitasi lokal.** Menolak panggilan berkumpul demi keluarganya sendiri. Setelah itu hilang kontak. Nasibnya tidak diketahui, dan Rina secara eksplisit **menolak menulisnya mati tanpa bukti** — di tabelnya kolom status Arjun dibiarkan kosong / UNVERIFIED, dan kekosongan itu sendiri menjadi adegan karakter bagi Rina.
 5. **Elias Grant — persepsi jarak jauh / mendengar Threshold.** Tersebar di kota lain sejak awal, tidak pernah bergabung dengan kelompok utama. Ia selamat dan memimpin kelompok penyintas yang jauh dari fasilitas LEAX. Kontak dengannya terputus. Ia adalah benih pemukiman di wilayah lain — penjelasan samar kenapa kelak manusia Avarran tersebar, bukan hanya berasal dari satu fasilitas.
 
 ### Disisipkan/dirujuk di bab mana
 - Bab 58: kelimanya disebut pertama kali lewat tabel Rina — nama, kekuatan, status terakhir, standar bukti masing-masing. Di sinilah "tersebar / menolak / hilang kontak" mendapat wajah.
-- Bab 63: Renata di rumah sakit; Mara tiba pincang di fasilitas dan mengambil peran penjaga pintu/arsip.
-- Bab 63–65: Fajar masuk Threshold (dirujuk, tidak harus ditunjukkan langsung); Dimas dan Elias cukup dirujuk lewat catatan Rina yang tidak pernah terisi penuh.
-- Bab 66–73: Mara menjaga arsip, Renata melatih tabib keliling; nama Dimas dan Elias tetap muncul di daftar yang belum terverifikasi.
+- Bab 63: Hikari di rumah sakit; Mara tiba pincang di fasilitas dan mengambil peran penjaga pintu/arsip.
+- Bab 63–65: Rafael masuk Threshold (dirujuk, tidak harus ditunjukkan langsung); Arjun dan Elias cukup dirujuk lewat catatan Rina yang tidak pernah terisi penuh.
+- Bab 66–73: Mara menjaga arsip, Hikari melatih tabib keliling; nama Arjun dan Elias tetap muncul di daftar yang belum terverifikasi.
 
 ### Yang tetap misteri
-Nasib akhir Fajar, Dimas, dan Elias. Asal kekuatan awakened. Kenapa hanya enam yang tercatat. Apakah ada awakened lain yang tidak pernah tercatat sama sekali.
+Nasib akhir Rafael, Arjun, dan Elias. Asal kekuatan awakened. Kenapa hanya enam yang tercatat. Apakah ada awakened lain yang tidak pernah tercatat sama sekali.
 
 ---
 
@@ -95,7 +95,7 @@ Fasilitas itu bukan bunker ajaib, melainkan **bekas depot darurat / arsip logist
 - Ransum terukur, dicatat Rina dengan tabel seperti biasa.
 - Sanitasi terpisah dari ruang tinggal dan ruang air.
 - Ruang karantina untuk pendatang dan yang sakit.
-- Ruang medis — tempat Renata bekerja.
+- Ruang medis — tempat Hikari bekerja.
 - Batas populasi hanya **ratusan** orang. Di atas itu, air, makanan, dan udara tidak cukup, dan keputusan siapa yang masuk menjadi keputusan yang menyakitkan — di sinilah peran Mara sebagai penjaga pintu terasa berat.
 - Penyakit tetap merenggut sebagian penyintas. Fasilitas mengurangi kematian, tidak menghapusnya.
 - LEAX dan Echo hanya membantu hal-hal yang masuk akal untuk kekuatan mereka: ventilasi, membuka atau menahan koridor, memindahkan reruntuhan. **Bukan sulap logistik** — LEAX tidak menciptakan makanan, air, atau obat dari ketiadaan.
@@ -236,7 +236,7 @@ Isi Hollow Vale. Kenapa fasilitas itu tersegel sementara yang lain tidak. Berapa
 
 Seluruhnya **DRAFT / PROPOSAL — menunggu kreator**, sama seperti tambalan di atas.
 
-1. **Interlude A — Tabel Rina (Bab 58).** Rina menyusun tabel lima awakened lain: nama, kekuatan, status, standar bukti. Dimas Aryo kolomnya dibiarkan kosong karena Rina menolak menulisnya mati tanpa bukti; Fajar Nugroho berstatus UNVERIFIED. Interlude ini menanam tambalan a dan i sekaligus.
+1. **Interlude A — Tabel Rina (Bab 58).** Rina menyusun tabel lima awakened lain: nama, kekuatan, status, standar bukti. Arjun Mehta kolomnya dibiarkan kosong karena Rina menolak menulisnya mati tanpa bukti; Rafael Duarte berstatus UNVERIFIED. Interlude ini menanam tambalan a dan i sekaligus.
 2. **Interlude B — Arsip Kepergian Rina.** Rina yang menua menyiapkan arsip kepergian dan meminta LEAX mengingat nama-nama, bukan menyelamatkan semua orang. Menanam tambalan c, dan menyentuh f dan i.
 3. **Interlude C — Pintu dan Ransum.** Mara Voss yang pincang dan kehilangan kekuatan menjaga pintu fasilitas; ransum terukur, karantina, dan batas populasi ratusan terasa sebagai keputusan harian. Menanam tambalan a (Mara) dan d.
 4. **Interlude D — Papan Permainan Anak-Anak.** Anak-anak penyintas memainkan versi papan game Avarran; peta disalin tangan; piagam fair-play ditempel dan mulai diperlakukan sebagai aturan hidup. File digital disebut rusak sebagian dan tidak lagi diandalkan. Menanam tambalan e, menyentuh g lewat anak-anak yang berubah samar.
@@ -248,8 +248,8 @@ Urutan berikut adalah saran penempatan, bukan keputusan. Semuanya menunggu kreat
 
 1. **Bab-bab awal:** label "vampir" dari publik/media dan satu rujukan pemeriksaan medis samar (tambalan b). Jangan dijelaskan tuntas.
 2. **Bab 58:** Interlude A — tabel lima awakened lain dan standar bukti Rina (tambalan a, i). CAM-02 mulai terasa polanya: verifikasi sebelum bertindak, dorongan mencatat (tambalan h, tersebar, tanpa pengakuan).
-3. **Bab 63:** Renata Wijaya di rumah sakit; Mara Voss tiba pincang dan menjadi penjaga pintu/arsip; fasilitas penyintas diperkenalkan sebagai bekas depot darurat/arsip logistik dengan batas populasi ratusan (tambalan a, d, j — bahasa desain standar ditunjukkan secukupnya).
-4. **Bab 63–65:** penyelamatan penyintas; karantina, ransum, ruang medis; LEAX/Echo hanya membantu ventilasi dan koridor (tambalan d). Fajar Nugroho masuk Threshold dan tidak kembali, status UNVERIFIED; Dimas Aryo dan Elias Grant dirujuk lewat catatan yang tidak terisi (tambalan a). Game Avarran selesai; dokumen desain dan piagam fair-play dicetak/disalin, file digital diakui rapuh (tambalan e). Jejak kertas CAM-02 terbukti berguna (tambalan h).
+3. **Bab 63:** Hikari Amane, penyanyi dan aktris terkenal Jepang yang sedang tur di Indonesia, di rumah sakit; Mara Voss tiba pincang dan menjadi penjaga pintu/arsip; fasilitas penyintas diperkenalkan sebagai bekas depot darurat/arsip logistik dengan batas populasi ratusan (tambalan a, d, j — bahasa desain standar ditunjukkan secukupnya).
+4. **Bab 63–65:** penyelamatan penyintas; karantina, ransum, ruang medis; LEAX/Echo hanya membantu ventilasi dan koridor (tambalan d). Rafael Duarte masuk Threshold dan tidak kembali, status UNVERIFIED; Arjun Mehta dan Elias Grant dirujuk lewat catatan yang tidak terisi (tambalan a). Game Avarran selesai; dokumen desain dan piagam fair-play dicetak/disalin, file digital diakui rapuh (tambalan e). Jejak kertas CAM-02 terbukti berguna (tambalan h).
 5. **Antara Bab 65 dan 66–73:** Interlude B — Rina menua, arsip kepergian, permintaan mengingat nama (tambalan c).
 6. **Bab 66–73:** Interlude C (pintu dan ransum) dan Interlude D (papan permainan anak-anak) disisipkan sebagai jeda kehidupan penyintas; anak-anak berubah samar dicatat Rina sebagai OBSERVED (tambalan g); budaya verifikasi menyebar antar kelompok (tambalan i); fasilitas mulai lapuk dan ditinggalkan bertahap (tambalan j).
 7. **Penutup Bab 66–73:** Interlude E — LEAX pamit meninggalkan nama Avarran dan janji bersyarat kepada Rina/keturunannya; Echo mendengar pola yang familiar tanpa penjelasan (tambalan f, e).
