@@ -23,7 +23,7 @@
 - Fondasi proyek, START-HERE, Story Bible, Canon Boundaries, Timeline, profil LEAX, Earth, Cosmic Entity, Outline, Prologue, dan Open Questions.
 - Proposal sistem dungeon, respons global, roster The First Six, ensiklopedia monster, case file Threshold pertama, dan dungeon ikonik The Sunken Station.
 - Konsep channel YouTube LEAX.
-- Konsep sabit hidup sebagai partner LEAX; nama kerja, desain, asal-usul, dan detail kemampuan belum canon.
+- Konsep sabit hidup sebagai partner LEAX; nama sabit adalah **Echo** (ditetapkan pemilik pada 2026-12-30); desain, asal-usul, dan detail kemampuan belum canon.
 - Struktur empat act, outline sepuluh bab Act I, serta draft penuh Chapter 01 sampai Chapter 35.
 - Kemampuan dan karakter inti LEAX dicatat berdasarkan keterangan langsung kreator.
 
