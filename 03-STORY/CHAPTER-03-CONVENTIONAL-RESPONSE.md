@@ -24,7 +24,7 @@ Gue hampir ketawa. Hampir.
 
 Notif berita lokal muncul di atas layar. Gue klik.
 
-Lokasinya sudah beda dari live tadi. Warga sudah disuruh menjauh, pembatasnya sekarang berlapis, ada mobil polisi, ada ambulans parkir di jalan masuk. Orang-orang yang tadi foto-foto sudah enggak ada. Atau sudah disuruh pergi, entahlah.
+Lokasinya sudah beda dari live tadi. Warga disuruh menjauh, pembatasnya ditambah, ada dua mobil polisi parkir miring nutup jalan masuk. Orang-orang yang tadi foto-foto masih ada di belakang pembatas, cuma sudah enggak berani maju.
 
 Kamera berita ngarah ke jalan. Di ujungnya sesuatu itu berdiri membelakangi kamera. Badannya bungkuk dikit. Tangannya menggantung sampai dekat tanah.
 
@@ -44,7 +44,15 @@ Gue kaget, HP gue hampir jatuh. Suaranya keras banget dari speaker HP, padahal v
 
 Sesuatu itu kena. Badannya kesenggol ke samping dikit. Terus dia lanjut gerak.
 
-Tembakan lagi. Banyak. Gue enggak hitung, enggak sempat. Dia tetap jalan di tengah suara itu, terus nabrak kendaraan taktis yang parkir di jalan. Kendaraannya geser. Bukan goyang doang, geser beneran, rodanya sampai miring.
+Polisi mundur sambil tetap nembak. Ada jeda, mereka ganti posisi, teriak-teriak soal siapa yang nutup sebelah mana. Gue lihat jam di pojok layar. 20.31. Siarannya sudah jalan belasan menit, isinya cuma itu-itu aja. Tembak, mundur, tembak lagi.
+
+Sesuatu itu tetap jalan.
+
+Baru sesudah itu ada kendaraan taktis datang dari jalan utama. Pelan, soalnya jalannya ketutup mobil warga yang parkir sembarangan. Petugas di depannya lari sambil ngibasin tangan nyuruh orang minggir.
+
+Kendaraan itu berhenti di tengah jalan, nutup akses ke permukiman. Sesuatu itu jalan ke arahnya. Nabrak.
+
+Kendaraannya geser. Bukan goyang doang, geser beneran, rodanya sampai miring.
 
 Kamera berita hilang fokus. Reporternya teriak lagi nyuruh warga menjauh, diulang dua kali, suaranya sudah enggak rapi.
 
@@ -54,7 +62,21 @@ Di layar ada orang lari sambil gendong anak. Ada petugas narik temannya yang jat
 
 Gue diam lihat itu semua. Enggak ngomong apa-apa. Biasanya gue ngomong sendiri kalau lihat video. Kali ini enggak keluar.
 
-Terus ada suara kendaraan berat dari jalan utama.
+Siarannya dipotong iklan. Gue kira salah pencet. Enggak, memang iklan. Di tengah monster ngamuk, ada iklan kopi.
+
+Pas balik, gambarnya sudah dari jauh. Kamera berita disuruh mundur juga kayaknya. Reporternya ngomong dari belakang pembatas yang lebih jauh, suaranya ketutup sirene.
+
+Sirene itu ambulans. Baru datang sekarang, berhenti di jalan masuk, petugas medisnya turun tapi enggak langsung maju. Mereka nunggu di belakang barisan polisi. Ada warga yang dibawa ke arah mereka, digotong pakai tandu seadanya.
+
+Jam 20.47. Sesuatu itu masih di sekitar kendaraan yang rusak. Polisi sudah enggak nembak terus-terusan kayak tadi. Sesekali aja, kalau dia gerak ke arah permukiman.
+
+Reporternya bilang bantuan dari satuan yang lebih besar lagi dalam perjalanan. Dia ngulang kalimat itu tiga kali dalam sepuluh menit. Gue sampai hafal.
+
+Gue bangun ambil minum. Balik lagi, siarannya masih sama. Gue buka tab lain, baca komentar orang yang tinggal dekat lokasi. Katanya jalan utama ditutup, kendaraan berat lagi lewat, suaranya kedengaran dari rumahnya.
+
+Baru jam 21.05 gambarnya berubah.
+
+Ada suara kendaraan berat dari jalan utama. Pelan banget masuknya, soalnya harus lewat di antara mobil-mobil yang ditinggal pemiliknya.
 
 Tank.
 
@@ -78,7 +100,7 @@ Sama aja.
 
 Sesuatu itu jalan lagi, pelan sekarang, kayak tembakan tadi cuma ganggu dia sebentar. Di radio petugas ada yang teriak minta unit udara. Gue dengar samar-samar dari siaran, ketutup suara reporter.
 
-Beberapa menit kemudian ada suara pesawat lewat di atas lokasi. Kamera cuma nangkep kilatan jauh, terus asap. Gambarnya pindah-pindah, operator kameranya kayaknya bingung mau ngarah ke mana.
+Unit udaranya enggak langsung datang. Reporternya bilang lagi dikoordinasikan, terus enggak dibahas lagi. Jauh sesudah itu baru ada suara pesawat lewat tinggi di atas lokasi, cuma kedengaran, kameranya enggak nangkep apa-apa selain langit gelap. Entah itu pesawat beneran mau turun tangan atau cuma lewat.
 
 Pembawa beritanya juga bingung. Dia ngomong, berhenti, ngomong lagi. "Pihak militer telah mengerahkan—kami belum mendapat konfirmasi mengenai jenis persenjataan yang digunakan. Namun berdasarkan gambar yang kami terima, objek tersebut masih—"
 
@@ -112,7 +134,7 @@ Petugas itu nengok. Terus lari ke arah perlindungan.
 
 Rekaman kamera jalannya berhenti di situ, gambarnya ketutup debu. Siaran berita ganti ke studio. Pembawa beritanya ngulang peringatan resmi.
 
-Jam 21.02 pemerintah keluarin peringatan darurat. Isinya masyarakat diminta menghindari area kejadian, tidak mendekati objek menyerupai pintu, ikuti instruksi petugas. Rumah sakit sekitar lokasi diminta siap terima korban.
+Jam 21.24 pemerintah keluarin peringatan darurat. Isinya masyarakat diminta menghindari area kejadian, tidak mendekati objek menyerupai pintu, ikuti instruksi petugas. Rumah sakit sekitar lokasi diminta siap terima korban.
 
 Enggak ada jawaban soal sesuatu itu apa. Enggak ada juga yang jelasin kenapa tank enggak ngaruh.
 
