@@ -571,3 +571,9 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Hal ini menjelaskan mengapa sabit berbagi kepribadian dan selera dengan LEAX, dan mengapa sabit mungkin mengingat loop-loop sebelumnya sementara ingatan LEAX sendiri tidak lengkap.
 - Apakah dan bagaimana hal ini diungkapkan kepada pembaca tetap merupakan pilihan pengarang.
 - Dicatat di `02-WORLD/LEAX-POWER-BOOTSTRAP-LOOP.md` dan `01-CHARACTERS/LEAX.md`.
+
+
+## 2026-12-30 — LEAX lain sebagai rahasia penulis
+- Keputusan pemilik: entitas kosmik yang menghancurkan Bumi lama adalah LEAX lain yang tidak memiliki moral.
+- Status: RAHASIA PENULIS — tidak pernah dikonfirmasi kepada pembaca; dalam cerita hanya petunjuk samar, dan canon seri utama tetap menjaga entitas tersebut misterius.
+- File: `99-ADMIN/OPEN-QUESTIONS.md` (bagian Multiverse dan LEAX alternatif diperbarui dari konsep parkir menjadi konsep penulis yang diadopsi).
