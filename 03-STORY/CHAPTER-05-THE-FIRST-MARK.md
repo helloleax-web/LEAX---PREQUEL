@@ -1,255 +1,103 @@
 # Chapter 05 — The First Mark
 
-Pukul 06.52.
+Video makhluk kecil itu gue tonton ulang sampai tiga kali.
 
-Kota itu belum benar-benar bangun. Sebagian toko masih tutup, lampu lalu lintas bekerja seperti biasa, kendaraan pertama mulai memenuhi jalan, dan orang-orang yang semalam tidak tidur berusaha meyakinkan diri bahwa hari ini akan berjalan normal.
+Bukan karena jelas. Justru enggak jelas. Badannya rendah, geraknya cepat, terus videonya berhenti. Gue simpan file-nya, gue tulis jam unggahannya, terus gue tidur. Di luar sudah terang. Tirai gue tutup rapat.
 
-Mereka salah.
+Gue bangun sore. Badan gue enggak enak, kayak tidur kelamaan tapi tetap capek. Gue ambil minum, balik ke kamar, buka HP sambil masih setengah merem.
 
-Di sebuah gedung parkir bertingkat, alarm kebakaran berbunyi tanpa henti. Beberapa orang berlari menuruni tangga darurat. Di lantai bawah, sebuah pintu berdiri di antara dua pilar beton — tidak ada dinding yang terhubung dengannya, tidak ada tanda proyek konstruksi. Hanya pintu, terbuka sedikit, dengan kegelapan di baliknya.
+Notifnya banyak banget.
 
-Seorang petugas keamanan mengarahkan orang-orang ke pintu keluar. "Jangan lewat sana! Gunakan tangga sebelah!"
+Gue kira soal makhluk kecil itu. Ternyata bukan. Yang paling atas video lain, dari gedung parkir yang sama, tapi diambil pagi tadi jam tujuh kurang. Gue baru tidur jam segitu.
 
-"Kenapa? Mobil saya di bawah!"
+Judul unggahan ulangnya macam-macam. Ada yang bilang manusia bikin perisai. Ada yang bilang kaca anti peluru. Gue skip judulnya, langsung putar yang paling awal gue temukan.
 
-"Mobilnya bisa diambil nanti!"
+Gambarnya goyang parah. Orang teriak-teriak, alarm bunyi terus, debu di mana-mana. Di lantai atas gedung parkir ada orang-orang terjebak dekat tangga. Ada perempuan tua, ada anak kecil nangis, ada pria yang kakinya kejepit puing. Terus makhluk kecil yang semalam itu muncul di ujung lorong.
 
-"Bapak yang tanggung kalau hilang?"
+Eh, bukan kecil ternyata. Di video ini kelihatan lebih jelas. Badannya rendah karena jalannya pakai empat anggota tubuh, tapi panjang-panjang. Kulitnya basah, nempel ke rangka. Kepalanya... gue enggak tahu itu kepala atau bukan.
 
-Petugas itu menatapnya. "Kalau Anda tetap di sini, mungkin bukan cuma mobil yang hilang."
+Orang-orang mundur. Ada perempuan berdiri di depan mereka. Rambutnya diikat, bajunya kotor kena debu. Dia teriak nyuruh yang lain ke belakang dia.
 
-Pria itu akhirnya bergerak.
+Makhluk itu nerjang.
 
-Di ujung lorong terdengar suara benda diseret. Petugas keamanan menoleh.
+Perempuan itu angkat dua tangan.
 
-Sesuatu keluar dari ambang. Tubuhnya rendah, bergerak dengan empat anggota tubuh yang terlalu panjang. Permukaannya tampak seperti kulit basah yang menempel pada rangka, dan kepalanya tidak memiliki bentuk yang mudah dikenali.
+Terus ada sesuatu di depannya. Transparan, tapi bentuknya enggak rata. Sebelah kiri lebih tipis, pinggirnya bergetar terus. Makhluknya nabrak itu, bunyinya keras. Bidang itu retak dari tengah. Perempuan itu teriak, tangannya goyang, tapi makhluknya terpental juga ke dinding.
 
-Salah satu orang menjerit. Petugas keamanan segera mengangkat radio. "Objek keluar! Semua orang segera evakuasi!"
+Gue pause.
 
----
+Gue mundurin. Putar lagi pelan-pelan.
 
-Di lantai atas, beberapa orang terjebak ketika sebagian struktur plafon runtuh akibat benturan sebelumnya. Debu memenuhi lorong.
+Di dada perempuan itu ada cahaya. Tipis, di bawah bajunya, bentuknya kayak retakan melingkar. Muncul pas dia angkat tangan, terus bidang transparan itu terbentuk di depannya.
 
-Mara Voss berada di sana. Ia bukan petugas khusus, bukan tentara, bukan pula orang yang datang untuk mencari monster. Ia hanya sedang membantu seorang perempuan tua turun lewat tangga ketika getaran membuat lampu-lampu bergoyang.
+Gue tonton sampai selesai. Makhluknya bangkit, nerjang lagi. Perempuan itu mundur selangkah, hampir jatuh. Bidang di depannya retak lagi, bunyinya kayak kaca mau pecah. Dia teriak nyuruh orang-orang lari, suaranya pecah. Satu tangannya turun dikit, bidangnya langsung miring dan celah di sebelah kanan kebuka. Dia angkat lagi tangannya buru-buru. Orang-orang di belakangnya mulai lari ke tangga. Ada petugas datang bantu angkat yang kejepit. Perempuan itu tetap berdiri di situ, badannya gemetar, sampai orang terakhir lewat. Habis itu bidangnya hilang begitu saja dan dia jatuh duduk di lantai.
 
-"Pegang lengan saya," kata Mara.
+Di bagian awal video yang lain kelihatan petugas keamanan ngarahin orang ke tangga sebelah. Ada bapak-bapak yang enggak mau pergi karena mobilnya di bawah. Petugasnya bilang mobilnya bisa diambil nanti. Bapak itu masih nanya siapa yang tanggung kalau hilang. Akhirnya dia pergi juga, soalnya suara benda diseret kedengaran dari ujung lorong.
 
-Perempuan itu mengangguk, napasnya pendek. Di belakang mereka, seorang anak kecil menangis memanggil ibunya. Seorang pria berusaha mengangkat balok ringan yang menimpa kaki rekannya.
+Perempuan itu awalnya lagi bantu perempuan tua turun tangga. Bukan petugas. Bajunya biasa aja, enggak ada seragam, enggak ada alat apa-apa di tangannya. Pas makhluknya muncul dia yang berdiri paling depan. Gue enggak tahu dia mikir apa waktu itu. Mungkin enggak sempat mikir.
 
-"Jangan angkat sendiri!" Mara memperingatkan.
+Seseorang di video nanya siapa yang bikin penghalang itu. Enggak ada yang jawab.
 
-"Dia kejepit!"
+Video selesai. Gue duduk diam sebentar.
 
-"Kita cari tumpuan dulu!"
+Terus gue putar lagi dari awal. Bukan karena gue enggak percaya. Gue cuma mau lihat bagian dadanya sekali lagi.
 
-Suara benturan terdengar dari bawah. Kemudian suara lain. Lebih dekat.
+Komentarnya sudah ribut. Ada yang bilang hologram. Ada yang bilang efek kamera. Ada yang nanya kalau efek kamera kenapa makhluknya mental. Gue baca beberapa, terus tutup. Komentar enggak bakal ngasih jawaban.
 
-Mara melihat ke arah tangga. Makhluk itu muncul di ujung lorong.
+Gue cari unggahan lain dari sudut berbeda. Ada dua. Satu dari tangga, gambarnya lebih jauh. Satu lagi cuma beberapa detik, orangnya lari sambil ngerekam. Di dua-duanya bidang transparan itu ada. Di dua-duanya perempuan itu berdiri di tempat yang sama.
 
-Orang-orang mundur. Pria yang tadi berusaha mengangkat balok terjatuh. Anak kecil itu menangis semakin keras.
+Jadi bukan editan satu video doang. Setidaknya bukan yang gampang.
 
-Mara berdiri di antara mereka dan makhluk tersebut. "Ke belakang saya."
+Gue kirim tautannya ke peneliti, pakai catatan seadanya. Sumber awal belum ketemu, yang gue punya unggahan ulang. Lokasi gedung parkir yang sama kayak video pintu kedua. Waktunya pagi tadi.
 
-Tidak ada yang bergerak.
+Balasannya datang malamnya. Mereka sudah dapat rekaman itu dari orang lain, lagi minta file asli ke pengunggah pertama. Catatan mereka pendek. Seorang individu memunculkan penghalang yang menahan serangan makhluk. Mekanismenya belum diketahui.
 
-"SEKARANG!"
+Gue baca kalimat itu dua kali. Panjang, tapi memang belum ada yang tahu mau ditulis apa.
 
-Kali ini mereka bergerak.
+Gue bikin catatan urutan waktunya sekalian. Alarm bunyi, orang evakuasi, makhluknya keluar dari arah pintu, perempuan itu nahan dua kali, petugas datang, orang-orang turun. Jamnya gue tulis dari keterangan unggahan, tapi gue kasih tanda tanya. Unggahan ulang sering ngaco soal jam.
 
-Makhluk itu merendahkan tubuhnya, lalu menerjang.
+Terus gue cek video pintu kedua yang semalam. Pintunya masih terbuka di video pagi ini. Enggak ada yang nutup. Orang-orang evakuasi lewat tangga yang jauh dari situ, dan enggak ada satu pun yang berani dekat-dekat. Wajar sih.
 
-Mara mengangkat kedua tangan. Ia tidak tahu apa yang hendak dilakukannya — tidak ada mantra yang ia hafal, tidak ada alat di tangannya, tidak ada rencana. Ia hanya tidak ingin orang-orang di belakangnya terkena serangan itu.
+Sambil nunggu, gue cari kabar perempuan itu. Wajahnya sudah tersebar di mana-mana. Ada akun yang ngunggah foto lama yang katanya dia, ada yang ngaku tahu alamatnya, ada yang bikin akun palsu pakai namanya. Gue enggak simpan yang begituan.
 
-Sesuatu menyala di dadanya. Cahaya tipis muncul di bawah pakaian, membentuk pola seperti retakan melingkar. Pola itu menyebar beberapa sentimeter, lalu berhenti.
+Yang agak jelas cuma dari berita lokal. Namanya Mara Voss. Insinyur struktur dari Belanda, lagi ikut proyek gedung di sini. Makanya dia ada di parkiran itu pagi-pagi. Perusahaan proyeknya cuma bilang dia karyawan mereka dan sekarang lagi dirawat. Sisanya enggak dijawab.
 
-Udara di hadapannya bergetar. Sebuah bidang transparan terbentuk.
+Ada video pendek dari luar ambulans. Mara duduk di dalam, tangannya gemetar terus. Petugas medis megang bahunya biar dia enggak jatuh. Dia ditanya pusing atau enggak, nyeri dada atau enggak. Dia geleng pelan. Terus petugas itu lihat dadanya. Pola melingkar itu masih ada, samar, kayak bekas cahaya di bawah kulit.
 
-Makhluk itu menghantamnya.
+Petugasnya nanya itu sudah ada sebelumnya atau enggak.
 
-DUG!
+Dia bilang enggak. Baru tadi. Dia juga bilang dia enggak tahu tadi itu apa. Suaranya kecil banget, hampir enggak kedengaran.
 
-Benturan itu mengguncang lorong. Namun bidang itu tidak pecah. Makhluk itu terpental beberapa meter dan menghantam dinding dengan suara keras.
+Di luar ambulans ada orang ngangkat HP, minta dia bikin perisainya lagi sekali aja. Petugas medis langsung tutup pintu ambulansnya. Gue lega lihat itu. Orang baru saja hampir mati, masih diminta pertunjukan.
 
-Semua orang terdiam. Mara sendiri menatap kedua tangannya.
+Menjelang malam pihak berwenang keluarin pernyataan. Isinya singkat. Seorang warga menunjukkan kemampuan yang belum dapat dijelaskan selama evakuasi. Alamat dan rumah sakitnya tidak dipublikasikan. Pemeriksaan medis dan pengumpulan keterangan sedang berlangsung. Masyarakat diminta tidak mendatangi fasilitas kesehatan buat nyari orangnya.
 
-"Apa...?"
+Ya. Pernyataan itu keluar sesudah wajahnya tersebar ke mana-mana. Telat, tapi ya sudah.
 
-Ia tidak sempat menyelesaikan kalimat. Makhluk itu bangkit lagi.
+Malamnya istilah baru mulai muncul di diskusi-diskusi.
 
----
+Awakened.
 
-Benturan kedua datang lebih kuat. Mara terdorong mundur selangkah; bidang transparan di depannya bergetar, tetapi tetap bertahan. Ia tidak memahami cara mempertahankannya — ia hanya tahu selama ia terus mengangkat tangan, sesuatu di hadapannya tetap berdiri.
+Ada yang pakai buat nyebut orang yang nunjukin kemampuan di luar batas normal. Ada yang nolak karena belum ada penjelasan ilmiahnya. Ada yang nanya kalau dia bisa, berarti semua orang bisa atau enggak. Dijawab belum tentu. Ada yang nanya tanda di badannya itu apa. Dijawab belum tahu.
 
-"Lari!" teriaknya.
+Gue baca itu sambil makan. Makanan gue sudah dingin dari tadi, gue baru sadar.
 
-Orang-orang mulai bergerak menuju tangga. Seorang pria yang kakinya terluka tidak mampu berdiri; dua orang lain mencoba membantunya, tetapi puing-puing menghalangi jalan.
+Di layar sebelah video perempuan itu masih gue pause di bagian dadanya menyala.
 
-Mara melirik ke belakang. Bidangnya masih ada. Ia menggeser satu tangan, dan bidang itu ikut bergeser — tidak banyak, hanya cukup untuk menutup celah di sisi lorong.
+Gue buka folder arsip. Rekamannya gue simpan, gue kasih catatan. Mara Voss, insinyur struktur Belanda, lagi proyek gedung di sini. Tanda fisik terlihat di area dada. Penghalang muncul pagi itu juga, enggak stabil, hampir pecah dua kali. Sesudahnya dia lemas dan gemetar. Mekanisme belum terverifikasi.
 
-Mara menahan napas. "Bisa..."
+Gue berhenti ngetik. Terus gue tambahin satu baris lagi.
 
-Makhluk itu kembali menerjang. Kali ini bidang tersebut membentuk lengkungan yang lebih lebar; serangannya tertahan, lalu terdorong ke samping.
+Jangan menyimpulkan semua awakened punya kemampuan yang sama.
 
-"Bisa!" Mara mengulang, kali ini lebih keras. Ia tidak tahu dari mana keyakinan itu datang. Namun untuk pertama kalinya sejak alarm berbunyi, orang-orang di belakangnya punya waktu untuk bergerak.
+Soalnya baru satu orang. Satu kejadian. Sisanya orang-orang sudah pada yakin sendiri-sendiri di komentar.
 
-Seorang petugas keamanan tiba bersama dua orang lain. Mereka membantu mengangkat korban dan mengarahkan semua orang ke tangga.
+Gue tutup foldernya. Di luar sirene lewat lagi, entah ke mana.
 
-"Siapa yang membuat penghalang itu?"
+Besok mungkin ada video lain. Mungkin orang lain lagi, tanda lain lagi. Mungkin juga enggak ada apa-apa dan perempuan itu satu-satunya.
 
-Tidak ada yang menjawab. Mara bahkan tidak tahu harus menjawab apa.
+Gue enggak tahu.
 
----
-
-Rekaman kejadian itu pertama kali muncul dari kamera ponsel seorang warga di lantai atas. Gambarnya goyang, suaranya penuh teriakan, sebagian besar kejadian tertutup debu. Tetapi satu bagian terlihat jelas: seorang perempuan berdiri menghadap makhluk aneh, dan di hadapannya terdapat bidang transparan yang menahan serangan.
-
-Video itu diunggah tanpa judul. Lima menit kemudian seseorang memberinya judul:
-
-**MANUSIA MEMBUAT SHIELD?!**
-
-Sepuluh menit kemudian, video itu sudah tersebar di banyak platform. Komentarnya bergerak lebih cepat daripada kemampuan siapa pun memeriksa kebenarannya.
-
-*Itu hologram.*
-
-*Bukan, itu kaca anti peluru.*
-
-*Kaca apaan bisa muncul dari udara?*
-
-*Efek kamera.*
-
-*Kalau efek kamera, kenapa monsternya mental?*
-
-*Promo film baru?*
-
-Satu komentar mendapat ribuan tanda suka: *Gue cuma mau tahu kenapa orang ini baru muncul sekarang.*
-
----
-
-Di ruang kerja sementara, para pengarsip bukti menerima rekaman tersebut. Perempuan yang sebelumnya memeriksa video Threshold membuka file itu.
-
-"Ini sumber baru."
-
-Seorang analis mendekat. "Lokasi?"
-
-"Gedung parkir. Identitas gedung belum dipastikan."
-
-"Waktunya?"
-
-"Unggahan pertama beberapa menit lalu. Kita perlu metadata sumber asli."
-
-Ia memutar bagian ketika bidang transparan muncul. Semua orang di ruangan itu terdiam.
-
-"Ulangi."
-
-Video diputar lagi.
-
-"Perbesar bagian dadanya."
-
-Gambar diperbesar. Di balik pakaian yang bergerak, terlihat kilatan pola melingkar.
-
-"Apakah itu perangkat?"
-
-"Tidak terlihat ada alat."
-
-"Proyeksi?"
-
-"Tidak ada sumber proyeksi yang jelas."
-
-Analis itu mencatat waktu kejadian dan meminta salinan file asli. "Jangan tulis 'manusia membuat perisai' dulu."
-
-"Lalu kita tulis apa?"
-
-Ia berpikir sejenak. "Seorang individu menghasilkan atau memunculkan penghalang yang menahan serangan makhluk. Mekanismenya belum diketahui."
-
-"Panjang sekali."
-
-"Lebih baik panjang daripada salah."
-
----
-
-Mara duduk di dalam ambulans. Ia tidak mengalami luka serius, tetapi napasnya masih cepat dan kedua tangannya gemetar.
-
-Seorang petugas medis memeriksa tekanan darahnya. "Apakah Anda merasa pusing?"
-
-"Tidak."
-
-"Nyeri dada?"
-
-Mara menggeleng.
-
-Petugas itu melihat pola di dada Mara lewat bagian pakaian yang sedikit terbuka. Pola itu masih terlihat samar, seperti bekas cahaya yang tertinggal di bawah kulit.
-
-"Ini sudah ada sebelumnya?"
-
-Mara menunduk. "Tidak."
-
-"Apakah terasa sakit?"
-
-"Tidak. Cuma hangat."
-
-Petugas medis meminta rekannya mendokumentasikan tanda tersebut. Mereka tidak menyentuhnya lebih jauh.
-
-Di luar ambulans, beberapa orang mulai berkumpul. Seseorang mengangkat ponsel. "Bu! Bu! Bisa bikin perisainya lagi?"
-
-Mara menatapnya dengan lelah. "Saya juga nggak tahu caranya."
-
-"Sekali aja!"
-
-Petugas medis menutup pintu ambulans. "Tidak ada demonstrasi. Mundur."
-
-Pintu tertutup. Mara menyandarkan kepala dan memandangi kedua telapak tangannya. Tadi ia hanya ingin melindungi orang-orang di belakangnya. Sekarang semua orang ingin tahu bagaimana ia melakukannya.
-
----
-
-Menjelang siang, pihak berwenang mengeluarkan pernyataan singkat. Mereka mengonfirmasi seorang warga telah menunjukkan kemampuan yang belum dapat dijelaskan selama proses evakuasi. Identitasnya tidak dipublikasikan; pemeriksaan medis dan pengumpulan keterangan sedang berlangsung. Pernyataan itu juga meminta masyarakat tidak mendatangi fasilitas kesehatan atau tempat evakuasi untuk mencari individu tersebut.
-
-Namun identitasnya tidak sepenuhnya bisa disembunyikan. Video wajahnya sudah tersebar. Ada akun yang mengunggah foto lama yang diduga milik Mara, ada yang mengklaim tahu alamat rumahnya, ada pula yang membuat akun palsu dengan namanya.
-
-Seseorang mengirim pesan: *Ajari kami cara bikin shield.*
-
-Pesan lain: *Pemerintah pasti mau menjadikanmu senjata.*
-
-Ada juga yang menulis: *Terima kasih sudah menyelamatkan mereka.*
-
-Mara membaca beberapa pesan itu dari ponsel petugas yang mendampinginya. Ia tidak membalas. Ia belum tahu apa yang terjadi pada tubuhnya, belum tahu apakah kemampuan itu akan muncul lagi, dan belum tahu apakah ia bisa menyelamatkan orang lain dengan cara yang sama.
-
----
-
-Malam harinya, sebuah istilah mulai muncul di berbagai diskusi.
-
-**AWAKENED.**
-
-Sebagian orang menggunakannya untuk menyebut individu yang menunjukkan kemampuan di luar batas manusia normal. Sebagian lain menolak istilah itu karena belum ada penjelasan ilmiah.
-
-Sebuah akun menulis: *Kalau mereka bisa punya kekuatan, berarti kita semua bisa?*
-
-Balasannya: *Belum tentu.*
-
-*Terus tandanya di badan itu apa?*
-
-*Belum tahu.*
-
-*Namanya juga baru kejadian, sabar.*
-
-LEAX membaca diskusi itu dari kamarnya. Di layar lain, video Mara diputar berulang kali. Ia memperhatikan momen ketika pola di dada perempuan itu menyala.
-
-"Jadi bukan cuma monster."
-
-Ia memundurkan video. Memutar lagi.
-
-"Manusia juga mulai berubah?"
-
-Ia membuka folder arsip dan menyimpan rekaman tersebut dengan nama file:
-
-**AWAKENED? — FIRST PUBLIC SHIELD**
-
-Ia berhenti sejenak, lalu menambahkan catatan: **Tanda fisik terlihat di area dada. Kemampuan penghalang teramati. Identitas dan mekanisme belum diverifikasi.**
-
-LEAX menatap catatan itu. "Kalau besok ada orang bisa terbang, gue nggak kaget."
-
-Ia kembali ke layar. Beberapa detik kemudian, ia menambahkan satu baris lagi:
-
-**Jangan menyimpulkan semua awakened punya kemampuan yang sama.**
-
-Di luar sana, dunia baru saja menemukan sesuatu yang mungkin mengubah cara manusia bertahan hidup. Namun belum ada yang tahu berapa banyak orang seperti Mara, belum ada yang tahu bagaimana tanda itu muncul, dan belum ada yang tahu bahwa rangkaian penemuan ini belum selesai.
+Yang gue tahu, kemarin gue masih mikir yang berubah cuma monsternya.
 
 **Bersambung.**
