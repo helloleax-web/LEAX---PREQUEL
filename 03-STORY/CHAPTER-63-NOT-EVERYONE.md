@@ -1,12 +1,10 @@
-## Chapter 63 — Not Everyone
-
-**Status: DRAFT / PROPOSAL**
+# Chapter 63 — Not Everyone
 
 Pada hari ketiga, LEAX berhenti menghitung pintu yang sudah ia tutup.
 
 Bukan karena jumlahnya terlalu banyak. Karena Rina yang menghitung, dan Rina berhenti memberitahunya. Itu pertanda yang lebih buruk daripada angka berapa pun.
 
-"Kau tidak perlu tahu totalnya," kata Rina, ketika LEAX bertanya. Ia sedang membalut telapak tangan LEAX yang melepuh — tanda di sana tidak lagi menyala redup; tanda itu sekarang seperti luka yang tidak mau menutup, berdenyut mengikuti detak jantung yang bukan milik LEAX. "Kau perlu tahu pintu berikutnya. Itu saja."
+"Kamu tidak perlu tahu totalnya," kata Rina, ketika LEAX bertanya. Ia sedang membalut telapak tangan LEAX yang melepuh — tanda di sana tidak lagi menyala redup; tanda itu sekarang seperti luka yang tidak mau menutup, berdenyut mengikuti detak jantung yang bukan milik LEAX. "Kamu perlu tahu pintu berikutnya. Itu saja."
 
 "Pintu berikutnya di mana?"
 
@@ -50,7 +48,7 @@ Rina menatap ponselnya. Wajahnya berubah.
 
 "Dan apa?"
 
-"Dan apartemenmu. Blokmu. Pintu muncul di lobi, dan tetangga-tetanggamu terjebak di dalam. Ibu kosmu meneleponku. Dia bilang dia percaya kau akan datang."
+"Dan apartemenmu. Blokmu. Pintu muncul di lobi, dan tetangga-tetanggamu terjebak di dalam. Ibu kosmu meneleponku. Dia bilang dia percaya kamu akan datang."
 
 LEAX diam.
 
@@ -108,7 +106,7 @@ LEAX menatap aspal basah di bawah lututnya. Hujan yang menyamping sudah berhenti
 
 "Berapa orang?" tanyanya.
 
-*"Kau tidak perlu—"*
+*"Kamu tidak perlu—"*
 
 "Berapa orang, Rina."
 
@@ -150,14 +148,4 @@ Echo tidak menjawab. Ia melayang turun dan menempel di bahu LEAX, seperti biasa,
 
 Di bawah mereka, di seluruh kota, pintu-pintu yang tidak seharusnya ada mulai bergetar pelan, satu demi satu, seperti ada sesuatu di balik semuanya yang baru saja belajar cara mengetuk.
 
----
-
-## Catatan kontinuitas
-
-- **CONFIRMED:** LEAX memakai kekuatan IMAGINATION habis-habisan untuk menutup Threshold dan memulihkan tempat yang rusak (tangga sekolah, pintu IGD rumah sakit, lubang terowongan); pemakaian berulang melukai tangannya, menguras tenaganya, dan ada batas nyata pada apa yang bisa ia lakukan.
-- **CONFIRMED:** LEAX dipaksa memilih di antara tiga tempat yang membutuhkan pertolongan bersamaan; ia menyelamatkan dua tempat dengan orang terbanyak dan kehilangan penghuni blok apartemennya, termasuk ibu kosnya. Ia sadar ia tidak bisa menyelamatkan semua orang.
-- **CONFIRMED:** Echo tetap di sisi LEAX di setiap penyelamatan, memberi tahu pola berikutnya (pintu-pintu akan mulai "memanggil"), tetapi tetap menolak menjelaskan sebab, asal pola itu, atau apa yang terjadi sesudahnya.
-- **BELUM DIKETAHUI:** mekanisme persis kehancuran, kenapa pintu-pintu mulai memanggil, asal kekuatan LEAX, nasib orang-orang yang masuk Threshold dan tidak keluar, dan jarak waktu antara kehancuran ini dengan era fantasi.
-- **PENTING:** bab ini tidak mengonfirmasi identitas entitas, asal-usul Echo, maupun mekanisme loop apa pun. Komedi duo LEAX–Echo hampir hilang; yang tersisa adalah kedekatan emosional mereka.
-- **Perkembangan utama:** kehancuran berlanjut dan memburuk; LEAX berubah dari penelusur misteri menjadi penyelamat yang harus memilih siapa yang tidak bisa ia selamatkan; Rina tetap prosedural bahkan saat berduka, mencatat nama-nama yang hilang.
-- Semua nama tempat spesifik, jumlah korban, dan detail kejadian baru dalam bab ini tetap **DRAFT / PROPOSAL**.
+**Bersambung.**

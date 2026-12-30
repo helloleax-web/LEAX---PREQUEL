@@ -1,6 +1,4 @@
-## Chapter 61 — Echo Was Afraid
-
-**Status: DRAFT / PROPOSAL**
+# Chapter 61 — Echo Was Afraid
 
 Mereka tidak pulang malam itu.
 
@@ -104,16 +102,4 @@ Tetapi LEAX tidak bisa berhenti memperhatikan urutannya.
 
 Dan jauh di distrik gudang, di dinding yang kemarin tidak punya pintu, sebelas pintu berdiri berjajar dalam gelap, menunggu seseorang yang hafal urutan membukanya.
 
----
-
-## Catatan kontinuitas
-
-- **CONFIRMED:** Rina membuat tabel kejadian distrik gudang dengan kolom baru "Diketahui LEAX sebelum dilaporkan"; tiga kali LEAX mengetahui urutan kejadian sebelum dibacakan.
-- **CONFIRMED:** LEAX merasa pernah mengalami pola itu — pernah berdiri di bawah tangga mustahil, pernah menghitung pintu, pernah tahu ia tidak boleh menjawab suara dari ruangan sebelah — padahal tidak ada kejadian seperti itu dalam pengalamannya selama ini.
-- **CONFIRMED:** Echo panik dan memperingatkan bahwa mengikuti pola itu berbahaya: setiap tebakan LEAX yang benar berarti ia berjalan di jalur yang sama, dan jalur itu dua arah.
-- **CONFIRMED:** Echo menolak menjawab jalur yang sama dengan siapa, dengan alasan jawaban itu sendiri adalah langkah berikutnya dalam pola; Echo keceplosan berkata "gue sudah lihat—" lalu berhenti.
-- **CONFIRMED:** LEAX menyadari ia selalu berhenti saat memakai IMAGINATION, seperti ada rem yang bukan ia pasang; Echo memintanya tidak pernah melepas rem itu, apa pun yang terjadi, termasuk demi menyelamatkan semua orang.
-- **BELUM DIKETAHUI:** identitas entitas, hubungan pola itu dengan LEAX, asal déjà vu dan pengetahuan urutannya, apa yang pernah dilihat Echo, dan dari mana rem pada kekuatan LEAX berasal.
-- **PENTING:** bab ini tidak mengonfirmasi identitas entitas, mekanisme kehancuran, asal kekuatan, maupun jarak waktu apa pun. Kemiripan pola dengan cara LEAX memakai kekuatan tetap hanya petunjuk samar, bukan penjelasan.
-- **Perkembangan utama:** Echo secara terbuka takut; LEAX memilih berhenti bertanya untuk malam itu, tetapi kolom pencatatan Rina sudah terlanjur ada.
-- Semua nama, lokasi, dan detail teknis baru dalam bab ini tetap **DRAFT / PROPOSAL**.
+**Bersambung.**

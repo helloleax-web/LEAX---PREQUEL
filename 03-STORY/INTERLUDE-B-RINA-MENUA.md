@@ -1,9 +1,4 @@
-# INTERLUDE B — RINA MENUA
-
-**Status: DRAFT / PROPOSAL — belum kanon, belum untuk dipublikasikan**
-**Posisi sisipan yang diusulkan: era pemukiman awal, sebelum Bab 71 / Bab 72**
-
----
+# Interlude B — Rina Menua
 
 Kacamata itu pertama kali LEAX lihat tergantung di leher Rina, bukan dipakai.
 
@@ -89,18 +84,4 @@ Echo mengangguk, lalu menangis sambil tetap berusaha berisik. Rina mendorong can
 
 Di luar, pemukiman itu bernapas pelan. LEAX tetap dua puluh empat, Rina menua di seberang meja, dan di antara mereka sebuah kotak membosankan berisi nama-nama orang — disiapkan supaya yang tinggal tahu cara melanjutkan.
 
----
-
-## Catatan Kontinuitas
-
-**CONFIRMED (di dalam draft ini):**
-- Di era pemukiman awal, Rina menua nyata: rambut memutih, tangan gemetar, memakai kacamata; LEAX tetap tampak 24 tahun.
-- Rina menyiapkan arsip kepergian berisi prosedur dan daftar nama orang pemukiman.
-- Permintaan Rina: LEAX mengingat nama orang, bukan menyelamatkan semua orang.
-- Echo menutupi sedih dengan keberisikan yang disengaja.
-
-**BELUM DIKETAHUI / TIDAK DIKONFIRMASI:**
-- Kenapa LEAX tidak menua, dan apakah itu permanen.
-- Berapa lama persis waktu berlalu sejak era sebelumnya.
-- Mekanisme perubahan/kehancuran dunia dan asal kekuatan siapa pun.
-- Kapan dan bagaimana Rina benar-benar pergi; arsip ini persiapan, bukan ramalan.
+**Bersambung.**

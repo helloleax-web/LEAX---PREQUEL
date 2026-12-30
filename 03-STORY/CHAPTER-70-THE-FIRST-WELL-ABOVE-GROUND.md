@@ -1,10 +1,8 @@
-## Chapter 70 — The First Well Above Ground
-
-**Status: DRAFT / PROPOSAL**
+# Chapter 70 — The First Well Above Ground
 
 Permukaan tidak menyambut mereka kembali.
 
-Tidak ada kota. Tidak ada jalan yang masih bisa disebut jalan. Yang ada hanya tanah yang bentuknya tidak lagi persis seperti peta lama, langit yang warnanya berubah terlalu cepat di sore hari, dan hutan muda yang tumbuh di tempat yang dulu — entah berapa musim yang lalu — adalah lapangan parkir.
+Tidak ada kota. Tidak ada jalan yang masih bisa disebut jalan. Yang ada cuma tanah yang bentuknya tidak lagi persis seperti peta lama, langit yang warnanya berubah terlalu cepat di sore hari, dan hutan muda yang tumbuh di tempat yang dulu — entah berapa musim yang lalu — adalah lapangan parkir.
 
 Rina berdiri di mulut pintu fasilitas dengan map di tangan, memandang dunia baru itu seperti memandang formulir yang kolomnya tidak cukup.
 
@@ -46,7 +44,7 @@ Sumur itu selesai tidak dalam sehari. Selesai dalam banyak hari, dengan dua kali
 
 Rina menatapnya seperti pertanyaan itu menyinggung secara pribadi. "Daftar segalanya."
 
-Ketika air pertama akhirnya naik — keruh, dingin, berbau tanah — orang-orang bersorak seperti baru memenangkan perang. Seorang anak perempuan kecil, yang dulu pernah duduk di kursi terlalu besar di ruang server dan berlari mengelilingi sumur di dalam game, kini sudah lebih tinggi, memegang gelas kaleng dengan dua tangan.
+Waktu air pertama akhirnya naik — keruh, dingin, berbau tanah — orang-orang bersorak seperti baru memenangkan perang. Seorang anak perempuan kecil, yang dulu pernah duduk di kursi terlalu besar di ruang server dan berlari mengelilingi sumur di dalam game, kini sudah lebih tinggi, memegang gelas kaleng dengan dua tangan.
 
 "Kak," katanya. "Ini mirip."
 
@@ -72,7 +70,7 @@ LEAX tidak melupakan. Tapi ia juga tidak mengejar. Ada hal-hal yang, kata Echo s
 
 Anak-anak adalah yang pertama membuat orang dewasa berhenti pura-pura tidak melihat.
 
-Tidak ada yang berubah secara dramatis. Tidak ada sayap, tidak ada tanduk, tidak ada pengumuman dari langit. Hanya hal-hal kecil yang menumpuk: seorang bocah yang telinganya sedikit lebih runcing dari kakaknya, dan yang bisa mendengar langkah di hutan sebelum orang dewasa mendengarnya. Seorang anak perempuan yang badannya pendek dan kokoh, yang mengangkat batu yang membuat dua pemuda mengerang, lalu bertanya apakah boleh membantu lagi. Seorang anak laki-laki yang matanya menangkap cahaya sore dengan cara yang membuat ibunya memeluknya lebih erat, dan yang selalu tahu dari arah mana angin membawa bau hujan.
+Tidak ada yang berubah secara dramatis. Tidak ada sayap, tidak ada tanduk, tidak ada pengumuman dari langit. Cuma hal-hal kecil yang menumpuk: seorang bocah yang telinganya sedikit lebih runcing dari kakaknya, dan yang bisa mendengar langkah di hutan sebelum orang dewasa mendengarnya. Seorang anak perempuan yang badannya pendek dan kokoh, yang mengangkat batu yang membuat dua pemuda mengerang, lalu bertanya apakah boleh membantu lagi. Seorang anak laki-laki yang matanya menangkap cahaya sore dengan cara yang membuat ibunya memeluknya lebih erat, dan yang selalu tahu dari arah mana angin membawa bau hujan.
 
 "Ini dicatat juga?" tanya seorang ibu kepada Rina, suaranya pelan, takut pada jawabannya sendiri.
 
@@ -110,16 +108,4 @@ LEAX tertawa, dan orang-orang di sekitar api ikut tertawa, dan untuk malam itu p
 
 Daftar itu sudah berubah menjadi arsip sebuah tempat yang mulai berani menyebut dirinya rumah.
 
----
-
-## Catatan kontinuitas
-
-- **CONFIRMED:** penyintas fasilitas bawah tanah mulai membangun pemukiman pertama di permukaan dunia baru; sumur digali bersama dan tanah lapang di tengahnya menjadi alun-alun kecil dengan papan pengumuman.
-- **CONFIRMED:** kemiripan alun-alun dan sumur dengan kota pertama di game Avarran disadari samar oleh anak perempuan dari Bab 65 dan oleh LEAX; tidak dijelaskan apakah itu kebetulan atau bukan.
-- **CONFIRMED:** sebagian anak mulai berubah samar (pendengaran/telinga, kekuatan dan tubuh kokoh, mata dan indra angin/hujan) — bibit perubahan yang kelak dikenal sebagai Elf/Dwarf/Beastfolk, tanpa penjelasan mekanisme di bab ini.
-- **CONFIRMED:** LEAX menolak menjadi pemimpin atau dewa; ia mengajari dan menjaga, bukan mengerjakan semuanya, agar manusia berdiri sendiri.
-- **CONFIRMED:** Echo mengingatkan LEAX soal "rem" atas kekuatannya dan menyinggung samar pernah melihat akibat kekuatan tanpa rem; tidak dijelaskan kapan/di mana.
-- **CONFIRMED:** Rina menua dan berperan sebagai pencatat pendiri; daftarnya berubah menjadi arsip pemukiman.
-- **BELUM DIKETAHUI:** mekanisme perubahan dunia dan anak-anak, jarak waktu sejak kehancuran Bumi lama, asal kekuatan IMAGINATION, dan identitas entitas di balik kehancuran.
-- **PENTING:** bab ini tidak mengunci mekanisme apa pun di atas dan tidak mengonfirmasi identitas entitas.
-- Semua nama, tempat, dan detail baru dalam bab ini tetap **DRAFT / PROPOSAL**.
+**Bersambung.**

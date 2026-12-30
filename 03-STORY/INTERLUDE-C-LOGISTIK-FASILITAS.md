@@ -1,8 +1,4 @@
-## Interlude C — Logistik Fasilitas
-
-**Status: DRAFT / PROPOSAL**
-
-**Penempatan usulan: era Bab 66–67, fasilitas bawah tanah.**
+# Interlude C — Logistik Fasilitas
 
 Papan inventaris itu akhirnya punya kolom yang membuat semua orang diam lebih lama dari biasanya.
 
@@ -70,11 +66,4 @@ Echo melayang ke bahu LEAX. "Dengar itu? Lu dilarang jadi infrastruktur."
 
 Malamnya, LEAX membantu tim air membersihkan saringan dengan tangan, lumpur cokelat menempel di lengan hoodie-nya. Lambat, bau, tidak heroik — dan terasa seperti bukti mereka masih berencana hidup besok.
 
----
-
-## Catatan kontinuitas
-
-- **CONFIRMED:** fasilitas bertahan lewat daur ulang air yang selalu kehilangan sebagian, panas bumi terbatas, hidroponik kecil, bank benih tersegel yang tidak dimakan, ransum terbuka, sanitasi terpisah, karantina, dan penyakit yang tetap ada.
-- **CONFIRMED:** Rina menolak LEAX/Echo sebagai jalan pintas logistik; hidup semua orang tidak boleh tergantung pada satu titik kegagalan. Ada batas populasi nyata; pendatang diperiksa dan dihitung.
-- **BELUM DIKETAHUI:** berapa lama persediaan dan panas bumi bertahan, dan apa yang terjadi bila kapasitas terlampaui.
-- **PENTING:** tidak mengonfirmasi identitas entitas, mekanisme kehancuran/perubahan dunia, asal kekuatan, maupun jarak waktu. Semua detail tetap **DRAFT / PROPOSAL**.
+**Bersambung.**

@@ -1,12 +1,8 @@
-## Interlude E — LEAX Kembali
-
-**Status: DRAFT / PROPOSAL**
-
-**Penempatan usulan: era Avarran awal, jauh sesudah Bab 73. Petunjuk samar; bukan pembuka misteri besar.**
+# Interlude E — LEAX Kembali
 
 Kabar itu sampai ke LEAX lewat orang yang tidak tahu sedang bicara dengan siapa.
 
-Ia sedang duduk di warung tepi jalan, hoodie menutupi kepala, semangkuk sup yang terlalu asin di depannya, mendengarkan dua pedagang berdebat soal harga garam. Echo melayang rendah di balik tudungnya, diam dengan cara yang hanya dilakukan Echo kalau ia sedang mendengarkan sesuatu yang lain.
+Ia sedang duduk di warung tepi jalan, hoodie menutupi kepala, semangkuk sup yang terlalu asin di depannya, mendengarkan dua pedagang berdebat soal harga garam. Echo melayang rendah di balik tudungnya, diam dengan cara yang cuma dilakukan Echo kalau ia sedang mendengarkan sesuatu yang lain.
 
 "...katanya di kota seberang bukit, mereka nemu ruangan besi di bawah tanah," kata pedagang pertama. "Pintunya nggak bisa dibuka pakai kapak. Di dalamnya ada benda-benda dari dunia lama. Yang bisa nyala sendiri. Yang bisa bunyi sendiri."
 
@@ -34,7 +30,7 @@ Tapi ada bedanya antara membiarkan manusia berdiri sendiri dan membiarkan mereka
 
 LEAX menatap jalan di luar warung. Debu, gerobak, anak kecil mengejar ayam yang jelas lebih cepat darinya. Dunia yang biasa saja. Dunia yang dulu mereka perjuangkan supaya bisa biasa saja.
 
-Ia teringat Rina, seperti selalu: bukan wajahnya dulu, melainkan suaranya yang prosedural. *Ingatkan dia semua mulai dari nol.* Bukan janji untuk kembali jadi penguasa. Janji untuk mengingatkan. Itu yang ia tinggalkan di gerbang, dan itu yang masih ia pegang, bahkan ketika orang yang mengucapkannya sudah lama tidak ada untuk menagihnya.
+Ia teringat Rina, seperti selalu: bukan wajahnya dulu, melainkan suaranya yang prosedural. *Ingatkan dia semua mulai dari nol.* Bukan janji untuk kembali jadi penguasa. Janji untuk mengingatkan. Itu yang ia tinggalkan di gerbang, dan itu yang masih ia pegang, bahkan waktu orang yang mengucapkannya sudah lama tidak ada untuk menagihnya.
 
 "Janji gue ke Rina bukan 'gue bakal nyelametin kalian tiap kalian ribut'," kata LEAX. "Janji gue: ngingetin. Semua mulai dari nol. Nggak ada yang bisa membeli dunia. Termasuk kota yang nemu ruangan besi duluan. Termasuk gue."
 
@@ -70,10 +66,4 @@ Bukan sebagai raja. Bukan sebagai dewa.
 
 Sebagai orang yang menepati janji.
 
----
-
-## Catatan kontinuitas
-
-- **CONFIRMED:** LEAX yang menghilang mendengar kabar peninggalan Bumi dipakai sebagai senjata/ancaman pemusnahan; Echo mendengar pola familiar. LEAX kembali bukan sebagai raja/dewa, tapi menepati janji pada Rina sambil tetap menahan diri.
-- **BELUM DIKETAHUI:** benda apa yang ditemukan, seberapa nyata ancamannya, dan dari mana pola familiar itu berasal.
-- **PENTING:** tidak membuka Perang Besar/NVR AGAIN/Resonansi Hitam/Prasasti, tidak menyebut asal musik, tidak mengonfirmasi entitas/loop/mekanisme perubahan dunia/asal kekuatan/jarak waktu (tanpa angka tahun). Semua detail tetap **DRAFT / PROPOSAL**.
+**Bersambung.**

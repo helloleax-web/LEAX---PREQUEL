@@ -1,6 +1,4 @@
-## Chapter 72 — The Name He Left Behind
-
-**Status: DRAFT / PROPOSAL**
+# Chapter 72 — The Name He Left Behind
 
 Pemukiman pertama itu tidak terlihat seperti awal sebuah peradaban. Ia terlihat seperti orang-orang kelelahan yang akhirnya berhenti berjalan.
 
@@ -36,7 +34,7 @@ Orang-orang mulai berkumpul untuk sarapan bersama. Tidak ada pengumuman perpisah
 
 Jadi mereka sarapan: bubur, sayur kebun yang bentuknya aneh tapi rasanya lumayan, dan anak-anak yang menukar jatah dengan negosiasi seserius perbatasan negara.
 
-Di tengah sarapan, kakek yang dulu tetap memakai kemeja rapi di bawah tanah berkata, "Kamu yakin mau pergi, Nak?"
+Di tengah sarapan, kakek yang dulu tetap memakai kemeja rapi di bawah tanah bilang, "Kamu yakin mau pergi, Nak?"
 
 "Yakin nggak. Perlu, iya," kata LEAX. "Kalau gue tetap di sini, semua masalah bakal dilempar ke gue. Sumur kering? Panggil LEAX. Atap bocor? LEAX bisa bayangin atap baru. Lama-lama kalian berhenti jadi orang yang membangun tempat ini dan jadi orang yang menunggu gue. Gue bukan raja. Gue bahkan nggak bisa diandalkan buat bangun pagi."
 
@@ -50,7 +48,7 @@ Orang-orang tertawa kecil dan hangat. Beberapa memang terlihat sedih; LEAX pura-
 
 Setelah sarapan, Rina membawanya ke ruang arsip.
 
-Ruang arsip itu hanya pondok paling kering di pemukiman, dengan rak kayu dan kotak-kotak berlabel tulisan tangan Rina yang rapi sampai menyebalkan. Di rak paling tengah, di antara catatan benih dan daftar nama, tersimpan drive-drive berisi MMORPG Avarran dan dokumen desainnya yang dicetak dan dijilid seadanya.
+Ruang arsip itu cuma pondok paling kering di pemukiman, dengan rak kayu dan kotak-kotak berlabel tulisan tangan Rina yang rapi sampai menyebalkan. Di rak paling tengah, di antara catatan benih dan daftar nama, tersimpan drive-drive berisi MMORPG Avarran dan dokumen desainnya yang dicetak dan dijilid seadanya.
 
 Rina membuka daftar arsip. "Salinan satu di sini. Salinan dua di kotak tahan air di bawah lantai dapur bersama. Salinan tiga dipegang keluarga yang berbeda. Dokumen desain dua cetakan, disimpan terpisah supaya satu kebakaran tidak menghapus semuanya."
 
@@ -124,7 +122,7 @@ Itu yang ia mau. Itu juga yang membuat dadanya sesak sedikit.
 
 "Jangan bilang itu di depan Rina."
 
-Di gerbang pemukiman — sebenarnya hanya dua tiang kayu dan jalan tanah — beberapa warga menunggu. Tidak banyak. Sesuai permintaan: bukan acara.
+Di gerbang pemukiman — sebenarnya cuma dua tiang kayu dan jalan tanah — beberapa warga menunggu. Tidak banyak. Sesuai permintaan: bukan acara.
 
 Anak perempuan yang dulu menyimpan rahasia vampirnya, yang dulu memainkan Avarran di ruang server bawah tanah, berdiri paling depan. Ia sudah lebih besar sekarang. Semua orang jadi lebih besar, kecuali LEAX.
 
@@ -148,7 +146,7 @@ Anak itu berpikir keras. "Terus kalau kami kangen?"
 
 "Saya tidak mencatat di gerbang," kata Rina. Tapi ia tersenyum, sedikit, dan semua orang yang melihatnya pura-pura tidak melihat supaya momen itu tidak rusak.
 
-LEAX mengangkat tas ringannya. Ia memandang pemukiman itu sekali lagi: atap-atap rendah, sumur, kebun aneh, papan inventaris, jalan bubur cokelat. Awal sebuah dunia yang belum punya nama resmi, hanya usulan nama dari seorang vampir yang tidak bisa bangun pagi.
+LEAX mengangkat tas ringannya. Ia memandang pemukiman itu sekali lagi: atap-atap rendah, sumur, kebun aneh, papan inventaris, jalan bubur cokelat. Awal sebuah dunia yang belum punya nama resmi, cuma usulan nama dari seorang vampir yang tidak bisa bangun pagi.
 
 Sesekali, akhir-akhir ini, ia merasa ada yang mengawasinya dari jauh dengan cara yang aneh — bukan seperti monster, bukan seperti manusia. Seperti seseorang yang menonton dengan kesabaran yang sama seperti kesabarannya sendiri. Ia tidak pernah menemukan apa-apa. Ia tidak menceritakannya ke siapa pun. Beberapa hal memang lebih baik tidak dijadikan beban orang yang baru belajar berdiri.
 
@@ -162,19 +160,8 @@ Ia melangkah keluar melewati dua tiang kayu itu, Echo melayang berisik di sampin
 
 Tidak ada terompet. Tidak ada pidato besar.
 
-Hanya seorang vampir berhoodie yang pergi sambil melambai tanpa menoleh terlalu lama, karena kalau ia menoleh terlalu lama, ia mungkin tidak jadi pergi.
+Cuma seorang vampir berhoodie yang pergi sambil melambai tanpa menoleh terlalu lama, karena kalau ia menoleh terlalu lama, ia mungkin tidak jadi pergi.
 
-Dan di belakangnya, pemukiman pertama manusia di dunia baru itu melanjutkan harinya — menimba air, menyiram kebun, memperbarui daftar — seperti dunia yang akhirnya, perlahan, menjadi milik mereka sendiri.
+Dan di belakangnya, pemukiman pertama manusia di dunia baru itu melanjutkan harinya — menimba air, menyiram kebun, memperbarui daftar — seperti dunia yang akhirnya, pelan-pelan, menjadi milik mereka sendiri.
 
----
-
-## Catatan kontinuitas
-
-- **CONFIRMED:** pemukiman pertama penyintas telah berdiri di permukaan dunia baru, lengkap dengan sumur, kebun, dapur bersama, papan inventaris Rina, dan ruang arsip.
-- **CONFIRMED:** LEAX (vampir yang tidak menua, IMAGINATION penuh tetapi ditahan) dan Echo (sabit, kesadaran IMAGINATION) memutuskan pergi agar manusia berdiri sendiri, bukan bergantung pada yang terkuat.
-- **CONFIRMED:** MMORPG Avarran dan dokumen desainnya tersimpan di arsip pemukiman dalam beberapa salinan terpisah, sesuai prosedur Rina.
-- **CONFIRMED:** LEAX meninggalkan nama "Avarran" sebagai usulan nama dunia baru ini, beserta pesan: semua mulai dari nol dan tidak ada yang bisa membeli dunia; Rina mencatatnya sebagai usulan yang menunggu kesepakatan warga, bukan keputusan sepihak.
-- **CONFIRMED:** pamit LEAX santai dan hangat, bukan dramatis; Echo tetap berisik karena sayang.
-- **BELUM DIKETAHUI:** ke mana LEAX dan Echo pergi; apakah dan kapan mereka kembali; bagaimana nama Avarran akhirnya diterima; mekanisme perubahan dunia dan jarak waktu menuju era berikutnya.
-- **PENTING:** bab ini hanya memberi petunjuk samar soal rasa diawasi; identitas entitas di balik kehancuran tidak dikonfirmasi dan tidak dikunci di sini.
-- Semua nama, tempat, dan detail baru dalam bab ini tetap **DRAFT / PROPOSAL**.
+**Bersambung.**

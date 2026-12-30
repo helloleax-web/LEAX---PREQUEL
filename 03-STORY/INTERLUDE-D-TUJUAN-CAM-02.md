@@ -1,8 +1,4 @@
-## Interlude D — Tujuan CAM-02
-
-**Status: DRAFT / PROPOSAL**
-
-**Penempatan usulan: sesudah Bab 55.**
+# Interlude D — Tujuan CAM-02
 
 Malam itu Rina tidak membawa map baru. Ia membawa map yang sama, yang sudah penuh panah, dan meletakkannya di meja apartemen LEAX seperti barang bukti yang akhirnya boleh disentuh.
 
@@ -85,12 +81,3 @@ Rina menutup mapnya. Di halaman terakhir ia menulis satu baris, lalu menggarisba
 Echo melayang, akhirnya, kembali ke dekat bahu LEAX. Tidak menempel. Dekat saja.
 
 Untuk sekarang, itu cukup.
-
----
-
-## Catatan kontinuitas
-
-- **CONFIRMED:** Echo menjelaskan sebatas bisa: melatih LEAX memverifikasi sebelum bertindak, memberi bahan arsip Rina, menjauhkan LEAX dari posisi pengamat tempat pola bisa melihat balik, dan meninggalkan jejak kertas yang kelak mungkin menyelamatkan orang.
-- **CONFIRMED:** bila bicara langsung sejak awal, LEAX akan menguji sendiri peringatannya; karena itu Echo menuntun lewat dokumen.
-- **BELUM DIKETAHUI:** dari mana Echo tahu semua itu, siapa yang menemukan jejak kertasnya, dan apa yang bisa "melihat balik".
-- **PENTING:** loop TIDAK dikonfirmasi; begitu pula identitas entitas, mekanisme kehancuran, asal kekuatan, dan jarak waktu. Penjelasan Echo adalah pengakuannya, bukan kunci narator. Semua detail tetap **DRAFT / PROPOSAL**.

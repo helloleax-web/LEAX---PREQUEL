@@ -1,6 +1,4 @@
-## Chapter 62 — The World Stopped Making Sense
-
-**Status: DRAFT / PROPOSAL**
+# Chapter 62 — The World Stopped Making Sense
 
 Awalnya, dunia tidak meledak.
 
@@ -28,7 +26,7 @@ Sabit itu tidak komentar. Dan entah kenapa, itu yang membuat perut LEAX terasa d
 
 Ponselnya bergetar. Rina.
 
-*"Kau sudah lihat berita?"*
+*"Kamu sudah lihat berita?"*
 
 "Gue lagi lihat hujannya langsung. Lebih jelek dari berita."
 
@@ -36,7 +34,7 @@ Ponselnya bergetar. Rina.
 
 "Apa?"
 
-*"Kalau ada pintu yang tidak seharusnya ada, jangan dibuka. Apa pun yang kau dengar dari baliknya."*
+*"Kalau ada pintu yang tidak seharusnya ada, jangan dibuka. Apa pun yang kamu dengar dari baliknya."*
 
 Sambungan terputus.
 
@@ -136,11 +134,11 @@ Rina tiba dua puluh menit kemudian, dengan mobil yang penyok di satu sisi dan ek
 
 "Tapi apa?" tanya LEAX.
 
-"Tapi tidak sama. Atau tidak di tempat yang sama. Ada laporan seorang pria masuk pintu di Jakarta dan keluar di—" Rina menatap catatannya seperti catatan itu yang bersalah. "Kita tidak verifikasi dulu. Fokus. Prioritas satu: pintu yang terbuka di tempat ramai. Prioritas dua: orang yang terjebak. Prioritas tiga: jangan sampai kau tumbang, karena sejauh yang kita tahu, kau satu-satunya yang bisa menutup pintu-pintu ini dari luar."
+"Tapi tidak sama. Atau tidak di tempat yang sama. Ada laporan seorang pria masuk pintu di Jakarta dan keluar di—" Rina menatap catatannya seperti catatan itu yang bersalah. "Kita tidak verifikasi dulu. Fokus. Prioritas satu: pintu yang terbuka di tempat ramai. Prioritas dua: orang yang terjebak. Prioritas tiga: jangan sampai kamu tumbang, karena sejauh yang kita tahu, kamu satu-satunya yang bisa menutup pintu-pintu ini dari luar."
 
 "Gue nggak tahu gue bisa sampai kapan," kata LEAX. Tangannya masih terasa panas. "Tadi satu pintu aja rasanya kayak... narik sesuatu dari dalam gue."
 
-"Maka kita pakai dengan hemat. Hanya pintu yang mengancam orang banyak." Rina menatapnya tajam. "Dan kau bilang padaku kalau kau mulai tidak sanggup. Itu prosedur. Bukan saran."
+"Maka kita pakai dengan hemat. Hanya pintu yang mengancam orang banyak." Rina menatapnya tajam. "Dan kamu bilang padaku kalau kamu mulai tidak sanggup. Itu prosedur. Bukan saran."
 
 "Siap, Bu Prosedur."
 
@@ -160,14 +158,4 @@ LEAX menatap kota itu. Sirene di mana-mana. Pintu-pintu di tempat yang salah. Hu
 
 "Gue tahu," kata Echo. "Itu masalahnya. Itu selalu masalahnya."
 
----
-
-## Catatan kontinuitas
-
-- **CONFIRMED:** kehancuran dimulai bukan sebagai satu ledakan, melainkan dunia yang berhenti masuk akal secara bertahap dan serentak di banyak tempat — hujan yang naik, Threshold/dungeon muncul di tempat acak (dinding minimarket, stasiun, jalan tol, mal), bayangan yang terlambat, gravitasi yang gagal di titik-titik tertentu.
-- **CONFIRMED:** LEAX, sebagai awakened keenam IMAGINATION, dapat menutup Threshold dari luar dengan membayangkan tempat itu kembali normal; kemampuan ini menguras dirinya dan belum diketahui batasnya.
-- **CONFIRMED:** Echo mengenali pola dan urutan kejadian ini, mengaku sudah pernah melihatnya mulai dengan cara yang sama, takut, dan menolak menjelaskan alasannya — ia hanya bersedia memberi tahu apa yang akan terjadi berikutnya, tanpa sebabnya.
-- **BELUM DIKETAHUI:** mekanisme persis kehancuran, asal kekuatan LEAX, kenapa Echo mengenali pola ini, apa yang pernah ia lihat, dan jarak waktu antara kehancuran ini dengan era fantasi.
-- **PENTING:** bab ini tidak mengonfirmasi identitas entitas, asal-usul Echo, maupun mekanisme loop apa pun. Kata "lagi" dari Echo dibiarkan menggantung tanpa penjelasan.
-- **Perkembangan utama:** skala ancaman berubah dari misteri yang ditelusuri menjadi bencana yang sedang berlangsung; Rina beralih ke mode prosedur darurat; komedi duo LEAX–Echo hampir hilang.
-- Semua nama tempat spesifik, laporan berita, dan detail kejadian baru dalam bab ini tetap **DRAFT / PROPOSAL**.
+**Bersambung.**
