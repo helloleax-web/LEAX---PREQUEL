@@ -560,3 +560,8 @@ Setiap perubahan penting mencatat tanggal, file, ringkasan, status (DRAFT/PROPOS
 - Mekanisme lengkap tetap UNKNOWN. Tidak ada penjelasan asal-usul yang ditambahkan.
 - Memperjelas di `02-WORLD/AVARRAN-MMO-PROJECT.md` bahwa MMORPG dan kesamaan Avarran tidak otomatis terlibat dalam loop.
 - Status seluruh materi: CATATAN PENGEMBANGAN / NON-CANON; tidak ada perubahan CANON.
+
+## 2026-12-30 — Konsep multiverse loop diadopsi kreator
+- Cerita utama (sekuel) dan prekuel adalah satu cerita besar dengan konsep multiverse yang berputar (loop).
+- Asal-usul kekuatan LEAX sengaja tidak dijelaskan secara jelas (bootstrap loop, tanpa sebab pertama).
+- Status konsep dalam `02-WORLD/LEAX-POWER-BOOTSTRAP-LOOP.md` dan PROJECT-STATUS diperbarui menjadi konsep yang diadopsi kreator; rincian mekanismenya tetap belum ditentukan.
