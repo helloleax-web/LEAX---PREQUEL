@@ -201,3 +201,7 @@
 - Draft Part IV Chapter 66-73 telah dibuat dan ditambahkan ke `03-STORY/`.
 - Draft prekuel *The Last Human Era* tamat pada 73 chapter.
 - Fase selesai, menunggu review kreator.
+
+
+## Latest Progress — 2026-12-30 (tambalan plot hole)
+- Tambalan plot hole ditambahkan: 5 interlude (`INTERLUDE-A` sampai `INTERLUDE-E`) di `03-STORY/` dan catatan `99-ADMIN/PATCH-NOTES.md`.
