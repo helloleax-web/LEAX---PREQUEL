@@ -1,12 +1,18 @@
 # Chapter 57 — The Quiet Between Thresholds
 
-Threshold berikutnya datang empat hari kemudian, dan kali ini tidak ada yang berpura-pura itu kejadian kecil.
+Gue ini kalau lagi ngerekam bisa kedengaran tenang banget.
 
-Lokasinya di bawah jalan layang, di area parkir yang biasanya dipakai pedagang kaki lima pada malam hari. Alarm berbunyi pukul delapan malam — jam yang terlalu ramai, terlalu terang, terlalu penuh manusia. Ketika LEAX dan Rina tiba, petugas sudah memasang garis pembatas, dan di balik garis itu udara bergetar seperti permukaan air yang disentuh dari bawah.
+Padahal aslinya enggak. Gue cuma sudah hafal urutannya. Sebut lokasi, sebut yang kelihatan, jangan nebak-nebak. Suara gue di rekaman rapi. Tangan gue yang megang kamera enggak.
 
-Besarnya dua kali gang minimarket. Mungkin tiga.
+Empat hari sesudah gang minimarket, alarm bunyi lagi jam delapan malam.
 
-"Catat," kata Rina, membuka mapnya dengan tangan yang stabil secara profesional. "Waktu alarm, waktu tiba, perkiraan diameter, arah pelebaran. LEAX, kamera. Dari sini saja. Tidak melewati garis."
+Lokasinya di bawah jalan layang. Area parkir yang malam-malam biasanya dipakai pedagang kaki lima. Jam delapan itu masih ramai, masih terang, orang masih di mana-mana.
+
+Gue sama Rina sampai sana, petugas sudah masang garis pembatas. Di balik garis, udaranya bergetar. Susah dijelasin getarnya gimana, pokoknya lihatnya enggak enak.
+
+Gedenya dua kali yang di gang kemarin. Mungkin tiga. Gue enggak ngukur.
+
+"Catat," kata Rina. Mapnya dia buka, tangannya stabil. "Waktu alarm, waktu tiba, perkiraan diameter, arah pelebaran. LEAX, kamera. Dari sini saja. Tidak melewati garis."
 
 "Siap, Bu Komandan."
 
@@ -14,178 +20,184 @@ Besarnya dua kali gang minimarket. Mungkin tiga.
 
 "Siap, Rina Komandan."
 
-Echo tidak mengomentari apa pun. Echo melayang di bahu LEAX, diam sejak mereka berangkat, dan diamnya kali ini terasa seperti benda berat.
+Echo enggak komentar apa-apa. Dari berangkat dia diam di bahu gue.
 
-LEAX mengangkat kamera. Ia merekam untuk DUNGEON FILES dengan cara yang sudah mereka sepakati: jarak aman, tidak ada spekulasi di lokasi, sebutkan hanya yang terlihat. Suaranya di rekaman terdengar tenang. Ia bangga pada ketenangan itu, sampai ia menyadari Echo sedang menghitung.
+Gue angkat kamera, mulai ngerekam. Jarak aman, sebut yang kelihatan aja. Gue lagi ngomong ke kamera waktu dengar Echo ngitung pelan-pelan.
 
 "...tiga. Empat."
 
-"Lu ngitung apa?"
+Gue turunin kamera dikit. "Lu ngitung apa?"
 
 "Jalan keluar."
 
-LEAX menurunkan kamera sedikit. Di sekeliling area parkir itu ada jalan keluar ke jalan raya, tangga ke halte, gang kecil di antara kios, dan celah di bawah tiang layang. Empat. Echo menghitung empat.
+Gue lihat sekeliling. Jalan keluar ke jalan raya ada. Tangga ke halte ada. Gang kecil di antara kios ada. Celah di bawah tiang layang juga ada.
+
+Empat. Pas.
 
 "Buat apa?"
 
 "Buat jaga-jaga."
 
-"Jaga-jaga dari apa? Threshold-nya di sana. Kita di sini. Petugas di mana-mana."
+"Jaga-jaga dari apa? Threshold-nya di sana, kita di sini. Petugas di mana-mana."
 
-Echo tidak menjawab. Bilahnya mengarah ke Threshold itu seperti kompas yang tidak percaya pada utara.
+Echo enggak jawab. Bilahnya madep ke Threshold terus.
 
-Rina, yang mendengar separuh percakapan itu, langsung mencatat. "Echo menghitung jalan keluar. Dicatat sebagai OBSERVED. Alasan: belum diketahui."
+Rina dengar separuh obrolan kami. Dia langsung nulis. "Echo menghitung jalan keluar. Dicatat sebagai OBSERVED. Alasan belum diketahui."
 
-"Lu mencatat gue?" kata Echo.
+"Lu nyatat gue?" kata Echo.
 
 "Aku mencatat semua orang. Itu pekerjaanku."
 
-"Rina mencatat napas gue kalau bisa," kata LEAX.
+"Rina nyatat napas gue kalau bisa," kata gue.
 
 "Napasmu tidak relevan. Jalan keluar relevan."
 
-Untuk sesaat, itu terasa seperti mereka yang dulu: Rina dan tabelnya, LEAX dan leluconnya, Echo dan komentarnya. Lalu Threshold itu berdenyut — sekali, dalam, seperti jantung yang terlalu besar — dan semua lampu area parkir berkedip bersamaan.
+Sebentar rasanya kayak dulu lagi. Rina sama tabelnya, gue sama omongan gue yang enggak penting, Echo ikut-ikutan.
 
-Orang-orang di balik garis pembatas mundur serempak. Petugas berteriak menyuruh tetap tenang dengan suara yang tidak tenang. Dan Echo berkata, sangat pelan:
+Terus Threshold itu berdenyut sekali. Lampu-lampu area parkir kedip barengan.
 
-"Yang kedua."
+Orang-orang di balik garis mundur serempak. Petugas teriak suruh tenang, suaranya sendiri enggak tenang.
+
+Echo bilang pelan banget, "Yang kedua."
 
 "Apa?"
 
 "Belum. Jangan—"
 
-Alarm kedua berbunyi di ponsel semua orang sekaligus.
+HP semua orang bunyi barengan.
 
-Threshold kedua terbuka di tangga halte, dua puluh meter dari kerumunan yang baru saja mundur ke arah sana. Lebih kecil dari yang pertama, tetapi posisinya jauh lebih buruk. Orang-orang berbalik, saling dorong, dan dalam hitungan detik ketertiban kota yang menyedihkan itu runtuh menjadi kepanikan yang sesungguhnya.
+Alarm kedua. Threshold kedua kebuka di tangga halte, dua puluh meter dari kerumunan yang barusan mundur ke arah sana. Ukurannya lebih kecil dari yang pertama. Posisinya jauh lebih jelek.
 
-LEAX bergerak.
+Orang-orang putar balik, dorong-dorongan. Ada yang jatuh, ada yang teriak manggil anaknya, ada yang lari ke arah yang salah terus balik lagi.
 
-Ia tidak ingat memutuskan. Ia ingat berlari, berteriak, menarik seorang ibu dan anaknya menjauh dari tangga, lalu mengangkat kedua tangan dan membayangkan — tangga lain. Jalan lain. Sesuatu yang bisa dilewati orang-orang menjauh dari cahaya yang salah itu.
+Gue gerak.
 
-IMAGINATION menjawab lebih cepat dari yang ia duga.
+Gue enggak ingat mutusin apa-apa. Gue ingat lari, teriak, narik ibu sama anaknya menjauh dari tangga. Terus gue angkat dua tangan dan bayangin jalan lain. Tangga lain, jalur lain, pokoknya sesuatu yang bisa dilewati orang menjauh dari cahaya itu.
 
-Sebuah jalur melandai muncul dari trotoar ke area kosong di seberang, lengkap dengan pegangan di kedua sisi, seperti jembatan pejalan kaki yang dibangun oleh seseorang yang sangat panik tetapi punya selera arsitektur. Orang-orang mengalir melewatinya. Petugas mengarahkan. Rina, di tengah kekacauan, masih sempat berteriak, "LEAX, jangan berdiri di tengah jalur!" — yang, mengingat sejarah mereka, adalah saran yang sangat masuk akal.
+Jalurnya muncul.
 
-Jalur itu bertahan. Itu yang aneh. Biasanya bayangan LEAX rapuh, cepat retak, apalagi sebesar ini. Kali ini jalur itu bertahan sampai orang terakhir lewat, sampai Threshold kedua menyusut dan menutup seperti mata yang mengantuk, sampai petugas menyatakan area tangga aman.
+Melandai dari trotoar ke area kosong di seberang. Ada pegangannya di dua sisi. Gue enggak tahu kenapa gue kepikiran pegangan, pokoknya ada.
 
-Baru kemudian jalur itu retak dan hilang, dan LEAX terduduk di trotoar dengan kepala berdenyut.
+Orang-orang lewat di atasnya. Petugas ngarahin. Di tengah-tengah Rina teriak, "LEAX, jangan berdiri di tengah jalur!"
 
-Echo melayang turun ke depannya.
+Iya juga. Gue geser.
 
-"Lu oke?"
+Jalurnya bertahan. Itu yang aneh buat gue. Biasanya bayangan gue rapuh, apalagi yang segede ini, cepat retak. Kali ini dia bertahan sampai orang terakhir lewat. Sampai Threshold kedua menyusut terus nutup. Sampai petugas bilang area tangga aman.
+
+Baru sesudah itu jalurnya retak, terus hilang.
+
+Gue duduk di trotoar. Kepala gue berdenyut.
+
+Echo melayang turun di depan gue. "Lu oke?"
 
 "Gue baru bikin jembatan."
 
 "Iya."
 
-"Gue nggak pernah bisa bikin jembatan."
+"Gue enggak pernah bisa bikin jembatan."
 
-"Lu baru saja bisa."
+"Lu baru aja bisa."
 
-"Echo." LEAX menatap sabitnya. "Lu bilang 'yang kedua' sebelum alarm kedua. Lu tahu akan ada dua."
+"Echo." Gue lihat dia. "Lu bilang 'yang kedua' sebelum alarm kedua bunyi. Lu tahu bakal ada dua."
 
-Echo diam lama. Di sekeliling mereka, petugas memasang garis baru, pedagang mengumpulkan barang dagangan yang berserakan, dan seseorang menangis lega di dekat tiang layang. Threshold pertama masih bergetar di area parkir, besar dan sabar, seperti menunggu giliran.
+Dia diam lama. Di sekitar kami petugas masang garis baru. Pedagang mungutin barang dagangannya yang berserakan. Dekat tiang layang ada orang nangis, kayaknya lega. Threshold pertama masih bergetar di area parkir, gede, belum nutup.
 
-"Gue ngerasain polanya," kata Echo akhirnya. "Kayak... gema. Satu bunyi, lalu bunyi lain yang mirip. Gue nggak tahu persis. Gue cuma—"
+"Gue ngerasain polanya," kata Echo akhirnya. "Kayak... gema. Satu bunyi, terus bunyi lain yang mirip. Gue enggak tahu persisnya. Gue cuma—"
 
-Ia berhenti.
+Dia berhenti.
 
 "Lu cuma apa?"
 
 "Gue cuma takut gue salah ngitung jalan keluarnya."
 
-Itu kalimat paling jujur yang pernah Echo ucapkan, dan LEAX tidak tahu harus membalas apa. Jadi ia berkata, "Empat. Lu ngitung empat. Dan ternyata cukup."
+Gue enggak tahu mau jawab apa. Jadi gue bilang, "Empat. Lu ngitung empat. Ternyata cukup."
 
 "Yang ini cukup."
 
-Dua kata itu — *yang ini* — menggantung di udara lebih lama dari Threshold mana pun.
+Gue diam. Dia juga diam.
 
-Rina datang membawa air mineral dan mapnya. Ia duduk di trotoar di sebelah LEAX, membuka tabel, dan mulai mengisi kolom-kolomnya dengan ketelitian yang, dalam situasi apa pun, terasa seperti jangkar.
+Rina datang bawa air mineral sama mapnya. Dia duduk di trotoar sebelah gue, buka tabel, mulai ngisi kolom-kolomnya. Tangannya masih stabil. Gue enggak tahu dia gimana caranya.
 
 "Dua Threshold dalam satu kejadian," katanya. "Yang pertama belum menutup. Ini pertama kalinya dalam data kita ada dua yang aktif bersamaan di lokasi yang sama."
 
-"Pertama kali dalam data kita," ulang LEAX. "Bukan pertama kali selamanya."
+"Pertama kali dalam data kita," kata gue. "Bukan pertama kali selamanya."
 
-"Tepat. Kita hanya mengklaim yang bisa kita buktikan. Itu aturan channel kita."
+"Tepat. Kita hanya mengklaim yang bisa kita buktikan."
 
-"Rina, kadang gue pengin lu sekali aja panik kayak manusia normal."
+"Rina, sekali aja lu panik kayak orang biasa bisa enggak sih."
 
-"Aku panik dengan cara membuat tabel. Setiap orang punya caranya."
+"Aku panik dengan cara membuat tabel."
 
-Echo, yang sejak tadi diam, berkata, "Tabelnya bagus."
+Echo yang dari tadi diam bilang, "Tabelnya bagus."
 
-Rina menoleh, terkejut. "Terima kasih?"
+Rina nengok. "Terima kasih?"
 
 "Kolomnya rapi. Kalau... kalau nanti ada yang perlu lihat urutannya, tabel itu penting."
 
 "Kalau nanti siapa?"
 
-Echo tidak menjawab. Ia melayang menjauh sedikit, menghadap Threshold pertama yang masih bergetar, dan diam lagi — diam yang sekarang sudah menjadi bahasa tersendiri, dan LEAX mulai bisa membacanya seperti ia membaca cuaca.
+Echo enggak jawab. Dia melayang menjauh dikit, madep Threshold pertama yang masih bergetar.
 
-Malam itu Threshold pertama menutup setelah tiga jam. Tidak ada korban jiwa. Beberapa luka ringan, kios rusak, dan satu jembatan yang tidak ada di peta mana pun menjadi bahan perdebatan internet selama dua hari. DUNGEON FILES mengunggah dokumentasi resmi mereka dengan label yang hati-hati: OBSERVED untuk dua Threshold bersamaan, THEORY untuk dugaan pola pelebaran, UNVERIFIED untuk semua klaim soal jembatan — meskipun separuh kota sudah menonton videonya.
+Tiga jam kemudian Threshold pertama nutup. Enggak ada korban jiwa. Ada luka ringan beberapa orang, kios rusak. Video jembatan gue beredar, orang debat itu beneran apa editan, dua hari enggak selesai-selesai.
 
-"Jembatan gue UNVERIFIED," kata LEAX di apartemen, pukul tiga pagi, sambil menatap komentar. "Gue bikin jembatan, orang-orang lewat di atasnya, dan statusnya belum terverifikasi."
+DUNGEON FILES upload dokumentasi resmi kami. Labelnya hati-hati. Dua Threshold bersamaan itu OBSERVED. Dugaan pola pelebaran itu THEORY. Soal jembatan, UNVERIFIED.
 
-"Secara prosedural benar," kata Rina lewat panggilan video, dari apartemennya, dengan tabel baru di layar. "Kita tidak punya pengukuran. Kita punya rekaman dan kesaksian. Itu OBSERVED paling tinggi, dan untuk channel kita, kita berhati-hati."
+Jam tiga pagi gue di apartemen lihat komentar. "Jembatan gue UNVERIFIED," kata gue. "Gue yang bikin, orang lewat di atasnya, statusnya belum terverifikasi."
 
-"Rina, lu bahkan nggak tidur."
+Di panggilan video Rina masih di depan tabel barunya. "Secara prosedural benar. Kita tidak punya pengukuran. Kita punya rekaman dan kesaksian."
+
+"Rina, lu enggak tidur?"
 
 "Tidur adalah kolom yang belum terjadwal."
 
-Setelah panggilan berakhir, apartemen menjadi sunyi. LEAX duduk di sofa. Echo melayang di dekat jendela, menghadap kota yang mulai terang di ufuk — fajar, musuh lama LEAX, datang seperti biasa seolah tidak ada yang berubah.
+Panggilan selesai. Apartemen sepi. Gue duduk di sofa, Echo melayang dekat jendela. Di luar kota mulai terang dikit-dikit. Fajar. Musuh lama gue datang kayak biasa aja.
 
 "Echo."
 
 "Hm."
 
-"Gue mau tanya sesuatu, dan gue nggak akan maksa jawaban lengkap. Lu takut sama apa? Bukan Threshold yang tadi. Bukan yang kemarin. Sesuatu yang belum terjadi, kan?"
+"Gue mau nanya. Enggak maksa jawaban lengkap. Lu takut sama apa? Bukan yang tadi. Bukan yang kemarin. Yang belum kejadian, kan?"
 
-Echo tidak berbalik.
+Dia enggak nengok.
 
-"Kalau gue bilang 'lari'," katanya pelan, "lu lari. Nggak pakai tanya. Nggak pakai debat. Nggak pakai 'tapi Rina masih di sana' atau 'tapi gue bisa bantu'. Lu lari dulu, tanya belakangan. Bisa?"
+"Kalau gue bilang lari," katanya pelan, "lu lari. Enggak pakai tanya. Enggak pakai debat. Enggak pakai 'tapi Rina masih di sana', enggak pakai 'tapi gue bisa bantu'. Lari dulu. Tanya belakangan. Bisa?"
 
-LEAX merasakan sesuatu yang dingin bergerak di dadanya, dan itu bukan karena fajar.
-
-"Itu bukan jawaban."
+Gue diam sebentar. "Itu bukan jawaban."
 
 "Itu permintaan."
 
-"Lu nggak pernah minta kayak gini."
+"Lu enggak pernah minta kayak gini."
 
-"Makanya gue minta sekarang. Selagi masih bisa minta dengan tenang."
+"Makanya gue minta sekarang. Selagi masih bisa minta pelan-pelan."
 
-LEAX menatap sabitnya — partnernya, pengamatnya, makhluk berisik yang belakangan ini makin sering diam — dan mengangguk pelan.
+Gue lihat dia. Partner gue. Sabit berisik yang belakangan ini sering diam.
 
-"Oke. Kalau lu bilang lari, gue lari. Tapi lu juga janji satu hal."
+"Oke," kata gue. "Kalau lu bilang lari, gue lari. Tapi lu janji satu hal."
 
 "Apa?"
 
-"Kalau lu takut, lu bilang lu takut. Nggak usah jelasin kenapa. Nggak usah buka semua rahasia lu. Cukup bilang. Biar gue nggak nebak-nebak dari diam lu kayak baca ramalan cuaca."
+"Kalau lu takut, bilang lu takut. Enggak usah jelasin kenapa. Enggak usah buka rahasia lu semua. Bilang aja. Biar gue enggak nebak-nebak dari diam lu."
 
-Echo berputar menghadapnya. Di cahaya fajar yang masuk lewat celah tirai, bilahnya berkilau tipis.
+Echo putar badan madep gue. Cahaya dari celah tirai kena bilahnya dikit.
 
 "...Gue takut," katanya.
 
-"Terima kasih."
+"Makasih."
 
 "Jangan bilang siapa-siapa. Reputasi gue sebagai sabit sangar bisa hancur."
 
-"Reputasi lu sebagai sabit yang kalah debat soal game sudah hancur duluan."
+"Reputasi lu kalah debat soal game sudah hancur duluan."
 
-"Gue nggak kalah. Gue mengalah secara strategis."
+"Gue enggak kalah. Gue ngalah. Strategis."
 
-Dan mereka tertawa — kecil, lelah, tetapi nyata. Di luar, kota bangun. Di kalender dinding, tanggal-tanggal berikutnya menunggu dengan sabar, tidak memberi tahu apa pun.
+Kami ketawa dikit. Capek, tapi ketawa beneran.
 
-LEAX membatalkan rencana konten minggu itu. Bukan karena ia menyerah pada hidup normal, melainkan karena ia mulai memahami sesuatu: normal bukan tempat yang bisa ia kembali, melainkan jeda di antara kejadian-kejadian. Dan jeda itu, menurut tabel Rina, makin pendek.
+Di luar kota mulai bangun. Gue batalin rencana konten minggu itu. Bukan nyerah sih, gue cuma... ya sudah, enggak usah dulu.
 
-Ia menatap grafik terakhir yang dikirim Rina sebelum tidur. Batang-batang yang naik seperti tangga. Jeda yang menyempit. Dua Threshold dalam satu malam.
+Grafik terakhir dari Rina masih kebuka di HP gue. Batangnya naik. Jedanya makin pendek. Dua Threshold semalam.
 
-Di suatu tempat di kota itu, udara mungkin sedang belajar bergetar lagi.
+Echo diam dekat jendela. Dia ngitung sesuatu lagi, pelan, enggak kedengaran angkanya.
 
-Echo diam di dekat jendela, menghitung sesuatu yang tidak ia ucapkan.
+Kali ini gue enggak nanya dia ngitung apa.
 
-Kali ini, LEAX tidak bertanya ia menghitung apa.
-
-Ia hanya berharap, ketika waktunya tiba, jumlahnya cukup.
-
-**Bersambung.**
+Bersambung.

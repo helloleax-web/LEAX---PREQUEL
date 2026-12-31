@@ -1,86 +1,120 @@
 # Chapter 71 — Not a God, Not a King
 
-Pemukiman itu tumbuh seperti orang belajar berjalan: jatuh, bangun, jatuh lagi dengan cara yang lebih kreatif.
+Gue betah di pemukiman itu. Itu masalahnya.
 
-Ada musim ketika atap bocor di semua rumah sekaligus dan Rina membuat daftar kebocoran berdasarkan tingkat keparahan, yang membuat orang-orang berdebat apakah bocor di atas tempat tidur lebih parah dari bocor di atas persediaan benih. Ada musim ketika panen pertama — kecil, tidak merata, setengahnya dimakan hewan yang tidak ada di buku mana pun — dirayakan seperti festival. Ada anak yang lahir di permukaan, yang tidak pernah melihat fasilitas bawah tanah, yang bertanya kenapa orang dewasa menangis melihat langit terbuka padahal langitnya biasa saja.
+Bukan masalah gede sih. Cuma gue mulai sadar gue betah, dan orang yang betah biasanya berhenti mikir soal pergi. Padahal pergi itu... ah, nanti dulu. Ceritanya urut aja.
 
-"Karena dulu langitnya nggak biasa," kata ibunya.
+Pemukiman itu tumbuh pelan. Jatuh, bangun, jatuh lagi dengan cara yang lebih aneh.
+
+Ada musim atap bocor di semua rumah sekaligus. Rina bikin daftar kebocoran urut tingkat parah, terus orang-orang ribut soal bocor di atas tempat tidur lawan bocor di atas benih mana yang lebih parah. Ributnya dua hari. Atapnya tetap bocor selama ribut.
+
+Ada musim panen pertama. Kecil, enggak rata, separuhnya dimakan hewan yang enggak ada di buku mana pun. Tetap dirayakan kayak festival. Gue makan sampai kekenyangan, terus nyesel, terus makan lagi.
+
+Ada anak yang lahir di permukaan. Dia enggak pernah lihat fasilitas bawah tanah. Suatu sore dia nanya ke ibunya kenapa orang dewasa kadang nangis lihat langit, padahal langitnya biasa aja.
+
+Ibunya diam sebentar. "Dulu langitnya enggak biasa."
 
 "Terus kenapa sekarang biasa?"
 
 "Karena kita masih di sini."
 
-LEAX mengajari apa yang ia bisa, dan yang ia bisa ternyata lebih banyak soal cara berpikir daripada cara bertani. Ia mengajari anak-anak membaca peta yang digambar Rina. Ia mengajari pemuda-pemudi menjaga giliran jaga tanpa tertidur — "triknya bukan kopi, triknya jangan duduk di tempat yang nyaman, itu jebakan." Ia mengajari siapa pun yang mau mendengar cara membedakan bahaya yang harus dilawan, bahaya yang harus dihindari, dan bahaya yang cuma perlu dicatat lalu ditinggal tidur.
+Anaknya angguk-angguk, terus lari main lagi. Dia enggak ngerti, dan itu bagus. Biar dia enggak ngerti selama mungkin.
 
-Yang tidak ia ajarkan adalah bergantung padanya.
+Gue ngajari yang gue bisa. Ternyata yang gue bisa itu lebih banyak soal mikir daripada soal tani. Kalau soal tani, gue kalah dari hampir semua orang di situ, dan mereka tahu itu.
 
-Waktu badai merobohkan pagar dan gudang kecil, orang-orang menoleh kepadanya seperti biasa. LEAX menoleh balik.
+Gue ngajari anak-anak baca peta gambarannya Rina. Gue ngajari yang jaga malam biar enggak ketiduran.
 
-"Gue pegangin tiangnya," katanya. "Kalian yang ikat. Kemarin siapa yang belajar simpul?"
+"Triknya bukan kopi," kata gue. "Triknya jangan duduk di tempat nyaman. Itu jebakan. Duduk di batu yang enggak enak, dijamin melek."
 
-"Saya," kata pemuda pengikat tali, yang sekarang sudah tidak semuda dulu dan mengajari anaknya sendiri. "Tapi Kakak bisa—"
+"Pinggang saya sakit, Kak."
 
-"Bisa. Dan besok badai lagi, gue lagi. Terus anak lu belajar apa? Belajar nunggu gue. Nggak. Pegang talinya. Gue hitung sampai tiga."
+"Berarti berhasil."
 
-Echo melayang di atas mereka, berkomentar seperti wasit yang tidak dibayar. "Satu... dua... itu bukan simpul, itu karya seni abstrak. Tiga. Nah. Lihat? Peradaban. Jelek, tapi peradaban."
+Gue juga ngajari bedain bahaya. Ada yang memang harus dilawan. Ada juga yang cukup dicatat terus ditinggal tidur, dan yang itu paling sering kejadian, untungnya.
 
-"Lu membantu banget," kata LEAX.
+Yang enggak gue ajari: bergantung sama gue.
 
-"Gue sabit. Membantu bukan deskripsi kerja gue. Mengomentari, itu baru."
+Waktu badai ngerobohin pagar sama gudang kecil, orang-orang nengok ke gue. Kayak biasa. Gue nengok balik.
 
-Tapi malamnya, waktu semua orang tidur dan cuma api alun-alun yang masih menyala, Echo melayang lebih rendah dari biasanya.
+"Gue pegangin tiangnya," kata gue. "Kalian yang ikat. Kemarin siapa yang belajar simpul?"
 
-"Lu sadar kan," katanya, "mereka udah bisa tanpa lu."
+Pemuda pengikat tali itu maju. Sekarang dia udah enggak muda-muda amat, anaknya aja udah bisa lari-lari. "Saya. Tapi Kakak bisa—"
 
-LEAX tidak menjawab langsung. Ia memandang rumah-rumah kecil yang menghadap alun-alun, sumur di tengahnya, papan pengumuman yang kini penuh tulisan tangan banyak orang — bukan cuma tulisan Rina. Jadwal air. Jadwal jaga. Pengumuman kelahiran. Pengumuman kehilangan kambing yang, menurut catatan tambahan di bawahnya, ternyata tidak hilang, cuma tidur di gudang orang lain.
+"Bisa. Terus badai besok gue lagi. Anak lu belajar apa? Belajar nunggu gue. Enggak. Pegang talinya. Gue hitung sampai tiga."
 
-"Belum sepenuhnya," kata LEAX.
+Echo melayang di atas kami. "Satu... dua... itu bukan simpul, itu karya seni. Tiga. Nah. Lihat? Peradaban. Jelek, tapi jalan."
 
-"Belum sepenuhnya itu alasan yang bisa dipakai selamanya. Lu tahu itu. Gue tahu itu. Rina pasti udah nulis itu di daftar dengan kata-kata yang lebih rapi."
+"Lu membantu banget," kata gue, masih megangin tiang.
 
-Rina, seperti dipanggil oleh namanya sendiri, datang membawa map arsip dan duduk di seberang api. Ia sudah tua sekarang dengan cara yang tidak bisa disembunyikan jadwal apa pun: punggungnya sedikit membungkuk, matanya perlu didekatkan ke kertas, tapi tangannya masih menulis setiap hari.
+"Gue sabit. Membantu bukan kerjaan gue. Komentar, itu baru."
 
-"Arsip tahun ini," katanya, membuka map. "Kelahiran. Kematian. Yang berubah pada anak-anak. Panen. Sumur. Pagar yang roboh dan dibangun lagi. Dan satu halaman yang saya sisihkan sejak lama."
+Pagarnya berdiri lagi sore itu. Miring dikit. Enggak apa-apa, yang penting berdiri dan bukan gue yang ngikat.
+
+Malamnya, waktu semua orang tidur dan api di tanah lapang tinggal kecil, Echo melayang lebih rendah dari biasanya.
+
+"Lu sadar kan," kata dia. "Mereka udah bisa tanpa lu."
+
+Gue enggak langsung jawab. Gue lihat rumah-rumah kecil yang madep tanah lapang, sumur di tengahnya, papan pengumuman yang sekarang penuh tulisan tangan banyak orang. Bukan cuma tulisan Rina lagi. Jadwal air. Jadwal jaga. Pengumuman kelahiran. Pengumuman kambing hilang, yang di bawahnya ada catatan tambahan: ternyata enggak hilang, tidur di gudang orang.
+
+"Belum sepenuhnya," kata gue.
+
+"Belum sepenuhnya itu alasan yang bisa dipakai selamanya. Lu tahu. Gue tahu."
+
+Rina datang bawa map arsip, duduk di seberang api. Dia udah tua sekarang, enggak bisa disembunyiin jadwal apa pun. Punggungnya agak bungkuk, matanya harus dekat-dekat kertas. Tangannya masih nulis tiap hari.
+
+"Arsip tahun ini," kata dia, buka mapnya. "Kelahiran. Kematian. Perubahan anak-anak. Panen. Sumur. Pagar yang roboh dan dibangun lagi. Dan satu halaman yang saya sisihkan sejak lama."
 
 "Halaman apa?"
 
-Rina membalik halaman terakhir. Kosong, kecuali satu baris di atasnya, ditulis dengan tinta yang sudah memudar:
+Dia balik halaman terakhir. Kosong, kecuali satu baris di atas, tintanya udah pudar.
 
 *Kepergian LEAX. Tanggal: belum diisi.*
 
-LEAX menatap halaman itu lama.
+Gue lihat halaman itu lama.
 
-"Lu udah nyiapin ini dari kapan?"
+"Lu nyiapin ini dari kapan?"
 
-"Sejak sumur selesai," kata Rina. "Kamu menolak jadi pemimpin. Kamu menolak jadi dewa. Kamu mengajari, bukan mengerjakan. Orang yang berniat tinggal selamanya tidak berperilaku seperti itu. Orang yang berniat tinggal selamanya membuat dirinya dibutuhkan. Kamu melakukan kebalikannya, setiap hari, dengan sengaja."
+"Sejak sumur selesai."
 
-"Dan lu nggak pernah bilang apa-apa."
+Gue ketawa kecil, enggak enak. "Serius?"
 
-"Saya pencatat, bukan penghalang. Lagipula—" Rina menutup mapnya pelan-pelan, "—kalau saya bilang, kamu akan membantah. Lalu membantahnya masuk daftar. Lalu kita berdebat soal daftar. Saya menghemat kertas."
+"Kamu menolak jadi pemimpin. Kamu mengajari, bukan mengerjakan sendiri. Orang yang mau tinggal selamanya membuat dirinya dibutuhkan. Kamu kebalikannya, setiap hari, sengaja."
 
-Echo mengeluarkan bunyi yang, untuk sabit, paling dekat dengan tertawa terbahak. "Dia menang. Terima aja. Rina selalu menang, cuma pengumumannya ditunda bertahun-tahun."
+"Terus lu enggak pernah bilang."
 
-LEAX ikut tertawa, tapi tawanya berhenti lebih dulu dari biasanya.
+"Saya pencatat, bukan penghalang." Dia tutup mapnya pelan. "Lagipula kalau saya bilang, kamu membantah. Bantahannya masuk daftar. Lalu kita berdebat soal daftar. Saya menghemat kertas."
 
-Karena Rina benar. Dan karena ada alasan lain yang tidak ia ucapkan di depan api itu: semakin lama ia tinggal, semakin pemukiman ini berputar mengelilinginya, sekeras apa pun ia menolak. Anak-anak yang berubah samar itu mulai memandangnya seperti jawaban. Orang dewasa mulai menunda keputusan sulit sampai "tanya LEAX dulu". Dan di dalam dirinya, IMAGINATION itu tetap penuh, tetap menunggu, dan setiap tahun yang lewat ia makin paham betapa mudahnya kekuatan sebesar itu berubah dari alat jadi takhta — bukan karena ia menginginkannya, tapi karena orang-orang yang lelah akan selalu mencari seseorang untuk menyerahkan dunia mereka.
+Echo bunyi, yang buat sabit paling dekat sama ketawa ngakak. "Dia menang. Terima aja. Rina selalu menang, pengumumannya aja yang ditunda bertahun-tahun."
 
-Ia pernah melihat, samar-samar, dalam mimpi yang tidak ia ceritakan kepada siapa pun, bayangan seseorang yang persis seperti dirinya menerima penyerahan itu. Seseorang tanpa rem. Seseorang yang tidak punya Rina yang membuat daftar, tidak punya Echo yang mengingatkan, tidak punya alasan untuk bilang tidak.
+Gue ikut ketawa. Tapi ketawa gue berhenti duluan.
 
-Ia tidak tahu apakah itu ingatan, peringatan, atau cuma ketakutan. Ia tidak berniat mencari tahu dengan cara mencobanya.
+Soalnya Rina benar. Dan ada alasan lain yang enggak gue omongin di depan api itu.
 
-"Kalau gue pergi," kata LEAX akhirnya, "bukan karena gue nggak peduli."
+Makin lama gue tinggal, pemukiman ini makin muter di sekitar gue, sekeras apa pun gue nolak. Anak-anak yang berubah itu mulai lihat gue kayak jawaban. Orang dewasa mulai nunda keputusan susah sampai "tanya LEAX dulu". Gue dengar kalimat itu makin sering. Awalnya sekali-sekali. Sekarang hampir tiap minggu.
 
-"Saya tahu," kata Rina. "Itu sebabnya halaman ini kosong, bukan halaman pengkhianatan. Saya sudah menyiapkan judulnya dengan benar."
+Dan di dalam gue, kekuatan itu tetap penuh. Tetap nunggu. Tiap tahun gue makin ngerti gampangnya kekuatan segede itu berubah jadi takhta. Bukan karena gue mau. Orang yang capek itu selalu nyari seseorang buat diserahi dunianya. Gue lihat itu di sini, pelan-pelan, dalam versi kecilnya.
+
+Kadang gue mimpi. Ada orang yang persis kayak gue, nerima penyerahan itu. Enggak punya Rina yang bikin daftar. Enggak punya Echo yang ngingetin rem. Enggak punya alasan buat bilang enggak.
+
+Gue enggak tahu itu ingatan, peringatan, atau cuma takut. Gue enggak niat cari tahu dengan cara nyoba.
+
+"Kalau gue pergi," kata gue akhirnya, "bukan karena gue enggak peduli."
+
+"Saya tahu," kata Rina. "Makanya halaman ini kosong. Bukan halaman pengkhianatan. Judulnya sudah saya siapkan dengan benar."
 
 "Judul apa?"
 
-Rina membuka lagi halaman terakhir itu, dan di bawah baris pertamanya ternyata ada baris kedua, lebih kecil, yang tadi tidak terlihat:
+Dia buka lagi halaman terakhir itu. Di bawah baris pertama ternyata ada baris kedua, lebih kecil, tadi gue enggak lihat.
 
 *Ia pergi supaya kami bisa tinggal.*
 
-Malam itu LEAX tidak pamit. Ia membantu memperbaiki engsel papan pengumuman. Ia mengajari anak perempuan bermata peka cahaya cara membaca bintang untuk pulang kalau tersesat di hutan. Ia berdebat dengan Echo soal hoodie — hoodie yang sama, yang sudah ditambal berkali-kali, yang menurut Echo sudah lebih mirip artefak daripada pakaian.
+Gue diam. Api bunyi kretek sekali.
 
-"Lu bakal pakai itu sampai kapan?" kata Echo.
+Malam itu gue enggak pamit. Gue bantu benerin engsel papan pengumuman yang udah miring dari minggu lalu. Gue ngajari anak perempuan yang matanya peka cahaya cara baca bintang, buat pulang kalau kesasar di hutan. Dia cepat nangkapnya, lebih cepat dari gue dulu.
+
+Terus gue debat sama Echo soal hoodie. Hoodie yang sama. Tambalannya udah enggak kehitung.
+
+"Lu pakai itu sampai kapan sih?" kata Echo.
 
 "Sampai dunia ini punya toko hoodie lagi."
 
@@ -88,18 +122,16 @@ Malam itu LEAX tidak pamit. Ia membantu memperbaiki engsel papan pengumuman. Ia 
 
 "Berarti selamanya."
 
-Tapi waktu semua orang sudah tidur, LEAX berdiri sendirian di alun-alun, di samping sumur pertama, memandang pemukiman kecil yang dibangun manusia-manusia yang dulu ia selamatkan di bawah tanah — dan yang kini, pelan-pelan, tidak lagi membutuhkan penyelamat.
+Waktu semua orang udah tidur, gue berdiri sendiri di tanah lapang, di samping sumur pertama. Gue lihat pemukiman kecil ini. Rumah-rumah yang dibangun orang-orang yang dulu gue selamatkan di bawah tanah, yang sekarang pelan-pelan enggak butuh penyelamat lagi.
 
-Ia sudah memutuskan.
+Gue udah mutusin. Gue akan pergi. Bukan malam ini. Bukan dengan kata-kata yang belum gue siapin. Tapi keputusannya udah ada, utuh, nunggu waktunya dibuka.
 
-Ia akan pergi. Belum malam ini. Belum dengan kata-kata yang belum ia siapkan. Tapi keputusan itu sudah ada, utuh, seperti dunia yang dulu ia simpan di dalam mesin: menunggu dibuka pada waktunya.
+Echo melayang turun, berhenti di samping gue. Diam dengan cara dia. Diam yang nemenin.
 
-Echo melayang turun dan berhenti di sampingnya, diam dengan cara yang cuma Echo yang tahu — diam yang menemani, bukan diam yang kosong.
+"Remnya tetap gue pegang," kata dia pelan. "Ke mana pun kita pergi."
 
-"Remnya tetap gue pegang," kata Echo pelan. "Ke mana pun kita pergi."
+"Gue tahu."
 
-"Gue tahu," kata LEAX.
-
-Di alun-alun pemukiman pertama dunia baru, di bawah langit yang akhirnya biasa saja, seorang vampir yang menolak jadi dewa berdiri memandang rumah yang bukan miliknya — dan untuk pertama kalinya, itu terasa seperti kemenangan.
+Langit di atas pemukiman itu biasa aja malam itu. Dan buat pertama kalinya, biasa aja itu rasanya kayak menang.
 
 **— Akhir Part IV —**

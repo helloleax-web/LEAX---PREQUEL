@@ -1,105 +1,181 @@
 # Chapter 61 — Echo Was Afraid
 
-Mereka tidak pulang malam itu.
+Gue orangnya kalau enggak ngerti sesuatu, gue susun.
 
-Rina, dengan ketenangan prosedural yang hanya muncul ketika keadaan benar-benar buruk, memesan ruang rapat kecil di gedung Technical Operations, menyeduh kopi yang tidak diminum siapa pun, dan membuka laptopnya.
+Kalau gue enggak susun, kepala gue isinya lompat-lompat enggak karuan, terus gue panik sendiri. Jadi gue bikin urutan. Ini dulu, terus ini, terus ini. Habis itu gue agak tenang.
 
-"Kita buat tabel," katanya. "Kejadian distrik gudang. Urutan, waktu, saksi. Dan satu kolom baru."
+Malam itu gue baru sadar nyusun juga bisa bahaya.
 
-Ia mengetik judul kolom itu pelan-pelan, seperti orang yang tahu kata-katanya akan mengubah sesuatu.
+Kami enggak pulang dari distrik gudang. Rina pesan ruang rapat kecil di gedung Technical Operations, bikin kopi yang enggak diminum siapa-siapa, terus buka laptopnya.
 
-**Diketahui LEAX sebelum dilaporkan.**
+"Kita buat tabel," katanya.
 
-"Rina," kata LEAX.
+Jam tiga pagi kurang. Mata gue perih, tapi gue belum ngantuk. Aneh juga.
 
-"Ini bukan tuduhan. Ini pencatatan." Rina menatapnya. "Kamu tahu jamnya mundur sebelum aku baca. Kamu tahu soal suara dari ruangan sebelah sebelum aku baca. Dan di lokasi, kamu memalingkan wajah sebelum pintu kedua terbuka — yang artinya kamu tahu pintu kedua akan terbuka. Tiga kali bukan kebetulan. Tiga kali adalah data."
+"Tabel apa," kata gue.
 
-LEAX duduk di kursi rapat, hoodie menutupi kepala, menatap meja.
+"Kejadian distrik gudang. Urutan, waktu, saksi. Dan satu kolom baru."
 
-"Gue nggak tahu dari mana," katanya. "Sumpah. Gue lihat foto tangga itu dan... rasanya kayak gue pernah berdiri di bawah tangga kayak gitu. Pernah ngitung pintunya. Pernah dengar suara gue sendiri dari ruangan sebelah dan tahu gue nggak boleh jawab."
+Dia ketik judul kolomnya pelan-pelan. Gue baca dari seberang meja.
 
-"Kamu pernah menjawab?" tanya Rina tajam.
+Diketahui LEAX sebelum dilaporkan.
 
-"Enggak." LEAX mengangkat kepala. "Kayaknya... kayaknya gue tahu kalau jawab itu kesalahan. Kayak aturan yang gue hafal tanpa pernah diajarin."
+"Rina."
 
-Di sudut ruangan, Echo melayang menghadap dinding.
+"Ini bukan tuduhan. Ini pencatatan."
 
-Bukan menghadap mereka. Menghadap dinding, seperti anak kecil yang dihukum, atau seperti seseorang yang tidak sanggup melihat wajah orang lain saat berbohong dengan diam.
+"Kolomnya namanya gitu banget."
 
-"Echo," kata LEAX.
+"Karena memang itu yang terjadi." Dia lihat gue. "Kamu tahu jamnya mundur sebelum aku baca. Kamu tahu soal suara dari ruangan sebelah sebelum aku baca. Di lokasi kamu memalingkan wajah sebelum pintu kedua terbuka. Tiga kali bukan kebetulan, LEAX. Tiga kali itu data."
 
-Echo tidak berbalik.
+Gue duduk, hoodie gue tarik nutupin kepala. Meja rapatnya gue lihatin. Ada bekas lingkaran gelas kopi di meja itu, entah dari kapan.
 
-"Lu bilang kalau gue nyari dia pakai pola yang gue hafal, dia bakal tahu gue hafal." LEAX berdiri. Kursinya bergeser berisik di lantai. "Artinya dia bisa tahu. Artinya dia memperhatikan. Artinya selama ini, waktu lu ngawasin gue dari posisi pengamat, waktu lu kirim pesan-pesan anonim itu... lu bukan cuma ngawasin gue. Lu sembunyiin gue."
+"Gue enggak tahu dari mana," kata gue. "Sumpah. Gue lihat foto tangga itu terus rasanya... gue pernah berdiri di bawah tangga kayak gitu. Pernah ngitung pintunya. Pernah dengar suara gue sendiri dari ruangan sebelah, terus gue tahu gue enggak boleh jawab."
 
-Echo bergetar. Sedikit. Bilahnya menangkap cahaya lampu rapat dan memantulkannya ke dinding dalam garis tipis yang goyah.
+Rina langsung tegak. "Kamu pernah menjawab?"
+
+"Enggak."
+
+"Kamu yakin?"
+
+"Yakin. Kayaknya... kayaknya gue tahu jawab itu kesalahan. Kayak aturan yang gue hafal padahal enggak pernah ada yang ngajarin."
+
+Rina ketik sesuatu. Terus berhenti. Terus ketik lagi, lebih pelan.
+
+Di sudut ruangan Echo melayang madep dinding.
+
+Bukan madep kami. Madep dinding. Dari tadi begitu, sejak kami masuk ruangan ini. Kopi di meja dekat dia enggak disentuh. Tangan transparannya enggak muncul. Biasanya dia yang paling cepat kalau ada kopi, padahal dia enggak bisa minum kopi beneran, cuma senang megang gelasnya doang.
+
+"Echo," kata gue.
+
+Dia enggak balik badan. Sabit enggak punya badan sih. Pokoknya dia tetap madep dinding.
+
+"Lu bilang kalau gue nyari dia pakai pola yang gue hafal, dia bakal tahu gue hafal."
+
+Echo diam.
+
+"Artinya dia bisa tahu. Artinya dia merhatiin." Gue berdiri. Kursi gue geser, bunyinya berisik banget di ruangan sepi itu. "Terus selama ini lu ngawasin gue dari posisi pengamat, lu kirim pesan-pesan anonim itu... lu bukan cuma ngawasin gue, kan. Lu sembunyiin gue."
+
+Bilah Echo getar dikit. Cahaya lampu rapat mantul di bilahnya, garisnya goyang-goyang di dinding.
 
 "Berhenti," kata Echo pelan. "LEAX. Berhenti nyusun itu."
 
 "Kenapa? Karena gue bener?"
 
-"Karena lu lagi ngikutin polanya!" Suara Echo naik, dan itu bukan suara Echo yang biasa — bukan suara partner berisik yang mengomentari hoodie dan kalah debat soal game. Itu suara sesuatu yang panik. "Lu pikir déjà vu itu cuma ingatan? Lu pikir hafal urutan itu nggak ada harganya? Setiap kali lu nebak langkah berikutnya dengan bener, lu lagi... lu lagi jalan di jalur yang sama. Dan jalur itu dua arah, LEAX."
+"Karena lu lagi ngikutin polanya!"
 
-Ruangan sunyi.
+Suara Echo naik. Gue sampai mundur selangkah, nabrak kursi sendiri.
 
-Rina berhenti mengetik. Tangannya melayang di atas keyboard, dan untuk sekali ini, ia tidak tahu kolom apa yang harus ia buat untuk kalimat barusan.
+Itu bukan suara Echo yang biasa. Echo yang biasa itu berisik, komentar hoodie gue, kalah debat soal game terus ngambek. Yang ini panik. Beneran panik.
 
-LEAX menatap sabitnya lama.
+"Lu pikir déjà vu itu cuma ingatan?" kata Echo. "Lu pikir hafal urutan itu enggak ada harganya? Tiap kali lu nebak langkah berikutnya terus bener, lu lagi... lu lagi jalan di jalur yang sama. Dan jalur itu dua arah, LEAX."
 
-"Jalur yang sama dengan siapa?" tanyanya pelan.
+Ruangan diam.
+
+Rina berhenti ngetik. Tangannya melayang di atas keyboard. Dia lihat Echo, lihat gue, lihat laptopnya lagi. Kayaknya dia enggak tahu kalimat barusan masuk kolom mana.
+
+Gue juga enggak tahu.
+
+"Jalur yang sama sama siapa?" kata gue pelan.
 
 Echo diam.
 
-"Echo. Jalur yang sama dengan siapa?"
+"Echo. Jalur yang sama sama siapa?"
 
-"Gue nggak akan jawab itu." Echo akhirnya berbalik, dan LEAX berharap ia tidak berbalik, karena sabit itu terlihat... kecil. Bukan ukuran. Kehadiran. Seperti sesuatu yang selama ini berpura-pura berani dan kehabisan tenaga untuk berpura-pura. "Gue nggak akan jawab, bukan karena gue nggak mau bantu lu. Karena jawaban itu sendiri adalah langkah berikutnya di polanya. Dan gue sudah lihat—"
+"Gue enggak akan jawab itu."
 
-Echo berhenti.
+Dia akhirnya balik madep kami. Dia melayang lebih rendah dari biasanya, dekat lantai, bilahnya miring dikit. Gue enggak pernah lihat dia serendah itu di dalam ruangan.
 
-Sudah lihat apa, ia tidak bilang. Ia tidak perlu bilang. LEAX mendengar sisa kalimat itu di kepalanya sendiri, dengan suara yang bukan suaranya, dan itu bagian yang paling menakutkan dari seluruh malam: ia merasa tahu bagaimana kalimat itu berakhir.
+"Gue enggak akan jawab, bukan karena gue enggak mau bantu lu," kata Echo. "Karena jawaban itu sendiri langkah berikutnya di polanya. Dan gue sudah lihat—"
 
-Ia memaksa dirinya tidak menyelesaikannya.
+Dia berhenti.
 
-"Okay," kata LEAX. Suaranya serak. "Okay. Gue nggak akan nanya lagi malam ini."
+Sudah lihat apa, dia enggak bilang.
 
-"LEAX—" Rina mulai.
+Masalahnya, di kepala gue kalimat itu lanjut sendiri. Gue dengar lanjutannya pakai suara yang bukan suara gue, dan gue enggak mau dengar lanjutannya, jadi gue paksa berhenti. Gue gigit bagian dalam pipi gue sampai sakit dikit. Itu ngebantu, ternyata.
 
-"Enggak, Rina. Dengerin gue." LEAX menoleh padanya. "Di dungeon terakhir, gue gagal bawa semua orang keluar. Itu pertama kalinya. Dan sekarang ada sesuatu di luar sana yang ninggalin tangga ke langit dan pintu ke dinding, dan gue kenal polanya kayak gue kenal cara gue sendiri mikir, dan partner gue takut setengah mati tapi nggak bisa bilang kenapa. Gue nggak ngerti apa-apa. Tapi satu hal gue ngerti: kalau Echo bilang berhenti nyusun, gue berhenti. Malam ini."
+"Oke," kata gue. Suara gue serak. "Oke. Gue enggak akan nanya lagi malam ini."
 
-Rina menatapnya, lalu menatap Echo, lalu perlahan menutup laptopnya.
+"LEAX—" Rina mulai ngomong.
 
-"Baik," katanya. "Tabelnya kita simpan. Tidak dihapus. Tidak dilanjutkan malam ini." Ia berdiri, merapikan mapnya dengan gerakan yang terlalu rapi untuk jam tiga pagi. "Tapi LEAX — pencatatan tetap pencatatan. Kolom itu sudah ada. Kita tidak bisa pura-pura tidak pernah membuatnya."
+"Enggak, Rina. Dengerin gue dulu."
 
-"Aku tahu."
+Gue nengok ke dia. Dia tutup mulut lagi, nunggu.
 
-Di perjalanan pulang, LEAX melewati tiga persimpangan dan, tanpa sadar, menghitung lampu jalan yang menyala di setiap persimpangan, mencari urutan yang tidak seharusnya ia cari. Ia berhenti di persimpangan ketiga, menampar pipinya sendiri pelan-pelan, dan berjalan pulang sambil menatap trotoar seperti orang yang takut pada kotanya sendiri.
+"Di dungeon terakhir gue gagal bawa semua orang keluar. Itu pertama kalinya. Terus sekarang ada sesuatu di luar sana yang ninggalin tangga ke langit sama pintu ke dinding, gue kenal polanya kayak gue kenal cara gue sendiri mikir, partner gue takut setengah mati tapi enggak bisa bilang kenapa." Gue tarik napas. "Gue enggak ngerti apa-apa. Tapi kalau Echo bilang berhenti nyusun, gue berhenti. Malam ini."
 
-Setelah Rina pulang, apartemen terasa terlalu besar untuk dua penghuni yang tidak bicara.
+Rina lihat gue lama. Terus lihat Echo. Terus dia tutup laptopnya pelan-pelan.
 
-LEAX duduk di balkon seperti biasa. Kota di bawahnya menyala seperti biasa. Di suatu tempat di kota itu, dungeon-dungeon terus membesar, dan orang-orang terus membangkitkan kekuatan yang tidak mereka pahami, dan sekarang ada sesuatu yang lain yang bergerak di sela-selanya, meninggalkan imajinasi tanpa rem dan tanpa tawa.
+"Baik," katanya. "Tabelnya kita simpan. Tidak dihapus. Tidak dilanjutkan malam ini."
 
-Echo melayang di sampingnya. Jaraknya lebih dekat dari semalam. Mungkin itu permintaan maaf. Mungkin itu penjagaan.
+Dia berdiri, beresin map-nya. Rapi banget gerakannya buat jam segini. Map-nya dilurusin, pulpennya ditaruh sejajar sama map, gelas kopinya digeser ke tengah tatakan.
 
-"Eh," kata LEAX akhirnya.
+"Tapi LEAX," katanya. "Pencatatan tetap pencatatan. Kolom itu sudah ada. Kita tidak bisa pura-pura tidak pernah membuatnya."
+
+"Iya," kata gue. "Gue tahu."
+
+Jalan pulang gue jalan kaki. Rina nawarin antar, gue bilang enggak usah, gue butuh udara. Padahal udara jam tiga pagi juga gitu-gitu aja.
+
+Di persimpangan pertama gue ngitung lampu jalan yang nyala. Tanpa sadar. Satu, dua, tiga, empat—
+
+Gue berhenti. Gue lihat tangan gue sendiri, kayak tangan gue yang salah.
+
+Persimpangan kedua gue ngitung lagi. Kali ini gue sadar di tengah-tengah, terus gue paksa lihat trotoar. Ada retakan di trotoarnya, bentuknya enggak jelas. Gue lihatin retakan itu sampai lewat.
+
+Persimpangan ketiga gue ngitung lagi juga.
+
+Di situ gue berhenti jalan. Gue tepuk pipi gue sendiri, pelan aja, dua kali.
+
+"Berhenti," kata gue ke diri sendiri. "Udah. Berhenti."
+
+Echo melayang di samping gue. Dia enggak komentar. Biasanya dia komentar kalau gue ngomong sendiri di jalan.
+
+Sisa jalan pulang gue lihat trotoar terus. Kayak orang takut sama kotanya sendiri. Ya memang takut sih.
+
+Sampai apartemen, gue duduk di balkon. Tempat biasa. Kota di bawah masih nyala, jam segini masih ada aja lampu yang hidup, motor lewat sesekali.
+
+Echo melayang di samping gue. Lebih dekat dari biasanya. Biasanya dia di ujung balkon, dekat pot tanaman yang sudah mati dari kapan tahu itu. Malam itu dia dekat bahu gue.
+
+Mungkin itu permintaan maaf. Mungkin dia lagi jagain gue. Gue enggak nanya.
+
+"Eh," kata gue akhirnya.
 
 "Hm."
 
-"Gue mau nanya satu hal. Bukan soal dia. Soal gue." LEAX menatap tangannya, tanda di telapak tangannya yang muncul sejak ia menjadi awakened keenam. "Waktu gue pakai kekuatan gue... gue selalu berhenti. Gue bayangin tangga, tapi gue berhenti di atap. Gue bayangin pintu, tapi gue pastiin ada ruangan di baliknya. Itu bukan karena gue baik. Itu karena... rasanya memang harus berhenti di situ. Kayak ada rem yang bukan gue yang pasang."
+"Gue mau nanya satu hal. Bukan soal dia. Soal gue."
 
-Echo diam lama sekali.
+Echo diam, tapi dia enggak pergi. Itu kuanggap boleh.
 
-"Rem itu," kata Echo akhirnya, sangat pelan, "jangan pernah lu lepas. Apa pun yang terjadi. Sekali pun lu pikir lu harus. Sekali pun itu kelihatan kayak satu-satunya cara nyelametin semua orang."
+Gue lihat tangan gue. Tanda di telapak tangan gue, yang muncul sejak gue jadi awakened keenam. Biasanya gue enggak merhatiin tanda itu. Malam itu gue perhatiin.
 
-LEAX menoleh.
+"Waktu gue pakai kekuatan gue... gue selalu berhenti di tengah. Gue bayangin tangga, gue berhenti di atap. Gue bayangin pintu, gue pastiin dulu ada ruangan di baliknya." Gue gerakin jari-jari gue, buka tutup. "Itu bukan karena gue baik, Echo. Gue enggak sebaik itu. Rasanya memang harus berhenti di situ. Kayak ada remnya. Dan remnya bukan gue yang pasang."
+
+Echo diam lama banget.
+
+Motor lewat di bawah. Lampu kota kedip sekali, yang di seberang jalan, terus nyala lagi normal.
+
+"Rem itu," kata Echo akhirnya, pelan banget, "jangan pernah lu lepas."
+
+Gue nengok.
+
+"Apa pun yang terjadi," kata dia. "Sekali pun lu pikir lu harus. Sekali pun itu kelihatannya satu-satunya cara nyelametin semua orang. Jangan."
 
 "Kenapa?"
 
-"Karena gue kenal lu, LEAX." Echo memandang kota. "Dan gue mau tetap kenal lu."
+Echo madep kota. Dia enggak langsung jawab. Tangannya muncul sebentar, yang transparan itu, terus hilang lagi. Kayak dia mau megang sesuatu tapi enggak jadi.
 
-Di bawah mereka, lampu-lampu kota menyala satu per satu seperti biasa — tidak padam, tidak berurutan, hanya kota yang hidup di jam tiga pagi.
+"Karena gue kenal lu, LEAX," katanya. "Dan gue mau tetap kenal lu."
 
-Tetapi LEAX tidak bisa berhenti memperhatikan urutannya.
+Gue enggak tahu harus jawab apa. Jadi gue enggak jawab apa-apa.
 
-Dan jauh di distrik gudang, di dinding yang kemarin tidak punya pintu, sebelas pintu berdiri berjajar dalam gelap, menunggu seseorang yang hafal urutan membukanya.
+Di bawah sana lampu-lampu kota nyala kayak biasa. Enggak padam satu-satu. Enggak berurutan. Cuma kota yang hidup jam tiga pagi, ada yang pulang kerja, ada yang baru berangkat, ada yang kayak gue, enggak tidur-tidur.
 
-**Bersambung.**
+Tapi mata gue tetap ngikutin urutan nyalanya.
+
+Satu di dekat minimarket. Terus yang di ujung jalan. Terus—
+
+Gue palingin muka. Gue lihat pot tanaman mati di ujung balkon aja. Daunnya tinggal dua, kering, yang satu hampir jatuh.
+
+Gue lihatin daun itu lama banget, biar mata gue enggak ke mana-mana.
+
+Bersambung.

@@ -1,87 +1,113 @@
 # Interlude B — Rina Menua
 
-Kacamata itu pertama kali LEAX lihat tergantung di leher Rina, bukan dipakai.
+Gue enggak berubah. Itu masalahnya, mungkin.
 
-"Lu gaya sekarang?" tanyanya.
+Muka gue masih dua puluh empat. Rambut segini-gini aja. Badan juga. Dulu gue kira itu enak. Sekarang gue lihat orang-orang di sekitar gue berubah pelan-pelan, terus gue... ya, gue tetap duduk di kursi yang sama.
 
-"Gue rabun sekarang. Beda."
+Rina yang paling kerasa. Soalnya dia yang paling sering gue lihat.
 
-Rina memasangnya, lalu melepasnya lagi karena berembun oleh uap teh. Rambutnya sudah memutih, diikat lebih pendek dari dulu — bukan karena gaya, tapi karena tangannya sekarang gemetar kalau capek atau dingin.
+Kacamatanya waktu itu tergantung di lehernya, bukan dipakai. Gue baru sadar pas dia duduk di seberang meja.
 
-LEAX tidak berubah.
+"Lu gaya sekarang?" kata gue.
 
-Dua puluh empat waktu pemukiman itu cuma tenda dan parit, dua puluh empat waktu atap pertama bocor tiga kali di tempat yang sama, dua puluh empat sekarang — sementara Rina harus mendekatkan kertas ke wajahnya untuk membaca tulisannya sendiri.
+"Saya rabun sekarang. Beda."
 
-"Jangan liatin gue kayak gitu," kata Rina.
+Dia pakai kacamatanya, terus lepas lagi. Berembun kena uap teh. Rambutnya sudah banyak putihnya, diikat lebih pendek dari dulu. Bukan gaya juga, katanya tangannya gemetar kalau capek, jadi ngikat rambut panjang itu ribet.
+
+"Jangan lihat saya kayak gitu," kata dia.
 
 "Kayak apa?"
 
-"Kayak lu lagi ngitung."
+"Kayak kamu lagi ngitung."
 
-"Gue nggak ngitung."
+"Gue enggak ngitung."
 
-"Lu ngitung pakai mata."
+"Pakai mata ngitungnya."
 
-Echo masuk membawa tiga cangkir, padahal yang duduk cuma dua orang. "Satu buat aku, satu buat Rina, satu cadangan kalau ada yang sedih terus butuh teh kedua. Ini sistem. Prosedur."
+Gue alihin lihat ke meja. Di situ ada kotak arsip baru. Labelnya ditulis gede-gede pakai spidol: UNTUK YANG TINGGAL — BACA DULU, BARU PANIK.
 
-"Prosedur gue nggak pernah ada teh cadangan," kata Rina.
+Echo masuk bawa tiga cangkir. Yang duduk cuma dua orang, tapi ya sudah, Echo memang gitu.
 
-"Makanya aku yang bikin. Inovasi."
+"Satu buat Rina, satu buat LEAX, satu cadangan," kata dia. "Kalau ada yang sedih terus butuh teh kedua."
 
-Ia menaruh cangkir, menyeret kursi, membuka biskuit — semuanya terlalu berisik, dengan sengaja, seperti menabuh panci supaya tidak ada yang dengar suara lain.
+"Prosedur saya enggak ada teh cadangan," kata Rina.
 
-Di meja ada kotak arsip baru, labelnya ditulis huruf besar-besar: *UNTUK YANG TINGGAL — BACA DULU, BARU PANIK.*
+"Makanya ini inovasi."
 
-"Isinya apa?" tanya LEAX.
+Cangkirnya dia taruh berisik banget. Kursi diseret, bungkus biskuit dibuka pakai suara segala. Sengaja itu, gue tahu. Echo kalau lagi enggak mau suasana sepi, dia bikin ribut sendiri.
 
-"Urutan kalau gue nggak ada. Siapa pegang kunci gudang. Siapa boleh buka catatan obat. Daftar nama disimpan di mana, salinan kedua di mana, salinan ketiga jangan ditanya keras-keras." Rina menepuk tutupnya dua kali. Tepukannya tidak sekeras dulu. "Arsip kepergian. Kedengarannya dramatis. Isinya membosankan. Itu bagus. Yang membosankan itu yang nyelametin orang."
+"Isi kotaknya apa?" tanya gue.
+
+"Urutan kalau saya enggak ada." Rina nepuk tutupnya. Pelan. "Siapa pegang kunci gudang. Siapa boleh buka catatan obat. Daftar nama disimpan di mana, salinannya di mana. Salinan ketiga jangan ditanya keras-keras."
 
 "Lu ngomong kayak mau pergi minggu depan."
 
-"Gue ngomong kayak orang yang tangannya gemetar pas nulis label." Ia mengangkat tangannya. Gemetarnya kecil. Cukup kecil untuk disembunyikan dari orang yang tidak kenal dia. LEAX kenal dia. "Gue nggak bisa pura-pura ini nggak terjadi, Lex. Dan lu nggak bisa pura-pura lu nggak lihat."
+"Saya ngomong kayak orang yang tangannya gemetar pas nulis label." Dia angkat tangannya. Gemetarnya kecil sih. Kalau orang enggak kenal dia, mungkin enggak lihat. Gue lihat. "Saya enggak bisa pura-pura ini enggak terjadi. Kamu juga enggak bisa pura-pura enggak lihat."
 
-Echo langsung mengunyah biskuit dengan suara yang tidak masuk akal kerasnya.
+Echo langsung ngunyah biskuit keras-keras.
 
 "Echo," kata Rina.
 
-"Apa? Biskuitnya yang keras."
+"Apa? Biskuitnya keras."
 
-"Biskuit itu dari dapur kita. Dapur kita nggak pernah bikin yang sekeras itu."
+"Itu biskuit dapur kita. Dapur kita enggak pernah bikin sekeras itu."
 
-"Berarti ini biskuit bersejarah. Dikunyah pelan-pelan sambil—" Ia berhenti. "Sambil dengerin."
+"Berarti ini biskuit lama. Bersejarah. Dikunyahnya pelan-pelan sambil..." Dia berhenti ngunyah. "Sambil dengerin. Oke."
 
-Rina membuka kotak itu. Di dalamnya ada daftar nama, ditulis ulang berkali-kali, beberapa diberi bintang, beberapa diberi catatan kecil: *takut gelap, jangan jaga malam sendirian. Anaknya namanya Sari. Kalau marah, kasih kerjaan, jangan kasih nasihat.*
+Kotaknya Rina buka. Di dalamnya daftar nama, ditulis ulang berkali-kali, kertasnya beda-beda. Ada yang dikasih bintang. Ada catatan kecil di pinggirnya. Takut gelap, jangan jaga malam sendirian. Anaknya namanya Sari. Kalau marah kasih kerjaan, jangan kasih nasihat.
 
-"Ini bukan daftar awakened," kata LEAX.
+Gue baca beberapa. "Ini bukan daftar awakened."
 
-"Bukan. Ini daftar orang." Rina mendorong selembar ke arahnya. "Dengerin gue baik-baik, karena gue cuma mau ngomong ini sekali tanpa jadi pidato. Lu nggak akan bisa nyelametin semua orang. Nggak dulu, nggak nanti, nggak pakai cara apa pun yang lu pikirin jam tiga pagi."
+"Bukan. Daftar orang."
+
+"Bedanya?"
+
+Rina dorong selembar ke arah gue. "Dengerin dulu. Saya cuma mau ngomong ini sekali, enggak mau jadi pidato."
+
+"Ya... oke."
+
+"Kamu enggak akan bisa nyelametin semua orang. Dulu enggak, nanti juga enggak. Cara apa pun yang kamu pikirin jam tiga pagi, enggak."
 
 "Rin—"
 
-"Belum selesai." Ia memasang kacamatanya. Kali ini tidak berembun. "Yang bisa lu lakukan, yang gue minta lu lakukan, adalah ingat nama mereka. Bukan nomornya. Bukan kemampuannya. Namanya. Siapa ibunya, siapa yang dia tunggu, lagu apa yang dia nyanyiin pas kerja. Karena kalau semua ini suatu hari tinggal cerita, orang-orang ini nggak boleh jadi 'penyintas' doang. Mereka punya nama."
+"Belum selesai." Kacamatanya dia pakai lagi. Kali ini enggak berembun. "Yang bisa kamu lakukan, ingat nama mereka. Bukan cuma nomor atau kemampuannya doang. Siapa ibunya, siapa yang dia tunggu, lagu apa yang dia nyanyiin pas kerja, hal-hal kayak gitu. Kalau semua ini suatu hari tinggal cerita, orang-orang ini enggak boleh jadi kata 'penyintas' doang."
 
-LEAX menatap daftar itu: nama yang ia kenal, dan nama yang orangnya sudah tidak ada tapi tulisannya masih dirawat.
+Gue lihat daftarnya lagi. Ada nama yang gue kenal mukanya. Ada juga yang orangnya sudah enggak ada, tapi catatannya masih ditulis ulang, masih dirawat. Tinta barunya beda warna.
 
-"Lu minta gue jadi arsip berjalan," katanya pelan.
+"Lu minta gue jadi arsip berjalan," kata gue.
 
-"Gue minta lu jadi saksi. Arsip bisa kebakar. Saksi bisa ingat." Rina melepas kacamatanya, menggosok pangkal hidungnya. "Gue tahu ini nggak adil. Gue menua, lu nggak. Itu bukan salah lu, dan berhenti minta maaf pakai wajah lu. Tapi suatu hari gue nggak duduk di kursi ini. Hari itu, lu jangan lari dari pemukiman cuma karena semua orang di sini ngingetin lu sama gue. Lu tinggal. Lu sebut nama mereka. Lu ajarin yang baru kenapa daftar ini nggak boleh dibuang."
+"Saya minta kamu ingat. Arsip bisa kebakar."
 
-"Lu nyiapin gue buat ditinggal."
+"Gue juga bisa lupa."
 
-"Gue nyiapin lu buat tetap tinggal. Beda."
+"Makanya ada Echo."
 
-Echo menaruh biskuitnya. Tidak dimakan. Itu, dari Echo, tanda paling serius yang pernah LEAX lihat.
+Echo naruh biskuitnya di meja. Enggak dimakan. Itu jarang banget.
 
-"Aku juga ingat nama," kata Echo kecil. "Aku ingat semua. Aku cuma berisik biar nggak sedih. Kalau aku diam, sedihnya kedengaran."
+"Aku juga ingat nama," kata dia, kecil suaranya. "Aku ingat semua kok. Aku berisik aja biar... kalau aku diam, sedihnya kedengaran."
 
-"Kami tahu," kata Rina, suaranya melembut dengan cara yang jarang ia izinkan. "Makanya teh cadangan itu biarin aja. Prosedur baru. Catat."
+Rina lihat dia sebentar. "Kami tahu."
 
-Echo mengangguk, lalu menangis sambil tetap berusaha berisik. Rina mendorong cangkir cadangan ke arahnya tanpa komentar. LEAX melipat daftar nama itu hati-hati dan memasukkannya ke saku dalam jaketnya, paling dekat dengan dada.
+"Terus teh cadangannya?"
 
-"Gue ingat," katanya. "Nama mereka."
+"Biarin aja. Prosedur baru. Catat."
 
-"Bagus." Rina menutup kotak itu. Tangannya gemetar di atas tutupnya, lalu berhenti karena LEAX menahan tutup itu bersamanya, sebentar saja, sampai gemetarnya reda. "Sekarang minum teh lu. Dingin itu dosa kecil, tapi tetap dosa."
+Echo angguk-angguk, terus nangis. Sambil tetap usaha berisik, jadi bunyinya aneh. Rina dorong cangkir cadangan ke arah dia, enggak komentar apa-apa.
 
-Di luar, pemukiman itu bernapas pelan. LEAX tetap dua puluh empat, Rina menua di seberang meja, dan di antara mereka sebuah kotak membosankan berisi nama-nama orang — disiapkan supaya yang tinggal tahu cara melanjutkan.
+Gue lipat daftar nama yang tadi dikasih ke gue. Pelan-pelan, takut sobek. Terus gue masukin ke saku dalam jaket.
+
+"Gue ingat," kata gue. "Namanya. Gue usaha ingat."
+
+"Bagus." Rina tutup kotaknya. Tangannya gemetar di atas tutupnya, jadi gue tahan tutup itu bareng dia sebentar, sampai gemetarnya reda. Enggak lama. "Sekarang minum teh kamu. Sudah dingin itu."
+
+"Iya, iya."
+
+Tehnya memang sudah dingin. Gue minum juga.
+
+Di luar orang-orang masih jalan, masih kerja, masih manggil-manggil nama satu sama lain. Di dalam, Rina duduk di seberang gue, kacamatanya tergantung lagi di lehernya.
+
+Gue masih dua puluh empat.
+
+Ya sudah. Itu aja dulu.
 
 **Bersambung.**

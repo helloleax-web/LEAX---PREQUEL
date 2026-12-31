@@ -1,151 +1,189 @@
 # Chapter 67 — The Silence Above Them
 
-Benih pertama yang berkecambah diberi nomor.
+Kecambah pertama dikasih nomor.
 
-"Tray dua, baris tiga," kata Rina sambil menulis. "Kecambah pertama. Tinggi: belum terukur. Kondisi: hidup."
+"Tray dua, baris tiga," kata Rina sambil nulis. "Kecambah pertama. Tinggi belum terukur. Kondisi: hidup."
 
-Anak-anak yang berkumpul di sekeliling nampan itu memandang tunas hijau kecil itu seperti memandang hewan langka. Anak perempuan kecil yang menyimpan rahasia vampir LEAX mengangkat tangan.
+Anak-anak ngumpul keliling nampan. Lihat tunas hijaunya dekat-dekat, tapi enggak ada yang berani nyentuh.
 
-"Boleh dikasih nama juga?"
+Anak perempuan kecil itu angkat tangan. "Boleh dikasih nama juga enggak?"
 
-"Nomor lebih mudah dicatat."
+"Nomor lebih gampang dicatat."
 
-"Nama lebih mudah diingat."
+"Nama lebih gampang diingat."
 
-Rina menatap anak itu. Anak itu menatap balik dengan keberanian orang yang belum belajar takut pada map.
+Rina lihat dia. Dia lihat balik.
 
-"...Nama boleh ditulis dalam kurung," kata Rina akhirnya. "Di samping nomor. Bukan menggantikan nomor."
+"...Nama boleh, dalam kurung. Di samping nomor. Bukan ganti nomor."
 
-"Namanya Berani," kata anak itu cepat, sebelum Rina berubah pikiran. "Karena dia keluar duluan padahal gelap."
+"Berani," kata anak itu cepat. "Soalnya dia keluar duluan. Padahal gelap."
 
-Rina menulis: *Tray 2, baris 3 (Berani). Kondisi: hidup.*
+Rina nulis. Tray 2, baris 3 (Berani). Kondisi: hidup.
 
-LEAX, yang memegang lampu tambahan di belakang anak-anak, merasakan sesuatu yang aneh di dadanya. Bukan lega. Belum. Lebih seperti ruangan tertutup yang ternyata masih punya jendela kecil.
+Gue di belakang anak-anak, megang lampu tambahan. Tangan gue pegal dikit, lampunya gue angkat terus dari tadi.
 
-Di Avarran, petani NPC pulang dari ladang karena LEAX mengaturnya begitu. Di sini, sesuatu yang nyata memutuskan sendiri untuk hidup, tanpa jadwal, tanpa daftar.
+Tunasnya kecil banget. Hijau pucat. Tapi dia keluar sendiri. Enggak ada yang nyuruh, enggak ada jadwalnya.
 
-"Lu melototin kecambah," kata Echo dari atas bahunya.
+"Lu melototin kecambah," kata Echo.
 
-"Gue lagi menghargai proses."
+"Gue lagi... menghargai."
 
-"Lu melototin kecambah selama dua menit. Kecambahnya nggak bakal tumbuh lebih cepat karena ditatap vampir."
+"Dua menit lu lihatin. Enggak bakal tumbuh lebih cepat ditatap vampir."
 
-Anak-anak tertawa. LEAX ikut tersenyum, dan kali ini senyumnya tidak terasa seperti mengkhianati siapa pun.
+Anak-anak ketawa. Gue ikut senyum. Lampunya gue turunin dikit, tangan gue sudah pegal beneran.
 
-Hidup di bawah tanah tidak jadi mudah. Ia cuma jadi berpola.
+Hari-hari berikutnya polanya sama. Bangun pakai sendok. Antre air. Tugas. Makan. Tidur.
 
-Sup makan siang makin encer, dan semua orang tahu, karena Rina menempel angkanya di papan: berapa karung tersisa, berapa hari persediaan pada jatah sekarang. Yang ditakuti manusia, ternyata, bukan kabar buruk. Yang ditakuti adalah kabar buruk yang disembunyikan.
+Sup siang makin encer. Semua orang tahu, soalnya angkanya ditempel Rina di papan. Berapa karung sisa, berapa hari lagi kalau jatahnya segini.
 
-Suatu hari seorang pria berdiri di depan papan itu lama sekali, lalu bilang cukup keras untuk didengar ruang utama, "Anak saya masih lapar sesudah makan. Kenapa jatahnya sama dengan orang dewasa yang kerjanya cuma duduk jaga?"
+Suatu hari ada bapak berdiri lama depan papan itu. Terus dia ngomong, keras, kedengaran satu ruangan.
 
-Ruangan jadi senyap.
+"Anak saya masih lapar habis makan. Kenapa jatahnya sama kayak orang dewasa yang kerjanya cuma duduk jaga?"
 
-Rina membuka mapnya.
+Ruangan diam.
 
-"Karena hari ini kita belum punya cara membagi yang lebih adil tanpa membuat orang saling mengawasi mangkuk tetangganya," katanya. "Anak-anak sudah dapat tambahan susu. Ibu menyusui dapat tambahan. Yang sakit dapat tambahan atas catatan perawat. Selebihnya sama, supaya tidak ada yang merasa hidupnya dihargai lebih murah. Kalau Bapak punya usulan pembagian lain, tulis. Kita bahas malam ini, terbuka, dengan angka yang sama-sama kita lihat."
+Rina buka mapnya. "Anak-anak sudah dapat tambahan susu. Ibu menyusui dapat tambahan. Yang sakit dapat tambahan, ada catatan perawatnya. Sisanya sama."
 
-Pria itu membuka mulut, lalu menutupnya lagi. "Saya cuma... anak saya lapar."
+"Tapi anak saya—"
 
-"Saya tahu," kata Rina, dan untuk sesaat suaranya tidak prosedural sama sekali. "Anak saya juga, kalau saya punya. Kita semua lapar dengan cara yang berbeda-beda. Makanya angkanya ditempel."
+"Saya tahu. Kalau Bapak punya usulan pembagian lain, tulis saja. Malam ini kita bahas. Terbuka. Angkanya yang di papan itu juga yang kita lihat sama-sama."
 
-Malamnya, tanpa ada yang menyuruh, dua orang dewasa menyisihkan separuh jatah rotinya untuk anak pria itu. Besoknya tiga orang lain melakukan hal yang sama untuk keluarga yang berbeda. Rina mencatatnya juga, tentu saja, dengan kolom baru: *pemberian sukarela, tidak wajib, tidak boleh ditagih*.
+Bapak itu buka mulut. Tutup lagi.
 
-LEAX membaca kolom itu lama.
+"Saya cuma... anak saya lapar."
 
-"Kenapa dicatat?" tanyanya. "Kan itu kebaikan orang. Nggak usah dihitung."
+"Iya," kata Rina. Suaranya pelan. "Kita semua lapar. Beda-beda aja caranya. Makanya angkanya ditempel, Pak. Biar enggak ada yang nebak-nebak."
 
-"Justru karena kebaikan," kata Rina. "Kalau tidak dicatat, lama-lama orang menganggapnya kewajiban, lalu yang tidak memberi dianggap pelit. Dicatat supaya jelas: ini pilihan. Pilihan tidak boleh berubah jadi utang."
+Malamnya enggak ada yang nyuruh, tapi dua orang dewasa nyisihin separuh rotinya buat anak bapak itu. Besoknya tiga orang lain ngelakuin hal yang sama buat keluarga lain.
 
-Di dunia lama, LEAX menulis aturan fair-play dengan huruf besar di dokumen desainnya: semua mulai dari nol, tidak ada yang bisa membeli dunia. Di bawah tanah, Rina menulis aturan yang sama dengan pensil di papan inventaris, tanpa huruf besar, dan entah kenapa itu terasa lebih nyata.
+Rina catat juga. Kolom baru: pemberian sukarela, tidak wajib, tidak boleh ditagih.
 
-Anak-anak belajar di ruang arsip setiap pagi. Kakek berkemeja rapi mengajar membaca, selalu membuka pelajaran dengan kalimat yang sama: "Hari ini kita membaca, jadi hari ini kita masih manusia yang berpikir." Perawat mengajar cuci tangan dan membedakan obat yang boleh disentuh.
+Gue baca kolom itu lama.
 
-Dan kadang LEAX diminta bercerita.
+"Kenapa dicatat sih?" kata gue. "Kebaikan orang, enggak usah dihitung."
 
-Ia tidak bercerita soal dungeon. Tidak soal Threshold, atau malam ketika langit retak, atau distrik yang namanya masih ia simpan di saku hoodie. Ia bercerita soal halte saat hujan. Soal warung di tikungan yang menjual mi instan dengan telur setengah matang. Soal stasiun di jam pulang kerja, orang-orang berdesakan sambil mengeluh, dan betapa mengeluh soal kereta yang terlambat ternyata adalah kemewahan orang yang masih punya tempat tujuan.
+"Justru karena kebaikan," kata Rina. "Kalau enggak dicatat, lama-lama dianggap kewajiban. Terus yang enggak ngasih dianggap pelit. Dicatat biar jelas ini pilihan. Pilihan enggak boleh jadi utang."
 
-"Kereta itu apa?" tanya seorang anak yang lebih kecil.
+"Oh."
 
-"Ular besi panjang yang isinya orang," kata Echo. "Semua penumpangnya pura-pura nggak saling lihat. Kalau saling lihat, harus ngobrol. Manusia dunia lama takut ngobrol sama orang asing lebih dari takut kiamat. Terbukti."
+"Kenapa?"
 
-"Echo," kata LEAX.
+"Enggak. Masuk akal aja."
 
-"Apa? Itu edukasi sejarah."
+Dulu gue nulis aturan di dokumen desain game gue. Huruf gede-gede. Semua mulai dari nol, enggak ada yang bisa beli dunia. Rina nulis aturan yang mirip pakai pensil di papan inventaris.
 
-Anak-anak tertawa lagi. Komedi Echo kembali seperti air yang menemukan celah: pelan, lalu tiba-tiba ada di mana-mana. Ia mengomentari sup ("air dengan kenangan sayur"), jadwal Rina ("bahkan kiamat pun sekarang punya jam kantor"), dan hoodie LEAX yang akhirnya dijahit dengan benang yang warnanya tidak sama ("sekarang hoodie lu punya bekas luka. Kayak karakter yang naik level").
+Pagi anak-anak belajar di ruang arsip. Kakek berkemeja rapi ngajar baca. Selalu mulai kalimat yang sama.
 
-Tapi Echo tidak pernah bercanda soal distrik permukaan. Dan LEAX tidak pernah memintanya.
+"Hari ini kita membaca, jadi hari ini kita masih manusia yang berpikir."
 
-Malam-malam jaga, LEAX masih membaca kertas kecil di sakunya. Yang berubah adalah tangannya: dulu gemetar, sekarang tidak. Ia tidak tahu apakah itu sembuh atau terbiasa.
+Perawat ngajar cuci tangan. Mana obat yang boleh disentuh, mana yang enggak.
 
-Sekali, ia bermimpi tentang sosok berhoodie yang berdiri di tengah kota yang runtuh, memandang kehancuran dengan tenang yang salah — tenang seperti orang yang tidak merasa kehilangan apa-apa, karena memang tidak pernah peduli pada apa pun. Wajahnya tidak terlihat. Siluetnya terlalu mirip untuk membuat LEAX nyaman, dan terlalu asing untuk ia kenali.
+Kadang gue diminta cerita.
 
-Ia terbangun dengan napas pendek di dekat pintu dalam.
+Gue enggak cerita soal Threshold. Enggak soal malam langit retak. Enggak soal kertas di saku gue.
 
-Echo sudah melayang di depannya, dekat sekali, seperti sudah menunggu.
+Gue cerita halte pas hujan. Warung di tikungan, mi instan pakai telur setengah matang. Stasiun jam pulang kerja, orang desak-desakan sambil ngeluh kereta telat.
 
-"Mimpi buruk?" tanya Echo.
+"Kereta itu apa?" tanya anak yang lebih kecil.
+
+Echo jawab duluan. "Ular besi panjang, isinya orang. Penumpangnya pura-pura enggak saling lihat. Kalau saling lihat nanti harus ngobrol. Manusia dulu takut ngobrol sama orang asing."
+
+"Echo."
+
+"Apa? Sejarah ini."
+
+Anak-anak ketawa lagi.
+
+Echo sekarang komentar terus. Sup dibilang air ada kenangan sayurnya. Jadwal Rina dibilang kiamat punya jam kantor. Hoodie gue akhirnya dijahit, benangnya beda warna.
+
+"Sekarang hoodie lu ada bekas lukanya," kata dia. "Naik level."
+
+"Jahitannya miring ini."
+
+"Ya bekas luka memang miring."
+
+Tapi dia enggak pernah bercanda soal distrik di permukaan. Gue juga enggak pernah minta.
+
+Malam jaga, gue masih baca kertas kecil itu. Tangannya sudah enggak gemetar sekarang. Enggak tahu itu sembuh atau terbiasa. Gue enggak mikirin lama-lama.
+
+Sekali gue mimpi.
+
+Ada sosok pakai hoodie berdiri di tengah kota runtuh. Diam aja lihat kehancuran. Tenang banget. Tenangnya salah, kayak orang yang enggak kehilangan apa-apa karena memang enggak pernah peduli.
+
+Mukanya enggak kelihatan. Badannya mirip gue. Terlalu mirip.
+
+Gue bangun napasnya pendek. Masih dekat pintu dalam, ketiduran sebentar pas jaga.
+
+Echo sudah melayang di depan muka gue. Dekat banget.
+
+"Mimpi buruk?" kata dia.
 
 "Kayaknya."
 
 "Jangan dipikirin."
 
-"Lu selalu bilang gitu kalau ada yang nggak mau lu jelasin."
+"Lu selalu bilang gitu kalau ada yang enggak mau lu jelasin."
 
-Echo diam. Bukan diam seperti di ruang server dulu. Diam yang memilih.
+Dia diam. Diam yang milih, bukan diam yang dulu.
 
-"Tidur lagi," kata Echo akhirnya. "Giliran jaga lu masih lama, dan gue nggak mau lu pingsan terus Rina nulis 'vampir, satu, kondisi: tumbang' di inventaris."
+"Tidur lagi," kata dia akhirnya. "Giliran jaga lu masih lama. Nanti lu pingsan, Rina nulis di inventaris, vampir satu, kondisi tumbang."
 
-LEAX tertawa pendek, lalu memejamkan mata. Ia tidak bertanya lagi. Ada hal-hal yang, untuk sekarang, cuma bisa ditemani.
+Gue ketawa pendek. Merem lagi. Enggak nanya lagi.
 
-Perubahan itu datang sebagai angka yang tidak cocok.
+Perubahan datangnya dari angka yang enggak cocok.
 
-Rina menemukannya saat pembaruan inventaris malam. Sensor getaran sederhana di dekat poros ventilasi — yang selama ini mencatat gemuruh jauh dan runtuhan yang tidak pernah benar-benar berhenti — menunjukkan sesuatu yang belum pernah ia tunjukkan.
+Rina lagi perbarui inventaris malam-malam. Sensor getaran dekat poros ventilasi, yang biasanya catat gemuruh jauh sama runtuhan, nunjukin sesuatu yang belum pernah dia tunjukin.
 
-"Berapa lama?" tanya LEAX.
+"Berapa lama?" kata gue.
 
-"Terakhir tercatat getaran besar: tiga hari lalu, menurut hitungan jadwal kita. Sejak itu hanya getaran kecil. Dan enam jam terakhir..." Rina menatap catatannya, lalu menatap alat itu, seolah salah satunya berbohong. "Enam jam terakhir tidak ada apa-apa. Sama sekali."
+"Getaran besar terakhir tiga hari lalu. Habis itu kecil-kecil aja. Enam jam terakhir..." Dia lihat catatannya, lihat alatnya, lihat catatannya lagi. "Enam jam terakhir enggak ada apa-apa. Sama sekali."
 
 "Alatnya rusak?"
 
-"Sudah saya periksa dua kali. Baterai penuh. Kabel utuh." Ia membalik halaman mapnya. "Debu di saringan ventilasi juga turun. Tiga hari berturut-turut turun. Dan suhu udara yang masuk lebih dingin dari biasanya, stabil, bukan lonjakan."
+"Sudah saya periksa dua kali. Baterai penuh. Kabel utuh." Dia balik halaman mapnya. "Debu di saringan ventilasi turun tiga hari berturut-turut. Suhu udara masuk lebih dingin, stabil. Bukan lonjakan."
 
-Di ruang utama, orang-orang mulai berkumpul tanpa disuruh.
+Orang-orang mulai kumpul di ruang utama. Enggak ada yang nyuruh. Ada yang masih pakai selimut di bahu.
 
 "Artinya apa?" tanya kakek berkemeja rapi.
 
-Rina, untuk sekali ini, tidak langsung menjawab dengan daftar. Ia memandang LEAX, lalu memandang pintu dalam yang besar, lalu kembali ke catatannya.
+Rina enggak langsung jawab. Dia lihat gue. Lihat pintu dalam. Lihat catatannya lagi.
 
-"Artinya belum ada artinya," katanya jujur. "Satu alat bisa salah. Tiga tanda bersamaan lebih sulit salah, tapi tetap bukan kesimpulan. Kita catat. Kita periksa lagi besok, dan besoknya lagi. Tidak ada yang membuka pintu berdasarkan harapan."
+"Belum ada artinya," kata dia. "Satu alat bisa salah. Tiga tanda barengan lebih susah salah, tapi tetap bukan kesimpulan. Kita catat. Besok periksa lagi. Besoknya lagi. Enggak ada yang buka pintu gara-gara harapan."
 
-"Rina," kata LEAX pelan.
+"Rin," kata gue pelan.
 
 "Ya."
 
-"Lu berharap juga, kan?"
+"Lu berharap juga kan?"
 
-Rina menutup mapnya pelan-pelan. "Saya mencatat harapan di kolom terpisah. Supaya tidak tercampur dengan data."
+Mapnya ditutup pelan-pelan. "Harapan saya catat di kolom terpisah. Biar enggak campur sama data."
 
-Echo melayang naik ke dekat poros ventilasi, diam, mendengarkan sesuatu yang tidak bisa didengar manusia. Sabit itu jarang benar-benar diam sekarang. Kali ini ia diam lama.
+Echo melayang naik ke dekat poros ventilasi. Diam. Dengerin sesuatu yang gue enggak bisa dengar.
 
-"Echo?" kata LEAX.
+Dia jarang diam sekarang. Kali ini diamnya lama.
 
-"Di atas sana..." Echo berhenti, seperti mencari kata yang tidak terlalu besar untuk diucapkan. "Dulu bunyinya kayak dunia yang lagi dihancurin. Sekarang..."
+"Echo?" kata gue.
+
+"Di atas sana..." Dia berhenti. "Dulu bunyinya dunia lagi dihancurin. Sekarang..."
 
 "Sekarang apa?"
 
-"Sekarang kayak dunia yang lagi diam. Bukan aman. Belum. Tapi diamnya beda."
+"Diam. Bukan aman. Belum. Tapi diamnya beda."
 
-Tidak ada yang bersorak; sorak terlalu dini adalah cara lain untuk terluka. Tapi ibu yang menggendong bayi memeluk bayinya lebih erat, dan anak perempuan kecil itu berbisik kepada kecambah bernama Berani, "Dengar nggak? Di atas mulai diam."
+Enggak ada yang sorak. Ibu yang gendong bayi meluk bayinya lebih erat. Anak perempuan kecil itu bisik ke nampan kecambahnya.
 
-LEAX berjalan ke pintu dalam dan meletakkan telapak tangannya di baja yang dingin. Di seberang sana, selama ini, adalah akhir dunia. Mungkin masih akhir dunia. Mungkin cuma reruntuhan, debu, dan langit yang tidak lagi retak. Ia tidak tahu, dan untuk pertama kalinya sejak pintu itu ditutup, tidak tahu terasa seperti sesuatu yang bisa ditunggu jawabannya, bukan sesuatu yang harus ditakuti.
+"Dengar enggak, Berani? Di atas mulai diam."
 
-Rina berdiri di sampingnya, membuka map ke halaman baru, dan menulis baris pertama dengan tulisan tangan yang rapi seperti selalu.
+Gue jalan ke pintu dalam. Telapak tangan gue nempel di bajanya. Dingin.
 
-*Permukaan: tanda pertama ketenangan. Belum terkonfirmasi. Pemeriksaan dilanjutkan.*
+Di seberang sana selama ini akhir dunia. Mungkin masih. Mungkin cuma reruntuhan sama debu. Gue enggak tahu.
 
-Di bawah baris itu, setelah ragu sejenak, ia menambahkan satu baris lagi, di kolom yang terpisah.
+Rina berdiri di samping gue. Buka map halaman baru. Nulis baris pertama, rapi kayak biasa.
 
-*Harapan: ada.*
+Permukaan: tanda pertama ketenangan. Belum terkonfirmasi. Pemeriksaan dilanjutkan.
+
+Di bawahnya dia ragu sebentar. Terus nambah satu baris, di kolom terpisah.
+
+Harapan: ada.
 
 **Bersambung.**

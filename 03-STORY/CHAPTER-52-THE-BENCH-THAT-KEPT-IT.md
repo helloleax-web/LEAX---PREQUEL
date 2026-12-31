@@ -1,96 +1,112 @@
 # Chapter 52 — The Bench That Kept It
 
-Izin akses Instrument Bench 2 datang tiga hari kemudian. Isinya panjang, penuh syarat, dan LEAX berhenti membaca kira-kira di baris ketiga.
+Gue itu kalau disuruh baca surat izin, biasanya berhenti di tengah.
 
-Rina melipat suratnya. "Intinya kita boleh lihat register, catatan kerja, dan laci penyimpanan dokumen sementara. Didampingi petugas. Tidak boleh memotret halaman yang memuat data personel di luar yang relevan. Tidak boleh membuka peralatan yang sedang dikalibrasi."
+Bukan karena gue enggak bisa baca. Bisa. Cuma suratnya panjang, bahasanya muter, terus di bawah masih ada syarat lagi. Gue baca tiga baris, mata gue sudah cari tempat lain.
 
-"Yang terakhir itu buat gue?"
+Rina tahu itu. Makanya dia yang baca, dia yang lipat suratnya, terus dia yang jelasin ke gue pas kami jalan.
 
-"Itu buat siapa pun yang tangannya gatal."
+"Kita boleh lihat register, catatan kerja, sama laci penyimpanan dokumen sementara. Didampingi petugas. Enggak boleh foto halaman yang ada data personel di luar yang relevan. Enggak boleh buka peralatan yang lagi dikalibrasi."
 
-Sabitnya melayang di samping bahu LEAX. "Tangan dia memang gatal. Kemarin dia mau pencet tombol merah di lift."
+"Yang terakhir buat gue ya?"
 
-"Tombol itu tulisannya 'tahan untuk darurat'. Gue cuma penasaran seberapa darurat."
+"Buat siapa pun yang tangannya gatal."
 
-"Lu bukan darurat. Lu penyebab darurat."
+Sabit melayang di samping bahu gue. "Tangan dia gatal beneran. Kemarin tombol merah di lift mau dia pencet."
 
-Rina berjalan lebih dulu. Kalau ditunggu, koridor Technical Operations ini bisa berubah jadi podcast.
+"Tombolnya ada tulisan tahan untuk darurat. Gue cuma... penasaran aja seberapa—"
 
-Ruang pengujian instrumen lebih dingin dari ruang arsip. Dingin AC untuk mesin, bukan untuk manusia. LEAX sebenarnya tidak terlalu peduli suhu, tapi mengeluh itu prinsip.
+"Lu bukan darurat."
 
-Empat meja kerja panjang memenuhi ruangan. Osiloskop, kabel uji, kotak komponen, label-label kecil yang ditulis rapi sekali. Orang-orang di sini tahu satu kabel salah bisa jadi laporan tiga puluh halaman.
+"Terus apa?"
 
-Instrument Bench 2 ada di tengah.
+"Penyebabnya."
 
-Di atasnya tergeletak unit RT-6 lain yang sedang dibongkar, beberapa lembar catatan kalibrasi, dan sebuah mug bertuliskan JANGAN SENTUH. Mug itu jelas sudah disentuh berkali-kali.
+Rina jalan duluan. Dia kalau sudah jalan duluan artinya obrolan selesai, mau gue lanjut juga dia enggak bakal nengok.
 
-Petugas pendamping mereka bernama Laras Prameswari. Teknisi senior. Ia memegang register penerimaan seperti orang memegang sesuatu yang tidak akan diserahkan ke tangan siapa pun.
+Izinnya baru keluar tiga hari sesudah kami minta. Instrument Bench 2. Nama tempatnya kedengaran penting, padahal pas sampai ya meja kerja juga.
 
-"Attachment 04," kata Laras sambil membuka register. "OPS-IN/0918/044. Diterima di bench ini tanggal dua puluh September, pukul sepuluh lewat tujuh. Petugas penerima tercatat. Status awal: review terhadap prosedur isolasi."
+Ruangannya dingin. Dingin AC buat mesin, bukan buat orang. Gue sebenarnya enggak terlalu ngaruh kena dingin, tapi tetap aja gue ngeluh. Kebiasaan.
 
-Rina mencatat. "Ada catatan hasil review?"
+Ada empat meja panjang. Di atasnya osiloskop, kabel uji, kotak komponen, label kecil-kecil tulisannya rapi banget. Gue lihat kabelnya aja sudah pusing. Salah colok satu bisa jadi laporan, kata Rina kemarin. Berapa halaman gue lupa.
 
-"Ada catatan penggunaan." Laras membalik halaman. "Dokumen dipakai untuk membandingkan keterangan operator dengan langkah isolasi pada pengujian MO-17. Review selesai tanggal dua puluh tiga September. Kesimpulan sementara: keterangan operator konsisten, pengujian isolasi ulang tetap diperlukan sebelum sumber return dapat disimpulkan."
+Bench 2 ada di tengah ruangan.
 
-"Pengujian ulangnya dilakukan?"
+Di atasnya ada unit RT-6 yang lagi dibongkar. Sebelahnya catatan kalibrasi. Terus ada mug tulisannya JANGAN SENTUH.
 
-"Tidak tercatat."
+Mug-nya kelihatan sudah sering disentuh. Bekasnya ada. Gue enggak jadi pegang.
 
-LEAX menunjuk kolom terakhir. "Terus dokumennya dikembalikan ke SI-RT6?"
+Petugas yang dampingi kami namanya Laras Prameswari. Teknisi senior. Register penerimaannya dia pegang terus, enggak ditaruh di meja. Kayaknya memang enggak bakal dia kasih ke tangan gue.
 
-Laras menatap kolom itu agak lama.
+"Attachment 04," kata dia, buka register. "OPS-IN/0918/044. Diterima di bench ini tanggal dua puluh September, pukul sepuluh lewat tujuh. Petugas penerimanya tercatat. Status awal, review terhadap prosedur isolasi."
+
+Rina catat. "Hasil review-nya ada?"
+
+"Ada catatan penggunaan." Laras balik halaman. "Dokumennya dipakai buat membandingkan keterangan operator sama langkah isolasi di pengujian MO-17. Review selesai tanggal dua puluh tiga September. Kesimpulan sementaranya, keterangan operator konsisten, pengujian isolasi ulang tetap diperlukan sebelum sumber return bisa disimpulkan."
+
+"Pengujian ulangnya jalan?"
+
+"Enggak tercatat."
+
+Gue tunjuk kolom terakhir di register. "Habis itu dokumennya balik ke SI-RT6?"
+
+Laras lihat kolom itu agak lama.
 
 "Kolom pengembaliannya kosong."
 
-"Berarti belum dikembalikan."
+"Berarti belum dibalikin."
 
-"Berarti tidak ada catatan pengembalian," kata Laras. "Beda."
+"Berarti enggak ada catatan pengembalian," kata dia. "Beda."
 
-Sabit mengangguk hormat. "Orang ini satu spesies sama Rina."
+Sabit angguk-angguk. "Orang ini... satu ini sama Rina tuh—"
 
-"Spesies apa?"
+"Apa?"
 
 "Pengoreksi kalimat."
 
-Rina mengabaikan mereka, seperti biasa. "Kalau dokumennya tidak dikembalikan dan tidak tercatat dipindahkan lagi, kemungkinan masih ada di area bench ini?"
+Rina enggak nanggepin. "Kalau dokumennya enggak dikembalikan dan enggak tercatat pindah lagi, kemungkinan masih di area bench ini?"
 
-"Kemungkinan. Dokumen sementara biasanya disimpan di laci bawah bench sampai paketnya ditutup. Tapi bench ini sudah dipakai untuk pekerjaan lain berkali-kali. Lacinya dibersihkan secara berkala."
+"Kemungkinan. Dokumen sementara biasanya disimpan di laci bawah bench sampai paketnya ditutup. Tapi bench ini sudah dipakai kerja lain berkali-kali. Lacinya dibersihkan berkala."
 
-"Kapan terakhir dibersihkan?"
+"Terakhir dibersihkan kapan?"
 
-Laras memeriksa catatan pemeliharaan. "Dua bulan lalu. Isinya dipindahkan ke kotak penyimpanan sementara di lemari belakang. Daftar isinya ada, tapi tidak dirinci per dokumen."
+Laras cek catatan pemeliharaan. "Dua bulan lalu. Isinya dipindahkan ke kotak penyimpanan sementara di lemari belakang. Daftar isinya ada, tapi enggak dirinci per dokumen."
 
-LEAX memandang lemari belakang itu. Tinggi, abu-abu, dan kelihatan seperti benda yang sudah menelan banyak hal tanpa niat mengembalikannya.
+Gue lihat lemari belakangnya. Tinggi, abu-abu. Pintunya ketutup rapat.
 
 "Jadi kita bongkar lemari."
 
 "Kita periksa kotak penyimpanan sementara," kata Rina. "Sesuai izin."
 
-"Bahasa lu bikin petualangan terdengar kayak audit."
+"Bahasa lu tuh... petualangan jadi kedengaran kayak audit."
 
 "Memang audit."
 
-Kotak penyimpanan sementaranya ternyata bukan satu. Ada enam. Semuanya diberi label berdasarkan bulan, bukan isi — sistem lama yang, kata Laras, sudah lama ingin ia bakar secara administratif.
+Kotaknya ternyata ada enam. Bukan satu. Semuanya labelnya berdasarkan bulan, bukan isi. Laras bilang sistem lama. Dia ngomongnya sambil geleng-geleng dikit, kayak sudah lama sebel sama sistem itu.
 
-Kotak pertama dibuka. Kabel, adaptor, formulir kosong.
+Kotak pertama dibuka. Isinya kabel, adaptor, formulir kosong.
 
-Kotak kedua: manual peralatan yang sudah tidak dipakai.
+Kotak kedua isinya manual peralatan yang sudah enggak dipakai. Gue buka satu, langsung tutup lagi. Enggak ngerti.
 
-Kotak ketiga penuh dokumen yang semuanya tampak penting. Tidak satu pun yang mereka cari.
+Kotak ketiga isinya dokumen semua. Kelihatan penting semua. Yang kami cari enggak ada.
 
 Sabit melayang di atas kotak keempat. "Yang ini."
 
-LEAX menoleh. "Kenapa?"
+"Kenapa?"
 
 "Feeling."
 
-"Feeling lu kemarin bilang hujan. Ternyata cerah."
+"Feeling lu kemarin bilang hujan. Ternyata cerah tuh."
 
-"Kemarin gue bilang *mungkin* hujan. Langitnya yang ingkar janji."
+"Kemarin gue bilang mungkin hujan. Langitnya aja yang—"
 
-Rina tetap membuka kotak keempat lebih dulu. Mungkin karena urutan. Mungkin karena ia juga punya feeling, tapi tidak akan mengaku di depan sabit.
+"Yang apa?"
 
-Di dalamnya ada map-map tipis, masing-masing berlabel nomor pekerjaan. Rina memeriksa satu per satu.
+"Ya enggak jadi hujan."
+
+Rina buka kotak keempat duluan. Mungkin karena urutan memang begitu. Mungkin juga dia penasaran. Dia enggak bakal ngaku kalau ditanya, jadi gue enggak tanya.
+
+Di dalamnya map-map tipis. Tiap map ada label nomor pekerjaan. Rina periksa satu-satu.
 
 MO-11.
 
@@ -98,98 +114,106 @@ MO-14.
 
 MO-17.
 
-Tangannya berhenti.
+Tangannya berhenti di situ.
 
 "Ini."
 
-Map MO-17 lebih tipis dari yang lain. Di sampulnya ada stiker kuning bertuliskan TEMPORARILY DETACHED, dan di bawahnya, dengan tulisan tangan yang rapi:
+Map MO-17 lebih tipis dari yang lain. Di sampulnya ada stiker kuning tulisannya TEMPORARILY DETACHED. Di bawahnya tulisan tangan rapi.
 
-**ATTACHMENT 04 — OPS-IN/0918/044**
+ATTACHMENT 04 — OPS-IN/0918/044
 
-Ruangan mendadak sunyi. Sunyi jenis film, bukan sunyi ruang pengujian instrumen pukul tujuh malam.
+Gue enggak ngomong apa-apa. Sabit juga enggak.
 
-Laras memeriksa nomor referensinya. Lalu registernya. Lalu map itu lagi.
+Laras periksa nomor referensinya. Terus registernya. Terus map-nya lagi.
 
-"Ini dokumennya," katanya. "Masih di sini."
+"Ini dokumennya," kata dia. "Masih di sini."
 
-Rina tidak langsung membukanya. Ia memotret sampul map, labelnya, posisi map di dalam kotak. Sesuai prosedur. Baru setelah Laras mengangguk, map itu dibuka di atas meja baca.
+Rina enggak langsung buka. Dia foto sampul map-nya dulu, labelnya, posisi map di dalam kotak. Sesuai prosedur. Habis Laras angguk, baru map-nya dibuka di meja baca.
 
-Di dalamnya ada lembar jawaban Rendra Aditya. Salinan yang sama dengan yang pernah mereka lihat karbonnya: ia tidak memberikan sinyal return eksternal melalui jalur uji, tetapi menolak mengesampingkan pengaruh eksternal tanpa uji isolasi yang disetujui.
+Isinya lembar jawaban Rendra Aditya. Salinan yang sama kayak karbon yang pernah kami lihat. Dia enggak ngasih sinyal return eksternal lewat jalur uji, tapi dia juga enggak mau mengesampingkan pengaruh eksternal tanpa uji isolasi yang disetujui.
 
 Halaman pertama bersih.
 
-Halaman kedua juga.
+Halaman kedua juga bersih. Gue sempat mikir ya sudah, ternyata memang cuma segini, terus kami pulang, terus gue tidur.
 
-Di halaman ketiga, di margin kanan, ada catatan tulisan tangan. Bukan tulisan Rendra.
+Halaman ketiga ada catatan tulisan tangan di margin kanan.
 
-Rina membacanya pelan.
+Bukan tulisan Rendra.
 
-"*Posisi ketiga jangan diisi manusia.*"
+Rina baca pelan.
 
-LEAX berhenti bercanda.
+"Posisi ketiga jangan diisi manusia."
 
-Sabit juga berhenti melayang. Ia turun perlahan sampai bilahnya hampir menyentuh meja, seperti benda yang tiba-tiba ingat gravitasi.
+Gue berhenti ngunyah permen yang dari tadi gue emut. Lupa juga gue bawa permen dari mana.
 
-Di bawah catatan itu, dengan tinta yang sama, ada satu baris lagi.
+Sabit turun pelan-pelan. Biasanya dia melayang setinggi bahu gue. Sekarang bilahnya hampir nyentuh meja.
 
-"*Kalau garisnya terlihat dari atas, jangan turun.*"
+Di bawah catatan itu, tinta yang sama, ada satu baris lagi.
 
-Rina menatap LEAX.
+"Kalau garisnya terlihat dari atas, jangan turun."
 
-Itu instruksi yang diterima Wicaksono. Instruksi yang berasal dari Nur Aini. Instruksi yang mereka telusuri berbulan-bulan, dari catatan shift ke radio kanal tiga, ke jalur servis, ke dokumen yang hilang.
+Rina lihat gue.
 
-Dan sekarang instruksi itu ada di margin dokumen yang dipindahkan ke Instrument Bench 2 pada bulan September. Sebelum Rina, LEAX, dan sabit mulai menelusurinya.
+Gue juga lihat dia. Enggak ada yang ngomong sebentar.
 
-Laras mengerutkan kening. "Catatan margin itu bukan bagian dari formulir resmi. Saya tidak tahu siapa yang menulisnya."
+Itu instruksi yang diterima Wicaksono. Yang asalnya dari Nur Aini. Yang kami telusuri entah sudah berapa lama, dari catatan shift, radio kanal tiga, jalur servis, sampai dokumen yang hilang ini.
 
-"Apakah ada catatan siapa yang terakhir membuka map ini?" tanya Rina.
+Terus sekarang instruksi itu nongol di margin dokumen yang dipindah ke Instrument Bench 2 bulan September.
 
-Laras memeriksa register lagi. "Setelah review selesai tanggal dua puluh tiga September, tidak ada catatan penggunaan. Map ini seharusnya dikembalikan ke paket SI-RT6 atau dipindahkan ke penyimpanan. Keduanya tidak tercatat."
+Sebelum kami mulai menelusurinya.
 
-LEAX menatap sabitnya.
+Laras kerutkan kening. "Catatan margin itu bukan bagian formulir resmi. Saya enggak tahu siapa yang nulis."
 
-Sabit menatap map itu.
+"Ada catatan siapa yang terakhir buka map ini?" tanya Rina.
 
-"Lu diam," kata LEAX.
+Laras cek register lagi. "Sesudah review selesai tanggal dua puluh tiga September, enggak ada catatan penggunaan. Map ini seharusnya dikembalikan ke paket SI-RT6 atau dipindah ke penyimpanan. Dua-duanya enggak tercatat."
+
+Gue lihat sabit.
+
+Sabit lihat map-nya.
+
+"Lu diam," kata gue.
 
 "Gue lagi mikir."
 
 "Lu kalau mikir biasanya berisik."
 
-"Berarti gue lagi mikir keras."
+"Berarti lagi mikir keras."
 
-Rina membalik halaman terakhir. Di bagian bawah, di bawah tanda tangan Rendra, ada satu catatan lagi. Lebih kecil. Ditulis seperti penulisnya tidak ingin catatan itu ditemukan orang yang membaca terlalu cepat.
+Rina balik halaman terakhir. Di bagian bawah, di bawah tanda tangan Rendra, ada catatan lagi. Lebih kecil tulisannya. Kalau bacanya buru-buru gampang kelewat.
 
-"*CAM-02 bukan kamera. Itu posisi pengamat.*"
+"CAM-02 bukan kamera. Itu posisi pengamat."
 
-Tidak ada yang bicara.
+Enggak ada yang bicara.
 
-Di luar ruangan, AC berdengung. Di suatu tempat, peralatan kalibrasi berbunyi bip sekali, lalu diam.
+AC-nya bunyi terus. Di pojok ruangan ada peralatan kalibrasi bunyi bip sekali, terus diam lagi. Gue nunggu bunyi lagi, enggak bunyi.
 
-LEAX membaca catatan itu dua kali.
+Gue baca catatan itu dua kali. Yang kedua lebih pelan, enggak tahu buat apa.
 
-"Rina," katanya akhirnya. "Dokumen ini dipindahkan ke sini bulan September."
+"Rina," kata gue akhirnya. "Dokumen ini dipindah ke sini bulan September."
 
 "Iya."
 
 "Kita mulai dapat pesan anonim soal CAM-02 kapan?"
 
-Rina tidak perlu membuka catatannya. Ia tahu.
+Rina enggak buka catatannya. Dia hafal yang kayak gitu.
 
-"Setelah itu."
+"Sesudah itu."
 
-"Dan orang yang menulis catatan ini sudah tahu CAM-02 bukan kamera. Sudah tahu posisi ketiga jangan diisi manusia. Sudah tahu jangan turun mengejar garis."
+"Dan yang nulis catatan ini sudah tahu CAM-02 bukan kamera. Sudah tahu posisi ketiga jangan diisi manusia. Sudah tahu jangan turun ngejar garis."
 
-"Atau," kata Rina hati-hati, "catatan itu ditambahkan belakangan oleh seseorang yang mengakses map ini tanpa tercatat."
+"Atau," kata Rina, "catatan itu ditambah belakangan sama orang yang akses map ini tanpa tercatat."
 
-"Itu juga mungkin."
+"Iya. Itu juga bisa."
 
 Sabit masih diam.
 
-LEAX menoleh padanya lagi, lalu tersenyum. Bukan senyum lucu. Senyum orang yang baru menyadari sesuatu yang seharusnya sudah ia sadari sejak lama.
+Gue nengok ke dia lagi. Terus gue baru sadar sesuatu, dan sadarnya telat banget.
 
-"Eh," katanya. "Lu tahu apa yang paling aneh?"
+"Eh," kata gue. "Lu tahu enggak yang paling aneh apa?"
 
-Sabit tidak menjawab.
+Sabit enggak jawab.
 
 "Dari tadi semua orang di ruangan ini kaget. Kecuali lu."
+
+Bersambung.

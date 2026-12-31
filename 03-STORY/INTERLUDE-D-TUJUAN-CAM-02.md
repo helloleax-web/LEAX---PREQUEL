@@ -1,83 +1,97 @@
 # Interlude D — Tujuan CAM-02
 
-Malam itu Rina tidak membawa map baru. Ia membawa map yang sama, yang sudah penuh panah, dan meletakkannya di meja apartemen LEAX seperti barang bukti yang akhirnya boleh disentuh.
+Gue masih agak kesal waktu itu. Sama Echo, maksudnya.
 
-"Oke," katanya. "Kemarin kamu mengaku mengirim pesan-pesan itu. Hari ini saya tanya tujuannya. Bukan caranya. Tujuannya."
+Dia ngaku ngirim pesan-pesan itu. Bertahun-tahun, lewat arsip, pakai nama CAM-02 segala. Gue tahunya belakangan. Ya jelas gue kesal.
 
-Echo melayang di atas meja, tidak di bahu LEAX. Jarak kecil itu masih ada, seperti kursi yang belum digeser kembali.
+Malam itu Rina datang ke apartemen gue bawa map yang sama, yang sudah penuh panah. Mapnya dia taruh di meja kayak barang bukti.
 
-"Gue sudah bilang," kata Echo. "Kalau gue bilang langsung, dia nggak percaya. Dia malah nyoba sendiri."
+"Oke," kata dia. "Kemarin kamu mengaku ngirim pesan-pesan itu. Hari ini saya tanya tujuannya. Bukan caranya. Tujuannya."
 
-"Itu alasan soal metode," kata Rina. "Saya tanya hasil yang kamu kejar. Satu-satu. Pelan-pelan. Saya catat."
+Echo melayang di atas meja. Enggak di bahu gue kayak biasanya. Jaraknya dikit doang, tapi kerasa.
 
-LEAX memeluk bantal sofa. "Lu kedengaran kayak lagi interogasi sabit."
+"Gue sudah bilang," kata Echo. "Kalau gue bilang langsung, dia enggak percaya. Dia malah nyoba sendiri."
 
-"Saya memang lagi interogasi sabit. Sabitnya yang mulai duluan, bertahun-tahun lalu, lewat arsip."
+"Itu alasan soal metode. Saya tanya hasil yang kamu kejar. Satu-satu. Pelan-pelan. Saya catat."
 
-Echo berputar pelan. "Oke. Oke. Tujuan pertama: ngelatih dia verifikasi sebelum bertindak."
+Gue meluk bantal sofa. "Lu kedengaran kayak interogasi sabit, Rin."
 
-"Hei," kata LEAX.
+"Saya memang lagi interogasi sabit. Sabitnya yang mulai duluan."
 
-"Lu dengar dulu sebelum protes, itu literally pelajarannya." Echo menghadap Rina. "LEAX itu cepat. Terlalu cepat. Dia lihat pintu aneh, dia masuk. Dia dengar suara minta tolong, dia lari. Di dungeon itu nyelametin orang. Di luar dungeon, kecepatan tanpa cek bisa jadi cara paling sopan buat mati. Jadi gue kasih dia jejak yang nggak bisa diselesaikan pakai lari. Dokumen harus dicocokkan. Tanggal harus dicek. Segel harus dibandingkan. Dia harus berhenti, mikir, nanya: ini beneran, atau ini jebakan yang bentuknya kayak jawaban?"
+Echo muter pelan di udara. "Oke. Oke. Tujuan pertama... ngelatih dia verifikasi sebelum bertindak."
 
-Rina menulis. "Melatih verifikasi sebelum bertindak."
+"Hei," kata gue.
+
+"Lu dengar dulu sebelum protes. Itu pelajarannya, tuh."
+
+Rina sudah siap nulis. Echo ngadep dia.
+
+"LEAX itu cepat. Terlalu cepat. Lihat pintu aneh, masuk. Dengar suara minta tolong, lari. Di dungeon itu nyelametin orang. Di luar dungeon, cepat tanpa cek bisa... ya, bisa mati konyol. Jadi gue kasih dia jejak yang enggak bisa diselesaikan pakai lari. Dokumen harus dicocokkan. Tanggal dicek. Segel dibandingkan. Dia harus berhenti, mikir, nanya dulu: ini beneran, atau ini jebakan yang bentuknya kayak jawaban?"
+
+Rina nulis. "Melatih verifikasi sebelum bertindak."
 
 "Jangan ditulis kayak gue guru privatnya."
 
 "Kamu memang guru privatnya. Lanjut."
 
-"Tujuan kedua," kata Echo, lebih pelan, "arsip lu."
+"Tujuan kedua." Echo suaranya lebih pelan. "Arsip lu."
 
-Rina berhenti menulis.
+Rina berhenti nulis.
 
-"Gue tahu lu bakal nyusun semuanya," kata Echo. "Lu tipe orang yang kalau dunia mulai nggak masuk akal, lu bikin tabel. Jadi gue pastiin bahan tabelnya ada. Pesan anonim yang menunjuk dokumen. Catatan margin yang tanggalnya bisa dicek. Jejak kertas yang nggak hilang kalau satu orang lupa, atau panik, atau... nggak ada lagi. Ingatan itu gampang digeser. Kertas yang disegel, disalin, disimpan di tempat berbeda — itu lebih susah bohongnya."
+"Gue tahu lu bakal nyusun semuanya," kata Echo. "Lu tipe orang yang kalau dunia mulai enggak masuk akal, lu bikin tabel. Jadi gue pastiin bahan tabelnya ada. Pesan anonim yang nunjuk dokumen. Catatan pinggir yang tanggalnya bisa dicek. Jejak kertas yang enggak hilang kalau satu orang lupa, atau panik, atau... enggak ada lagi. Ingatan gampang digeser. Kertas yang disegel, disalin, disimpan di tempat beda-beda, itu lebih susah bohongnya."
 
-"Jadi kamu membangun arsip saya sebelum saya tahu saya membutuhkannya."
+"Jadi kamu bangun arsip saya sebelum saya tahu saya butuh."
 
-"Gue ngasih lu bahan. Lu yang bangun. Bedanya penting. Kalau gue yang susun semuanya, lu cuma baca kesimpulan gue. Kalau lu yang susun, lu tahu mana yang fakta, mana yang tebakan, mana yang bolong."
+"Gue ngasih bahan. Lu yang bangun. Bedanya penting." Echo goyang dikit. "Kalau gue yang susun semua, lu cuma baca kesimpulan gue. Kalau lu yang susun, lu tahu mana fakta, mana tebakan, mana yang bolong."
 
-LEAX menatap tabel di dinding. Panah-panahnya, untuk pertama kali, terlihat bukan seperti obsesi Rina, melainkan seperti pagar.
+Gue lihat tabel di dinding. Panah-panahnya ke mana-mana. Selama ini gue kira itu Rina lagi obsesi aja. Ternyata... ya, mungkin bukan cuma itu.
 
 "Tujuan ketiga?" tanya Rina.
 
-Echo diam lebih lama.
+Echo diam lebih lama. Gue sampai lihat jam dinding, padahal enggak penting.
 
 "Jauhin dia dari posisi pengamat."
 
-"CAM-02."
+"CAM-02," kata Rina.
 
-"Iya. Posisi itu... tempat buat melihat tanpa ikut campur. Kedengarannya aman. Padahal kalau lu berdiri di sana terlalu lama, lu mulai ngerasa semua ini cuma pola. Orang jadi titik. Kejadian jadi urutan. Dan yang paling bahaya: pola bisa lihat balik. Bukan mata. Bukan kamera. Sesuatu yang sadar lagi diamati dari sudut yang sama terus-menerus." Echo melayang turun sedikit. "Gue di sana supaya dia nggak perlu di sana. Dia harus tetap di dalam ruangan, bareng orang-orangnya, bukan di atas mereka ngitung langkah berikutnya."
+"Iya. Posisi itu tempat buat lihat tanpa ikut campur. Kedengarannya aman. Padahal kalau lu berdiri di sana kelamaan, lu mulai ngerasa semua ini cuma pola. Orang-orang lama-lama cuma kelihatan kayak titik di urutan kejadian. Terus yang paling bahaya..." Dia turun dikit, melayangnya lebih rendah. "Pola bisa lihat balik. Bukan pakai mata atau kamera. Sesuatu yang sadar lagi diamati dari sudut yang sama terus-terusan."
 
-"Dan kalau gue yang di sana?" tanya LEAX.
+"Terus lu di sana ngapain?" tanya gue.
 
-"Lu bakal nyoba ngatur semuanya dari atas. Dengan niat baik. Itu yang bikin gue takut. Niat baik lu nggak pernah kecil."
+"Gue di sana biar lu enggak perlu di sana. Lu harus tetap di dalam ruangan, bareng orang-orangnya. Bukan di atas mereka ngitung langkah berikutnya."
 
-Ruangan sunyi. Di luar, kota berjalan seperti biasa, tidak tahu apa-apa.
+"Kalau gue yang di sana, emangnya kenapa?"
 
-Rina membalik halaman. "Terakhir. Jejak kertas itu, ujungnya buat apa? Selain arsip saya."
+"Lu bakal nyoba ngatur semuanya dari atas. Niat baik, sih. Itu yang bikin gue takut. Niat baik lu enggak pernah kecil-kecilan."
 
-"Buat orang yang belum kita kenal," kata Echo. "Suatu hari ada orang yang nemu satu dokumen dan selamat karena dokumen itu bilang: jangan lihat dari depan, cek segelnya, jangan percaya suara pertama. Gue nggak tahu siapa. Gue nggak tahu kapan. Tapi jejak yang rapi itu... kadang itu satu-satunya cara nyelametin orang yang nggak bisa lu jangkau sendiri. Lu tinggalin tanda yang bener, di tempat yang bener, dan berharap orang yang butuh nemuin sebelum terlambat."
+Gue mau jawab, tapi enggak nemu jawabannya. Bantal sofa gue peluk lebih kencang aja.
+
+Rina balik halaman. "Terakhir. Jejak kertas itu ujungnya buat apa? Selain arsip saya."
+
+"Buat orang yang belum kita kenal," kata Echo. "Suatu hari ada orang nemu satu dokumen, terus selamat gara-gara dokumen itu bilang jangan lihat dari depan, cek segelnya, jangan percaya suara pertama. Gue enggak tahu siapa. Enggak tahu kapan juga. Jejak yang rapi itu kadang satu-satunya cara nyelametin orang yang enggak bisa lu jangkau sendiri. Lu tinggalin tanda yang benar, di tempat yang benar, terus berharap orang yang butuh nemuin sebelum terlambat."
 
 "Itu harapan, bukan rencana," kata Rina.
 
-"Iya," kata Echo. "Bagian itu memang harapan. Gue nggak akan bohong bilang semuanya rencana."
+"Iya. Bagian itu memang harapan. Gue enggak bohong bilang semuanya rencana."
 
-LEAX menatap sabitnya. "Kenapa nggak dari awal aja lu bilang semua ini? 'LEAX, gue lagi ngelatih lu, jangan jadi pengamat, percaya sama arsip Rina.' Selesai."
+Gue lihat sabit gue. "Kenapa enggak dari awal aja lu bilang? 'LEAX, gue lagi ngelatih lu, jangan jadi pengamat, percaya arsip Rina.' Selesai."
 
-"Karena lu bakal nguji semuanya sendiri dalam semalam. Lu bakal berdiri di posisi itu buat buktiin gue lebay. Lu bakal nolak arsip Rina karena ngerasa diatur. Dan lu bakal berhenti verifikasi justru karena gue bilang verifikasi itu penting, demi buktiin lu masih bebas." Echo berputar menghadapnya. "Gue kenal lu. Satu-satunya cara ngajarin lu berhenti adalah bikin lu nemu sendiri alasan buat berhenti."
+"Karena lu bakal nguji semuanya sendiri dalam semalam. Lu bakal berdiri di posisi itu buat buktiin gue lebay. Lu bakal nolak arsip Rina gara-gara ngerasa diatur. Terus lu berhenti verifikasi justru karena gue bilang verifikasi itu penting, demi buktiin lu masih bebas." Echo muter ngadep gue. "Gue kenal lu. Cara ngajarin lu berhenti itu bikin lu nemu sendiri alasan buat berhenti."
 
-LEAX membuka mulut. Menutupnya lagi.
+Gue buka mulut. Tutup lagi.
 
-"...Itu tuduhan yang sangat akurat dan menyebalkan. Lagi."
+"...Itu tuduhan yang akurat banget dan nyebalkan."
 
 "Gue tahu."
 
-Rina menutup mapnya. Di halaman terakhir ia menulis satu baris, lalu menggarisbawahinya dua kali:
+Rina tutup mapnya. Di halaman terakhir dia nulis satu baris, terus digarisbawahi dua kali. Gue enggak bisa baca tulisannya dari sofa, kecil-kecil.
 
-*CAM-02 bukan kamera. CAM-02 adalah jarak yang dijaga supaya LEAX tetap manusia di dalam ruangan.*
+"Dicatat," kata dia. "Belum tentu benar semua. Tapi dicatat."
 
-"Dicatat," katanya. "Belum tentu benar semua. Tapi dicatat."
+Echo melayang balik ke dekat bahu gue. Enggak nempel. Dekat aja.
 
-Echo melayang, akhirnya, kembali ke dekat bahu LEAX. Tidak menempel. Dekat saja.
+Gue masih kesal dikit, sebenarnya.
 
-Untuk sekarang, itu cukup.
+Tapi ya sudah, biarin dulu.
+
+**Bersambung.**

@@ -1,93 +1,205 @@
 # Chapter 69 — The First Stone
 
-Ekspedisi kedua naik tiga hari kemudian, dan kali ini Rina membawa daftar yang lebih panjang.
+Gue sebenarnya enggak mau anak-anak ikut naik.
 
-Bukan karena ia takut. Karena ekspedisi pertama berhasil, dan keberhasilan, kata Rina, berbahaya bagi orang yang terlalu lama menunggu. "Orang yang berhasil mulai merasa dunia berutang pada mereka. Dunia tidak berutang apa-apa. Prosedur tetap sama."
+Bukan karena gue ngerasa mereka enggak bisa. Mereka bisa, mungkin lebih bisa dari gue. Gue cuma... ya, takut aja. Kalau di atas ada apa-apa, gue yang harus mutusin cepat, dan gue enggak suka mutusin cepat soal orang lain.
 
-Jadi prosedurnya tetap sama. Tim kecil. Jalur ditandai. Waktu dibatasi. Sampel berlabel. Tidak menyentuh yang tidak dikenal. Tidak minum dari sungai. Tidak mengejar hewan apa pun, seberapa pun lucunya hewan itu terlihat dari jauh.
+Rina yang mutusin akhirnya. Dua anak tertua boleh ikut ekspedisi kedua.
 
-Yang berubah cuma satu hal: kali ini, dua anak tertua diizinkan ikut.
+Tiga hari sesudah ekspedisi pertama, kami naik lagi. Daftar Rina lebih panjang dari kemarin. Gue lihat sekilas, ada kolom-kolom baru, entah buat apa.
 
-Anak perempuan yang dulu menyimpan rahasia vampir LEAX sekarang sudah hampir setinggi Rina. Ia berjalan di tengah barisan, persis seperti yang diperintahkan, tapi kepalanya terus menoleh ke segala arah, seperti takut langit akan berubah kalau ia berkedip terlalu lama.
+"Prosedurnya sama," kata Rina sebelum pintu dibuka. "Jalur ditandai. Waktu dibatasi. Sampel pakai label. Yang tidak dikenal jangan disentuh."
 
-"Kak," bisiknya waktu pintu luar dibuka dan cahaya masuk. "Itu... itu beneran?"
+"Minum dari sungai?" kata Echo.
 
-"Beneran," kata LEAX. "Jangan lari. Rina bisa melihat dari belakang kepala, gue bersumpah."
+"Tidak."
 
-Di permukaan, kedua anak itu berhenti di tempat yang sama seperti orang dewasa pada ekspedisi pertama: tiga langkah dari pintu, lalu diam. Anak laki-laki yang satunya — anak kekar yang sejak kecil suka membantu di bengkel fasilitas, yang tangannya selalu kotor oleh oli dan debu batu — berlutut dan menyentuh tanah dengan telapak tangan, pelan-pelan, seperti menyentuh hewan yang sedang tidur.
+"Ngejar hewan lucu?"
 
-"Tanahnya hangat," katanya heran. "Di bawah, tanah selalu dingin."
+"Tidak juga."
 
-Mereka berjalan lebih jauh kali ini, mengikuti sungai ke hulu, melewati reruntuhan yang dulu mungkin stasiun. LEAX mengenali bentuk peronnya di bawah tanaman merambat, dan sesaat melihat bayangan halte tempat ia pernah menunggu hujan. Lalu angin bertiup, dan bayangan itu pergi. Reruntuhan itu cuma batu yang kebetulan berbentuk seperti ingatan.
+Echo diam sebentar. "Hewannya yang ngejar kita gimana?"
 
-Di tepi sungai, mereka berhenti mengambil sampel air. Anak perempuan itu memandang ke seberang, ke hutan yang gelap di bawah pohon-pohon besar, lalu bilang, "Di sana ada yang bergerak. Kecil. Dua. Lagi minum."
+Rina lihat dia. "Lapor."
 
-LEAX menoleh. Ia tidak melihat apa-apa selain bayangan daun, padahal penglihatan gelapnya sebagai vampir lebih baik dari manusia biasa. Tapi anak itu menunjuk dengan yakin, dan beberapa detik kemudian dua hewan kecil berkaki ramping memang muncul dari bayangan hutan, minum, lalu menghilang lagi.
+"Oke."
 
-"Lu lihat itu dari sini?" tanya LEAX.
+Anak perempuannya jalan di tengah barisan. Dulu dia yang nyimpen rahasia soal gue, sekarang tingginya hampir sama kayak Rina. Kepalanya noleh terus. Kiri, kanan, atas. Kayak takut ketinggalan sesuatu.
 
-"Dari tadi," kata anak itu, seolah itu hal biasa. "Mereka sembunyi, tapi matanya kena cahaya."
+Pas pintu luar dibuka dan cahaya masuk, dia berhenti.
 
-Di perjalanan pulang, angin turun dari pegunungan dan suhu jatuh dengan cepat. Orang dewasa merapatkan jaket. Anak laki-laki yang kekar itu justru membuka jaketnya dan mengikatnya di pinggang, tertawa waktu teknisi menegurnya.
+"Kak, itu..."
 
-"Dinginnya enak," katanya. "Di bawah, dingin itu bau besi. Di sini dinginnya bersih."
+"Iya."
 
-Sepanjang jalan turun ia memungut — dengan izin Rina, bersarung tangan, ke wadah berlabel — potongan batu dan logam tua, menimbang-nimbangnya seperti koki memilih bahan, dan bilang mana yang kuat, mana yang masih bisa ditempa. Ia tidak pernah belajar itu dari buku.
+"Beneran langit?"
 
-Anak ketiga menunggu di koridor bawah: anak lebih kecil yang telinganya sedikit lebih runcing di ujungnya dibanding anak lain, dan yang selalu tahu siapa yang datang sebelum orang itu terlihat, karena "langkahnya beda" atau "baunya beda". Waktu tim kembali, ia berlari menghampiri LEAX, mengendus udara sekali, lalu bilang, "Kakak bau hujan dan rumput. Di atas ada rumput beneran, ya?"
+"Beneran. Jalan lagi, jangan lari. Rina lihat tuh."
 
-Ada juga anak berekor kecil berbulu halus — yang dulu membuat orang dewasa panik dalam diam dan Rina menulis laporan setebal map — yang ekornya bergerak-gerak senang mendengar cerita permukaan. Dengan telinga yang juga sedikit berbeda bentuknya, ia bertanya apakah di atas ada hewan yang bisa diajak bicara.
+"Rina di belakang."
 
-"Kita mengamati dari jauh," kata Rina. "Kalau hewannya yang ngajak duluan, lapor ke saya. Kita catat."
+"Dia bisa lihat dari belakang kepala. Gue udah buktiin berkali-kali."
 
-Malamnya — malam menurut jadwal generator — LEAX duduk di ruang server kecil, di depan monitor yang mati untuk menghemat baterai, dan memikirkan hal-hal yang tidak berani ia ucapkan di ruang makan. Anak perempuan yang melihat menembus bayangan hutan. Anak laki-laki yang tahan dingin dan mengenal batu seperti mengenal teman. Anak kecil yang mendengar dan mencium dunia sebelum dunia itu tiba. Anak berekor yang bertanya soal hewan.
+Di permukaan dua anak itu berhenti tiga langkah dari pintu. Orang dewasa kemarin juga berhenti di situ persis. Enggak ada yang nyuruh. Kaki mereka berhenti sendiri aja.
 
-Mereka bukan sakit. Rina sudah memeriksa itu bertahun-tahun, dengan cara Rina: catatan, pengukuran, perbandingan, dan kesimpulan yang selalu berhenti satu langkah sebelum kesimpulan. "Perbedaan," kata Rina setiap kali ada yang bertanya. "Kita catat perbedaannya. Kita tidak punya nama untuk itu, dan kita tidak akan mengarang nama hanya supaya kita merasa lebih tenang. Nama yang salah lebih berbahaya daripada belum ada nama."
+Anak laki-lakinya berlutut. Yang badannya kekar, yang dari kecil mainnya di bengkel fasilitas, tangannya selalu kotor. Dia nempelin telapak tangan ke tanah, pelan banget.
 
-Di dalam game yang ia simpan — Avarran, dunia yang ia bangun dari ingatan dan harapan — LEAX pernah menulis orang-orang yang berbeda: yang tinggal di hutan dan melihat jauh, yang tinggal di gunung dan menempa logam, yang hidup dekat hewan dan mendengar lebih banyak. Ia menulis itu sebagai fantasi, cara membuat dunia yang adil untuk semua pemain.
+"Hangat," kata dia.
 
-Sekarang ia bertanya-tanya, tanpa berani menjawab, apakah dulu ia sedang membayangkan, mengingat, atau menyiapkan.
+Gue ikut jongkok. "Iya?"
 
-"Lu mikir terlalu keras," kata Echo dari atas server. "Kedengeran sampai sini."
+"Di bawah tanahnya dingin terus. Ini hangat." Dia tekan tanahnya sekali lagi, kayak enggak percaya. Terus dia ketawa kecil. "Enak."
 
-"Gue nggak ngomong apa-apa."
+Kami jalan lebih jauh dari kemarin, ngikutin sungai ke hulu. Lewat reruntuhan yang dulu mungkin stasiun. Ada bentuk peron di bawah tanaman merambat. Gue sempat berhenti lihatin itu.
 
-"Justru itu. Lu yang diam itu lebih berisik dari lu yang ngeluh soal hoodie." Echo melayang turun, berhenti di sampingnya. "Anak-anak itu ya?"
+Dulu gue pernah nunggu hujan di tempat kayak gitu. Halte, peron, apa lah. Ingatan gue soal itu enggak lengkap, cuma rasa bosannya aja yang masih ada.
 
-"Anak-anak itu," kata LEAX pelan. "Mereka lahir di bawah tanah, Echo. Mereka belum pernah lihat hutan, tapi mereka kayak... disiapkan buat hutan. Buat gunung. Buat dunia di atas sana. Kayak dunia yang berubah itu nggak cuma ngubah tanah dan langitnya."
+"Kak?" kata anak perempuan itu.
 
-"Atau kayak mereka memang anak-anak dunia baru," kata Echo, "dan kita ini sisa dunia lama yang kebetulan masih hidup buat nganterin mereka naik."
+"Enggak. Jalan."
 
-"Echo," kata LEAX. "Waktu di atas, lu bilang lu merasa pernah lihat dunia kayak gitu."
+Di tepi sungai kami berhenti ambil sampel air. Rina ngawasin labelnya satu-satu. Gue megangin wadahnya, Echo melayang enggak jelas di atas air, ngaca mungkin.
 
-"Gue bilang rasanya. Bukan ingatan. Rasanya."
+Terus anak perempuan itu bilang, "Di seberang ada yang gerak."
 
-"Gue juga ngerasain. Kayak lagu dari ruangan sebelah." LEAX memandang monitor gelap, tempat Avarran tersimpan utuh, di antara tangki air dan benih dalam daftar Rina. "Kalau anak-anak itu tumbuh jadi sesuatu yang belum ada namanya... suatu hari nanti, orang bakal nyebut dunia ini apa?"
+Gue nengok. Hutan di seberang gelap, pohonnya gede-gede. Gue enggak lihat apa-apa selain bayangan daun. Mata gue harusnya lebih bagus dari manusia biasa, apalagi di tempat gelap.
 
-"Nama yang bagus," kata Echo akhirnya. "Nama yang adil. Nama di mana semua orang mulai dari nol."
+"Di mana?"
 
-Ekspedisi berikutnya naik lebih jauh, dan berikutnya lagi. Air sungai dinyatakan dapat diolah. Tanah padang rumput dinyatakan subur, dengan catatan Rina bahwa "subur" harus dibuktikan dengan menanam. Jalur ke sungai ditandai permanen.
+"Di situ. Kecil. Dua." Dia nunjuk. "Lagi minum, kayaknya."
 
-Lalu, pada suatu malam menurut jadwal generator, Rina mengumpulkan semua kepala keluarga di ruang makan dan membuka mapnya ke halaman yang belum pernah dilihat siapa pun.
+Beberapa detik enggak ada apa-apa. Gue baru mau bilang mungkin daun, terus dua hewan kecil kaki ramping keluar dari bayangan, minum di tepi air, terus hilang lagi masuk hutan.
 
-"Ini bukan daftar inventaris," katanya. "Ini daftar keputusan. Kita bisa tetap di bawah sampai fasilitas ini tidak bisa lagi menopang kita. Kita bisa naik tanpa rencana dan berharap dunia baru bersikap baik. Atau kita membangun. Pelan-pelan, dengan prosedur. Pemukiman permukaan pertama: dekat sungai, jauh dari reruntuhan tidak stabil, jalur pulang ke fasilitas selalu terbuka. Rumah untuk yang paling rentan. Kebun percobaan. Gudang. Pagar. Setiap langkah dicatat, supaya anak-anak kita tahu bagaimana kita mulai dan tidak perlu mengarang cerita."
+Gue lihat anak itu. "Lu lihat dari tadi?"
 
-Lalu ibu dari anak berekor itu bilang, "Anak saya bertanya apakah di atas ada hewan yang bisa diajak bicara. Saya ingin dia punya kesempatan bertanya itu di tempat yang ada hewannya."
+"Iya."
 
-Anak laki-laki yang kekar itu, yang berdiri di belakang orang dewasa, bilang, "Batu di reruntuhan cukup buat fondasi. Saya sudah hitung. Rina juga sudah hitung, tapi hitungan saya lebih cepat."
+"Dari sejauh ini?"
 
-LEAX berdiri terakhir. Ia memandang wajah-wajah itu — penyintas dunia lama, anak-anak dunia baru, dan di antara mereka, dirinya, vampir yang dulu cuma ingin membuat game yang adil dan menyimpan dunia yang hilang di dalam mesin.
+"Matanya kena cahaya." Dia bilang itu kayak hal biasa. Terus dia balik lihat sungai lagi, udah enggak tertarik.
 
-"Gue setuju," katanya. "Kita bangun di atas. Bukan karena dunia lama balik. Dunia lama nggak balik. Kita bangun karena dunia baru ini..." Ia mencari kata, dan menemukan yang paling sederhana. "Karena dunia baru ini rumah kita sekarang. Dan rumah dibangun satu batu dulu."
+Di jalan pulang angin turun dari arah pegunungan. Suhunya jatuh cepat. Orang dewasa langsung rapetin jaket. Anak laki-laki yang kekar itu malah buka jaketnya, diikat di pinggang.
 
-Echo melayang naik, berputar sekali di atas meja ruang makan, dan untuk pertama kalinya sejak lama, sabit berisik itu terdengar seperti dirinya yang dulu.
+Teknisi di belakang negur dia. "Pakai lagi. Nanti masuk angin."
 
-"Akhirnya," kata Echo. "Proyek baru. Gue usul nama pemukimannya jangan yang drama. Dan LEAX—" ia menunjuk hoodie LEAX yang bertambal tiga tempat, "—di dunia baru ini, tolong, demi semua yang suci, beli hoodie baru."
+"Dinginnya enak," kata dia. "Di bawah dinginnya bau besi. Di sini... bersih. Enggak tahu, pokoknya enak."
 
-Seluruh ruangan tertawa. Rina mencatat keputusan itu di halaman pertama daftar barunya, dengan tulisan rapi yang sama seperti waktu ia mencatat tangki air, benih, dan satu dunia bernama Avarran.
+Sepanjang jalan turun dia mungutin potongan batu sama logam tua dari reruntuhan. Pakai sarung tangan, masuk wadah berlabel, sesuai aturan Rina. Tapi sebelum dimasukin, dia timbang-timbang dulu di tangan.
 
-**Keputusan: membangun pemukiman permukaan. Mulai dari batu pertama.**
+"Yang ini kuat," katanya. "Yang ini bisa ditempa lagi. Yang ini jangan, retak di dalam."
 
-Di bawah tanah, generator berdengung seperti biasa. Di dalam mesin, Avarran menunggu utuh dan sabar. Dan di atas sana, di bawah langit yang terlalu luas, dunia yang berubah itu menunggu manusia terakhirnya — dan anak-anak mereka yang belum punya nama untuk perbedaan mereka — untuk mulai lagi dari nol, sama seperti semua pemain di alun-alun kota pertama.
+"Lu tahu dari mana?" kata gue.
+
+Dia angkat bahu. "Kerasanya beda."
+
+Dia enggak pernah belajar itu dari buku. Di fasilitas juga enggak ada yang ngajarin. Gue tahu karena gue yang... ya, gue tahu aja.
+
+Anak ketiga nunggu di koridor bawah. Lebih kecil, ujung telinganya agak runcing, dan dia selalu tahu siapa yang datang sebelum orangnya kelihatan. Katanya langkahnya beda. Kadang baunya beda. Gue enggak pernah bisa bedain.
+
+Dia lari nyamperin gue, ngendus udara sekali.
+
+"Kakak bau hujan sama rumput."
+
+"Di atas enggak hujan."
+
+"Tapi baunya gitu. Di atas ada rumput beneran ya?"
+
+"Ada. Banyak."
+
+Dia senyum lebar banget. Terus anak yang satu lagi ikut nyamperin, yang ekornya kecil berbulu halus. Ekornya gerak-gerak terus dengar cerita permukaan. Dulu waktu ekor itu pertama kelihatan, orang dewasa panik diam-diam dan Rina nulis laporan setebal map. Sekarang ya biasa aja. Anaknya tetap anak itu juga.
+
+"Di atas ada hewan yang bisa diajak ngomong enggak?" tanya dia.
+
+"Kita mengamati dari jauh dulu," kata Rina, lewat sambil bawa sampel. "Kalau hewannya yang mengajak bicara duluan, lapor ke saya. Kita catat."
+
+"Siap," kata anak itu, serius banget.
+
+Malamnya, malam menurut jadwal generator, gue duduk di ruang server kecil. Monitornya mati buat hemat baterai. Gue duduk aja di situ, enggak ngapa-ngapain.
+
+Anak perempuan yang lihat hewan dari seberang sungai. Anak laki-laki yang tahan dingin dan kenal batu cuma dari megang. Anak kecil yang dengar dan cium dunia sebelum dunianya sampai. Anak berekor yang nanya soal hewan.
+
+Mereka enggak sakit. Rina udah periksa bertahun-tahun, pakai cara Rina: catatan, pengukuran, perbandingan. Kesimpulannya selalu berhenti sebelum kesimpulan beneran.
+
+"Perbedaan," kata Rina tiap ada yang nanya. "Kita catat perbedaannya. Kita belum punya nama untuk itu. Nama yang salah lebih berbahaya daripada belum ada nama."
+
+Gue setuju sama dia. Gue juga enggak berani ngasih nama.
+
+Soalnya di game yang gue simpan di mesin ini, dulu gue pernah nulis orang-orang yang beda-beda. Yang tinggal di hutan dan lihatnya jauh. Yang di gunung dan nempa logam. Yang dekat sama hewan, dengarnya lebih banyak. Gue nulis itu buat fantasi. Biar dunianya adil buat semua pemain, pikir gue waktu itu.
+
+Sekarang gue duduk di depan monitor mati dan mikir, waktu itu gue lagi ngebayangin, atau lagi ingat sesuatu, atau lagi nyiapin.
+
+Gue enggak punya jawaban. Gue juga enggak mau maksa jawab.
+
+"Lu mikir keras banget," kata Echo dari atas server. "Kedengaran sampai sini."
+
+"Gue enggak ngomong apa-apa."
+
+"Itu masalahnya. Lu diam tuh berisik." Dia melayang turun, berhenti di samping gue. "Anak-anak itu ya."
+
+"Iya."
+
+"Terus?"
+
+"Mereka lahir di bawah tanah, Echo. Belum pernah lihat hutan. Tapi mereka kayak... udah siap aja buat di atas sana. Enggak tahu gue ngomong apa."
+
+Echo diam sebentar. "Atau mereka memang anak dunia yang ini. Kita aja yang sisa."
+
+Gue enggak jawab.
+
+"Waktu di atas," kata gue, "lu bilang rasanya pernah lihat dunia kayak gitu."
+
+"Gue bilang rasanya. Bukan ingatan."
+
+"Gue juga ngerasain. Kayak... entah. Lagu dari ruangan sebelah, tapi gue enggak tahu lagunya."
+
+Echo enggak ngejek. Itu jarang.
+
+"Kalau mereka gede nanti," kata gue, "orang bakal nyebut dunia ini apa ya."
+
+"Nama yang bagus lah. Yang adil. Semua mulai dari nol." Dia melayang naik lagi. "Udah, jangan dipikir sekarang. Perut lu bunyi tuh."
+
+"Enggak bunyi."
+
+"Bunyi. Gue dengar."
+
+Ekspedisi berikutnya naik lebih jauh. Berikutnya lagi lebih jauh lagi. Air sungai dinyatakan bisa diolah. Tanah padang rumputnya subur, kata Rina, tapi kata dia subur itu harus dibuktiin pakai nanam beneran, bukan cuma hasil tes. Jalur ke sungai ditandai permanen.
+
+Terus suatu malam Rina ngumpulin semua kepala keluarga di ruang makan. Dia buka mapnya ke halaman yang belum pernah dilihat siapa pun.
+
+"Ini bukan daftar inventaris," kata dia. "Ini daftar keputusan."
+
+Ruangan langsung diam.
+
+"Kita bisa tetap di bawah sampai fasilitas ini tidak bisa lagi menopang kita. Kita bisa naik tanpa rencana dan berharap. Atau kita membangun. Pelan-pelan. Pemukiman permukaan pertama, dekat sungai, jauh dari reruntuhan yang tidak stabil. Jalur pulang ke fasilitas selalu terbuka. Rumah untuk yang paling rentan dulu. Kebun percobaan. Gudang. Pagar. Setiap langkah dicatat, supaya anak-anak tahu bagaimana kita mulai."
+
+Enggak ada yang langsung ngomong. Gue lihat wajah-wajah itu. Ada yang takut, ada yang udah nunggu kalimat itu dari lama.
+
+Ibu dari anak berekor itu yang ngomong duluan. "Anak saya nanya apakah di atas ada hewan yang bisa diajak bicara. Saya ingin dia bisa nanya itu di tempat yang ada hewannya."
+
+Anak laki-laki yang kekar itu berdiri di belakang orang dewasa. "Batu di reruntuhan cukup buat fondasi. Saya udah hitung."
+
+Rina lihat dia.
+
+"Rina juga udah hitung," tambahnya cepat-cepat. "Hitungan saya lebih cepat aja."
+
+Ada yang ketawa kecil.
+
+Gue berdiri terakhir. Gue enggak nyiapin omongan apa-apa, jadi ya ngomong seadanya.
+
+"Gue setuju. Kita bangun di atas." Gue berhenti sebentar. "Dunia lama enggak balik. Udah, itu aja. Yang ini rumah kita sekarang. Rumah dibangun... satu batu dulu, kan."
+
+Echo melayang naik, muter sekali di atas meja ruang makan.
+
+"Akhirnya. Proyek baru." Dia nunjuk hoodie gue. "Nama pemukimannya jangan drama ya. Terus lu, di dunia baru ini tolong beli hoodie baru. Itu udah tambalan tiga tempat."
+
+Satu ruangan ketawa. Gue juga ketawa, padahal hoodie gue dihina.
+
+Rina nulis keputusan itu di halaman pertama daftar barunya. Tulisannya rapi, sama kayak waktu dia nulis tangki air dan benih dulu.
+
+Keputusan: membangun pemukiman permukaan. Mulai dari batu pertama.
+
+Generator di bawah berdengung kayak biasa. Di atas sana langitnya luas banget dan enggak nunggu siapa-siapa.
+
+Besok kami mulai angkut batu.
 
 **Bersambung.**

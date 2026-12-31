@@ -1,24 +1,28 @@
 # Chapter 54 — The Scythe Said Too Much
 
-Setelah malam itu, LEAX mulai memperhatikan.
+Gue itu orangnya gampang lupa hal penting, tapi ingat hal sepele bertahun-tahun.
 
-Bukan cara detektif film yang menempelkan foto di dinding dan menarik benang merah. LEAX terlalu malas untuk itu, dan urusan dinding sudah diambil alih Rina.
+Nomor HP sendiri gue kadang lupa. Tapi omongan orang yang kedengaran aneh sedikit, itu nyangkut terus di kepala gue. Enggak bisa gue buang.
 
-Ia memperhatikan dengan cara yang lebih sederhana.
+Sesudah malam Rina bikin tabel itu, gue mulai perhatiin sabit.
 
-Ia mendengarkan sabitnya.
+Bukan perhatiin kayak detektif. Gue malas. Dinding apartemen gue juga sudah penuh kertas Rina, enggak ada tempat buat foto sama benang merah.
 
-Sabit itu berisik. Itu fakta kehidupan, sama seperti matahari terbit dan LEAX membencinya. Sabit mengomentari makanan yang tidak ia makan, game yang tidak ia mainkan dengan tangan, dan keputusan fashion LEAX yang menurutnya "hoodie yang sama tiga hari itu bukan gaya, itu kemalasan yang konsisten".
+Gue cuma dengerin dia ngomong. Itu aja.
 
-Tetapi di antara keberisikan itu, ada hal-hal kecil yang selama ini LEAX abaikan.
+Sabit itu berisik. Dari dulu berisik. Dia komentarin makanan yang enggak dia makan, game yang gue mainin, hoodie gue. Hoodie yang sama tiga hari katanya bukan gaya. Katanya itu... apa kemarin dia bilang. Kemalasan yang konsisten. Iya itu.
 
-Seperti pagi itu — pagi menurut jadwal LEAX, yaitu pukul sebelas malam — ketika ponselnya bergetar dan sabit berkata, tanpa menoleh, "Jangan dibuka. Itu klip stasiun lagi, judulnya pasti lebay."
+Di antara berisiknya itu ada hal-hal kecil yang selama ini gue abaikan.
 
-LEAX membuka ponselnya.
+Kayak malam itu. Jam sebelas malam, itu pagi buat gue. HP gue getar di meja. Sabit enggak nengok, dia lagi lihat layar TV yang enggak ada suaranya.
 
-Pesan dari moderator channel-nya: klip Threshold stasiun lama yang sama, diunggah ulang akun lain dengan judul SUARA DARI STASIUN TERLARANG?!?!
+"Jangan dibuka. Itu klip stasiun lagi, judulnya pasti lebay."
 
-LEAX menatap sabit.
+Gue buka juga. Penasaran.
+
+Pesan dari moderator channel gue. Klip Threshold stasiun lama yang sama, diunggah ulang akun lain. Judulnya soal suara dari stasiun terlarang, pakai tanda seru banyak.
+
+Gue lihat sabit.
 
 "Lu tahu dari mana?"
 
@@ -28,136 +32,150 @@ LEAX menatap sabit.
 
 "Gue memang berbakat."
 
-Atau ketika Rina menelepon dan sabit berkata, "Dia mau bilang hasil lab tintanya keluar," sebelum LEAX mengangkat teleponnya.
+Terus ada malam Rina telepon. HP gue baru getar, belum gue angkat, sabit sudah ngomong duluan.
 
-Hasil lab tinta memang keluar. Kesimpulannya tidak membantu: tinta catatan margin adalah tinta pulpen standar yang dipakai di seluruh gedung Technical Operations. Tidak bisa ditanggalkan secara pasti.
+"Dia mau bilang hasil lab tintanya keluar."
 
-"Lu dengar dari mana?" tanya LEAX setelah menutup telepon.
+Gue angkat. Rina bilang hasil lab tinta catatan margin sudah keluar. Kesimpulannya enggak membantu. Tintanya tinta pulpen standar yang dipakai di seluruh gedung Technical Operations. Enggak bisa ditanggalkan pasti.
+
+Telepon ditutup, gue tanya sabit.
+
+"Lu dengar dari mana?"
 
 "Gue nebak. Rina kalau telepon jam segini pasti soal lab."
 
-"Jam segini" adalah pukul dua pagi. Rina memang hanya menelepon pukul dua pagi kalau ada hasil lab atau kiamat kecil.
+Jam segini itu jam dua pagi. Rina memang cuma telepon jam dua pagi kalau ada hasil lab, atau ada apa-apa yang gawat. Jadi yang itu masih bisa gue jelasin sendiri. Gue jelasin sendiri, terus gue tenang lagi sebentar.
 
-Itu masih bisa dijelaskan.
+Terus kejadian game.
 
-Ada juga kejadian soal game.
+Malam sebelumnya kami main game HoYoverse kayak biasa. Gue pakai kontroler, sabit komentar terus padahal enggak ada yang minta. Tangan kecil transparannya sesekali muncul megang HP gue, scroll sesuatu, terus hilang lagi. Dia memang bisa main HP sendiri. Sudah lama bisa. Gue sudah biasa.
 
-Malam sebelumnya mereka bermain game HoYoverse seperti biasa. LEAX dengan kontroler, sabit dengan komentar yang tidak diminta siapa pun. Di tengah pertarungan bos yang sudah mereka ulang tiga kali, sabit berkata, "Jangan pakai jurus itu sekarang. Simpan buat fase kedua, bosnya bakal manggil anak buah dari kiri."
+Di tengah pertarungan bos yang sudah kami ulang tiga kali, dia ngomong.
 
-LEAX, yang memang berniat memakai jurus itu sekarang, berhenti.
+"Jangan pakai jurus itu sekarang. Simpan buat fase kedua, bosnya bakal manggil anak buah dari kiri."
+
+Gue memang mau pakai jurus itu sekarang. Jari gue sudah di tombolnya.
 
 "Lu tahu dari mana bosnya manggil anak buah dari kiri? Kita belum pernah sampai fase kedua."
 
 "Guide."
 
-"Guide mana? Lu nggak bisa pegang ponsel."
+"Guide mana?"
 
-"Gue baca lewat bahu lu. Lu sering buka guide sambil pura-pura nggak buka guide."
+"Gue baca lewat bahu lu. Lu sering buka guide sambil pura-pura enggak buka guide."
 
-Itu benar. LEAX memang sering membuka guide sambil pura-pura tidak membuka guide. Tetapi ia tidak ingat pernah membuka guide untuk bos yang ini.
+Itu bener sih. Gue memang begitu. Tapi gue enggak ingat pernah buka guide buat bos yang ini. Gue ingat-ingat lagi sambil main, enggak ketemu ingatannya.
 
-Ia menyimpan jurusnya. Fase kedua dimulai. Anak buah bos muncul dari kiri.
+Jurusnya gue simpan juga akhirnya. Fase kedua mulai. Anak buah bos muncul dari kiri.
 
-LEAX menatap layar, lalu menatap sabit.
+Gue lihat layar. Terus lihat sabit.
 
-"Keberuntungan," kata sabit cepat. "Dan insting. Gue sabit yang sangat instingtif."
+"Keberuntungan," kata dia cepat. "Sama insting. Gue sabit yang instingtif."
 
 "Insting lu kayak orang yang sudah main game ini sampai tamat."
 
 "Semua game pada dasarnya sama. Ada bos, ada fase kedua, ada anak buah dari kiri. Itu hukum alam."
 
-LEAX tidak membantah. Tetapi ia juga tidak lupa.
+Gue enggak bantah. Tapi gue juga enggak lupa. Yang kayak gitu nyangkut di kepala gue, ingat kan gue bilang di awal.
 
-Yang tidak bisa dijelaskan terjadi dua malam kemudian, di fasilitas logistik.
+Yang enggak bisa gue jelasin sendiri kejadian dua malam sesudahnya, di fasilitas logistik.
 
-Mereka kembali ke sana bukan untuk membuka pintu MNT-04 — prosedur melarang, dan Rina akan membunuh siapa pun yang melanggar prosedur, termasuk vampir — tetapi untuk mendokumentasikan kondisi koridor setelah renovasi, sebagai bahan perbandingan DUNGEON FILES.
+Kami balik ke sana bukan buat buka pintu MNT-04. Prosedur melarang, dan Rina bakal marah besar kalau ada yang langgar prosedur. Kami cuma dokumentasikan kondisi koridor sesudah renovasi, buat bahan perbandingan DUNGEON FILES.
 
-Koridor itu sudah berubah. Cat baru. Lampu baru. Lantai baru yang mengkilap dengan cara lantai yang belum pernah dipakai untuk apa pun yang penting.
+Koridornya sudah berubah. Cat baru. Lampu baru. Lantainya mengkilap, kelihatan belum pernah dipakai buat apa-apa.
 
-"Tidak ada garis," kata Rina, memotret dari bordes tangga servis. "Sesuai dugaan. Renovasi menghapus semuanya."
+"Enggak ada garis," kata Rina, foto dari bordes tangga servis. "Sesuai dugaan. Renovasi hapus semuanya."
 
-LEAX berdiri di bawah, memandang pintu ruang pemeliharaan yang sudah diganti.
+Gue berdiri di bawah, lihat pintu ruang pemeliharaan yang sudah diganti.
 
-"Rasanya aneh," katanya. "Kita menelusuri tempat ini berbulan-bulan, dan sekarang tempatnya sudah tidak sama lagi."
+"Rasanya aneh ya. Kita telusuri tempat ini berbulan-bulan, sekarang tempatnya sudah enggak sama lagi."
 
-"Tempat selalu berubah," kata sabit dari atas bahunya. "Yang penting jangan sampai lu lihat pintunya dari depan pas garisnya muncul lagi. Terakhir kali—"
+"Tempat selalu berubah," kata sabit dari atas bahu gue. "Yang penting jangan sampai lu lihat pintunya dari depan pas garisnya muncul lagi. Terakhir kali—"
 
-Sabit berhenti.
+Dia berhenti.
 
-LEAX menoleh perlahan.
+Gue nengok pelan-pelan.
 
 "Terakhir kali apa?"
 
 "Terakhir kali... di rekaman. Waktu itu kan garisnya kelihatan dari bordes, bukan dari depan. Itu maksud gue."
 
-"Lu bilang 'terakhir kali' kayak lu ada di sana."
+"Lu bilang terakhir kali kayak lu ada di sana."
 
 "Gue ada di sana. Kita ke sini waktu itu. Lu lupa?"
 
-"Kita ke sini setelah renovasi dimulai. Garisnya sudah tidak ada. Yang lihat garis dari bordes itu Nur Aini, bertahun-tahun lalu, sebelum dungeon muncul di berita."
+"Kita ke sini sesudah renovasi mulai. Garisnya sudah enggak ada. Yang lihat garis dari bordes itu Nur Aini, bertahun-tahun lalu, sebelum dungeon muncul di berita."
 
 Sabit diam.
 
-Rina menurunkan kameranya. Ia tidak berkata apa-apa, tetapi LEAX tahu ia mendengarkan. Rina selalu mendengarkan. Itu pekerjaannya, dan juga kutukannya.
+Rina turunin kameranya. Dia enggak ngomong apa-apa. Tapi gue tahu dia dengerin. Rina selalu dengerin, itu kerjaannya.
 
-"Sabit," kata LEAX pelan. "Jawab gue. Lu kenal tulisan tangan di margin Attachment 04?"
+"Sabit," kata gue pelan. "Jawab gue. Lu kenal tulisan tangan di margin Attachment 04?"
 
-"Gue sudah bilang, gue nggak punya tangan."
+"Gue sudah bilang, gue enggak punya tangan."
 
 "Dan gue sudah bilang itu bukan jawaban."
 
-Sabit melayang menjauh sedikit, ke arah bordes. Ke titik tempat Nur Aini dulu berdiri memandang garis di lantai yang tidak hilang setelah dipel.
+Tangan kecilnya muncul sebentar di dekat gagangnya, terus hilang lagi. Dia enggak sadar kali gue lihat.
 
-"Lu tahu nggak," kata sabit akhirnya, "kenapa gue selalu bilang jangan lihat dari sudut depan?"
+Dia melayang menjauh sedikit, ke arah bordes. Ke titik tempat Nur Aini dulu berdiri lihat garis di lantai yang enggak hilang sesudah dipel.
+
+"Lu tahu enggak," kata dia akhirnya, "kenapa gue selalu bilang jangan lihat dari sudut depan?"
 
 "Karena pesan anonim yang bilang begitu."
 
-"Bukan." Sabit berputar menghadap mereka. "Karena dari depan, lu cuma lihat pintu. Dari posisi pengamat, lu lihat siapa yang sedang melihat pintu itu."
+"Bukan." Dia putar badan madep kami. "Karena dari depan, lu cuma lihat pintu. Dari posisi pengamat, lu lihat siapa yang lagi lihat pintu itu."
 
 Rina melangkah maju. "Posisi pengamat. CAM-02."
 
 "CAM-02 bukan kamera," kata sabit. "Itu posisi pengamat. Dan posisi itu—"
 
-Ia berhenti lagi. Kali ini bukan karena keceplosan. Kali ini karena ia memutuskan untuk berhenti.
+Dia berhenti lagi.
 
-Ada rasa tidak enak di dada LEAX. Bukan takut — LEAX jarang takut, kekuatannya terlalu absurd untuk takut pada kebanyakan hal. Ini rasa yang berbeda. Seperti menyadari orang yang selama ini tidur di ruangan yang sama denganmu ternyata menyimpan sesuatu yang besar, dan kamu tidak tahu apakah kamu ingin mendengarnya.
+Kali ini berhentinya beda. Bukan keceplosan. Dia memang mutusin berhenti di situ.
 
-"Posisi itu apa?" tanyanya.
+Perut gue enggak enak. Gue jarang takut, kekuatan gue kebanyakan buat takut sama kebanyakan hal. Ini bukan takut. Ini kayak... gue enggak tahu namanya. Pokoknya enggak enak.
 
-Sabit tidak menjawab.
+"Posisi itu apa?" tanya gue.
 
-Ponsel LEAX bergetar.
+Sabit enggak jawab.
 
-Ia mengeluarkannya. Pesan anonim. Nomor tidak dikenal, format yang sama seperti pesan-pesan sebelumnya.
+HP gue getar.
 
-**KALIAN SUDAH TERLALU DEKAT DENGAN JAWABANNYA. BERHENTI DI SINI.**
+Gue keluarin. Pesan anonim. Nomor enggak dikenal, formatnya sama kayak pesan-pesan sebelumnya.
 
-LEAX membaca pesan itu, lalu menatap sabitnya.
+Kalian sudah terlalu dekat dengan jawabannya. Berhenti di sini.
 
-Sabit melayang sangat diam di bordes tangga, di titik tempat seorang petugas kebersihan pernah berdiri bertahun-tahun lalu, mendengarkan suara dari radio yang sudah tahu soal garis sebelum garis itu dilaporkan.
+Gue baca pesan itu. Terus gue lihat sabit.
 
-"Barusan," kata LEAX, "siapa yang kirim pesan ini?"
+Dia melayang diam di bordes tangga. Di titik tempat petugas kebersihan pernah berdiri bertahun-tahun lalu, dengar suara dari radio yang sudah tahu soal garis sebelum garis itu dilaporkan.
 
-Sabit tidak bergerak.
+"Barusan," kata gue, "siapa yang kirim pesan ini?"
+
+Sabit enggak gerak.
 
 "Karena kalau pengirimnya orang lain, dia tahu kita ada di sini, malam ini, di koridor ini. Dan kalau pengirimnya bukan orang lain..."
 
-Ia tidak menyelesaikan kalimatnya.
+Gue enggak selesaiin kalimatnya.
 
-Tidak perlu.
+Enggak perlu.
 
-Rina memotret layar ponsel LEAX untuk arsip, dengan tangan yang sedikit gemetar, lalu berkata dengan suara paling profesional yang bisa ia kumpulkan:
+Rina foto layar HP gue buat arsip. Tangannya gemetar sedikit. Terus dia ngomong pakai suara paling profesional yang bisa dia kumpulin malam itu.
 
-"Kita pulang. Sekarang. Dan besok, kita bicara bertiga. Di tempat yang terang, dengan semua catatan di meja."
+"Kita pulang. Sekarang. Besok kita bicara bertiga. Di tempat yang terang, semua catatan di meja."
 
-"Gue vampir," kata LEAX lemah. "Tempat terang menyiksa gue."
+"Gue vampir," kata gue. Suara gue kecil. "Tempat terang nyiksa gue."
 
-"Bagus," kata Rina. "Biar tidak ada yang kabur dari pembicaraan ini."
+"Bagus," kata Rina. "Biar enggak ada yang kabur dari pembicaraan ini."
 
-Sabit akhirnya bersuara. Kecil sekali. Tidak seperti biasanya.
+Sabit akhirnya bersuara. Kecil banget. Enggak kayak biasanya.
 
-"...Gue nggak akan kabur."
+"...Gue enggak akan kabur."
 
-Itu pertama kalinya sabit terdengar seperti itu.
+Itu pertama kalinya dia kedengaran kayak gitu.
 
-Dan entah kenapa, itu yang paling menakutkan dari seluruh malam itu.
+Sepanjang jalan pulang gue enggak ngomong apa-apa. Dia juga enggak. Biasanya dia komentar soal lampu jalan aja bisa panjang.
+
+Malam itu sepi banget rasanya, padahal kota masih bunyi.
+
+Bersambung.

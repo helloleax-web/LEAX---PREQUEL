@@ -2,166 +2,218 @@
 
 **— Part IV —**
 
-Hari pertama tanpa langit dimulai dengan bunyi sendok.
+Gue bangun karena sendok.
 
-Bukan alarm. Bukan sirene. Sendok yang dipukulkan pelan ke sisi panci oleh juru masak sukarela, tiga kali, persis seperti yang tertulis di jadwal Rina: *06.00 — bangun, cuci muka, antre air. 06.30 — sarapan jatah. 07.00 — pembagian tugas.*
+Bukan alarm. Sendok dipukul ke panci, tiga kali. Pelan sih, tapi di bawah tanah suara apa pun kedengaran.
 
-Di bawah tanah, jam enam pagi tidak berarti apa-apa. Tidak ada matahari yang naik, tidak ada cahaya yang berubah. Lampu koridor cuma dibuat sedikit lebih terang, generator berdengung sedikit lebih keras, dan orang-orang membuka mata karena jadwal bilang sekarang waktunya membuka mata.
+Jam enam, kata jadwal. Bangun, cuci muka, antre air.
 
-Rina berdiri di dekat papan tulis ruang utama dengan map di tangan, membacakan hari itu seolah hari itu masih sesuatu yang bisa diatur.
+Di luar... ya enggak ada luar. Lampu koridor dibikin agak terang. Generator bunyinya naik dikit. Udah, itu pagi kami.
 
-"Tim air: empat orang. Tim dapur: tiga. Tim bersih-bersih dan sanitasi: lima, bergilir. Ruang medis: dua. Anak-anak: belajar di ruang arsip mulai jam sembilan. Yang tidak tercantum namanya, istirahat. Istirahat juga tugas. Kalau ada yang memaksakan diri sampai sakit, dia memakai obat yang seharusnya untuk orang lain."
+Rina sudah berdiri dekat papan tulis. Map di tangan. Rambutnya rapi, entah gimana caranya. Gue baru duduk aja hoodie gue sudah miring.
 
-Seorang pria mengangkat tangan. "Saya nggak bisa diam saja."
+"Tim air empat orang," kata dia. "Tim dapur tiga. Bersih-bersih dan sanitasi lima, bergilir. Ruang medis dua. Anak-anak belajar di ruang arsip jam sembilan."
 
-"Anda bisa," kata Rina. "Hari ini giliran Anda membuktikan itu. Besok nama Anda masuk tim dapur."
+Ada yang nanya, "Saya enggak ada namanya."
 
-Beberapa orang tertawa kecil, kaget pada dirinya sendiri.
+"Istirahat."
 
-LEAX duduk di lantai dekat dinding, hoodie robeknya belum juga diperbaiki, mendengarkan semuanya tanpa ikut bicara. Sejak pintu dalam ditutup dan siaran permukaan berhenti, ia lebih banyak diam. Bukan diam yang mengancam. Diam orang yang sedang menghitung sesuatu yang tidak akan pernah selesai dihitung: nama distrik yang tidak ia datangi, jalan yang tidak ia bersihkan, suara radio yang tidak ia jawab.
+"Saya enggak bisa diam aja, Bu."
 
-Rina tidak memaksanya bicara. Rina cuma memasukkan namanya ke jadwal seperti nama orang lain.
+"Bisa. Hari ini istirahat. Besok masuk tim dapur."
 
-"LEAX. Jaga malam. Perbaikan ringan siang ini kalau dibutuhkan. Selebihnya istirahat."
+Orang itu diam. Ada yang ketawa kecil di belakang. Kaget sendiri kayaknya, bisa ketawa.
 
-"Gue nggak butuh istirahat sebanyak itu."
+Rina lanjut. "Kalau ada yang maksa kerja sampai sakit, obatnya kepakai. Obat itu buat orang lain. Jadi istirahat juga—" Dia berhenti, lihat papan. "Pokoknya istirahat."
 
-"Dicatat sebagai keberatan. Jadwal tetap berlaku."
+Gue duduk di lantai, nyender dinding. Hoodie gue robek di lengan, belum dijahit. Dari kemarin belum. Dari kemarinnya lagi juga belum.
 
-Echo melayang di atas bahu LEAX. Sejak malam di ruang server itu, Echo memang mulai bicara lagi, tapi belum seperti dulu. Tidak ada komentar soal hoodie. Tidak ada lelucon soal jam tidur vampir. Cuma kalimat pendek, seperlunya, seperti orang yang baru belajar lagi bahwa suaranya tidak akan merusak apa-apa.
+Nama gue dibacakan hampir terakhir.
 
-"Lu kalah sama tabel," kata Echo pelan.
+"LEAX. Jaga malam. Siang perbaikan ringan kalau dibutuhkan. Sisanya istirahat."
 
-LEAX menoleh. "Itu lelucon?"
+"Gue enggak butuh istirahat segitu banyak."
 
-"Itu observasi."
+"Dicatat keberatannya. Jadwal tetap."
 
-"Kemajuan."
+Echo melayang di atas bahu gue. "Lu kalah sama tabel."
 
-Echo tidak menjawab, tapi melayang sedikit lebih dekat. Untuk sekarang, itu cukup.
+Gue nengok. "Itu bercanda?"
 
-Sarapan adalah bubur encer dengan potongan sayur kering dan garam yang diukur sampai ke ujung sendok. Setiap orang dapat mangkuk yang sama. Anak-anak dapat tambahan setengah sendok susu bubuk, dan itu pun tertulis di papan, supaya tidak ada yang merasa diam-diam dikurangi atau diam-diam diistimewakan.
+"Observasi."
 
-"Kenapa harus ditempel segala?" tanya seorang ibu sambil menggendong bayinya. "Kami percaya kok."
+"Oh. Kemajuan."
 
-"Kepercayaan lebih awet kalau angkanya bisa dilihat," kata Rina. "Hari ini kita saling percaya. Bulan depan kita lelah, lapar, dan mudah curiga. Papan ini untuk bulan depan."
+Dia enggak jawab. Geser dikit lebih dekat aja.
 
-LEAX menerima mangkuknya terakhir dan makan pelan-pelan.
+Sejak pintu dalam ditutup, Echo memang sudah ngomong lagi. Tapi pendek-pendek. Enggak kayak dulu. Gue juga enggak nanya kenapa. Dia enggak nanya kenapa gue diam. Ya sudah, gitu aja dulu.
 
-Di sudut ruangan, anak perempuan kecil yang menyimpan rahasia vampir LEAX sedang mengajari anak-anak lain menggambar langit. Kertasnya kertas bekas formulir, sisi belakangnya kosong. Ia menggambar matahari besar di pojok, awan yang terlalu bulat, dan burung berbentuk huruf V yang berbaris rapi.
+Sarapan bubur encer. Ada sayur keringnya, dikit. Garamnya diukur pakai ujung sendok, gue lihat sendiri juru masaknya ngukur.
 
-"Kakak," katanya waktu LEAX lewat membawa ember air, "langit yang beneran warnanya kayak gini, kan?"
+Anak-anak dapat tambahan susu bubuk setengah sendok. Ditulis di papan. Jatah semua orang ditulis di papan.
 
-LEAX berhenti. Ember di tangannya terasa lebih berat dari seharusnya.
+Seorang ibu lagi gendong bayi nanya, "Kenapa harus ditempel segala? Kami percaya kok."
 
-"Kadang. Pagi warnanya pucat. Siang biru terang. Sore bisa oranye, bisa ungu kalau habis hujan."
+"Angkanya biar kelihatan," kata Rina. "Hari ini kita masih saling percaya. Nanti kalau sudah capek, lapar... orang gampang curiga. Papan ini buat nanti."
+
+Ibu itu angguk. Bayinya nangis dikit, terus diam lagi.
+
+Gue dapat mangkuk terakhir. Makan pelan-pelan. Buburnya enggak enak, tapi hangat.
+
+Di sudut, anak perempuan kecil itu lagi ngajarin anak lain gambar langit. Kertas bekas formulir, belakangnya kosong. Mataharinya gede di pojok. Awan bulat-bulat. Burungnya bentuk V, berbaris.
+
+Gue lewat bawa ember air. Dia manggil.
+
+"Kakak. Langit beneran warnanya gini, kan?"
+
+Gue berhenti. Embernya... berat juga ternyata.
+
+"Kadang. Pagi pucat. Siang biru terang. Sore bisa oranye. Habis hujan kadang ungu, sebentar."
 
 "Ungu? Langit bisa ungu?"
 
-"Bisa. Sebentar doang, tapi bisa."
+"Bisa."
 
-Anak itu langsung mengambil pensil warna ungu dan mewarnai separuh langitnya, menimpa biru yang sudah ia buat. Hasilnya berantakan dan, entah bagaimana, lebih mirip sore yang LEAX ingat daripada gambar yang rapi.
+Dia langsung ambil pensil ungu. Separuh langitnya diwarnai ungu, nimpa biru yang sudah ada. Berantakan.
 
-"Jangan dihapus yang birunya," kata LEAX. "Langit memang ganti-ganti."
+"Yang biru jangan dihapus," kata gue. "Langit ganti-ganti warnanya."
 
 "Oke. Besok aku gambar hujan."
 
 "Kenapa hujan?"
 
-"Biar tanaman di gambarnya minum."
+"Biar tanamannya minum."
 
-LEAX melanjutkan membawa ember itu ke dapur. Ia tidak bilang apa-apa lagi, tapi langkahnya tidak seberat sebelumnya.
+Gue lanjut bawa ember ke dapur. Enggak ngomong apa-apa lagi.
 
-Siang menurut jadwal, pipa di koridor servis menetes. Bukan kerusakan besar, cuma tetesan pelan yang, kata Rina, dalam seminggu akan jadi genangan, dalam sebulan akan jadi masalah, dan dalam daftar inventaris akan jadi baris yang tidak ia sukai.
+Siang, pipa koridor servis netes. Kecil sih netesnya. Tapi Rina bilang seminggu jadi genangan. Sebulan jadi masalah.
 
-"Tim perbaikan butuh tangga, senter, dan satu orang yang bisa menahan pipa sambil yang lain mengencangkan sambungan," kata Rina. "LEAX, kamu yang menahan."
+"Butuh tangga, senter, satu orang nahan pipa," kata dia. "LEAX, kamu yang nahan."
 
 "Karena gue kuat?"
 
-"Karena kamu yang paling tidak keberatan basah. Hoodie itu sudah robek."
+"Karena kamu enggak keberatan basah. Hoodie itu sudah robek."
 
-Echo mengeluarkan bunyi kecil. Hampir tawa. "Dia benar lagi."
+Echo bunyi kecil. Hampir ketawa.
 
-"Lu mulai berisik lagi, ya?"
+"Dia benar lagi," katanya.
 
-"Gue lagi pemanasan."
+"Lu mulai berisik ya."
 
-LEAX menahan pipa itu dengan satu tangan sementara dua orang lain bekerja. Air dingin menetes ke lengan hoodie-nya. Ia bisa saja membayangkan sambungan baru yang sempurna dengan IMAGINATION — ia sudah membayangkan dinding yang menolak kehancuran, apalagi sekadar pipa. Tapi orang-orang di sampingnya sedang bekerja dengan kunci pas, dengan tangan mereka sendiri, dan untuk pertama kalinya sejak dunia runtuh mereka terlihat seperti orang yang sedang memperbaiki rumah, bukan menunggu akhir.
+"Gue pemanasan."
 
-Jadi LEAX cuma menahan pipa.
+Gue nahan pipa pakai satu tangan. Dua orang lain ngencengin sambungan pakai kunci pas. Air dingin netes ke lengan gue, masuk ke robekan hoodie.
 
-Sampai waktu sambungan itu hampir rapat dan salah satu pekerja butuh kait untuk menggantung senter, LEAX membayangkannya begitu saja: kait kecil di dinding beton, cukup untuk menahan senter supaya cahayanya tidak goyang. Pekerjaan selesai. Senter diambil. Orang-orang pergi makan siang menurut jadwal.
+Gue sebenarnya bisa bikin sambungan baru. Tinggal bayangin. Dinding aja pernah gue bayangin nolak hancur, masa pipa enggak bisa.
 
-Kait itu masih ada.
+Tapi dua orang ini lagi kerja. Tangan mereka sendiri yang muter kunci pasnya. Mukanya serius. Kayak lagi benerin rumah.
 
-LEAX menatapnya. Biasanya, hal kecil yang ia bayangkan tanpa niat mempertahankannya akan memudar waktu perhatiannya pindah, seperti gambar yang ditinggalkan pikiran. Kait ini tidak memudar. Ia menempel di beton, kokoh, seolah sudah bertahun-tahun di sana, seolah tangan LEAX sudah pernah membuat yang persis sama entah berapa kali.
+Jadi gue nahan aja.
+
+Terus senternya goyang-goyang, yang megang butuh tempat gantung. Gue bayangin kait kecil di dinding beton. Sekali pikir aja. Senternya digantung di situ, cahayanya diam, kerjaan beres.
+
+Orang-orang pergi makan siang.
+
+Kaitnya masih ada.
+
+Gue berdiri lihatin kait itu. Biasanya barang kecil yang gue bayangin asal-asalan bakal hilang sendiri kalau perhatian gue pindah. Yang ini enggak. Nempel di beton. Kokoh. Kayak sudah lama di situ.
 
 "Echo."
 
 "Hm."
 
-"Ini normal?"
+"Ini normal enggak?"
 
-Echo melayang mendekat, memandang kait itu lebih lama dari yang perlu untuk sebuah kait.
+Dia melayang dekat. Lihat kaitnya lama. Kelamaan buat ukuran kait.
 
-"Jangan dihitung," kata Echo akhirnya.
+"Jangan dihitung," kata dia.
 
 "Dihitung apanya?"
 
 "Pokoknya jangan."
 
-Rina datang membawa map untuk memeriksa hasil perbaikan. Ia melihat kait itu, melihat LEAX, lalu menulis sesuatu tanpa bertanya.
+Gue mau nanya lagi, Rina datang bawa map. Dia lihat kaitnya. Lihat gue. Terus nulis.
 
-"Apa yang lu tulis?" tanya LEAX.
+"Lu nulis apa?" kata gue.
 
-"Kait senter, koridor servis. Satu. Kondisi: ada." Rina menutup mapnya. "Kalau sesuatu ada dan berguna, dia masuk inventaris. Asalnya kita urus belakangan."
+"Kait senter, koridor servis. Satu. Kondisi: ada."
 
-Sore menurut jadwal adalah waktunya benih.
+"Asalnya enggak ditulis?"
 
-Di ruang penyimpanan, Rina membuka tiga kotak dengan label yang ditulis tangan. Kotak pertama: *makan sekarang*. Kotak kedua: *tanam percobaan*. Kotak ketiga, yang paling kecil dan paling dijaga: *jangan disentuh kecuali kita sudah tahu tanah di atas masih bisa menerima kehidupan*.
+"Kalau ada dan kepakai, masuk inventaris. Asalnya belakangan."
 
-"Kita belum tahu apa-apa soal permukaan," kata Rina kepada kelompok kecil yang berkumpul. "Jadi kita tidak bertaruh dengan semuanya. Sebagian benih kita coba tanam di nampan, di bawah lampu, dengan air yang terukur. Kalau gagal, kita belajar. Kalau berhasil, kita belajar juga, tapi sambil makan sayur."
+Mapnya ditutup. Dia pergi. Gue masih lihat kait itu sebentar, terus ikut pergi. Lengan gue basah.
 
-Anak-anak diberi tugas menyiram dengan gelas ukur, setengah gelas per nampan, tidak lebih. Anak perempuan kecil itu memegang gelasnya dengan dua tangan, sangat serius, seperti sedang membawa danau.
+Sore waktunya benih.
 
-"Kalau kebanyakan air, benihnya tenggelam," kata Rina.
+Di ruang penyimpanan ada tiga kotak. Tulisan tangannya Rina semua. Kotak pertama: makan sekarang. Kotak kedua: tanam percobaan. Kotak ketiga paling kecil: jangan disentuh kecuali kita sudah tahu tanah di atas masih bisa menerima kehidupan.
 
-"Kalau kekurangan?"
+"Kita belum tahu permukaan gimana," kata Rina ke orang-orang yang kumpul. "Jadi jangan taruhan semuanya. Sebagian dicoba di nampan, bawah lampu, airnya diukur. Gagal ya belajar. Berhasil ya belajar juga."
 
-"Dia menunggu. Benih pandai menunggu. Kita yang harus belajar meniru."
+Anak-anak nyiram pakai gelas ukur. Setengah gelas per nampan. Enggak boleh lebih.
 
-LEAX berdiri di pintu, tidak ikut menanam. Tangannya, yang bisa membayangkan dinding penolak kehancuran, terasa terlalu besar untuk benih sekecil itu. Tapi waktu seorang anak laki-laki kesulitan membuka bungkus benih, LEAX berjongkok dan membukakannya pelan-pelan, lalu menuangkan isinya ke telapak tangan anak itu.
+Anak perempuan kecil tadi megang gelasnya pakai dua tangan. Serius banget jalannya.
 
-"Kecil banget," kata anak itu kecewa. "Ini beneran bisa jadi makanan?"
+"Kalau kebanyakan?" tanya dia.
 
-"Bisa. Tapi lama, dan nggak ada tombol skip."
+"Benihnya tenggelam," kata Rina.
 
-Malam menurut jadwal, lampu dibuat redup. Orang-orang tidur di tikar dan kasur tipis yang diatur per keluarga, per kelompok, dengan lorong kecil di antaranya supaya perawat bisa lewat. Ada yang menangis pelan di gelap, dan tidak ada yang pura-pura tidak mendengarnya; ibu di sebelahnya cuma menggeser tikar sedikit lebih dekat.
+"Kalau kurang?"
 
-LEAX berjaga di dekat pintu dalam. Dari seberang baja itu tidak terdengar apa-apa. Dulu, di hari-hari pertama, kadang masih ada bunyi jauh: runtuhan, gemuruh, sesuatu yang bergerak di koridor luar. Sekarang cuma dengung generator dan napas orang-orang yang tidur.
+"Dia nunggu. Benih bisa nunggu lama."
 
-Ia mengeluarkan kertas kecil dari saku hoodie-nya. Di atasnya, dengan tulisan tangannya sendiri, nama distrik permukaan yang tidak ia datangi. Ia membacanya sekali, seperti setiap malam, lalu melipatnya kembali.
+Gue berdiri di pintu. Enggak ikut nanam. Tangan gue... enggak tahu, rasanya kegedean buat benih sekecil itu.
 
-Echo melayang turun dan berhenti di sampingnya.
+Terus ada anak laki-laki enggak bisa buka bungkus benihnya. Gue jongkok, bukain pelan-pelan, tuang ke telapak tangannya.
 
-"Lu bakal baca itu terus?" tanya Echo.
+"Kecil banget," kata dia. Kecewa. "Ini beneran bisa jadi makanan?"
 
-"Sampai gue nggak perlu lagi."
+"Bisa. Lama tapi. Enggak ada tombol skip."
 
-"Kapan itu?"
+Dia lihat benih di tangannya. "Lama itu berapa?"
 
-"Nggak tahu."
+"Enggak tahu. Tergantung."
 
-Echo diam sebentar. Lalu, dengan nada yang hampir seperti Echo yang dulu, ia bilang, "Hoodie lu basah, robek, dan baunya kayak pipa. Kalau dunia lama masih ada, gue udah ngomel tiga paragraf."
+"Oh."
 
-LEAX menatap sabitnya. "Itu... lelucon?"
+Dia tuang benihnya ke nampan, satu-satu, hati-hati. Gue berdiri lagi. Lutut gue bunyi.
 
-"Itu kepedulian yang menyamar."
+Malam lampunya diredupin. Orang tidur di tikar, kasur tipis, diatur per keluarga. Ada lorong kecil di tengah buat perawat lewat.
 
-Untuk pertama kalinya sejak pintu ditutup, LEAX tertawa — kecil, kaget, tidak lama. Di ruang utama, seseorang bergeser dalam tidurnya. Generator tetap berdengung. Kait kecil di koridor servis tetap ada di dindingnya, tidak memudar.
+Ada yang nangis pelan di gelap. Ibu di sebelahnya geser tikarnya lebih dekat. Enggak ada yang pura-pura enggak dengar.
 
-Di bawah tanah, tanpa langit, hari pertama yang benar-benar biasa telah selesai.
+Gue jaga dekat pintu dalam. Di seberang baja itu enggak ada suara apa-apa. Dulu masih kadang ada bunyi jauh. Runtuhan, gemuruh, sesuatu gerak di koridor luar. Sekarang enggak.
 
-Dan biasa, ternyata, adalah hal yang harus diperjuangkan dengan jadwal, sendok, benih, dan daftar inventaris — satu hari membosankan dalam satu waktu.
+Cuma generator. Sama napas orang tidur.
+
+Dari saku hoodie gue keluarin kertas kecil. Tulisan tangan gue sendiri. Nama distrik di permukaan yang enggak gue datangi waktu itu.
+
+Gue baca sekali. Lipat lagi. Masuk saku.
+
+Echo turun, berhenti di samping gue.
+
+"Lu baca itu terus?" kata dia.
+
+"Iya."
+
+"Sampai kapan?"
+
+"Enggak tahu. Sampai enggak perlu."
+
+Dia diam sebentar.
+
+Terus dia bilang, "Hoodie lu basah. Robek. Baunya pipa. Dulu gue sudah ngomel panjang ini."
+
+Gue lihat dia. "Itu bercanda?"
+
+"Itu peduli, nyamar dikit."
+
+Gue ketawa. Kecil aja, kaget sendiri. Di ruang utama ada yang gerak dalam tidurnya.
+
+Generator masih bunyi. Kait di koridor servis masih nempel di dindingnya.
+
+Hari itu selesai gitu aja. Bangun, bubur, pipa, benih, jaga malam.
+
+Biasa banget.
 
 **Bersambung.**

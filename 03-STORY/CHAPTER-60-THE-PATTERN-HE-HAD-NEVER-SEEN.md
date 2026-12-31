@@ -1,119 +1,195 @@
 # Chapter 60 — The Pattern He Had Never Seen
 
-Tiga hari setelah dungeon terakhir, LEAX masih belum bercanda soal apa pun.
+Gue kalau habis gagal biasanya malah banyak ngomong.
 
-Itu yang paling membuat Rina khawatir. Bukan lingkar hitam di bawah mata LEAX — vampir memang selalu terlihat seperti baru kalah begadang. Bukan hoodie hitam polos yang ia pakai tiga malam berturut-turut. Melainkan diamnya.
+Enggak jelas juga ngomong apa. Bercanda yang enggak lucu, ngomentarin hal yang enggak penting, pokoknya mulut jalan terus. Echo sampai pernah bilang gue berisik.
 
-Di dungeon terakhir, untuk pertama kalinya sejak ia menjadi awakened keenam, LEAX tidak berhasil membawa semua orang keluar.
+Tiga hari ini gue enggak kayak gitu.
 
-Ia tidak membicarakannya. Echo juga tidak. Dan ketika Echo ikut diam, ruangan mana pun terasa seperti menunggu sesuatu yang buruk.
+Dungeon terakhir ada orang yang enggak ikut keluar sama gue. Gue enggak mau cerita urutannya di sini. Masih kebayang, tapi kalau gue tulis sekarang yang ada gue berhenti di tengah.
 
-Jadi ketika Rina menelepon pukul sebelas malam dan berkata, "Ada laporan aneh dari distrik gudang. Aku butuh mata kamu," LEAX hanya menjawab, "Kirim alamatnya."
+Hoodie yang gue pakai juga itu-itu aja. Tiga malam. Belum dicuci. Ya sudah, enggak ada yang lihat juga selain Echo.
 
-Tidak ada keluhan soal jam. Tidak ada drama soal matahari yang bahkan sudah tidak ada. Rina menatap ponselnya lama setelah telepon ditutup.
+Echo diam juga. Itu yang lebih aneh sebenarnya.
 
-Lokasi itu bukan dungeon. Itu yang membuatnya aneh.
+Camilan gue taruh di meja dekat dia. Biasanya ruang kecil buat mulutnya langsung kebuka, camilannya gue masukin ke situ, hilang. Kali ini enggak kebuka. HP gue juga enggak diambil. Padahal biasanya tangannya muncul, yang transparan itu, terus dia scroll-scroll sendiri entah lihat apa.
 
-Tidak ada Threshold yang terbuka. Tidak ada pintu yang muncul di tempat yang salah. Hanya sebuah deretan gudang tua di tepi kota, dan laporan dari tiga satpam berbeda yang isinya, menurut catatan Rina, "tidak konsisten secara administratif, tetapi konsisten secara urutan."
+Gue lihatin dia sebentar.
 
-Rina membaca laporannya di perjalanan, dengan suara prosedural yang biasa ia pakai untuk hal-hal yang tidak masuk akal.
+"Lu enggak lapar?"
 
-"Satu: pukul dua puluh tiga lewat tujuh, semua suara di area gudang berhenti. Bukan pelan. Berhenti. Dua: lampu jalan padam satu per satu, dari ujung timur ke barat, padahal jaringannya tidak terhubung seperti itu. Tiga: bayangan para satpam bergerak lebih dulu sebelum mereka bergerak. Empat—"
+"Enggak."
 
-"Jamnya mundur," kata LEAX.
+"Oh."
 
-Rina berhenti membaca.
+Sudah. Itu obrolan kami malam itu sebelum Rina nelpon.
 
-"Apa?"
+Jam sebelas malam. Gue angkat.
 
-"Jam dinding di pos satpam. Jarumnya mundur. Terus berhenti di angka yang sama semua." LEAX menatap keluar jendela mobil. "Itu urutan keempatnya, kan?"
+"Ada laporan aneh dari distrik gudang," kata Rina. "Aku butuh mata kamu."
 
-Rina melihat catatannya. Ia tidak menjawab langsung, dan itu jawaban yang cukup.
+"Kirim alamatnya."
+
+Di seberang sana diam. Agak lama.
+
+"Kamu enggak nanya ini sampai jam berapa?"
+
+"Enggak."
+
+"Enggak nanya ada makanannya atau enggak?"
+
+"Rina, kirim aja alamatnya."
+
+"...Oke. Aku jemput. Jangan ke mana-mana dulu."
+
+Telepon ditutup. Gue ambil hoodie— yang sama itu— terus nunggu di bawah. Echo ngikut di belakang gue. Enggak ngomong apa-apa soal hoodie-nya. Biasanya dia ngomong.
+
+Di mobil Rina baca catatannya pas kami berhenti di lampu merah. Map-nya gue yang pegang, dia yang baca dari HP yang ditempel di dashboard.
+
+"Laporan dari tiga satpam. Isinya tidak konsisten secara administratif, tetapi konsisten secara urutan."
+
+"Artinya?"
+
+"Artinya mereka tidak sepakat soal detail, tapi urutan kejadiannya sama." Dia scroll. "Satu. Pukul dua puluh tiga lewat tujuh, semua suara di area gudang berhenti. Bukan mengecil. Berhenti."
+
+Lampu hijau. Mobil belakang klakson.
+
+Rina jalan lagi sambil tetap ngomong. "Dua. Lampu jalan padam satu per satu, dari ujung timur ke barat. Padahal jaringannya tidak tersambung seperti itu."
+
+"Terus?"
+
+"Tiga. Bayangan para satpam bergerak lebih dulu sebelum mereka bergerak. Empat—"
+
+"Jamnya mundur."
+
+Rina berhenti ngomong.
+
+Mobilnya juga pelan-pelan berhenti, padahal di depan enggak ada apa-apa. Mobil belakang klakson lagi, lebih panjang.
+
+"Apa?" kata Rina.
+
+"Jam dinding di pos satpam," kata gue. "Jarumnya mundur. Terus berhenti. Angkanya sama semua, jam-jamnya."
+
+Gue ngomongnya lancar banget. Itu yang bikin gue sendiri kaget.
+
+Rina lihat catatannya. Dia enggak langsung jawab. Dia jalanin mobil lagi, minggir dikit biar yang belakang bisa lewat.
 
 "Dari mana kamu tahu?"
 
-LEAX membuka mulut. Menutupnya lagi.
+"Gue..."
 
-"Gue... nggak tahu. Kayaknya memang begitu urutannya."
+Gue buka mulut. Tutup lagi.
 
-Echo melayang di kursi belakang, diam. Biasanya Echo akan mengomentari sesuatu — cara Rina menyetir, pilihan musik, apa pun. Malam itu Echo hanya diam, dan diamnya terasa seperti seseorang yang menahan napas.
+"Enggak tahu. Kayaknya memang begitu urutannya."
 
-Area gudang itu sudah dikosongkan. Garis polisi membentang di mulut gang, dan di baliknya, deretan gudang berdiri terlalu rapi, terlalu sunyi. Tidak ada kerusakan yang terlihat dari jauh. Itu justru yang salah. Dungeon meninggalkan kerusakan. Sesuatu yang lain meninggalkan... kerapian.
+"Kayaknya."
 
-Rina menunjukkan foto-foto dari tim lapangan. LEAX melihatnya satu per satu, dan perutnya terasa turun perlahan, seperti lift yang kabelnya dipotong satu-satu.
+"Iya."
 
-Foto pertama: sebuah tangga besi menempel di dinding gudang, naik ke atap — lalu terus naik, melewati atap, anak tangga demi anak tangga, menuju langit kosong, sampai hilang di kegelapan. Tangga itu tidak patah. Tangga itu selesai dibuat. Seseorang — sesuatu — membayangkannya sampai tuntas, hanya saja tujuannya tidak ada.
+Dia enggak nanya lagi. Tangannya di setir kencang banget, gue lihat.
 
-Foto kedua: pintu-pintu baru di dinding yang kemarin tidak punya pintu. Sebelas pintu, berjajar sempurna, masing-masing dengan gagang, engsel, dan nomor. Ketika dibuka tim lapangan, di baliknya hanya dinding gudang yang sama. Pintu yang tidak menuju ke mana-mana, dibuat dengan sangat serius.
+Di kursi belakang Echo melayang rendah. Diam. Biasanya dia komentar soal cara Rina nyetir, atau musiknya, atau apa aja yang bisa dia komentarin. Malam itu enggak. HP gue di kantong, tangannya enggak muncul sama sekali.
 
-Foto ketiga: hujan yang membeku di udara. Bukan es. Tetes-tetes air melayang diam di ketinggian dada, tersusun dalam pola yang terlalu teratur untuk disebut alami, seperti seseorang menekan tombol jeda pada cuaca.
+Area gudangnya sudah dikosongkan pas kami sampai. Garis polisi di mulut gang. Di baliknya gudang-gudang tua berjajar, gelap, enggak ada suara apa-apa.
 
-LEAX menatap foto-foto itu lama.
+Enggak ada Threshold. Enggak ada pintu aneh yang kebuka di tempat salah. Enggak ada kerusakan juga yang kelihatan dari sini.
 
-"Ini..." katanya pelan. "Ini kayak..."
+Itu yang salah, sebenarnya. Biasanya habis kejadian ada yang rusak. Ini rapi-rapi aja. Terlalu rapi malah, gudangnya kayak enggak disentuh siapa-siapa.
 
-Ia tidak menyelesaikan kalimatnya, karena kalimat itu menakutkan.
+"Tim lapangan sudah masuk lebih dulu," kata Rina. "Mereka kirim foto. Kamu lihat dulu sebelum kita masuk."
 
-Karena ini seperti caranya memakai kekuatan.
+Dia kasih tabletnya ke gue.
 
-IMAGINATION. Membayangkan sesuatu sampai menjadi nyata. LEAX membayangkan payung raksasa di atas orang-orang yang kehujanan. Ia membayangkan trampolin di bawah orang yang jatuh. Ia membayangkan tangga darurat, pintu keluar, jembatan tali yang konyol tapi berfungsi. Kekuatannya selalu datang dengan lelucon, karena LEAX selalu berhenti di titik yang lucu, titik yang aman, titik di mana imajinasi masih berpihak pada manusia.
+Foto pertama tangga besi nempel di dinding gudang. Naik ke atap. Terus naik lagi, lewatin atap, anak tangga demi anak tangga, ke langit kosong, sampai hilang di gelap di atas sana. Tangganya enggak patah di tengah. Tangganya selesai. Cuma tujuannya enggak ada.
 
-Yang ada di foto-foto ini adalah imajinasi yang tidak berhenti.
+Foto kedua pintu-pintu baru di dinding gudang. Sebelas pintu berjajar. Ada gagang, ada engsel, ada nomornya masing-masing. Tim lapangan buka satu, di baliknya dinding gudang yang sama. Bukan ruangan. Dinding.
 
-Tangga yang terus naik karena tidak ada yang bilang cukup. Pintu yang dibuat sebelas karena tidak ada yang peduli apakah ada ruangan di baliknya. Hujan yang dijeda karena... karena bisa.
+Foto ketiga hujan. Tetes airnya berhenti di udara setinggi dada orang. Enggak jatuh, enggak naik. Diam aja di situ, posisinya teratur banget, baris-baris gitu.
 
-Tidak ada remnya. Tidak ada komedinya. Hanya bayangan yang diwujudkan dengan ketelitian yang dingin, seperti lelucon yang diceritakan oleh seseorang yang tidak mengerti kenapa lelucon itu lucu — atau tidak peduli.
+Gue lihat foto ketiga agak lama.
 
-"LEAX." Suara Rina pelan. "Kamu kenal pola ini?"
+"Ini..."
 
-"Gue belum pernah lihat ini," kata LEAX. Itu benar. Ia yakin itu benar. "Di putaran— maksud gue, selama ini. Gue belum pernah lihat yang kayak gini."
+Gue enggak selesaiin kalimatnya.
 
-Tetapi ia tahu urutannya.
+Soalnya gue kenal cara bikinnya.
 
-Suara berhenti dulu. Lalu cahaya pergi satu-satu, seperti dihitung. Lalu bayangan bergerak sebelum pemiliknya. Lalu waktu tersendat. Dan setelah itu—
+Gue juga bikin tangga pakai kekuatan gue. Tangga darurat, buat orang turun. Sampai atap, berhenti, karena ya memang buat turun, ngapain lanjut ke langit. Gue juga pernah bikin pintu. Gue cek dulu belakangnya apa, ada ruangannya atau enggak, aman atau enggak, baru gue buka.
 
-"Setelah jam," kata LEAX tiba-tiba, "orang-orang mulai dengar suara mereka sendiri. Dari ruangan sebelah. Ngomong hal yang belum mereka ucapin."
+Yang di foto ini enggak dicek. Tangga dibuat terus karena bisa dibuat terus. Pintu dibuat sebelas, enggak peduli belakangnya dinding. Hujan diberhentiin di udara, terus ditinggal gitu aja.
 
-Rina membalik halaman catatannya dengan tangan yang tidak sepenuhnya stabil.
+Enggak ada yang nanya ini buat apa.
 
-"Laporan satpam ketiga," katanya. "Pukul dua puluh tiga lewat sembilan belas. Ia mendengar suaranya sendiri dari dalam gudang kosong, memanggil namanya. Ia tidak masuk. Ia lari."
+"LEAX." Rina ngomong pelan. "Kamu kenal pola ini?"
 
-"Bagus," kata LEAX. "Dia pintar."
+"Gue belum pernah lihat ini."
 
-"LEAX." Rina menutup mapnya. "Kamu tahu urutan kejadian yang belum pernah kamu lihat. Kamu tahu sebelum aku membacanya. Ini bukan tebakan. Tebakan tidak serapi ini."
+Itu bener. Gue yakin itu bener.
 
-LEAX menoleh ke Echo.
+"Di putaran— maksud gue, selama ini. Selama ini gue belum pernah lihat yang kayak gini."
 
-Echo melayang rendah, dekat sekali dengan tanah, seperti sabit yang berusaha menjadi sekecil mungkin. Bilahnya tidak bergetar. Justru itu yang aneh — Echo yang takut biasanya berisik. Echo yang ini diam total, dan diamnya punya bentuk.
+Rina lihat gue. "Terus kenapa kamu tahu soal jamnya?"
 
-"Echo," kata LEAX. "Lu tahu ini apa."
+Gue enggak jawab. Gue lagi lihat foto pintu-pintunya lagi. Sebelas. Gue hitung ulang tanpa sadar, terus gue berhenti ngitung.
 
-Bukan pertanyaan.
+"Habis jam," kata gue tiba-tiba, "orang-orang mulai dengar suara mereka sendiri. Dari ruangan sebelah. Ngomong hal yang belum mereka ucapin."
 
-"Gue nggak bisa jelasin," kata Echo akhirnya. Suaranya kecil. "Jangan tanya gue. Tolong jangan tanya gue soal yang ini."
+Rina langsung buka catatannya. Tangannya enggak stabil, halamannya sampai kebalik dua kali.
 
-"Lu nggak pernah bilang tolong."
+"Laporan satpam ketiga," katanya. "Pukul dua puluh tiga lewat sembilan belas. Dia dengar suaranya sendiri dari dalam gudang kosong. Memanggil namanya. Dia tidak masuk. Dia lari."
+
+"Bagus," kata gue. "Pintar dia."
+
+"LEAX." Rina tutup map-nya. "Kamu tahu urutan kejadian yang belum pernah kamu lihat. Kamu tahu sebelum aku membacanya. Dua kali. Itu bukan tebakan. Tebakan tidak serapi ini."
+
+Gue nengok ke Echo.
+
+Echo melayang rendah banget, dekat tanah. Bilahnya enggak getar, enggak gerak. Biasanya kalau dia takut dia malah berisik, ngomong terus, komentar apa aja. Yang ini diam total.
+
+"Echo," kata gue. "Lu tahu ini apa."
+
+Itu bukan pertanyaan. Gue juga enggak ngomongnya kayak pertanyaan.
+
+Echo diam dulu. Lama.
+
+"Gue enggak bisa jelasin," katanya akhirnya. Suaranya kecil. "Jangan tanya gue. Tolong jangan tanya gue soal yang ini."
+
+"Lu enggak pernah bilang tolong."
 
 "LEAX—"
 
-"Lu takut." LEAX menatap sabitnya. "Gue kenal lu. Lu nggak takut sama dungeon. Lu nggak takut sama apa pun yang selama ini kita hadapi. Tapi lu takut sama ini. Dan gue... gue kenal pola ini padahal gue belum pernah lihat. Jadi tolong—" ia berhenti, mendengar suaranya sendiri gemetar, "—tolong bilang ke gue ini apa."
+"Lu takut." Gue lihatin dia. "Lu enggak takut dungeon. Lu enggak takut apa pun yang selama ini kita hadapi. Tapi lu takut ini. Terus gue... gue kenal polanya padahal gue belum pernah lihat. Jadi tolong—"
 
-Echo mundur. Sedikit saja. Tapi mundur.
+Suara gue gemetar di situ. Gue dengar sendiri.
 
-"Kalau gue jelasin," kata Echo, "lu bakal nyari dia. Dan kalau lu nyari dia pakai pola yang lu hafal itu... dia bakal tahu lu hafal."
+"—tolong bilang ini apa."
 
-Kata "dia" jatuh di antara mereka seperti benda berat.
+Echo mundur. Sedikit aja, tapi mundur.
 
-Rina, dengan insting proseduralnya, langsung mencatat. "Dia. Jadi ada subjek. Satu entitas."
+"Kalau gue jelasin, lu bakal nyari dia," kata Echo. "Dan kalau lu nyari dia pakai pola yang lu hafal itu... dia bakal tahu lu hafal."
 
-Echo tidak mengonfirmasi. Echo juga tidak menyangkal. Ia hanya melayang di sana, diam, dan untuk pertama kalinya sejak LEAX mengenalnya, sabit itu terlihat seperti sesuatu yang ingin bersembunyi di belakang LEAX — bukan sebaliknya.
+Dia.
 
-Di ujung gang, di balik garis polisi, salah satu pintu baru di dinding gudang terbuka perlahan. Sendiri. Di baliknya hanya dinding.
+Gue dengar kata itu, terus gue enggak tahu harus ngapain sama kata itu.
 
-Tetapi LEAX tahu — dengan kepastian yang tidak punya alasan — bahwa itu urutan berikutnya. Pintu-pintu mulai terbuka sendiri, satu per satu, dari yang paling jauh.
+Rina langsung nulis di catatannya. "Dia. Jadi ada subjek. Satu entitas."
 
-Dan ia juga tahu ia tidak boleh menghitungnya.
+Echo enggak bilang iya. Enggak bilang enggak juga. Dia melayang di situ, rendah, dekat kaki gue. Biasanya gue yang berlindung di belakang dia kalau ada apa-apa. Malam itu kebalikannya, dan dia enggak malu-malu soal itu.
 
-Ia memalingkan wajah sebelum pintu kedua bergerak.
+Di ujung gang, di balik garis polisi, satu pintu baru di dinding gudang kebuka pelan-pelan. Sendiri. Di baliknya dinding.
 
-**Bersambung.**
+Gue tahu itu urutan berikutnya. Pintu-pintu itu bakal kebuka sendiri satu-satu, mulai dari yang paling jauh.
+
+Gue juga tahu gue enggak boleh ngitung.
+
+Jadi gue palingin muka sebelum pintu kedua gerak. Gue madep mobil Rina. Gue lihat kaca mobilnya, lihat pantulan gang di kaca itu dikit, terus gue lihat ke bawah aja, ke aspal.
+
+"Kamu lihat apa?" kata Rina.
+
+"Enggak," kata gue. "Gue enggak lihat."
+
+Di belakang gue ada bunyi engsel pelan.
+
+Gue tetap madep mobil.
+
+Bersambung.

@@ -1,76 +1,78 @@
 # Chapter 65 — The Last Save File
 
-Di bawah tanah, malam dan siang berhenti punya arti.
+Gue punya kebiasaan buruk.
 
-Yang ada cuma jadwal generator, jadwal makan, jadwal jaga, dan jadwal Rina memperbarui daftar inventaris tiap enam jam. Karena kalau Rina berhenti membuat daftar, kata Rina, semua orang akan mulai percaya tidak ada lagi yang bisa diatur.
+Kalau dunia lagi kacau, gue malah ngurusin hal kecil yang enggak penting. Dulu pas ada masalah, gue bisa ngabisin semalam cuma buat ngatur inventory game gue. Rapi banget inventory-nya. Hidup gue enggak.
 
-LEAX punya jadwalnya sendiri. Setelah giliran jaganya selesai, ia duduk di ruang server kecil di ujung fasilitas, di depan komputer yang disambungkan ke baterai cadangan, dan mengerjakan hal yang menurut semua orang masuk akal adalah hal paling tidak penting di dunia.
+Di bawah tanah, malam sama siang sudah enggak ada artinya.
 
-Ia menyelesaikan game-nya.
+Yang ada cuma jadwal generator, jadwal makan, jadwal jaga, sama jadwal Rina memperbarui daftar inventaris tiap enam jam. Kata Rina, kalau dia berhenti bikin daftar, semua orang bakal mulai percaya enggak ada lagi yang bisa diatur.
 
-MMORPG itu sudah ia bangun bertahun-tahun, jauh sebelum dungeon muncul di berita, jauh sebelum ia tahu kata "awakened" akan menempel pada namanya. Dulu itu cuma proyek iseng vampir berusia dua puluh empat tahun yang begadang terlalu lama: dunia fantasi tempat semua pemain mulai dari titik yang sama. Tidak ada yang bisa membeli kekuatan. Tidak ada yang lahir lebih unggul. Tidak ada toko yang menjual kemenangan ke yang paling kaya. Kalau lu mau jadi kuat, lu bermain. Kalau lu mau dihormati, lu membantu orang.
+Gue punya jadwal sendiri. Habis giliran jaga selesai, gue duduk di ruang server kecil di ujung fasilitas, di depan komputer yang disambungin ke baterai cadangan, dan ngerjain hal yang menurut semua orang waras adalah hal paling enggak penting di dunia.
 
-Aturan itu ia tulis di halaman pertama dokumen desainnya, dengan huruf besar, seperti orang yang sedang berdebat dengan seluruh industri game:
+Gue nyelesaiin game gue.
 
-**FAIR-PLAY. SEMUA MULAI DARI NOL. TIDAK ADA YANG BISA MEMBELI DUNIA.**
+MMORPG itu sudah gue bangun bertahun-tahun, jauh sebelum dungeon muncul di berita, jauh sebelum gue tahu kata awakened bakal nempel di nama gue. Dulu itu cuma proyek iseng vampir dua puluh empat tahun yang begadang kelamaan: dunia fantasi tempat semua pemain mulai dari titik yang sama. Enggak ada yang bisa beli kekuatan. Enggak ada yang lahir lebih unggul. Enggak ada toko yang jual kemenangan ke yang paling kaya. Kalau lu mau kuat, lu main. Kalau lu mau dihormati, lu bantu orang.
 
-Nama dunianya: **Avarran**.
+Aturan itu gue tulis di halaman pertama dokumen desainnya. Fair-play. Semua mulai dari nol. Tidak ada yang bisa membeli dunia. Gue nulisnya sambil emosi, ingat gue.
 
-"Lu sadar ini kedengaran gila, kan?" kata Echo dari atas server. "Di atas sana dunia beneran lagi tamat, dan lu di sini ngatur harga roti di kota NPC."
+Nama dunianya Avarran.
 
-"Harga roti itu penting. Kalau roti kemahalan, pemain baru kelaparan. Kalau kemurahan, petani NPC nggak ada gunanya."
+"Lu sadar ini kedengaran gila kan?" kata Echo dari atas server. "Di atas sana dunia beneran lagi tamat, lu di sini ngatur harga roti di kota NPC."
 
-"Petani NPC nggak punya perasaan, LEAX."
+"Harga roti penting. Kalau roti kemahalan, pemain baru kelaparan. Kalau kemurahan, petani NPC enggak ada gunanya."
 
-"Di dunia gue, mereka punya jadwal, keluarga, dan hari libur."
+"Petani NPC enggak punya perasaan, LEAX."
 
-Echo diam. Dulu, kalimat seperti itu akan memancing komentar sepuluh menit. Sekarang Echo cuma melayang turun sedikit, seperti sedang membaca layar dari balik bahu LEAX.
+"Di dunia gue mereka punya jadwal. Keluarga juga. Hari libur."
 
-Di layar, Avarran terbentang. Pegunungan, sungai, hutan, pesisir, kota-kota kecil dengan alun-alun dan sumur dan pasar. Jalan setapak yang menghubungkan desa-desa. Langit yang berubah warna saat senja. Hujan yang cuma turun di musimnya.
+Echo diam. Dulu kalimat kayak gitu bakal mancing komentar sepuluh menit. Sekarang dia cuma melayang turun dikit, kayak lagi baca layar dari balik bahu gue. Tangan manifestasinya muncul, scroll-scroll mouse gue bentar, terus dia balikin lagi. Enggak ngomong apa-apa.
 
-LEAX sudah menghabiskan malam-malam terakhirnya — malam menurut jadwal generator — memasukkan hal-hal yang tidak ada hubungannya dengan gameplay.
+Di layar, Avarran kebentang. Pegunungan, sungai, hutan, pesisir, kota-kota kecil yang ada alun-alunnya, sumurnya, pasarnya. Jalan setapak yang nyambungin desa-desa. Langit yang ganti warna pas senja. Hujan yang cuma turun di musimnya.
 
-Ia memasukkan halte tempat ia pernah menunggu hujan.
+Malam-malam terakhir ini — malam menurut jadwal generator — gue masukin hal-hal yang enggak ada hubungannya sama gameplay.
 
-Ia memasukkan warung di tikungan distrik permukaan, lengkap dengan menu yang ia hafal.
+Halte tempat gue pernah nunggu hujan.
 
-Ia memasukkan toko hoodie itu. Stasiun. Apartemennya. Balkon tempat ia dan Echo dulu memandang kota. Ia memasukkan suara sirene yang jauh — lalu menghapusnya, karena di Avarran orang tidak perlu takut pada langit.
+Warung di tikungan distrik permukaan, lengkap sama menu yang gue hafal.
+
+Toko hoodie itu. Stasiun. Apartemen gue. Balkon tempat gue sama Echo dulu lihat kota. Gue sempat masukin suara sirene yang jauh, terus gue hapus lagi. Di Avarran orang enggak perlu takut sama langit.
 
 "Lu lagi bikin game," kata Echo pelan, "atau lu lagi nyimpen dunia?"
 
-Tangan LEAX berhenti di atas keyboard.
+Tangan gue berhenti di atas keyboard.
 
-"Gue nggak tahu," katanya jujur. "Dua-duanya, mungkin. Di atas sana semuanya hilang. Jalanan, warung, halte... orang-orang di sini bakal punya anak. Anak-anak itu bakal punya anak lagi. Suatu hari nanti, nggak ada lagi yang ingat rasanya nunggu hujan di halte sambil ngeluh. Gue cuma... nggak rela itu hilang tanpa ada yang nyimpen."
+"Gue enggak tahu," kata gue jujur. "Dua-duanya mungkin. Di atas sana semuanya hilang. Jalanan, warung, halte... orang-orang di sini bakal punya anak. Anak-anak itu bakal punya anak lagi. Suatu hari nanti enggak ada lagi yang ingat rasanya nunggu hujan di halte sambil ngeluh. Gue cuma... enggak rela itu hilang tanpa ada yang nyimpen."
 
 "Jadi lu simpan di game."
 
-"Game itu satu-satunya tempat yang gue tahu cara nyimpen dunia utuh. Di game, dunia nggak runtuh kalau lu berhenti main. Dia nunggu. Dia tetap ada persis seperti terakhir lu tinggalin."
+"Game itu satu-satunya tempat yang gue tahu cara nyimpen dunia utuh. Di game, dunia enggak runtuh kalau lu berhenti main. Dia nunggu. Tetap ada persis kayak terakhir lu tinggalin."
 
-Rina masuk membawa map dan dua gelas air, karena kopi sudah jadi barang mewah yang dijatah. Ia memandang layar, lalu memandang daftar di tangannya.
+Rina masuk bawa map sama dua gelas air, soalnya kopi sudah jadi barang mewah yang dijatah. Dia lihat layar, terus lihat daftar di tangannya.
 
-"Kalau ini mau disimpan serius, kita simpan serius," katanya. "Satu salinan di server fasilitas. Satu salinan di drive terpisah di ruang arsip. Satu salinan lagi di drive ketiga yang disimpan keluarga yang berbeda, supaya tidak ada satu kecelakaan yang menghapus semuanya. Dan dokumen desainnya dicetak. Kertas tidak butuh listrik."
+"Kalau ini mau disimpan serius, kita simpan serius," katanya. "Satu salinan di server fasilitas. Satu salinan di drive terpisah di ruang arsip. Satu salinan lagi di drive ketiga yang disimpan keluarga yang berbeda, supaya tidak ada satu kecelakaan yang menghapus semuanya. Dokumen desainnya dicetak. Kertas tidak butuh listrik."
 
-"Lu nggak bilang ini buang-buang sumber daya?"
+"Lu enggak bilang ini buang-buang sumber daya?"
 
 "Saya bilang sumber daya harus dicatat."
 
-Rina membuka mapnya dan menulis baris baru di inventaris, di antara tangki air dan benih.
+Rina buka mapnya, nulis baris baru di inventaris, di antara tangki air sama benih.
 
 "Avarran. Satu dunia. Kondisi: utuh."
 
-LEAX menatap baris itu lama.
+Gue lihat baris itu lama.
 
-Di antara tangki air dan benih. Di daftar hal-hal yang dibutuhkan manusia untuk tetap hidup, Rina baru saja memasukkan sebuah dunia yang tidak nyata.
+Di antara tangki air sama benih. Di daftar hal-hal yang dibutuhin manusia buat tetap hidup, Rina baru aja masukin dunia yang enggak nyata.
 
-Mungkin memang di situlah tempatnya.
+Mungkin memang di situ tempatnya. Gue enggak tahu. Gue enggak mau mikirin itu sekarang.
 
-Malam itu — malam menurut jadwal generator — LEAX menyelesaikan hal terakhir. Bukan bos terakhir. Bukan dungeon terakhir. Ia menyelesaikan alun-alun kota pertama: tempat semua pemain baru akan muncul, pertama kali membuka mata di Avarran. Ia memastikan di sana ada sumur, ada papan pengumuman, ada NPC tua yang menyapa pemain baru dan bilang semua orang di kota ini mulai dari nol, sama seperti kamu.
+Malam itu — malam menurut jadwal generator — gue nyelesaiin hal terakhir. Bukan bos terakhir. Bukan dungeon terakhir. Gue nyelesaiin alun-alun kota pertama: tempat semua pemain baru bakal muncul, pertama kali buka mata di Avarran. Gue pastiin di sana ada sumur, ada papan pengumuman, ada NPC tua yang nyapa pemain baru dan bilang semua orang di kota ini mulai dari nol, sama kayak kamu.
 
-Lalu ia memanggil anak perempuan kecil yang dulu menyimpan rahasia vampirnya.
+Terus gue panggil anak perempuan kecil yang dulu nyimpan rahasia vampir gue.
 
 "Kakak mau nunjukin sesuatu. Tapi ini rahasia juga."
 
-Anak itu duduk di kursi yang terlalu besar untuknya, memegang mouse dengan dua tangan. Di layar, karakternya berdiri di alun-alun Avarran di bawah langit senja yang tidak pernah retak.
+Dia duduk di kursi yang kegedean buat dia, megang mouse pakai dua tangan. Di layar, karakternya berdiri di alun-alun Avarran, di bawah langit senja yang enggak pernah retak.
 
 "Ini di mana?" tanyanya.
 
@@ -78,48 +80,48 @@ Anak itu duduk di kursi yang terlalu besar untuknya, memegang mouse dengan dua t
 
 "Jauh?"
 
-LEAX memandang layar. Pegunungan. Sungai. Jalan setapak menuju desa berikutnya. Dunia yang ia bangun dari ingatan tentang dunia yang hilang, dan dari harapan tentang dunia yang adil.
+Gue lihat layar. Pegunungan. Sungai. Jalan setapak ke desa berikutnya. Dunia yang gue bangun dari ingatan soal dunia yang hilang, sama dari harapan soal dunia yang adil. Dua-duanya gue campur, entah hasilnya apa.
 
-"Belum," katanya. "Tapi suatu hari nanti, mungkin nggak sejauh itu."
+"Belum," kata gue. "Tapi suatu hari nanti, mungkin enggak sejauh itu."
 
-Anak itu menggerakkan karakternya berlari mengelilingi sumur, tertawa kecil waktu NPC tua menyapanya. Di ruang server yang sempit, di bawah tanah, di bawah kota yang sudah tidak bisa diselamatkan, tawa itu terdengar seperti sesuatu yang berasal dari dunia lain.
+Dia gerakin karakternya lari muterin sumur, ketawa kecil pas NPC tua nyapa dia. Di ruang server yang sempit, di bawah tanah, di bawah kota yang sudah enggak bisa diselamatkan, ketawa itu kedengaran kayak dari dunia lain.
 
-Mungkin memang begitu.
+Mungkin memang begitu. Entahlah.
 
-Setelah anak itu kembali ke keluarganya, LEAX menyimpan file terakhir. Ia membuat salinan. Rina mencatat salinan. Echo mengawasi dari atas server, diam dengan cara yang sekarang sudah jadi kebiasaan barunya.
+Habis anak itu balik ke keluarganya, gue simpan file terakhir. Gue bikin salinan. Rina nyatat salinannya. Echo ngawasin dari atas server, diam dengan cara yang sekarang sudah jadi kebiasaan barunya.
 
-Lalu radio di sudut ruangan, yang selama berhari-hari cuma menangkap siaran darurat yang makin jarang, mengeluarkan bunyi terakhirnya. Pesan otomatis dari permukaan, terputus di tengah kalimat, lalu desis panjang yang tidak berubah jadi apa-apa lagi.
+Terus radio di sudut ruangan, yang berhari-hari cuma nangkep siaran darurat yang makin jarang, ngeluarin bunyi terakhirnya. Pesan otomatis dari permukaan, kepotong di tengah kalimat, terus desis panjang yang enggak berubah jadi apa-apa lagi.
 
-Rina mencatat jamnya. Tentu saja Rina mencatat jamnya.
+Rina nyatat jamnya. Ya iyalah Rina nyatat jamnya.
 
-"Tidak ada siaran baru sejak—" Ia berhenti. Untuk pertama kalinya, Rina tidak menyelesaikan kalimat proseduralnya. Ia cuma menutup mapnya pelan-pelan. "Bumi yang kita kenal," katanya akhirnya, "sudah tidak bisa kembali."
+"Tidak ada siaran baru sejak—" Dia berhenti. Buat pertama kalinya, Rina enggak nyelesaiin kalimat proseduralnya. Dia cuma tutup mapnya pelan-pelan. "Bumi yang kita kenal," katanya akhirnya, "sudah tidak bisa kembali."
 
-Tidak ada yang membantah. Tidak ada yang bisa.
+Enggak ada yang bantah. Enggak ada yang bisa.
 
-LEAX memandang layar sekali lagi. Di Avarran, senja sedang turun di alun-alun. NPC petani pulang dari ladang. Lampu-lampu kota kecil mulai menyala satu per satu, persis seperti yang ia atur, persis seperti kota yang dulu ia pandang dari balkon apartemennya bersama Echo.
+Gue lihat layar sekali lagi. Di Avarran senja lagi turun di alun-alun. NPC petani pulang dari ladang. Lampu-lampu kota kecil mulai nyala satu-satu, persis kayak yang gue atur. Persis kayak kota yang dulu gue lihat dari balkon apartemen gue bareng Echo.
 
-Ia mematikan monitor supaya baterai awet. Ruangan jadi gelap, kecuali lampu indikator server yang berkedip pelan, menjaga satu dunia tetap utuh di dalam mesin.
+Gue matiin monitor biar baterai awet. Ruangan jadi gelap, kecuali lampu indikator server yang kedip pelan, jaga satu dunia tetap utuh di dalam mesin.
 
-"Echo," kata LEAX.
+"Echo," kata gue.
 
 "Hm."
 
-"Biasanya di momen kayak gini lu ngomong sesuatu. Ngeledek hoodie gue. Atau bilang gue drama. Atau apa kek."
+"Biasanya di momen kayak gini lu ngomong sesuatu. Ngeledek hoodie gue. Atau bilang gue drama. Apa kek."
 
-Echo melayang turun dan berhenti di sampingnya, di kegelapan ruang server, di bawah tanah, di bawah akhir dunia.
+Echo melayang turun, berhenti di samping gue, di gelapnya ruang server, di bawah tanah, di bawah akhir dunia.
 
 "Gue tahu," kata Echo.
 
-Lalu Echo tidak berkata apa-apa lagi.
+Terus dia enggak ngomong apa-apa lagi.
 
-Dan untuk pertama kalinya sejak LEAX mengenalnya — sejak sabit berisik itu masuk ke hidupnya dan mengomentari segalanya, makanan, game, hoodie, keputusan fashion, dan seluruh keberadaannya — Echo diam. Bukan diam karena marah. Bukan diam karena menyimpan rahasia. Diam karena memang tidak ada lagi yang perlu dikatakan, dan karena ada hal-hal yang cuma bisa ditemani, bukan dikomentari.
+Buat pertama kalinya sejak gue kenal dia — sejak sabit berisik itu masuk ke hidup gue dan ngomentarin segalanya, makanan, game, hoodie, keputusan fashion, seluruh keberadaan gue — Echo diam. Bukan diam karena marah. Bukan diam karena nyimpan rahasia. Diam karena memang enggak ada lagi yang perlu dibilang, dan ada hal-hal yang cuma bisa ditemani, bukan dikomentarin.
 
-LEAX duduk di samping sabitnya dalam gelap, mendengarkan dengung generator, dan lampu kecil server yang berkedip seperti jantung.
+Gue duduk di samping sabit gue dalam gelap, dengerin dengung generator, sama lampu kecil server yang kedip kayak jantung.
 
-Di atas sana, Bumi lama telah berakhir.
+Di atas sana, Bumi lama sudah berakhir.
 
-Di bawah sini, manusia-manusia terakhirnya masih bernapas, masih membuat daftar, masih menanam benih untuk musim yang belum mereka lihat.
+Di bawah sini, manusia-manusia terakhirnya masih napas. Masih bikin daftar juga, Rina terutama.
 
-Dan di dalam sebuah mesin, tersimpan rapi di antara tangki air dan benih dalam daftar inventaris Rina, sebuah dunia bernama Avarran menunggu — utuh, adil, dan sabar — untuk suatu hari nanti dibuka kembali oleh orang-orang yang belum lahir.
+Dan di dalam sebuah mesin, tersimpan rapi di antara tangki air sama benih di daftar inventaris Rina, dunia bernama Avarran nunggu buat suatu hari nanti dibuka lagi sama orang-orang yang belum lahir.
 
-**— Akhir Part III —**
+— Akhir Part III —

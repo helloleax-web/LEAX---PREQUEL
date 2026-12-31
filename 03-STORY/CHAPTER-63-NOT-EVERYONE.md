@@ -1,151 +1,187 @@
 # Chapter 63 — Not Everyone
 
-Pada hari ketiga, LEAX berhenti menghitung pintu yang sudah ia tutup.
+Gue benci disuruh milih.
 
-Bukan karena jumlahnya terlalu banyak. Karena Rina yang menghitung, dan Rina berhenti memberitahunya. Itu pertanda yang lebih buruk daripada angka berapa pun.
+Dari dulu. Milih banner aja gue bisa mikir tiga hari, ujung-ujungnya pity gue habis di tempat yang salah juga. Milih makanan lebih parah. Gue buka aplikasi, lihat-lihat, tutup lagi, terus makan mi yang sama kayak kemarin.
 
-"Kamu tidak perlu tahu totalnya," kata Rina, ketika LEAX bertanya. Ia sedang membalut telapak tangan LEAX yang melepuh — tanda di sana tidak lagi menyala redup; tanda itu sekarang seperti luka yang tidak mau menutup, berdenyut mengikuti detak jantung yang bukan milik LEAX. "Kamu perlu tahu pintu berikutnya. Itu saja."
+Jadi ya. Itu gue.
 
-"Pintu berikutnya di mana?"
+Hari ketiga, Rina lagi balut tangan gue.
 
-"Sekolah. Dua ratus meter dari sini. Anak-anak terjebak di lantai dua karena tangganya sekarang menuju ke bawah terus, tidak pernah sampai."
+Tanda di telapak gue melepuh. Perbannya ganti terus, tetap basah juga. Dia balutnya rapi banget, padahal tangannya sendiri gemetar dikit. Gue pura-pura enggak lihat.
 
-LEAX berdiri. Kakinya gemetar. Ia tidak tidur sejak hujan mulai jatuh menyamping. Ia makan ketika Rina memaksanya, minum darah dari kantong cadangan yang Rina entah dapat dari mana, dan tidak bertanya. Pertanyaan adalah kemewahan, dan mereka kehabisan kemewahan.
+"Totalnya berapa sekarang?" tanya gue.
 
-"LEAX." Echo melayang di depan wajahnya. "Lu goyang."
+"Pintu yang sudah kamu tutup?"
 
-"Gue vampir. Vampir nggak goyang. Ini gaya jalan baru gue."
+"Iya."
 
-Tidak ada yang tertawa. Bahkan Echo tidak. Dulu, kalimat seperti itu akan dibalas dengan komentar pedas soal hoodie. Sekarang sabit itu hanya melayang lebih dekat, seolah-olah ia bisa menangkap LEAX kalau LEAX jatuh, padahal ia tidak punya tangan.
+"Kamu tidak perlu tahu totalnya."
 
-Sekolah itu dikelilingi orang tua yang berteriak memanggil nama anak-anak mereka. Di lantai dua, wajah-wajah kecil menempel di kaca jendela. Tangga utamanya menurun ke dalam kegelapan, jauh melampaui kedalaman fondasi bangunan mana pun. Dari bawah sana terdengar suara air, dan sesuatu yang berenang di dalamnya.
+"Kenapa?"
 
-"Jangan ada yang turun," kata LEAX, dan kerumunan itu diam. Mungkin karena tanda di tangannya menyala menembus perban, mungkin karena sabit di bahunya. Mereka hanya ingin anak-anak mereka kembali.
+"Kamu perlu tahu pintu berikutnya. Itu saja."
 
-LEAX berdiri di ambang tangga yang salah itu. Ia menutup mata.
+Gue mau protes. Enggak jadi. Mulut gue kering, kepala gue berat, gue sudah enggak tidur sejak hujan mulai jatuh menyamping. Kemarin? Kemarin lusa? Entah. Rina yang ngingetin gue makan. Kadang dia sodorin kantong darah cadangan, gue minum aja, enggak nanya dapat dari mana.
 
-Ia membayangkan tangga sekolah yang membosankan. Ubin yang retak di sudut. Pegangan besi yang dingin. Poster cuci tangan yang warnanya sudah pudar. Anak tangga yang jumlahnya masuk akal, yang turun satu lantai dan berhenti, seperti tangga yang sopan.
+"Pintu berikutnya di mana?" kata gue.
 
-Sesuatu di bawah sana berenang lebih cepat, mendekat, seolah merasakan pintunya sedang diambil.
+"Sekolah. Dua ratus meter dari sini. Anak-anak terjebak di lantai dua. Tangganya turun terus, tidak pernah sampai lantai dasar."
 
-"Echo," kata LEAX di antara giginya. "Bantu gue."
+Gue berdiri. Kaki gue goyang dikit.
 
-"Gue di sini," kata Echo. "Gue selalu di sini. Bayangin terus. Jangan dengerin airnya."
+Echo melayang di depan muka gue. "Lu goyang."
 
-Air itu sekarang berbunyi seperti bisikan. Bisikan yang hampir membentuk kata-kata. Hampir membentuk nama.
+"Enggak. Ini gaya jalan baru gue."
 
-LEAX membayangkan lebih keras. Bukan hanya tangga — bel istirahat, kantin, dunia kecil yang normal dan membosankan dan aman. IMAGINATION, ia mulai paham, adalah soal mengingat dengan sangat keras bagaimana rasanya dunia yang biasa saja, dan memaksa dunia mengingatnya juga.
+Enggak ada yang ketawa. Echo juga enggak. Biasanya dia bakal ngomong apa gitu soal hoodie gue. Kali ini dia cuma melayang lebih dekat. Tangan manifestasinya muncul sebentar, narik ujung hoodie gue, terus hilang lagi. Kayak dia mau nahan gue kalau gue jatuh, tapi enggak tahu caranya.
 
-Tangga itu berderit. Kegelapan di bawah menyusut seperti air pasang yang ditarik mundur. Anak tangga terakhir muncul, lalu lantai dasar, lalu ubin yang retak di sudut, persis seperti yang ia bayangkan.
+Sekolahnya dekat. Di pagarnya sudah banyak orang tua teriak-teriak manggil nama anaknya. Di lantai dua, muka anak-anak nempel di kaca jendela. Ada yang nangis. Ada yang cuma diam lihat ke bawah.
 
-Anak-anak berlari turun sambil menangis, disambut orang tua mereka. Seorang ibu yang tidak ia kenal memeluk LEAX sambil menangis dan mengucapkan terima kasih berulang-ulang. LEAX berdiri kaku, sementara perbannya mulai basah oleh darahnya sendiri.
+Tangga utamanya turun ke gelap. Turun terus, jauh banget, padahal ini gedung sekolah biasa. Dari bawah kedengaran suara air. Terus ada sesuatu yang berenang di air itu. Pelan. Muter-muter.
 
-"Berikutnya," katanya kepada Rina, begitu ibu itu pergi. "Pintu berikutnya di mana?"
+"Jangan ada yang turun," kata gue.
 
-Rina menatap ponselnya. Wajahnya berubah.
+Orang-orang diam. Mungkin karena tanda di tangan gue nyala tembus perban. Mungkin karena Echo. Terserah. Yang penting mereka mundur dikit.
 
-"Ada tiga," katanya pelan. "Bersamaan. Rumah sakit di timur, pintu terbuka di ruang IGD, orang-orang tidak bisa keluar. Terowongan di barat, kendaraan terjebak, air naik dari arah yang salah. Dan—" ia berhenti.
+Gue berdiri di depan tangga itu. Gue pejam mata.
+
+Gue bayangin tangga sekolah biasa. Ubin retak di sudut. Pegangan besi dingin. Poster cuci tangan yang warnanya sudah pudar kena matahari. Anak tangga yang jumlahnya masuk akal. Turun satu lantai, sampai. Selesai.
+
+Di bawah, yang berenang itu geraknya makin cepat.
+
+"Echo," kata gue. Gigi gue gemeretak, enggak tahu kenapa.
+
+"Di sini gue."
+
+"Bantuin."
+
+"Iya. Bayangin terus. Jangan dengerin airnya."
+
+Airnya sekarang bunyinya aneh. Kayak bisikan. Hampir jadi kata. Hampir jadi nama gue, atau nama siapa, gue enggak mau tahu.
+
+Gue bayangin lebih keras. Bel istirahat. Kantin yang berisik. Bau gorengan. Hal-hal membosankan yang dulu gue hindari karena gue lebih suka di kamar.
+
+Tangganya bunyi berderit. Gelap di bawah nyusut pelan-pelan. Anak tangga terakhir muncul. Terus lantai dasar. Ubinnya retak di sudut, persis yang gue bayangin. Itu agak serem sebenarnya.
+
+Anak-anak lari turun sambil nangis. Orang tuanya langsung nyambut. Ada ibu yang gue enggak kenal meluk gue sambil nangis, bilang terima kasih berkali-kali. Gue berdiri kaku aja. Perban gue basah lagi, darah gue sendiri.
+
+"Berikutnya," kata gue ke Rina, sesudah ibu itu pergi. "Di mana?"
+
+Rina lihat HP-nya. Mukanya berubah.
+
+"Ada tiga," katanya. "Bersamaan."
+
+Gue diam.
+
+"Rumah sakit di timur. Pintu terbuka di ruang IGD, orang-orang tidak bisa keluar. Terowongan di barat, kendaraan terjebak, air naik dari arah yang salah. Dan—"
+
+Dia berhenti.
 
 "Dan apa?"
 
-"Dan apartemenmu. Blokmu. Pintu muncul di lobi, dan tetangga-tetanggamu terjebak di dalam. Ibu kosmu meneleponku. Dia bilang dia percaya kamu akan datang."
+"Apartemenmu. Blokmu. Pintu muncul di lobi. Tetangga-tetanggamu terjebak di dalam. Ibu kosmu menelepon saya. Dia bilang dia percaya kamu akan datang."
 
-LEAX diam.
+Oh.
 
-Tiga tempat. Tiga arah. Satu dirinya, yang tangannya berdarah menembus perban, yang kakinya gemetar, yang baru saja menghabiskan hampir semua yang ia punya untuk satu tangga sekolah.
+Apartemen gue. Ibu kos yang sering ngomel soal sampah, tapi suka ninggalin makanan di depan pintu gue kalau muka gue kelihatan pucat banget. Tetangga sebelah yang pernah minjemin charger. Kucing di tangga yang gue kasih nama diam-diam.
 
-"Yang mana yang paling dekat?" tanyanya.
+"Yang paling dekat yang mana?" tanya gue.
 
 "LEAX—"
 
-"Rina. Yang mana yang paling dekat, dan yang mana yang paling banyak orangnya. Kasih gue datanya. Lu yang prosedural. Kasih gue prosedur."
+"Rina. Yang paling dekat, sama yang paling banyak orangnya. Kasih gue datanya aja. Lu kan... lu yang prosedural. Kasih gue prosedur."
 
-Rina menatapnya lama. Lalu, karena ia Rina, ia memberi data: jarak, jumlah orang, perkiraan waktu. Suaranya datar dan profesional; hanya tangannya yang gemetar di atas papan klip.
+Dia lihat gue lama. Terus dia kasih datanya. Jarak, jumlah orang, perkiraan waktu. Suaranya datar. Tangannya gemetar di atas papan klip, tapi suaranya enggak.
 
-Hitungannya kejam dan sederhana: LEAX bisa mencapai dua tempat. Mungkin. Kalau ia memaksakan diri sampai batas yang belum pernah ia sentuh. Tempat ketiga akan tertutup sendiri — atau terbuka sepenuhnya — sebelum ia sampai.
+Hitungannya gampang, dan jelek banget. Gue bisa sampai ke dua tempat. Mungkin. Itu pun kalau gue maksa badan gue sampai batas yang belum pernah gue sentuh. Tempat ketiga bakal kebuka penuh, atau ketutup sendiri, sebelum gue sampai.
 
 "Rumah sakit dan terowongan," kata Rina akhirnya. "Itu yang paling banyak orangnya. Itu pilihan proseduralnya."
 
-Apartemennya. Ibu kos yang selalu mengomelinya soal sampah, yang diam-diam meninggalkan makanan di depan pintunya setiap kali ia terlihat terlalu pucat. Tetangga sebelah yang meminjamkan charger. Kucing liar di tangga yang ia beri nama tapi tidak pernah ia akui.
+Echo ngomong pelan di dekat bahu gue. "Gue tahu lu mau ke mana."
 
-"LEAX," kata Echo pelan. "Gue tahu lu mau ke mana. Dan gue tahu lu tahu itu bukan pilihan yang benar."
+"Jangan," kata gue. "Lu jangan ikut-ikutan."
 
-"Jangan," kata LEAX. "Jangan lu juga."
+"Gue enggak ngelarang. Gue cuma... ya gitu. Lu bakal nyalahin diri lu sendiri buat yang mana pun yang enggak lu pilih. Jadi pilih yang bisa lu tanggung. Itu aja."
 
-"Gue nggak ngelarang. Gue cuma... gue kenal lu. Lu akan nyalahin diri lu sendiri untuk yang mana pun yang nggak lu pilih. Jadi pilih yang bisa lu tanggung. Itu aja yang gue minta."
+Gue lihat tangan gue. Darahnya rembes, bentuknya ngikutin tanda di telapak.
 
-LEAX menatap tangannya. Darah merembes di perban, membentuk pola yang mirip tanda di telapaknya.
+Gue pergi ke rumah sakit.
 
-Ia pergi ke rumah sakit.
+IGD-nya penuh orang luka. Ada yang teriak, ada yang diam aja di brankar. Pintunya kebuka di tengah ruangan, dan orang-orang enggak bisa keluar lewat mana pun, kayak ruangannya muter balik ke situ lagi.
 
-Ia menutup pintu di IGD di tengah ruangan yang penuh orang terluka, membayangkan ruang tunggu yang membosankan, nomor antrean, bau disinfektan. Sesuatu di balik pintu itu menjerit dengan tekanan yang membuat telinganya berdarah. Pintu itu menutup. Orang-orang selamat. LEAX sudah berlari keluar sebelum ada yang sempat menahannya.
+Gue bayangin ruang tunggu yang membosankan. Nomor antrean. Bau disinfektan. Kursi plastik yang bunyinya kalau didudukin.
 
-Ia pergi ke terowongan.
+Sesuatu di balik pintu itu menjerit. Tekanannya bikin kuping gue berdarah. Gue tetap bayangin nomor antrean itu. B12. B13. Entah kenapa itu yang kepikiran.
 
-Air di sana menggenang di langit-langit terowongan, melawan gravitasi. Kendaraan terjebak; orang-orang berdiri di atap mobil mereka. Di ujung terowongan, lubang gelap menganga di dinding, dan air mengalir masuk ke dalamnya.
+Pintunya ketutup. Orang-orang bisa keluar. Gue sudah pergi sebelum ada yang sempat nahan gue.
 
-LEAX hampir tidak sanggup berdiri. Echo melayang menempel di bahunya, dan untuk pertama kalinya, sabit itu terasa berat, seolah-olah ia ikut menanggung sesuatu.
+Terus terowongan.
 
-"Satu lagi," bisik LEAX. "Satu lagi, Echo. Bantu gue satu lagi."
+Airnya nggenang di langit-langit terowongan. Di atas. Melawan gravitasi, entah gimana caranya, gue sudah berhenti nanya. Mobil-mobil kejebak, orang-orang berdiri di atap mobil mereka. Di ujung terowongan ada lubang gelap di dinding, airnya ngalir masuk ke situ.
 
-"Gue di sini," kata Echo. "Gue nggak ke mana-mana. Lu tahu itu, kan? Apa pun yang terjadi, gue nggak ke mana-mana."
+Gue hampir enggak bisa berdiri. Echo nempel di bahu gue. Berat. Biasanya dia enggak seberat ini. Atau gue yang sudah enggak kuat.
 
-LEAX membayangkan terowongan yang membosankan. Lampu kuning. Marka jalan. Kemacetan yang menyebalkan. Dunia yang biasa saja.
+"Satu lagi," kata gue pelan. "Echo, satu lagi. Bantu gue satu lagi."
 
-Lubang itu menyempit. Air berhenti mengalir ke arah yang salah dan jatuh, sekaligus, seperti dunia baru ingat cara menjadi dunia. Orang-orang bersorak dari atap mobil mereka.
+"Gue di sini. Gue enggak ke mana-mana. Lu tahu itu kan? Apa pun yang terjadi, gue enggak ke mana-mana."
 
-LEAX jatuh berlutut di aspal basah.
+Gue bayangin terowongan biasa. Lampu kuning. Marka jalan. Macet yang nyebelin, klakson di mana-mana, orang jualan tisu di sela mobil.
 
-Ponselnya bergetar. Rina.
+Lubangnya nyempit. Airnya berhenti ngalir ke arah yang salah, terus jatuh sekaligus ke bawah. Basah semua. Orang-orang di atap mobil sorak-sorak.
 
-Ia tidak perlu mengangkatnya untuk tahu. Tapi ia mengangkatnya juga.
+Gue jatuh berlutut di aspal basah.
 
-*"Apartemenmu,"* kata Rina. Suaranya pecah, dan Rina tidak pernah pecah. *"Pintunya terbuka penuh sebelum tim mana pun sampai. Lalu menutup. Tidak ada yang keluar, LEAX. Aku sudah periksa daftarnya tiga kali. Tidak ada yang keluar."*
+HP gue getar. Rina.
 
-LEAX menatap aspal basah di bawah lututnya. Hujan yang menyamping sudah berhenti. Di atas terowongan, langit berwarna seperti memar.
+Gue sebenarnya sudah tahu. Tapi gue angkat juga.
 
-"Berapa orang?" tanyanya.
+"Apartemenmu," kata Rina. Suaranya pecah. Rina enggak pernah pecah suaranya. "Pintunya terbuka penuh sebelum tim mana pun sampai. Lalu menutup. Tidak ada yang keluar, LEAX. Saya sudah periksa daftarnya tiga kali. Tidak ada yang keluar."
 
-*"Kamu tidak perlu—"*
+Gue lihat aspal di bawah lutut gue. Hujan menyampingnya sudah berhenti. Langit di atas terowongan warnanya aneh, kayak memar.
+
+"Berapa orang?" tanya gue.
+
+"Kamu tidak perlu—"
 
 "Berapa orang, Rina."
 
-Keheningan. Lalu angka itu disebutkan, dan LEAX mengangguk pelan, seperti orang yang menerima vonis yang sudah ia ketahui.
+Dia diam. Terus dia sebut angkanya. Gue angguk pelan aja.
 
-"Oke," katanya. "Catat nama-namanya. Semua. Jangan sampai ada yang hilang dari catatan. Itu prosedur, kan?"
+"Oke," kata gue. "Catat nama-namanya. Semua. Jangan sampai ada yang hilang dari catatan. Itu prosedur kan?"
 
-*"Itu prosedur,"* kata Rina, dan ia menangis, dan tetap mencatat, karena mencatat adalah cara Rina menghadapi kenyataan yang tidak masuk akal.
+"Itu prosedur," katanya. Dia nangis. Tapi dia tetap nyatat, gue dengar bunyi penanya. Itu cara Rina. Nyatat dulu, nangis sambil jalan.
 
-Malam itu — kalau masih bisa disebut malam, karena matahari terbenam di arah yang salah — LEAX duduk di atap gedung yang tangganya masih normal, menonton kota yang berkedip dengan pintu-pintu yang salah.
+Malamnya gue duduk di atap gedung yang tangganya masih normal. Di bawah, kota gue kedip-kedip sama pintu-pintu yang salah tempat. Ada yang nyala, ada yang gelap, ada yang... entah.
 
-Echo melayang di sampingnya.
+Echo melayang di samping gue.
 
-"Gue nggak bisa nyelametin semua orang," kata LEAX.
+"Gue enggak bisa nyelametin semua orang," kata gue.
 
-"Nggak," kata Echo pelan. "Nggak bisa."
+"Enggak," kata Echo. "Enggak bisa."
 
-"Dulu gue pikir... gue awakened keenam. IMAGINATION. Gue pikir kalau gue cukup kuat, cukup cepat, cukup keras kepala—" Ia tertawa, dan tawanya terdengar seperti sesuatu yang patah. "Ternyata dunia lebih besar dari keras kepala gue."
+"Dulu gue pikir... gue awakened keenam. IMAGINATION. Kalau gue cukup kuat, cukup keras kepala—" Gue ketawa dikit. Bunyinya jelek. "Ternyata enggak."
 
-"Lu nyelametin banyak orang hari ini, LEAX."
+"Lu nyelametin banyak orang hari ini."
 
-"Dan nggak nyelametin yang lain."
+"Dan enggak nyelametin yang lain."
 
-"Iya," kata Echo. Ia tidak berbohong untuk menghibur. Entah kenapa, itu yang membuat LEAX bisa bernapas lagi. "Dua-duanya beneran. Kayak gue. Kayak lu."
+"Iya." Dia enggak bohong buat ngibur gue. Anehnya itu yang bikin gue bisa napas lagi. "Dua-duanya beneran."
 
-LEAX menatap sabitnya. Partnernya. Pengamatnya. Makhluk yang tahu pola kehancuran ini, tidak bisa menjelaskan kenapa, dan tetap tinggal di bahunya sepanjang hari, di setiap pintu, di setiap pilihan.
+Gue lihat dia. Sabit gue. Partner gue. Dia tahu pola kehancuran ini, enggak bisa jelasin kenapa dia tahu, dan tetap nempel di bahu gue seharian ini. Di setiap pintu.
 
-"Echo. Besok akan lebih parah, kan?"
+"Echo. Besok lebih parah ya?"
 
-Sabit itu diam lama.
+Dia diam lama.
 
-"Besok," katanya akhirnya, "pintu-pintunya nggak cuma muncul. Besok, sebagian dari mereka mulai... manggil. Dan orang-orang akan jawab. Dan lu harus tetap milih, LEAX. Setiap hari. Sampai—"
+"Besok pintu-pintunya enggak cuma muncul," katanya akhirnya. "Sebagian mulai... manggil. Dan orang-orang bakal jawab. Dan lu harus tetap milih, LEAX. Setiap hari. Sampai—"
 
 "Sampai apa?"
 
-Echo tidak menjawab. Ia melayang turun dan menempel di bahu LEAX, seperti biasa, seperti selalu, dan beratnya terasa seperti satu-satunya hal yang masih masuk akal di dunia ini.
+Dia enggak jawab. Dia melayang turun, nempel di bahu gue kayak biasa. Beratnya kerasa. Itu satu-satunya hal hari ini yang masih masuk akal buat gue.
 
-"Sampai gue bilang berhenti," bisik Echo. "Dan gue belum bilang."
+"Sampai gue bilang berhenti," bisik dia. "Dan gue belum bilang."
 
-Di bawah mereka, di seluruh kota, pintu-pintu yang tidak seharusnya ada mulai bergetar pelan, satu demi satu, seperti ada sesuatu di balik semuanya yang baru saja belajar cara mengetuk.
+Di bawah kami, di seluruh kota, pintu-pintu yang enggak seharusnya ada mulai getar pelan. Satu-satu. Kayak ada sesuatu di balik semuanya yang baru belajar cara ngetuk.
 
-**Bersambung.**
+Bersambung.

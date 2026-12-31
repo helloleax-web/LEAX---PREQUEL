@@ -1,87 +1,167 @@
-# INTERLUDE A — NASIB LIMA AWAKENED
+# Interlude A — Nasib Lima Awakened
 
-Daftar itu tidak pernah Rina tempel di dinding.
+Gue kira nomor enam itu artinya gue yang... ya, keenam. Sesudah itu selesai, daftarnya tutup, orang berikutnya dapat nomor lain.
 
-Malam itu, di ruang arsip, ia mengeluarkan selembar kertas dari map paling bawah, yang sudutnya lunak karena terlalu sering dibuka lalu ditutup lagi.
+Ternyata enggak sesederhana itu. Rina yang ngasih tahu gue. Malam-malam, di ruang arsip, pas gue lagi nyari map yang sebenarnya enggak penting-penting amat.
 
-"Jangan komentar dulu," kata Rina.
+Dia ngeluarin kertas dari map paling bawah. Kertasnya sudah lemes di sudut-sudutnya. Kayaknya sering dibuka, terus ditutup lagi sebelum selesai dibaca.
 
-"Gue belum ngomong."
+"Jangan komentar dulu," kata dia.
 
-"Napasmu komentar."
+"Gue belum ngomong apa-apa."
 
-Echo, duduk di atas lemari sambil memeluk kaleng biskuit kosong, mengangkat tangan. "Gue juga napas. Gue dikecualikan?"
+"Kamu mau."
 
-"Kamu dikecualikan dari banyak hal. Itu bukan pujian."
+Echo di atas lemari, meluk kaleng biskuit kosong. "Gue boleh komentar?"
 
-Rina meratakan kertas itu. Tulisannya terlalu rapi untuk kabar buruk: lima nama, dan kolom *terakhir terkonfirmasi, sumber, status*.
+"Kamu juga jangan."
 
-"Ini daftar sebelum kamu," katanya. "Lima orang pertama yang kami catat berubah. Bukan lima satu-satunya. Lima yang sempat kami beri nomor sebelum semuanya keburu berantakan."
+"Kalengnya kosong, Rin. Ini sudah komentar sendiri."
 
-LEAX menarik kursi. "Kenapa baru sekarang?"
+Rina enggak jawab. Kertasnya dia ratakan pakai telapak tangan. Ada lima nama di situ. Di sebelahnya kolom-kolom kecil, tulisannya rapi banget. Terakhir terkonfirmasi. Sumber. Status.
 
-"Karena kemarin kamu masih bertanya seperti ini ujian. Sekarang kamu bertanya seperti orang yang mau tinggal."
+"Ini yang sebelum kamu," kata dia. "Lima yang sempat kami catat. Bukan berarti cuma ada lima, ya. Waktu itu semuanya keburu... ya, berantakan aja."
 
-Ia mengetuk nama pertama.
+"Kenapa baru dikasih lihat sekarang?"
 
-"Mara Voss. Penghalang. Dia bisa membuat permukaan keras di udara, seperti kaca yang tidak kelihatan. Dulu dia menahan reruntuhan cukup lama buat dua belas orang keluar dari tangga darurat. Lalu dia pakai lagi. Dan lagi. Sampai penghalangnya pecah pas masih nyambung ke dia."
+"Kemarin kamu nanya kayak lagi ujian."
 
-"Terus?"
+"Sekarang?"
 
-"Dia selamat. Jalan pincang sampai fasilitas ini, ditandu separuh jalan. Kekuatannya tidak balik. Sampai sekarang, kalau dia mengangkat tangan terlalu cepat, tangannya gemetar duluan sebelum dia sadar. Dia yang mengajari anak-anak cara jatuh tanpa patah. Ironi itu tidak usah kamu komentari."
+"Sekarang enggak."
 
-Nama kedua ditulis dengan tinta berbeda. Lebih baru.
+Gue enggak ngerti bedanya, tapi gue diam aja. Dia nunjuk nama pertama pakai ujung pulpen.
 
-"Hikari Amane, penyanyi dan aktris terkenal Jepang yang sedang tur di Indonesia. Penyembuhan terbatas. Catat kata terbatasnya. Dia tidak bisa mengembalikan yang sudah hilang. Dia mempercepat yang tubuh masih sanggup kerjakan. Di rumah sakit, dia kerja sampai mimisan, pingsan di lorong, bangun, kerja lagi. Dia masuk fasilitas bukan karena mau aman. Dia masuk karena di sini pasiennya tidak habis. Sekarang dia tabib kita. Kalau dia bilang 'duduk', duduk. Itu bukan saran."
+"Mara Voss. Belanda. Penghalang."
 
-"Gue pernah dengar."
+"Yang bisa bikin dinding enggak kelihatan itu?"
 
-"Dan kamu tidak duduk. Dia catat. Dia catat semua."
+"Permukaan keras di udara. Iya." Rina baca catatannya lagi, padahal gue yakin dia hafal. "Dia pernah nahan reruntuhan di tangga darurat. Dua belas orang keluar. Terus dia pakai lagi di tempat lain. Terus lagi. Sampai penghalangnya pecah waktu masih nyambung ke dia."
 
-"Rafael Duarte. Termal. Panas di telapak tangan, naik kalau dia panik, turun kalau dia fokus. Waktu Threshold pertama yang kami temukan mulai menarik orang masuk, dia yang jalan duluan."
+"Pecah gimana?"
 
-LEAX menatap kolom statusnya. Kosong. Bukan kosong karena lupa. Kosongnya dijaga.
+"Ya pecah. Dia jatuh. Orang-orang nandu dia separuh jalan ke sini."
 
-"Dia masuk buat menutup dari dalam. Itu kata terakhir yang kami dengar langsung dari dia. Sesudah itu bunyi. Lalu tidak ada bunyi. Threshold-nya berhenti menarik. Rafael tidak keluar."
+Gue lihat kolom statusnya. Ada tulisan, tapi kecil. "Terus kekuatannya?"
 
-"Jadi dia berhasil?"
+"Enggak balik." Rina berhenti sebentar. "Sampai sekarang kalau dia ngangkat tangan buru-buru, tangannya gemetar duluan. Dia sendiri kadang enggak sadar. Sekarang dia ngajarin anak-anak jatuh yang benar. Biar enggak patah."
 
-"Kami tidak tahu, LEAX." Suaranya tidak naik. Justru itu yang membuat ruangan terasa sempit. "Mungkin dia berhasil. Mungkin Threshold itu berhenti karena alasan lain. Di daftar ini statusnya UNVERIFIED. Bukan gugur. Bukan selamat. Aku tidak akan menulis mati cuma karena itu membuat kertasnya rapi."
+"Jatuh aja diajarin?"
 
-Echo tidak bercanda.
+"Di sini iya."
 
-Nama keempat dicoret satu garis tipis. Bukan dicoret habis.
+Echo goyang-goyangin kalengnya. Bunyinya kosong. "Mara pernah marah sama gue gara-gara gue duduk di—"
 
-"Arjun Mehta. Gravitasi lokal. Kecil-kecilan saja, membuat benda jatuh miring, membuat langkah orang berat sebelah. Kami panggil dia tiga kali. Dia menolak tiga kali."
+"Echo."
 
-"Pengecut?" tanya LEAX, lalu langsung menyesal.
+"—di tempat yang salah. Ya udah, enggak jadi cerita."
 
-"Dia punya istri. Anak dua. Ibunya tidak bisa jalan jauh. Dia bilang, 'Kalau gue pergi, siapa yang angkat Ibu kalau air naik?' Kamu mau jawab apa? Aku waktu itu juga tidak punya jawaban." Rina menunduk. "Kontaknya hilang sesudah gelombang kabar terakhir dari daerahnya. Bukan kabar dia mati. Kabar berhenti. Itu beda. Di sini aku tulis: hilang kontak. Tanpa bukti, aku tidak menulis mati. Aturan itu tidak berubah cuma karena kita capek menunggu."
+Nama kedua tintanya beda. Lebih baru, atau pulpennya aja yang beda, gue enggak tahu.
 
-"Lu masih nunggu?"
+"Hikari Amane," kata Rina.
 
-"Aku masih menyisakan kolomnya."
+"Yang penyanyi itu?"
 
-"Elias Grant. Persepsi jauh. Dia bisa tahu ada orang di balik tembok, di ujung jalan, kadang lebih jauh, asal dia kenal ritmenya. Dia tidak sampai ke fasilitas. Dia tersebar ke kota lain waktu evakuasi pecah. Kabar terakhir, dia memimpin kelompok penyintas di sana. Mengatur giliran jaga, mencari air, memisahkan orang berantem sebelum jadi bunuh-bunuhan. Lalu kontaknya putus. Bukan karena dia menyerah. Jalurnya yang habis."
+"Iya. Lagi tur di sini waktu itu. Penyembuhan, tapi terbatas. Catat terbatasnya."
 
-Rina melipat kertas itu dan membiarkannya di meja.
+"Gue catat di kepala."
 
-"Lima orang, LEAX. Satu pecah dan hidup pincang. Satu menyembuhkan orang sampai dirinya habis. Satu masuk dan tidak kembali. Satu memilih keluarga dan hilang dari kabar. Satu memimpin orang jauh-jauh dan kami tidak bisa lagi dengar suaranya."
+"Kepala kamu enggak bisa dipercaya."
 
-LEAX lama tidak bicara.
+"Ya ampun."
 
-"Kenapa lu kasih tahu gue sekarang?"
+Dia lanjut aja. "Dia enggak bisa ngembaliin yang sudah hilang. Dia cuma mempercepat yang tubuh orang masih bisa kerjain sendiri. Di rumah sakit dia kerja sampai mimisan. Pingsan di lorong. Bangun, kerja lagi. Terus dia masuk ke sini."
 
-"Karena kamu mulai mengira kamu yang pertama. Kamu bukan. Kamu yang datang sesudah daftar ini tidak muat lagi." Rina berdiri mengambil mapnya. "Dan kalau suatu hari nama kamu masuk daftar seperti ini, aku mau kamu tahu kolom status itu aku jaga. Aku tidak akan menulis apa-apa sebelum buktinya ada."
+"Buat aman?"
 
-"Nyaman banget."
+"Bukan. Di sini pasiennya enggak habis-habis, katanya." Rina nengok ke gue. "Kalau dia bilang duduk, kamu duduk."
 
-"Itu pujian paling jujur yang bisa aku kasih malam ini."
+"Gue pernah enggak duduk ya?"
 
-Echo turun dari lemari dan menaruh kaleng kosong itu di atas kertas terlipat, seperti pemberat. "Buat biar nggak terbang."
+"Pernah. Dia catat."
 
-Tidak ada angin di ruangan itu.
+"Dia catat semua orang apa gue doang?"
 
-Rina tidak memindahkan kalengnya.
+"Semua. Kamu lebih banyak."
+
+Gue mau protes, tapi mungkin benar juga. Nama ketiga gue baca sendiri sebelum Rina ngomong. Rafael Duarte. Kolom statusnya kosong.
+
+Kosongnya aneh. Kolom lain ada isinya, yang ini enggak. Kayak sengaja dibiarkan.
+
+"Rafael. Brasil. Termal. Panas di telapak tangan, naik kalau dia panik." Rina enggak langsung lanjut. Pulpennya dia putar-putar. "Threshold pertama yang kami temukan waktu itu mulai narik orang masuk. Dia jalan duluan."
+
+"Masuk ke dalam?"
+
+"Iya. Katanya mau nutup dari dalam. Itu terakhir kali kami dengar suara dia langsung. Sesudah itu ada bunyi, terus... enggak ada bunyi lagi. Threshold-nya berhenti narik orang."
+
+"Berarti dia berhasil dong?"
+
+Rina lihat gue. "Kami enggak tahu."
+
+"Ya tapi berhentinya pas dia masuk—"
+
+"Kami enggak tahu, LEAX." Suaranya enggak naik. Itu yang bikin gue diam. "Mungkin dia yang nutup. Mungkin Threshold-nya berhenti sendiri. Di kertas ini statusnya belum terverifikasi. Bukan gugur, bukan selamat. Saya enggak mau nulis mati cuma biar kolomnya keisi."
+
+Echo enggak bunyiin kalengnya lagi.
+
+Nama keempat ada coretan satu garis. Tipis. Namanya masih kebaca.
+
+"Arjun Mehta. India. Gravitasi lokal, kecil-kecilan. Bikin benda jatuh miring, langkah orang berat sebelah." Rina narik napas. "Kami panggil dia tiga kali. Dia nolak tiga kali."
+
+"Kenapa? Takut?"
+
+Gue nyesel langsung ngomong gitu, soalnya Rina diam agak lama.
+
+"Dia punya istri. Anak dua. Ibunya enggak bisa jalan jauh. Dia bilang, kalau dia pergi, siapa yang angkat ibunya kalau air naik." Dia nunduk lihat kertasnya. "Saya waktu itu juga enggak punya jawaban. Kontaknya hilang sesudah kabar terakhir dari daerahnya. Bukan kabar dia mati. Kabarnya aja yang berhenti."
+
+"Jadi statusnya?"
+
+"Hilang kontak. Itu aja yang kami tahu."
+
+"Lu masih nunggu kabar dia?"
+
+"Kolomnya masih saya sisakan."
+
+Udah, segitu doang jawabannya. Dia pindah ke nama terakhir.
+
+"Elias Grant. Kanada. Persepsi jauh. Dia bisa tahu ada orang di balik tembok, di ujung jalan, kadang lebih jauh, kalau dia kenal ritmenya."
+
+"Ritme orang?"
+
+"Jangan tanya saya, itu kata dia." Rina geser kertasnya dikit ke arah gue. "Dia enggak sampai ke sini. Evakuasinya pecah, dia kebawa ke kota lain. Kabar terakhir dia mimpin kelompok penyintas di sana. Ngatur giliran jaga, nyari air, misahin orang berantem. Terus kontaknya putus."
+
+"Putus kenapa?"
+
+"Jalurnya habis. Bukan dia yang berhenti, setahu kami."
+
+Gue baca lima nama itu dari atas lagi. Mara, Hikari, Rafael, Arjun, Elias. Terus gue. Nomor enam.
+
+"Jadi gue bukan yang pertama."
+
+"Kamu memang bukan."
+
+"Gue juga enggak pernah bilang gue yang pertama sih."
+
+"Kamu bersikap kayak gitu kadang-kadang."
+
+"Enggak ah."
+
+Echo turun dari lemari. Kaleng kosongnya dia taruh di atas kertas yang sudah dilipat Rina. "Buat pemberat. Biar enggak terbang."
+
+"Enggak ada angin, Echo."
+
+"Siapa tahu."
+
+Rina enggak mindahin kaleng itu. Dia beresin mapnya, terus berhenti di pintu.
+
+"Kalau suatu hari nama kamu masuk daftar kayak gini," kata dia, "kolom statusnya saya jaga juga. Enggak saya isi sebelum ada buktinya."
+
+"Itu... makasih, kali ya?"
+
+"Itu yang paling jujur yang bisa saya kasih malam ini."
+
+Dia keluar. Gue masih duduk di situ sebentar. Kertasnya ketutup kaleng biskuit kosong, jadi gue enggak bisa baca namanya lagi.
+
+Ya sudah. Gue memang sudah baca.
 
 **Bersambung.**

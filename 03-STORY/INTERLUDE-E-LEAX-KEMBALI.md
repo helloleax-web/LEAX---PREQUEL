@@ -1,69 +1,77 @@
 # Interlude E — LEAX Kembali
 
-Kabar itu sampai ke LEAX lewat orang yang tidak tahu sedang bicara dengan siapa.
+Gue sudah lama enggak ikut campur. Itu keputusan gue sendiri, dulu.
 
-Ia sedang duduk di warung tepi jalan, hoodie menutupi kepala, semangkuk sup yang terlalu asin di depannya, mendengarkan dua pedagang berdebat soal harga garam. Echo melayang rendah di balik tudungnya, diam dengan cara yang cuma dilakukan Echo kalau ia sedang mendengarkan sesuatu yang lain.
+Waktu pergi dari pemukiman pertama, gue bilang ke diri gue sendiri: biar manusia tinggal sendiri, gue ngajarin, bukan ngerjain. Gue bukan jawaban buat semua pertanyaan. Kota-kota tumbuh, orang-orang berdebat, salah, benerin sendiri. Sesekali gue lihat dari jauh, kayak orang ngecek rumah yang dia tinggalin masih berdiri apa enggak. Gue enggak masuk. Gue enggak ngatur.
 
-"...katanya di kota seberang bukit, mereka nemu ruangan besi di bawah tanah," kata pedagang pertama. "Pintunya nggak bisa dibuka pakai kapak. Di dalamnya ada benda-benda dari dunia lama. Yang bisa nyala sendiri. Yang bisa bunyi sendiri."
+Kedengarannya bagus. Kadang gue sendiri enggak yakin itu alasan yang benar, atau gue cuma capek.
 
-"Terus?" kata pedagang kedua.
+Hari itu gue duduk di warung tepi jalan. Hoodie nutupin kepala, sup di depan gue keasinan. Dua pedagang di meja sebelah debat soal harga garam, terus entah gimana pindah ke kabar dari kota seberang bukit.
 
-"Terus kepala kotanya bilang benda itu milik kota. Tetangga sebelah bilang itu warisan bersama. Sekarang dua-duanya ngumpulin orang bersenjata di perbatasan. Katanya kalau yang satu nggak mundur, yang lain bakal pakai benda lama itu buat—" ia menurunkan suara, "—ngehapus satu kampung sekalian. Biar kapok."
+"...katanya mereka nemu ruangan besi di bawah tanah," kata yang satu. "Pintunya enggak bisa dibuka pakai kapak. Di dalamnya ada benda-benda dari dunia lama. Yang bisa nyala sendiri. Bunyi sendiri."
 
-Sendok LEAX berhenti di tengah jalan.
+"Terus?" kata temannya.
 
-Di balik tudungnya, Echo berkata sangat pelan, "LEAX."
+"Kepala kotanya bilang benda itu milik kota. Tetangga sebelah bilang itu warisan bersama. Sekarang dua-duanya ngumpulin orang bersenjata di perbatasan. Katanya kalau yang satu enggak mundur, yang lain bakal pakai benda lama itu buat..." Suaranya dia pelanin. "Ngehapus satu kampung sekalian. Biar kapok."
+
+Sendok gue berhenti di tengah jalan.
+
+Di balik tudung, Echo ngomong pelan banget. "LEAX."
 
 "Gue dengar."
 
-"Lu dengar kata-katanya. Gue dengar... urutannya." Echo melayang keluar sedikit, bilahnya menangkap cahaya warung. "Nemu peninggalan. Ngaku milik. Ngumpulin orang. Ngancam pakai yang paling gede dulu biar yang lain takut. Itu pola yang familiar, LEAX. Gue nggak suka seberapa familiarnya."
+"Lu dengar kata-katanya. Gue dengar urutannya." Dia melayang keluar dikit, bilahnya kena cahaya warung. "Nemu peninggalan. Ngaku milik. Ngumpulin orang. Ngancam pakai yang paling gede dulu biar yang lain takut. Pola itu familiar, LEAX. Gue enggak suka seberapa familiarnya."
 
-LEAX meletakkan sendoknya. Sup itu tidak lagi terasa penting.
+Gue taruh sendok. Supnya sudah enggak penting.
 
-Ia sudah lama tidak ikut campur. Itu keputusannya sendiri, dulu, di gerbang pemukiman pertama: pergi supaya manusia bisa tinggal, mengajari bukan mengerjakan, menolak jadi jawaban untuk semua pertanyaan. Ia menonton dari jauh sesekali, seperti orang memeriksa apakah rumah yang ia tinggalkan masih berdiri. Ia tidak masuk. Ia tidak mengatur. Kota-kota tumbuh, berdebat, salah, memperbaiki diri, tanpa dirinya. Itu memang tujuannya.
+Pedagang itu masih ngobrol, ganti topik lagi ke garam. Kayak kabar tadi cuma selingan. Mungkin buat mereka memang selingan. Kota seberang bukit itu jauh, katanya.
 
-Tapi ada bedanya antara membiarkan manusia berdiri sendiri dan membiarkan mereka saling menghapus dengan peninggalan yang tidak mereka pahami.
+Buat gue enggak sejauh itu.
 
-"Kalau gue datang sebagai apa?" tanyanya pelan, lebih ke dirinya sendiri. "Mereka nggak kenal gue. Sebagian cuma dengar legenda sabit berisik. Kalau gue muncul tiba-tiba dan bilang 'berhenti', mereka berhenti karena takut sama gue. Besoknya mereka cari cara biar nggak perlu takut lagi. Atau mereka malah minta gue jadi raja biar aman. Atau dewa. Gue sudah nolak dua-duanya, Echo. Gue nggak balik buat ngambil takhta yang dulu gue tinggalin."
+"Kalau gue datang sebagai apa?" kata gue pelan. Lebih ke diri sendiri sih. "Mereka enggak kenal gue. Sebagian cuma dengar legenda sabit berisik."
 
-"Gue tahu," kata Echo. "Makanya gue belum bilang 'gas'. Gue bilang polanya familiar. Itu beda."
+"Berisik itu bagian penting legendanya," kata Echo.
 
-LEAX menatap jalan di luar warung. Debu, gerobak, anak kecil mengejar ayam yang jelas lebih cepat darinya. Dunia yang biasa saja. Dunia yang dulu mereka perjuangkan supaya bisa biasa saja.
+"Diam dulu. Kalau gue muncul tiba-tiba terus bilang berhenti, mereka berhenti karena takut sama gue. Besoknya mereka cari cara biar enggak perlu takut lagi. Atau malah minta gue jadi raja biar aman. Atau dewa. Gue sudah nolak dua-duanya, Echo."
 
-Ia teringat Rina, seperti selalu: bukan wajahnya dulu, melainkan suaranya yang prosedural. *Ingatkan dia semua mulai dari nol.* Bukan janji untuk kembali jadi penguasa. Janji untuk mengingatkan. Itu yang ia tinggalkan di gerbang, dan itu yang masih ia pegang, bahkan waktu orang yang mengucapkannya sudah lama tidak ada untuk menagihnya.
+"Gue tahu. Makanya gue belum bilang gas. Gue bilang polanya familiar. Itu beda."
 
-"Janji gue ke Rina bukan 'gue bakal nyelametin kalian tiap kalian ribut'," kata LEAX. "Janji gue: ngingetin. Semua mulai dari nol. Nggak ada yang bisa membeli dunia. Termasuk kota yang nemu ruangan besi duluan. Termasuk gue."
+Di luar warung ada gerobak lewat, debu naik dikit. Anak kecil ngejar ayam, ayamnya jelas lebih cepat. Gue lihatin mereka sampai belok di ujung jalan.
 
-"Jadi kita ke sana," kata Echo. Bukan pertanyaan.
+Gue ingat Rina. Biasanya bukan mukanya dulu yang gue ingat, tapi suaranya. Prosedural banget. Ingatkan dia semua mulai dari nol.
 
-"Kita ke sana. Tapi caranya bener." LEAX berdiri, meninggalkan uang di meja, lebih dari harga sup. "Kita dengar dulu dua-duanya. Kita cek bendanya apa, bahayanya apa, siapa yang ngancam siapa. Verifikasi sebelum bertindak — ada yang ngajarin gue itu, dulu, pakai cara yang sangat menyebalkan."
+Itu janji gue dulu di gerbang. Bukan janji bakal balik jadi penguasa. Janji buat ngingetin. Orang yang ngucapinnya sudah lama enggak ada buat nagih, tapi janjinya masih gue pegang. Entah kenapa.
+
+"Janji gue ke Rina bukan gue bakal nyelametin kalian tiap kalian ribut," kata gue. "Janji gue ngingetin. Semua mulai dari nol. Enggak ada yang bisa beli dunia. Termasuk kota yang nemu ruangan besi duluan. Termasuk gue."
+
+"Jadi kita ke sana," kata Echo. Bukan nanya.
+
+"Kita ke sana. Tapi caranya yang benar." Gue berdiri, taruh uang di meja, lebih dari harga sup. Pemilik warungnya lagi di belakang, jadi gue enggak pamit. "Dengar dulu dua-duanya. Cek bendanya apa, bahayanya apa, siapa ngancam siapa. Verifikasi sebelum bertindak. Ada yang ngajarin gue itu dulu, pakai cara nyebalkan banget."
 
 "Guru privat yang tampan."
 
-"Sabit yang nggak punya tangan."
+"Sabit yang enggak punya tangan."
 
 "Detail kecil."
 
-Mereka keluar ke jalan sore. LEAX tidak terbang. Ia tidak membayangkan jalan pintas, tidak membuka apa pun, tidak menunjukkan apa pun. Ia berjalan seperti pengembara biasa yang hoodie-nya terlalu tebal untuk cuaca, dan Echo melayang di bahunya sambil mengomentari sepatunya, seperti dulu, seperti selalu.
+Kami keluar ke jalan sore. Gue enggak terbang. Enggak bayangin jalan pintas, enggak buka apa-apa, enggak nunjukin apa-apa. Jalan aja kayak pengembara biasa yang hoodie-nya ketebalan buat cuaca segini. Echo melayang di bahu gue, komentar soal sepatu gue. Kayak dulu.
 
-"Lu sadar ini bisa jadi awal mereka nggak mau lepasin lu lagi, kan?" kata Echo di tengah jalan.
+"Lu sadar ini bisa jadi awal mereka enggak mau lepasin lu lagi, kan?" kata dia di tengah jalan.
 
 "Sadar."
 
-"Dan lu tetap jalan."
+"Terus lu tetap jalan."
 
-"Gue tetap jalan. Tapi gue nggak akan tinggal jadi takhta. Gue datang buat ngingetin, bantu mereka berhenti sebelum ada yang dihapus, terus gue pergi lagi. Kalau mereka butuh raja, mereka pilih sendiri. Kalau mereka butuh dewa, mereka salah alamat."
+"Gue tetap jalan. Tapi gue enggak tinggal jadi takhta. Gue datang buat ngingetin, bantu mereka berhenti sebelum ada yang dihapus, terus pergi lagi. Kalau mereka butuh raja, pilih sendiri. Kalau butuh dewa, salah alamat."
 
-Echo diam sebentar. Lalu, pelan, "Remnya tetap gue pegang."
+Echo diam sebentar. Terus pelan, "Remnya tetap gue pegang."
 
-"Gue tahu," kata LEAX. "Itu sebabnya gue berani balik."
+"Gue tahu. Itu sebabnya gue berani balik."
 
-Di kejauhan, bukit yang disebut pedagang itu mulai terlihat. Di baliknya, dua kota sedang bersiap melakukan kesalahan yang sangat manusiawi dengan benda yang bukan untuk itu.
+Bukit yang disebut pedagang tadi mulai kelihatan di kejauhan. Di baliknya, dua kota lagi siap-siap bikin kesalahan yang manusiawi banget pakai benda yang bukan buat itu.
 
-LEAX menarik tudungnya lebih rapat dan terus berjalan.
+Tudung gue gue tarik lebih rapat. Gue jalan terus.
 
-Bukan sebagai raja. Bukan sebagai dewa.
-
-Sebagai orang yang menepati janji.
+Supnya tadi keasinan, omong-omong. Gue masih kepikiran.
 
 **Bersambung.**

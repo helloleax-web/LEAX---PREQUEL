@@ -1,134 +1,150 @@
 # Chapter 56 — Normal Was a Limited-Time Event
 
-Tiga hari setelah pengakuan itu, LEAX mengumumkan Minggu Normal.
+Gue pernah ngumumin mau hidup normal sambil berdiri di atas sofa.
 
-Pengumumannya dilakukan pukul dua pagi. Ia berdiri di atas sofa sambil menunjuk kalender dinding dengan sendok, seperti seorang jenderal yang sedang menjelaskan rencana perang kepada pasukan yang tidak ada.
+Jam dua pagi. Pakai sendok buat nunjuk kalender.
 
-"Mulai hari ini," katanya, "gue hidup normal. Main game. Upload konten. Belanja kebutuhan. Tidur dengan jadwal manusia yang... oke, manusia nokturnal. Nggak ada arsip. Nggak ada koridor. Nggak ada pintu yang menatap balik."
+Iya. Gue juga enggak tahu kenapa harus pakai sendok.
 
-Echo melayang di dekat lampu. Biasanya, pada momen seperti ini, sabit itu akan mengomentari setidaknya tiga hal: sendoknya, sofanya, dan fakta bahwa LEAX baru saja bangun sehingga Minggu Normal secara teknis sudah dimulai dengan kegagalan jadwal.
+Itu tiga hari sesudah pengakuan Echo. Yang itu. Gue enggak mau ngulang ceritanya di sini, pokoknya sesudah itu kepala gue penuh terus dan gue capek.
 
-Kali ini Echo hanya berkata, "Oke."
+Jadi gue bilang, mulai hari ini Minggu Normal.
 
-LEAX menurunkan sendoknya. "Oke?"
+"Main game," kata gue. "Upload konten. Belanja. Tidur... ya jadwal gue lah. Enggak ada arsip. Enggak ada koridor. Enggak ada— pokoknya enggak ada yang aneh-aneh dulu."
+
+Echo melayang dekat lampu.
+
+Biasanya dia langsung komentar. Sendoknya lah, sofanya lah, gue baru bangun lah.
+
+Kali ini dia cuma bilang, "Oke."
+
+Gue turunin sendok. "Oke?"
 
 "Oke."
 
-"Nggak ada komentar? Nggak ada 'lu bahkan nggak bisa normal seminggu'?"
+"Enggak ada 'lu normal seminggu aja enggak bisa' gitu?"
 
 "Lu bisa coba."
 
-Itu seharusnya terdengar mendukung. Entah kenapa, malah terdengar seperti seseorang yang sedang menghemat kata-kata untuk sesuatu yang lebih penting.
+Gue lihat dia sebentar. Dia lihat kalender. Tangannya yang transparan itu lagi megang HP gue, scroll-scroll, tapi scrollnya pelan banget. Enggak tahu dia baca apa.
 
-Rina, yang datang membawa laptop dan tiga map, langsung membuka spreadsheet baru.
+"Ya udah," kata gue.
+
+Rina datang bawa laptop sama tiga map. Dia langsung buka spreadsheet baru, gue bahkan belum duduk.
 
 "Kalau begitu kita definisikan normal," katanya. "Parameternya apa?"
 
-"Rina. Normal itu bukan eksperimen."
+"Rina. Normal bukan eksperimen."
 
-"Semua hal yang tidak didefinisikan akan berubah jadi eksperimen yang buruk. Berapa jam game per hari? Konten apa? Ambang batas kapan Minggu Normal dianggap gagal?"
+"Berapa jam main game? Kontennya apa? Kapan Minggu Normal dianggap gagal?"
 
 "Kalau ada dungeon di dapur."
 
-"Dicatat. Kegagalan parsial atau total?"
+Dia ngetik. "Kegagalan parsial atau total?"
 
-"Total. Kalau dungeon-nya cuma di balkon, parsial."
+"Total. Kalau di balkon doang parsial."
 
-Echo tidak tertawa.
+Echo enggak ketawa. Dia biasanya ketawa di bagian kayak gitu. Atau minimal nyeletuk.
 
-LEAX pura-pura tidak memperhatikan. Echo menyimpan rahasia, baiklah. Kepercayaan bukan berarti semua pintu harus dibuka sekaligus — apalagi mengingat riwayat mereka dengan pintu.
+Gue pura-pura enggak sadar. Gue duduk, buka game balapan.
 
-Jadi ia main game.
+Game itu biasanya Echo yang paling berisik. Dia nyuruh gue belok sesudah belokannya lewat. Kalau gue nabrak dinding, dia bilang lawannya curang.
 
-Game-nya game balap, yang menurut Echo adalah "simulator nabrak dengan musik". Biasanya Echo menjadi komentator yang sangat tidak membantu: menyuruh LEAX belok kiri tepat setelah belokan kiri lewat, dan menuduh lawan memakai cheat setiap kali LEAX menabrak dinding.
+Malam itu tiga balapan dia diam aja.
 
-Malam itu Echo diam selama tiga balapan penuh.
-
-Di balapan keempat, LEAX sengaja menabrakkan mobilnya ke papan iklan, berhenti, dan menatap sabitnya.
+Balapan keempat gue sengaja nabrakin mobil ke papan iklan. Berhenti di situ. Gue nengok ke dia.
 
 "Lu sakit?"
 
 "Gue sabit."
 
-"Sabit bisa sakit?"
+"Sabit bisa sakit enggak sih?"
 
-"Secara emosional, gue lagi dirawat inap karena lihat cara lu nyetir."
+"Emosional sih iya, lihat cara lu nyetir."
 
-"Nah," kata LEAX, lega sekaligus kesal. "Itu baru lu."
+"Nah. Itu baru lu."
 
-Echo berputar pelan. "Fokus. Lu posisi sebelas."
+"Fokus. Lu nomor sebelas."
 
 "Dari dua belas."
 
-"Strategi menyembunyikan kekuatan."
+"Strategi."
 
-LEAX tertawa dan melanjutkan balapan. Untuk sesaat, apartemen itu kembali seperti apartemen biasa: suara game, kipas angin, vampir berusia dua puluh empat tahun yang mengumpat ke televisi, dan sabit hidup yang menganggap dirinya komentator profesional.
+Gue ketawa, lanjut balapan. Suara game, kipas angin bunyi, gue ngumpat ke TV. Apartemen gue kedengaran biasa lagi, sebentar.
 
-Tetapi di tengah balapan kelima, Echo berhenti di tengah kalimat.
+Echo buka ruang kecil di sebelah bilahnya. "Camilan."
 
-"—dan LEAX masuk tikungan dengan—"
+Gue masukin sebungkus ke ruang itu. Hilang. Itu mulutnya, jangan tanya gue gimana cara kerjanya, gue juga enggak paham sampai sekarang.
 
-Sunyi.
+Balapan kelima, Echo lagi ngomong.
 
-LEAX menoleh. Echo menghadap jendela, bilahnya diam total, seperti sedang mendengarkan sesuatu yang sangat jauh.
+"—terus lu masuk tikungan, terus—"
+
+Berhenti.
+
+Gue nengok. Dia madep jendela. Bilahnya diam total.
 
 "Echo?"
 
-"...Nggak ada apa-apa."
+"...Enggak ada apa-apa."
 
-"Lu berhenti ngomong di tengah—"
+"Lu berhenti di tengah—"
 
 "Gue lagi mikir komentar yang lebih bagus."
 
-Itu bohong yang buruk, dan mereka berdua tahu. LEAX tidak mendesak. Ia memenangkan balapan itu — posisi sembilan, kemajuan besar — dan tidak ada yang merayakannya dengan benar.
+Gue enggak nanya lagi. Gue selesaiin balapan, nomor sembilan. Naik dua. Enggak ada yang ngerayain beneran.
 
-Konten Minggu Normal berjalan lebih baik, setidaknya di permukaan.
+Besoknya gue rekam video DUNGEON FILES yang ringan-ringan aja. Soal standar bukti kami. CONFIRMED, OBSERVED, THEORY, UNVERIFIED. Contohnya gue pakai rekaman lama yang aman. Suara aneh yang ternyata apa, bayangan yang ternyata kabel, laporan orang yang belum jelas.
 
-LEAX merekam video DUNGEON FILES yang ringan: penjelasan standar bukti mereka. CONFIRMED, OBSERVED, THEORY, UNVERIFIED. Ia menjelaskan dengan contoh aman — suara aneh di rekaman lama, bayangan yang ternyata kabel, laporan warga yang belum terverifikasi. Rina memeriksa naskahnya dua kali dan menghapus tiga lelucon yang menurutnya "mengundang penonton untuk mencoba sendiri".
+Rina periksa naskahnya dua kali. Tiga lelucon dia hapus karena katanya ngundang orang nyoba sendiri.
 
-"Yang ini juga hapus," kata Rina, menunjuk baris terakhir.
+"Yang ini juga," katanya, nunjuk baris terakhir.
 
-"'Jangan berdiri di tempat yang tidak tercatat'?" LEAX membaca. "Itu saran keselamatan."
+Gue baca. "'Jangan berdiri di tempat yang tidak tercatat'? Itu kan saran keselamatan."
 
-"Itu terdengar seperti tantangan."
+"Kedengarannya seperti tantangan."
 
-Echo, dari atas lemari, berkata pelan, "Hapus aja."
+Dari atas lemari Echo bilang pelan, "Hapus aja."
 
-LEAX menatapnya. Echo jarang setuju dengan Rina secepat itu. Biasanya ada negosiasi, protes, dan setidaknya satu tuduhan bahwa Rina membunuh komedi.
+Gue nengok ke dia. Biasanya dia protes dulu kalau Rina hapus lelucon. Ada negosiasi, ada tuduhan Rina membunuh komedi, gitu-gitu.
 
-"Oke," kata LEAX. "Dihapus."
+"Oke," kata gue. "Dihapus."
 
-Video itu tayang malam harinya. Komentar datang seperti biasa: pertanyaan, teori liar, orang yang mengaku melihat Threshold di belakang rumahnya, dan satu akun yang selalu menulis "bang sabitnya mana" di setiap video.
+Video tayang malamnya. Komentar masuk kayak biasa. Ada yang nanya, ada yang teori sendiri, ada yang ngaku lihat Threshold di belakang rumahnya.
 
-LEAX membaca komentar itu keras-keras. "Bang sabitnya mana."
+Ada juga akun yang tiap video selalu nulis nanya sabitnya mana.
 
-"Di sini," kata Echo. "Bilang ke dia gue lagi cuti."
+Gue baca keras-keras. "Bang, sabitnya mana."
 
-"Lu nggak pernah cuti."
+"Di sini," kata Echo. "Bilang lagi cuti."
 
-"Makanya gue capek."
+"Lu enggak pernah cuti."
 
-Itu lelucon. Kedengarannya seperti lelucon. LEAX mengetik balasan — *sabitnya lagi cuti, doakan* — lalu menghapusnya sebelum terkirim. Entah kenapa, ia tidak ingin menjadikan itu bahan bercanda malam ini.
+"Makanya capek."
 
-Belanja kebutuhan adalah ujian berikutnya.
+Gue ketik balasannya. Terus gue hapus lagi sebelum kekirim. Enggak tahu kenapa. Malam itu gue lagi enggak pengen bercandain itu.
 
-Pukul sebelas malam, LEAX pergi ke minimarket dua blok dari apartemen, hoodie terpasang, daftar belanja di ponsel: kopi, mi instan, baterai, dan sabun cuci untuk hoodie Selasa. Echo melayang di bahunya seperti biasa, setengah tersembunyi di balik tudung — trik lama mereka yang bekerja karena orang-orang di kota itu sudah terlalu lelah untuk mempertanyakan aksesori melayang.
+Hari ketiga, jam sebelas malam, gue belanja ke minimarket dua blok dari apartemen. Hoodie gue pakai, daftar belanja di HP. Kopi, mi instan, baterai, sabun cuci buat hoodie Selasa.
 
-"Lu bawa daftar," kata Echo. "Rina pasti bangga."
+Echo melayang di bahu gue, setengah ketutup tudung. Orang sini sudah capek kayaknya, enggak ada yang nanya-nanya soal aksesori melayang.
 
-"Rina yang bikin daftarnya. Gue cuma disuruh jangan improvisasi."
+"Lu bawa daftar," kata Echo.
 
-"Terakhir lu improvisasi, lu pulang bawa lilin aroma terapi dan nggak bawa kopi."
+"Rina yang bikin. Gue disuruh jangan improvisasi."
+
+"Terakhir lu improvisasi pulang bawa lilin, kopinya enggak ada."
 
 "Itu pengembangan karakter."
 
-Mereka hampir sampai ketika Echo berhenti.
+Kami hampir sampai. Terus Echo berhenti.
 
-Bukan berhenti melayang — berhenti seperti benda yang menabrak dinding tak terlihat. Bilahnya bergetar sekali, sangat kecil.
+Bukan berhenti melayang biasa. Dia berhenti mendadak, bilahnya getar sekali, kecil.
 
 "Jangan lewat gang itu," katanya.
 
-LEAX menatap gang di sebelah minimarket. Gang biasa: tempat sampah, motor parkir, lampu neon yang berkedip. "Kenapa?"
+Gue lihat gang sebelah minimarket. Tempat sampah, motor parkir, lampu neon kedip-kedip. Gang biasa.
+
+"Kenapa?"
 
 "Lewat depan aja."
 
@@ -136,98 +152,102 @@ LEAX menatap gang di sebelah minimarket. Gang biasa: tempat sampah, motor parkir
 
 "Lewat depan, LEAX."
 
-Nada itu bukan nada bercanda. LEAX berjalan lewat depan, masuk minimarket, membeli kopi, mi, baterai, dan sabun. Kasir menguap. Musik minimarket berputar. Semuanya normal dengan cara yang sangat meyakinkan.
+Nadanya bukan bercanda. Gue jalan lewat depan. Masuk minimarket, ambil kopi, mi, baterai, sabun. Kasirnya nguap. Musik minimarket bunyi terus.
 
-Sampai alarm kota berbunyi di ponselnya.
+Terus HP gue bunyi.
 
-Peringatan Threshold. Lokasi: gang di sebelah minimarket. Jarak dari posisi LEAX: empat puluh meter.
+Alarm Threshold. Lokasinya gang sebelah minimarket. Jaraknya empat puluh meter dari gue.
 
-LEAX menatap layar, lalu menatap Echo.
+Gue lihat layar, terus lihat Echo.
 
 "Lu tahu."
 
 "Gue... ngerasain sesuatu."
 
-"Sebelum alarm."
+"Sebelum alarm bunyi."
 
 "Jangan mulai."
 
-"Gue nggak mulai. Gue mencatat. Rina ngajarin gue mencatat."
+"Gue enggak mulai. Gue nyatat. Rina ngajarin nyatat."
 
-Di luar, orang-orang menjauh dari gang itu — kota itu sudah belajar. Cahaya dari gang berubah seperti udara yang lupa cara menjadi udara. Sebuah Threshold terbuka, sebesar mulut gang, dan masih melebar.
+Di luar orang-orang sudah menjauh dari gang. Di kota ini orang sudah belajar, ternyata. Cahaya di gang itu berubah, susah dijelasin, pokoknya salah lihatnya. Threshold kebuka selebar mulut gang, terus masih melebar.
 
-LEAX sudah bergerak sebelum berpikir: menarik seorang bapak tua yang masih memegang kantong belanja, berteriak menyuruh dua remaja menjauh, menelepon Rina dengan satu tangan.
+Gue gerak duluan sebelum mikir. Bapak tua yang masih megang kantong belanja gue tarik menjauh. Dua remaja gue teriakin suruh mundur. HP gue tempel di telinga, nelepon Rina pakai satu tangan.
 
-"Threshold," katanya. "Gang sebelah minimarket. Lebih besar dari yang terakhir."
+"Threshold," kata gue. "Gang sebelah minimarket. Lebih gede dari yang terakhir."
 
 "Jangan masuk," kata Rina. "Dokumentasikan dari jarak aman. Tim respons sudah—"
 
-"Gue tahu. Gue nggak masuk. Gue cuma—"
+"Gue tahu, gue enggak masuk. Gue cuma—"
 
-Sesuatu jatuh dari atas: papan nama minimarket yang terlepas, meluncur ke arah trotoar tempat orang-orang berkumpul. LEAX mengangkat tangan dan membayangkan — bukan membayangkan dengan santai, melainkan dengan seluruh kepanikan seorang awakened yang kekuatannya adalah IMAGINATION — sebuah penghalang. Sesuatu yang menahan. Sesuatu yang cukup kuat.
+Di atas ada bunyi. Papan nama minimarket lepas, meluncur turun ke trotoar tempat orang-orang ngumpul.
 
-Penghalang itu muncul.
+Gue angkat tangan. Gue bayangin penghalang. Sesuatu yang nahan. Yang kuat, pokoknya kuat, jangan sampai lewat.
 
-Bukan tipis. Bukan rapuh seperti biasanya. Penghalang itu muncul utuh, besar, dan bertahan cukup lama sampai papan nama itu menghantamnya dan jatuh ke tanah kosong. Orang-orang berteriak. Seseorang merekam. LEAX menatap tangannya sendiri.
+Penghalangnya muncul.
 
-Tanda di telapak tangannya berdenyut sekali.
+Gede. Utuh. Papan namanya nabrak penghalang itu, terus jatuh ke tanah kosong. Orang-orang teriak. Ada yang ngerekam pakai HP.
 
-"Lu dulu nggak bisa segitu," kata Echo pelan.
+Gue lihat tangan gue sendiri. Tanda di telapak tangan gue berdenyut sekali.
 
-LEAX menoleh. "Dulu kapan?"
+"Lu dulu enggak bisa segitu," kata Echo pelan.
 
-Echo diam.
+Gue nengok. "Dulu kapan?"
+
+Dia diam.
 
 "Echo. Dulu kapan?"
 
-"...Kemarin. Maksud gue kemarin. Minggu lalu. Kapan pun terakhir lu coba."
+"...Kemarin. Maksud gue kemarin. Minggu lalu. Terakhir lu coba, kapan pun itu."
 
-"Minggu lalu gue nggak coba bikin penghalang segede itu."
+"Minggu lalu gue enggak coba bikin penghalang segede itu."
 
-"Makanya gue bilang lu nggak bisa."
+"Makanya gue bilang lu enggak bisa."
 
-Itu jawaban yang masuk akal. Itu juga jawaban yang terlalu cepat.
+Gue enggak jawab. Di gang, Threshold-nya masih kebuka. Tim respons datang, Rina datang bawa map sama senter, mukanya muka orang yang tabelnya baru aja gagal.
 
-Threshold di gang itu menutup dua puluh menit kemudian, setelah tim respons tiba dan Rina datang dengan map, senter, dan ekspresi orang yang Minggu Normal-nya baru saja dinyatakan gagal total. Tidak ada korban. Dua motor rusak, satu papan nama hancur, dan satu video amatir beredar di internet dengan judul VAMPIR MINIMARKET?!?! yang membuat LEAX ingin pensiun dari kehidupan publik.
+Dua puluh menit kemudian Threshold itu nutup sendiri. Enggak ada korban. Dua motor rusak. Papan nama hancur. Video gue di trotoar itu sudah beredar di internet, judulnya pakai huruf gede semua dan tanda seru banyak banget. Gue enggak mau baca komentarnya.
 
-Di apartemen, Rina membuka tabelnya. Kali ini bukan tabel Minggu Normal.
+Balik ke apartemen, Rina buka tabel lain. Bukan tabel Minggu Normal.
 
-"Aku sudah mengumpulkan laporan Threshold tiga bulan terakhir," katanya. "Frekuensi dan ukuran perkiraan. Lihat."
+"Aku kumpulkan laporan Threshold tiga bulan terakhir," katanya. "Frekuensi sama perkiraan ukurannya. Lihat."
 
-Grafiknya sederhana. Batang-batangnya naik. Bukan naik dramatis seperti di film — naik seperti tangga yang sabar. Lebih sering. Lebih besar. Jeda antar kejadian makin pendek.
+Grafiknya sederhana. Batang-batangnya naik terus. Enggak naik mendadak, naiknya pelan-pelan tapi enggak pernah turun. Makin sering muncul. Makin gede. Jeda antar kejadian makin pendek.
 
-"Ini OBSERVED," kata Rina. "Data laporan resmi dan dokumentasi kita. Bukan teori. Polanya nyata, penyebabnya belum diketahui."
+"Ini OBSERVED," kata Rina. "Dari laporan resmi dan dokumentasi kita. Polanya ada. Penyebabnya belum diketahui."
 
-LEAX menatap grafik itu lama. "Jadi Minggu Normal gue kalah sama statistik."
+Gue lihat grafik itu lama. "Jadi Minggu Normal gue kalah sama statistik."
 
 "Statistik tidak peduli perasaanmu."
 
-"Echo," kata LEAX. "Lu lihat ini?"
+"Echo," kata gue. "Lu lihat ini?"
 
-Echo melayang di dekat kalender dinding, menghadap tanggal-tanggal yang belum terjadi. Ia tidak menjawab selama beberapa detik yang terasa sangat panjang.
+Echo melayang dekat kalender dinding. Dia madep tanggal-tanggal yang belum lewat. Beberapa detik dia enggak jawab.
 
 "Lihat," katanya akhirnya.
 
-"Dan?"
+"Terus?"
 
-"Dan lu tetap harus cuci hoodie Selasa."
+"Terus lu tetap harus cuci hoodie Selasa."
 
-LEAX tertawa, karena itu yang dilakukan orang ketika alternatifnya adalah bertanya hal yang jawabannya mungkin tidak ingin ia dengar.
+Gue ketawa. Ketawanya enggak enak, tapi ya ketawa aja.
 
-Malam itu, setelah Rina pulang, LEAX mencuci hoodie-nya. Benar-benar mencucinya. Echo mengawasi dari atas mesin cuci seperti mandor.
+Malam itu sesudah Rina pulang, gue beneran nyuci hoodie. Echo ngawasin dari atas mesin cuci.
 
-"Bangga nggak?" tanya LEAX.
+"Bangga enggak?" kata gue.
 
 "Bangga."
 
 "Tapi lu masih diam."
 
-"Gue lagi menikmati suara mesin cuci."
+"Gue lagi dengerin mesin cuci."
 
-LEAX duduk di lantai dapur, bersandar ke lemari, dan memandang sabitnya. Echo memandang ke arah jendela, ke kota, ke sesuatu yang belum ada di sana.
+Gue duduk di lantai dapur, sandaran ke lemari. Echo lihat ke jendela. Ke kota. Ke sesuatu yang belum ada di sana, atau gue aja yang enggak lihat.
 
-Minggu Normal resmi berakhir di hari ketiga.
+Minggu Normal selesai di hari ketiga.
 
-Yang membuat LEAX gelisah bukan kegagalannya. Yang membuatnya gelisah adalah perasaan bahwa Echo sudah tahu minggu itu akan berakhir — dan sedang menunggu sesuatu yang lebih besar daripada sekadar Threshold di gang minimarket.
+Gue enggak terlalu mikirin gagalnya sih. Yang kepikiran terus itu Echo. Kayaknya dia sudah tahu minggu itu bakal selesai cepat.
 
-**Bersambung.**
+Dan kayaknya dia lagi nunggu sesuatu yang lain.
+
+Bersambung.

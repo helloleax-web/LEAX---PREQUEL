@@ -1,167 +1,201 @@
 # Chapter 72 — The Name He Left Behind
 
-Pemukiman pertama itu tidak terlihat seperti awal sebuah peradaban. Ia terlihat seperti orang-orang kelelahan yang akhirnya berhenti berjalan.
+Gue pergi pagi-pagi. Itu saja sudah aneh.
 
-Ada atap-atap rendah, sumur di tengah — Rina bersikeras sumur jadi pusat sebelum rumah siapa pun boleh lebih bagus dari rumah orang lain — kebun kecil bertanaman aneh, papan inventaris di dekat dapur bersama, dan jalan tanah yang setiap hujan berubah jadi bubur cokelat.
+Biasanya jam segitu gue baru tidur. Atau baru mau tidur, terus kepikiran sesuatu, terus enggak jadi. Pagi itu gue sudah berdiri di depan pondok pakai tas. Matahari belum tinggi-tinggi amat, tapi sudah cukup bikin gue pengen balik masuk.
 
-Tapi ada langit. Setelah sekian lama hidup dengan jadwal generator, langit yang berubah warna sendiri masih terasa seperti kemewahan.
+Tas gue ringan. Isinya air satu botol, makanan kering, tali, pisau kecil. Sama hoodie cadangan.
 
-Pagi itu LEAX keluar dari pondok kecilnya dengan tas yang terlalu ringan untuk seseorang yang katanya mau pergi jauh.
+Echo muterin gue. Tiga kali. Dia kalau lagi kepo memang gitu.
 
-Echo melayang mengelilinginya tiga kali. "Segitu doang? Lu mau pindah dunia atau mau beli gorengan? Lu bahkan nggak bawa baju ganti."
+"Segitu doang?"
 
-"Gue bawa hoodie cadangan."
+"Iya."
 
-"Itu hoodie yang sama persis."
+"Lu mau pergi jauh apa mau— bentar, baju ganti mana?"
 
-"Berarti gue konsisten."
+"Itu hoodie cadangan."
 
-"Berarti lu nggak punya selera."
+"Yang hitam itu?"
 
-Hoodie hitam LEAX sudah ditambal di bahu dan di siku. Anak-anak menggambarnya di tanah dengan tongkat: sosok kecil bertudung, di sampingnya sabit melayang yang digambar jauh lebih besar dari aslinya, karena menurut anak-anak Echo memang sebesar itu kalau sedang berisik.
+"Iya."
 
-Rina sudah menunggu di dekat sumur dengan mapnya. Tentu saja Rina sudah menunggu. Rina mungkin lahir dengan map, atau map itu yang memilih Rina.
+"Yang sama persis sama yang lu pakai?"
 
-"Keberangkatan dicatat hari ini," kata Rina. "Persediaan yang kamu bawa: air satu botol, makanan kering secukupnya, tali, pisau kecil, hoodie cadangan yang—" ia berhenti, menatap tas LEAX, "—secara teknis memang cadangan."
+Gue lihat hoodie gue sendiri. Ada tambalan di bahu. Di siku juga. "Beda. Yang ini ada tambalannya."
 
-"Lihat? Rina aja setuju."
+"Oh iya beda banget."
+
+"Diam lu."
+
+Di tanah dekat pondok ada gambar anak-anak kemarin. Pakai tongkat, digores-gores. Orang kecil pakai tudung, di sebelahnya sabit gede banget. Lebih gede dari orangnya. Echo senang banget lihat itu, dia sampai minta jangan diinjak.
+
+Pemukimannya masih kecil waktu itu. Atapnya rendah-rendah. Di tengah ada sumur, Rina yang maksa sumur jadi pusat sebelum ada yang bikin rumah lebih bagus dari rumah orang lain. Kebun kecil di sebelah dapur bersama, tanamannya bentuknya aneh-aneh, sebagian gue juga enggak tahu itu apa. Jalan tanahnya kalau hujan jadi bubur. Kemarin hujan. Sepatu gue sudah kotor duluan padahal belum jalan ke mana-mana.
+
+Langitnya sih enak dilihat. Dulu kami lama di bawah tanah, jadwalnya ikut generator nyala-mati. Sekarang langit berubah warna sendiri. Gue masih suka berhenti cuma buat lihat itu. Enggak lama-lama, nanti dikira lagi mikir sesuatu yang penting.
+
+Rina sudah nunggu di dekat sumur. Pakai map.
+
+Ya iyalah pakai map.
+
+"Keberangkatan dicatat hari ini," kata dia. "Persediaan: air satu botol, makanan kering secukupnya, tali, pisau kecil, hoodie cadangan yang—" dia berhenti, lihat tas gue, "—secara teknis memang cadangan."
+
+"Nah. Rina setuju."
 
 "Saya tidak setuju. Saya mencatat."
 
-Echo tertawa dengan bunyi logam yang bergetar. "Kena lu."
+Echo ketawa. Bunyinya kayak logam digoyang. "Kena."
 
-Orang-orang mulai berkumpul untuk sarapan bersama. Tidak ada pengumuman perpisahan; LEAX sudah meminta itu semalam: "Jangan bikin acara. Nanti ada yang nangis, terus gue panik, terus kata-kata terakhir gue yang diingat semua orang jadi kalimat bodoh. Mending sarapan aja."
+Orang-orang mulai kumpul buat sarapan. Memang gue yang minta semalam jangan bikin acara perpisahan. Nanti ada yang nangis, gue panik, terus omongan terakhir gue jadi kalimat aneh yang diingat semua orang. Mending sarapan biasa saja.
 
-Jadi mereka sarapan: bubur, sayur kebun yang bentuknya aneh tapi rasanya lumayan, dan anak-anak yang menukar jatah dengan negosiasi seserius perbatasan negara.
+Buburnya masih panas. Sayur kebunnya... bentuknya enggak meyakinkan, rasanya lumayan. Anak-anak tukar-tukaran jatah, ribut kecil soal siapa dapat lebih banyak. Gue makan pelan-pelan. Sebenarnya gue enggak lapar-lapar amat. Cuma kalau gue langsung pergi habis sarapan, ya... gitu deh.
 
-Di tengah sarapan, kakek yang dulu tetap memakai kemeja rapi di bawah tanah bilang, "Kamu yakin mau pergi, Nak?"
+Kakek yang dulu di bawah tanah tetap pakai kemeja rapi itu nanya, "Kamu yakin mau pergi, Nak?"
 
-"Yakin nggak. Perlu, iya," kata LEAX. "Kalau gue tetap di sini, semua masalah bakal dilempar ke gue. Sumur kering? Panggil LEAX. Atap bocor? LEAX bisa bayangin atap baru. Lama-lama kalian berhenti jadi orang yang membangun tempat ini dan jadi orang yang menunggu gue. Gue bukan raja. Gue bahkan nggak bisa diandalkan buat bangun pagi."
+Gue kunyah dulu. "Yakin sih enggak."
 
-"Benar," kata Echo cepat. "Dia pernah tidur melewati jadwal jaganya sendiri. Dua kali."
+Terus gue diam. Dia nunggu.
 
-"Tiga," kata Rina tanpa mengangkat kepala dari mapnya.
+"Perlu aja," kata gue. "Kalau gue tetap di sini, apa-apa dilempar ke gue. Sumur kering, panggil gue. Atap bocor, gue disuruh bayangin atap baru. Lama-lama... ya kalian jadi nunggu gue terus. Gue bukan raja. Bangun pagi aja gue enggak bisa diandalkan."
 
-"Lihat?" kata LEAX. "Gue dikelilingi pengkhianat."
+"Benar," kata Echo. "Jadwal jaga dia sendiri aja pernah kelewat. Dua kali."
 
-Orang-orang tertawa kecil dan hangat. Beberapa memang terlihat sedih; LEAX pura-pura tidak melihat, dengan cara yang semua orang tahu ia pura-pura.
+"Tiga," kata Rina. Enggak ngangkat kepala dari mapnya.
 
-Setelah sarapan, Rina membawanya ke ruang arsip.
+"Eh."
 
-Ruang arsip itu cuma pondok paling kering di pemukiman, dengan rak kayu dan kotak-kotak berlabel tulisan tangan Rina yang rapi sampai menyebalkan. Di rak paling tengah, di antara catatan benih dan daftar nama, tersimpan drive-drive berisi MMORPG Avarran dan dokumen desainnya yang dicetak dan dijilid seadanya.
+Orang-orang ketawa. Ada yang kelihatan sedih juga. Gue pura-pura enggak lihat. Mereka tahu gue pura-pura, kayaknya. Enggak ada yang bilang apa-apa soal itu.
 
-Rina membuka daftar arsip. "Salinan satu di sini. Salinan dua di kotak tahan air di bawah lantai dapur bersama. Salinan tiga dipegang keluarga yang berbeda. Dokumen desain dua cetakan, disimpan terpisah supaya satu kebakaran tidak menghapus semuanya."
+Habis sarapan Rina ngajak gue ke ruang arsip.
 
-"Gue tahu, Rin. Lu yang ngajarin gue."
+Ruang arsip itu pondok paling kering di pemukiman. Rak kayu, kotak-kotak berlabel tulisan Rina, rapi banget sampai nyebelin. Di rak tengah ada drive-drive isi game Avarran, sama dokumen desainnya yang dicetak, dijilid seadanya. Kertasnya sudah agak kuning di pinggir.
 
-"Saya memastikan. Orang yang pergi sering merasa sudah tahu."
+Rina buka daftarnya. "Salinan satu di sini. Salinan dua di kotak tahan air, bawah lantai dapur bersama. Salinan tiga dipegang keluarga berbeda. Dokumen desain dua cetakan, disimpan terpisah."
 
-LEAX menyentuh jilidan dokumen itu. Di halaman pertama, huruf besar buatannya sendiri masih terbaca:
+"Iya, gue tahu. Lu yang ngajarin gue, Rin."
 
-**FAIR-PLAY. SEMUA MULAI DARI NOL. TIDAK ADA YANG BISA MEMBELI DUNIA.**
+"Saya memastikan. Orang yang mau pergi sering merasa sudah tahu."
 
-"Dulu gue nulis ini buat game, karena gue sebel: di dunia lama yang kaya bisa beli segalanya, termasuk kesempatan. Sekarang gue ninggalin ini sebagai pengingat. Dunia ini, apa pun bentuknya nanti, jangan sampai ada yang bisa membelinya. Jangan ada yang lahir langsung jadi pemilik orang lain. Semua mulai dari nol. Yang kuat bantu yang lemah, bukan nagih bayaran karena dia kuat."
+Gue sentuh jilidannya. Halaman pertama tulisan gue sendiri, hurufnya gede-gede karena dulu gue nulisnya lagi sebel:
 
-Rina menulis di mapnya.
+**Semua mulai dari nol. Tidak ada yang bisa membeli dunia.**
+
+Dulu itu buat game. Gue sebel saja, di dunia lama yang punya uang bisa beli apa saja, termasuk kesempatan orang lain. Sekarang kalimat itu ketinggalan di sini, di rak, di antara catatan benih sama daftar nama.
+
+"Gue titip itu ya," kata gue. "Maksudnya... jangan sampai ada yang bisa beli tempat ini. Jangan ada yang lahir langsung jadi pemilik orang lain. Yang kuat bantu yang lemah. Bukan nagih bayaran karena dia kuat."
+
+Rina nulis di mapnya.
 
 "Lu nulis apa?"
 
-"Pesan keberangkatan. Supaya tidak berubah jadi legenda yang dilebih-lebihkan. Kamu vampir tidak menua yang membawa sabit bisa bicara; ceritamu akan dilebih-lebihkan apa pun yang saya tulis."
+"Pesan keberangkatan. Supaya tidak berubah jadi legenda yang dilebih-lebihkan." Dia berhenti sebentar. "Kamu tidak menua, bawa sabit bisa bicara. Ceritamu akan dilebih-lebihkan apa pun yang saya tulis."
 
-"Catat juga gue ganteng," kata Echo dari atas rak arsip.
+"Catat juga gue ganteng," kata Echo dari atas rak. Entah kapan dia naik ke situ.
 
 "Sabit tidak punya wajah."
 
-"Catat aura gue ganteng."
+"Aura gue. Catat aura gue ganteng."
 
-Rina menulis tanpa ekspresi. "Dicatat: Echo meminta dicatat ganteng. Permintaan ditolak secara prosedural."
+Rina nulis, mukanya datar. "Dicatat: Echo meminta dicatat ganteng. Permintaan ditolak secara prosedural."
 
 "RINA."
 
-LEAX tertawa sampai harus bersandar ke rak. Lalu tawa itu reda, dan ruangan jadi sunyi dengan cara yang tidak canggung.
+Gue ketawa sampai sandaran ke rak. Raknya goyang dikit, gue langsung berdiri lagi. Jangan sampai arsip roboh gara-gara gue di hari gue pergi. Itu bakal dicatat Rina beneran.
 
-"Ada satu lagi," kata LEAX. "Nama."
+Terus diam sebentar. Enggak canggung sih. Cuma diam.
 
-Rina mengangkat pena. "Nama apa?"
+"Ada satu lagi," kata gue. "Nama."
 
-"Tempat ini. Dunia ini. Kalian belum punya nama buat dia, kan? Selama ini cuma 'di sini', 'di atas', 'permukaan'."
+Rina angkat pena. "Nama apa?"
 
-"Kami punya beberapa usulan. Belum ada yang disepakati. Prosedurnya—"
+"Tempat ini. Dunia ini. Kalian belum punya namanya kan. Selama ini cuma 'di sini', 'di atas', 'permukaan'."
 
-"Gue usul satu. Bukan perintah. Usulan. Kalau nggak suka, buang aja, gue nggak bakal balik buat nagih royalti."
+"Kami punya beberapa usulan. Belum disepakati. Prosedurnya—"
 
-Ia mengetuk jilidan dokumen desain itu pelan.
+"Gue usul satu. Usulan doang, bukan perintah. Enggak suka ya buang aja. Gue enggak bakal balik nagih... apa itu, royalti."
+
+Gue ketuk jilidan dokumennya pelan.
 
 "Avarran."
 
 Rina diam.
 
-"Dulu itu nama dunia di game gue. Dunia yang gue simpan waktu dunia lama hilang. Sekarang... ya. Kalau dunia ini memang dunia baru, kasih dia nama yang artinya semua orang mulai dari nol. Biar tiap kali orang nyebut namanya, mereka ingat aturannya, walaupun mereka lupa siapa yang ngomong."
+"Dulu nama dunia di game gue," kata gue. "Dunia yang gue simpan waktu... ya, waktu dunia lama hilang. Kalau ini memang dunia baru, kasih nama itu aja. Biar orang nyebut namanya, terus ingat aturannya. Walaupun lupa siapa yang ngomong."
 
-"Dan kalau mereka lupa aturannya juga?"
+"Dan kalau aturannya juga lupa?"
 
-"Ya itu urusan mereka. Gue cuma ninggalin nama, bukan rantai."
+"Ya urusan mereka. Gue cuma ninggalin nama."
 
-Rina menulis di mapnya, hurufnya tetap rapi. "Usulan nama dunia: Avarran. Diajukan oleh LEAX. Status: menunggu kesepakatan warga."
+Rina nulis lagi. Hurufnya tetap rapi. "Usulan nama dunia: Avarran. Diajukan oleh LEAX. Status: menunggu kesepakatan warga."
 
-"Lu nggak langsung setuju?"
+"Lu enggak langsung setuju?"
 
-"Saya tidak memutuskan nama dunia sendirian. Itu justru melanggar pesanmu barusan."
+"Saya tidak memutuskan nama dunia sendirian. Itu melanggar pesanmu barusan."
 
-LEAX menatapnya, lalu tersenyum lebar. "Oke. Itu jawaban paling Rina yang pernah ada. Gue terima."
+Gue lihat dia. Terus ketawa lagi, dikit. "Oke. Itu jawaban paling Rina."
 
-Mereka keluar dari ruang arsip. Pemukiman berjalan seperti biasa, dan justru itu yang membuat LEAX berhenti sebentar: tempat ini sudah bisa berjalan tanpa dia. Sumur tetap ditimba, kebun tetap disiram, anak-anak tetap bernegosiasi soal bubur seperti diplomat kecil.
+Keluar dari arsip, pemukimannya jalan seperti biasa. Ada yang nimba air. Ada yang nyiram kebun. Anak-anak masih ribut soal bubur, padahal sarapannya sudah selesai dari tadi.
 
-Itu yang ia mau. Itu juga yang membuat dadanya sesak sedikit.
+Gue berhenti sebentar lihat itu. Tempat ini sudah bisa jalan tanpa gue. Itu memang yang gue mau.
 
-"Lu nggak apa-apa?" kata Echo.
+Dada gue sesak dikit juga sih. Enggak usah dibahas.
 
-"Gue bohong dikit. Boleh kan?"
+"Lu enggak apa-apa?" kata Echo.
 
-"Boleh. Tapi gue catat. Ingatan gue lebih bagus dari map Rina."
+"Enggak apa-apa."
 
-"Jangan bilang itu di depan Rina."
+"Bohong."
 
-Di gerbang pemukiman — sebenarnya cuma dua tiang kayu dan jalan tanah — beberapa warga menunggu. Tidak banyak. Sesuai permintaan: bukan acara.
+"Dikit. Boleh kan."
 
-Anak perempuan yang dulu menyimpan rahasia vampirnya, yang dulu memainkan Avarran di ruang server bawah tanah, berdiri paling depan. Ia sudah lebih besar sekarang. Semua orang jadi lebih besar, kecuali LEAX.
+"Boleh. Gue catat tapi. Ingatan gue lebih bagus dari map Rina."
 
-"Kakak pergi jauh?" tanyanya.
+"Jangan bilang itu depan Rina."
+
+Di gerbang — sebenarnya cuma dua tiang kayu sama jalan tanah — ada beberapa warga nunggu. Enggak banyak. Sesuai permintaan gue, bukan acara.
+
+Anak perempuan itu berdiri paling depan. Yang dulu nyimpan rahasia gue, yang dulu main Avarran di ruang server bawah tanah. Sekarang dia sudah lebih besar. Semua orang jadi lebih besar. Gue doang yang enggak.
+
+"Kakak pergi jauh?" tanya dia.
 
 "Jauh."
 
 "Balik lagi?"
 
-LEAX membuka mulut. Ia bisa berbohong dengan mudah. Ia bisa bilang "pasti", dan semua orang akan tidur lebih nyenyak malam ini.
+Gue buka mulut. Gampang sebenarnya bilang pasti balik. Semua orang tidur lebih nyenyak malam ini kalau gue bilang gitu.
 
-"Mungkin," katanya akhirnya. "Gue nggak janji. Janji itu gampang diucapin orang yang nggak menua. Kalian yang bakal berubah. Kalian yang bakal punya anak, cucu, kota, masalah baru. Kalau suatu hari gue balik dan tempat ini sudah nggak butuh gue sama sekali... itu bukan sedih. Itu artinya kalian berhasil."
+"Mungkin," kata gue akhirnya. "Gue enggak janji. Kalian bakal berubah. Punya anak, cucu, kota, masalah baru. Kalau suatu hari gue balik terus tempat ini sudah enggak butuh gue sama sekali... itu bagus. Artinya kalian berhasil."
 
-Anak itu berpikir keras. "Terus kalau kami kangen?"
+Dia mikir keras. Keningnya berkerut.
 
-"Main Avarran. Di sana gue selalu ada di alun-alun. NPC tua itu nyapa semua orang sama rata. Anggap aja itu gue, versi yang lebih sopan."
+"Terus kalau kami kangen?"
 
-"NPC itu nggak berisik kayak Echo."
+"Main Avarran. Gue selalu ada di alun-alun sana. NPC tua itu nyapa semua orang sama rata. Anggap aja itu gue. Versi lebih sopan."
 
-"HEI," kata Echo. "Gue berisik karena sayang. Itu beda. Catat itu juga, Rina."
+"NPC itu enggak berisik kayak Echo."
 
-"Saya tidak mencatat di gerbang," kata Rina. Tapi ia tersenyum, sedikit, dan semua orang yang melihatnya pura-pura tidak melihat supaya momen itu tidak rusak.
+"HEI." Echo langsung turun, melayang di depan dia. "Gue berisik karena sayang. Beda itu. Catat, Rina."
 
-LEAX mengangkat tas ringannya. Ia memandang pemukiman itu sekali lagi: atap-atap rendah, sumur, kebun aneh, papan inventaris, jalan bubur cokelat. Awal sebuah dunia yang belum punya nama resmi, cuma usulan nama dari seorang vampir yang tidak bisa bangun pagi.
+"Saya tidak mencatat di gerbang," kata Rina. Tapi dia senyum dikit. Orang-orang pura-pura enggak lihat, biar momennya enggak rusak. Gue juga pura-pura enggak lihat.
 
-Sesekali, akhir-akhir ini, ia merasa ada yang mengawasinya dari jauh dengan cara yang aneh — bukan seperti monster, bukan seperti manusia. Seperti seseorang yang menonton dengan kesabaran yang sama seperti kesabarannya sendiri. Ia tidak pernah menemukan apa-apa. Ia tidak menceritakannya ke siapa pun. Beberapa hal memang lebih baik tidak dijadikan beban orang yang baru belajar berdiri.
+Tas gue angkat. Ringan banget. Echo benar, kayak mau beli gorengan.
 
-"Jaga sumurnya," kata LEAX. "Jaga arsipnya. Jaga satu sama lain. Dan kalau ada yang mulai sok jadi pemilik dunia—"
+Akhir-akhir ini kadang gue merasa ada yang ngawasin dari jauh. Bukan monster. Bukan orang juga kayaknya. Rasanya kayak ditonton sama seseorang yang sabarnya... mirip sabar gue sendiri. Gue cari-cari enggak pernah nemu apa-apa. Enggak gue ceritain ke siapa-siapa juga. Orang-orang ini baru belajar berdiri, masa gue kasih beban baru yang gue sendiri enggak ngerti.
+
+"Jaga sumurnya," kata gue. "Jaga arsipnya. Jaga satu sama lain. Kalau ada yang mulai sok jadi pemilik dunia—"
 
 "Ingatkan dia semua mulai dari nol," kata Rina.
 
-"Nah. Itu."
+"Nah, itu."
 
-Ia melangkah keluar melewati dua tiang kayu itu, Echo melayang berisik di sampingnya, mengomentari sepatunya, jalannya, dan keputusan fashion-nya untuk terakhir kali di depan semua orang.
+Gue jalan lewat dua tiang kayu itu. Echo di samping gue, berisik, ngomentarin sepatu gue yang kotor, jalan gue, hoodie gue. Di depan semua orang pula.
 
-Tidak ada terompet. Tidak ada pidato besar.
+Enggak ada terompet. Enggak ada pidato.
 
-Cuma seorang vampir berhoodie yang pergi sambil melambai tanpa menoleh terlalu lama, karena kalau ia menoleh terlalu lama, ia mungkin tidak jadi pergi.
+Gue lambai sekali. Enggak nengok lama-lama. Kalau nengok lama-lama, gue mungkin enggak jadi pergi.
 
-Dan di belakangnya, pemukiman pertama manusia di dunia baru itu melanjutkan harinya — menimba air, menyiram kebun, memperbarui daftar — seperti dunia yang akhirnya, pelan-pelan, menjadi milik mereka sendiri.
+Di belakang gue, orang-orang balik ke harinya. Nimba air, nyiram kebun, Rina benerin daftarnya. Kedengarannya biasa saja.
+
+Bagus. Memang harusnya biasa saja.
 
 **Bersambung.**

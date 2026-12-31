@@ -1,46 +1,54 @@
 # Chapter 59 — Not Everyone Came Back
 
-LEAX memilih lokasi tiga.
+Gue milih lokasi tiga.
 
-Alasannya sederhana dan ia mengucapkannya keras-keras, seperti orang yang perlu mendengar alasannya sendiri supaya tidak berubah pikiran di tengah jalan: "Lokasi empat daerah kosong. Perimeter bisa mundur. Lokasi tiga ada orang di dalam gedung yang runtuh. Orang nggak bisa mundur kalau mereka terjebak."
+Alasannya gue omongin keras-keras waktu itu. Kayak orang yang perlu dengar alasannya sendiri biar enggak berubah pikiran di tengah jalan.
+
+"Lokasi empat daerah kosong. Perimeternya bisa mundur. Lokasi tiga ada orang di dalam gedung yang runtuh. Orang kejebak enggak bisa mundur."
 
 "Dicatat," kata Rina dari radio. "Lokasi satu kuserahkan ke tim evakuasi dan dinding penahanmu. Lokasi empat perimeter mundur ke garis ketiga. LEAX—" Jeda. "Cepat."
 
-Gedung di lokasi tiga adalah gedung perkantoran tua enam lantai yang seharusnya sudah kosong jam segini, kecuali ternyata tidak. Ada lembur. Ada petugas kebersihan. Ada satpam yang, menurut daftar hadir yang Rina bacakan sambil LEAX berlari, bernama Pak Darma dan sudah bekerja di gedung itu dua puluh tahun.
+Gedung lokasi tiga itu gedung kantor tua, enam lantai. Harusnya jam segitu sudah kosong. Ternyata enggak. Ada yang lembur. Ada petugas kebersihan. Ada satpam, kata daftar hadir yang Rina bacain sambil gue lari, namanya Pak Darma, sudah kerja di gedung itu dua puluh tahun.
 
-Threshold muncul di lantai tiga. Bukan di depan gedung, bukan di jalan — di dalam, di tengah-tengah ruangan, seperti pintu yang tumbuh dari lantai kantor dan tidak peduli pada meja, kursi, dan orang-orang yang masih bekerja di sana. Separuh lantai tiga sudah tidak berbentuk lantai lagi. Tangga darurat terputus. Dan gedung itu, yang dibangun untuk menahan beratnya sendiri, tidak dibangun untuk menahan sesuatu yang terus bertumbuh di tengah-tengahnya.
+Threshold-nya muncul di lantai tiga. Di dalam. Di tengah ruangan. Pintu yang tumbuh dari lantai kantor, enggak peduli meja, kursi, orang yang masih kerja di sana. Separuh lantai tiga sudah enggak berbentuk lantai. Tangga darurat putus. Gedungnya dibangun buat nahan beratnya sendiri, bukan buat nahan sesuatu yang terus bertumbuh di tengahnya.
 
-LEAX tiba dan langsung membayangkan tangga.
+Gue sampai, langsung bayangin tangga.
 
-Tangga itu ada — tangga biasa, tangga beton yang membosankan dan kokoh, menempel di sisi gedung dari lantai empat sampai ke tanah. Orang-orang mulai turun. Ia membayangkan lantai yang retak menjadi utuh cukup lama untuk dilewati. Ia membayangkan asap menjauh dari jalur keluar. Satu per satu, dua per dua, orang-orang keluar: karyawan dengan laptop masih di pelukan, petugas kebersihan yang menangis sambil tertawa, seorang perempuan yang terus berkata "saya cuma lembur, saya cuma lembur" seperti mantra.
+Tangganya ada. Tangga beton biasa, nempel di sisi gedung, dari lantai empat sampai tanah. Orang-orang mulai turun. Gue bayangin lantai yang retak jadi utuh sebentar, cukup buat dilewati. Gue bayangin asap menjauh dari jalur keluar.
 
-"Hitung," kata Echo. "Lu selalu—" Ia berhenti.
+Satu-satu, dua-dua, orang keluar. Karyawan meluk laptop. Petugas kebersihan nangis sambil ketawa. Ada perempuan yang ngomong terus, "saya cuma lembur, saya cuma lembur," pelan-pelan, enggak berhenti.
+
+"Hitung," kata Echo. "Lu selalu—" Dia berhenti.
 
 "Selalu apa?"
 
-"Nggak. Hitung aja. Gue bantu."
+"Enggak. Hitung aja. Gue bantu."
 
-Mereka menghitung. Rina membacakan daftar dari radio, nama demi nama, dan LEAX mencocokkan wajah-wajah yang keluar dengan nama-nama itu. Sembilan. Sebelas. Empat belas. Setiap nama yang cocok terasa seperti kemenangan kecil, dan LEAX mulai — bodohnya, kata Echo nanti — mulai percaya bahwa malam ini akan berakhir seperti malam-malam sebelumnya. Berantakan, menakutkan, tapi semua orang pulang.
+Kami ngitung. Rina bacain daftar dari radio, nama demi nama. Gue cocokkan sama wajah yang keluar.
+
+Sembilan. Sebelas. Empat belas.
+
+Tiap nama yang cocok rasanya enak. Gue mulai percaya malam itu bakal selesai kayak malam-malam sebelumnya. Berantakan, serem, tapi semua orang pulang.
 
 "Dua puluh satu," kata Rina. "Tersisa satu nama."
 
-Gedung itu berderak. Di lantai tiga, pintu Threshold bertumbuh lagi, dan cahaya yang salah merembes dari celahnya seperti air dari bendungan yang retak.
+Gedungnya berderak. Di lantai tiga pintunya bertumbuh lagi. Cahaya yang salah itu rembes dari celahnya.
 
-"Siapa?" tanya LEAX.
+"Siapa?" kata gue.
 
-"Pak Darma. Satpam. Menurut yang keluar, dia naik ke lantai empat untuk memastikan tidak ada yang tertinggal. Dia yang menyuruh mereka turun duluan."
+"Pak Darma. Satpam. Kata yang keluar, dia naik ke lantai empat memastikan tidak ada yang tertinggal. Dia yang menyuruh mereka turun duluan."
 
-LEAX sudah bergerak sebelum Rina selesai bicara.
+Gue sudah gerak sebelum Rina selesai ngomong.
 
 "LEAX." Suara Echo tajam. "Gedungnya mau runtuh. Lu lihat sendiri retaknya."
 
-"Gue bisa bayangin gedungnya nggak runtuh."
+"Gue bisa bayangin gedungnya enggak runtuh."
 
-"Lu bisa bayangin banyak hal. Lu nggak bisa bayangin semuanya sekaligus, dan lu sudah capek. Gue bisa lihat lu capek, jangan bohong sama sabit lu sendiri."
+"Lu bisa bayangin banyak hal. Lu enggak bisa bayangin semuanya sekaligus, dan lu sudah capek. Gue bisa lihat lu capek, jangan bohong sama sabit lu sendiri."
 
 "Echo. Ada orang di dalam."
 
-Echo diam sesaat. Lalu sabit itu melayang ke bahunya, seperti biasa, seperti selalu.
+Dia diam sebentar. Terus dia melayang ke bahu gue. Kayak biasa.
 
 "Ya udah," katanya. "Gue ikut. Tapi kalau gue bilang keluar, lu keluar. Janji?"
 
@@ -48,92 +56,98 @@ Echo diam sesaat. Lalu sabit itu melayang ke bahunya, seperti biasa, seperti sel
 
 "Lu bohong, tapi oke."
 
-Di dalam, gedung itu sudah tidak masuk akal. Koridor lantai empat memanjang lebih jauh dari yang seharusnya. Pintu-pintu terbuka ke ruangan yang sama berulang kali. LEAX membayangkan koridor itu pendek dan lurus, dan koridor itu menurut — sebagian. Ia membayangkan suara Pak Darma, dan mendengar sesuatu, samar, dari arah yang tidak punya arah.
+Di dalam, gedungnya sudah enggak masuk akal. Koridor lantai empat panjangnya lebih dari seharusnya. Pintu-pintu kebuka ke ruangan yang sama, berulang-ulang. Gue bayangin koridornya pendek dan lurus. Koridornya nurut, sebagian. Gue bayangin suara Pak Darma, terus gue dengar sesuatu, samar, dari arah yang enggak jelas arahnya ke mana.
 
-"Pak!" teriaknya. "Pak Darma! Di mana?!"
+"Pak!" teriak gue. "Pak Darma! Di mana?!"
 
-Jawaban datang dari bawah. Bukan dari lantai tiga. Dari bawah lantai empat, dari tempat yang seharusnya adalah beton dan pipa dan kegelapan.
+Jawabannya datang dari bawah. Bukan dari lantai tiga. Dari bawah lantai empat. Dari tempat yang harusnya beton sama pipa.
 
-"Di sini, Nak! Di sini! Kaki saya— kaki saya kejepit, Nak, tapi saya nggak apa-apa, yang lain sudah keluar semua kan? Sudah keluar semua?"
+"Di sini, Nak! Di sini! Kaki saya— kaki saya kejepit, Nak, tapi saya enggak apa-apa. Yang lain sudah keluar semua kan? Sudah keluar semua?"
 
 "Sudah, Pak. Tinggal Bapak. Saya turun sekarang."
 
-LEAX membayangkan lantai di bawahnya terbuka menjadi jalan. Ia membayangkan dirinya sudah di samping Pak Darma. Ia membayangkan—
+Gue bayangin lantai di bawah gue kebuka jadi jalan. Gue bayangin gue sudah di samping Pak Darma. Gue bayangin—
 
-Dan untuk pertama kalinya sejak ia menjadi awakened keenam, imajinasinya tidak menurut.
+Enggak terjadi apa-apa.
 
-Bukan karena ia kurang kuat. Bukan karena ia kurang berusaha. Ia membayangkan dengan segenap yang ia punya, dan dunia... tidak menolak. Dunia hanya diam. Seperti ada sesuatu di antara bayangannya dan kenyataan, sesuatu yang berdiri di sudut yang salah, melihat balik.
+Pertama kalinya sejak gue jadi awakened keenam, bayangan gue enggak nurut.
 
-Echo bergetar di bahunya. "LEAX. Keluar. Sekarang."
+Bukan karena gue kurang kuat. Gue bayangin sekuat yang gue bisa. Dunianya enggak nolak juga. Diam aja. Kayak ada sesuatu di antara bayangan gue sama kenyataan. Sesuatu yang berdiri di sudut yang salah, lihat balik ke gue.
+
+Echo getar di bahu gue. "LEAX. Keluar. Sekarang."
 
 "Belum—"
 
 "Gedungnya—"
 
-Runtuhnya tidak seperti di film. Tidak ada ledakan, tidak ada gemuruh dramatis. Hanya suara panjang seperti napas terakhir sesuatu yang besar, lalu lantai empat miring, lalu gelap, lalu LEAX membayangkan dirinya dan Echo sudah di luar — dan kali ini dunia menurut, karena yang ia bayangkan hanya dirinya sendiri.
+Runtuhnya enggak kayak di film. Enggak ada ledakan. Ada suara panjang, terus lantai empat miring, terus gelap. Gue bayangin gue sama Echo sudah di luar.
 
-Ia mendarat di aspal di seberang gedung, berlutut, dengan debu di paru-parunya dan Echo melayang di depannya.
+Kali ini nurut. Karena yang gue bayangin cuma gue sendiri.
 
-Di belakangnya, gedung itu ambruk ke dalam dirinya sendiri, perlahan, seperti orang yang akhirnya duduk setelah berdiri terlalu lama. Pintu Threshold di lantai tiga tertutup tertimpa reruntuhan — atau menutup sendiri. Tidak ada yang tahu. Tidak ada yang sempat melihat.
+Gue mendarat di aspal seberang gedung, berlutut, debu masuk paru-paru. Echo melayang di depan gue.
 
-LEAX berdiri. "Gue masuk lagi."
+Di belakang gue gedungnya ambruk ke dalam dirinya sendiri, pelan-pelan. Pintu Threshold di lantai tiga ketutup reruntuhan, atau nutup sendiri. Enggak ada yang tahu. Enggak ada yang sempat lihat.
 
-"Nggak," kata Echo.
+Gue berdiri. "Gue masuk lagi."
+
+"Enggak," kata Echo.
 
 "Echo, dia masih di dalam, gue dengar suaranya—"
 
-"Gue juga dengar." Suara Echo pelan. Lebih pelan dari yang pernah LEAX dengar. "Dan sekarang gue nggak dengar lagi."
+"Gue juga dengar." Suaranya pelan. Lebih pelan dari yang pernah gue dengar. "Dan sekarang gue enggak dengar lagi."
 
-LEAX menatap reruntuhan itu. Ia membayangkan Pak Darma keluar dari reruntuhan. Ia membayangkan dengan keras, dengan marah, dengan seluruh absurditas kekuatan yang selama ini selalu menurut padanya. Ia membayangkan seorang satpam berusia lima puluhan berjalan keluar sambil membersihkan debu dari seragamnya dan berkata ia tidak apa-apa.
+Gue lihat reruntuhannya. Gue bayangin Pak Darma keluar dari situ. Gue bayangin keras-keras, marah-marah. Satpam lima puluhan jalan keluar sambil bersihin debu dari seragamnya, bilang dia enggak apa-apa.
 
-Reruntuhan itu tetap reruntuhan.
+Reruntuhannya tetap reruntuhan.
 
-"Kenapa nggak bisa?" bisiknya. "Kenapa sekarang nggak bisa?"
+"Kenapa enggak bisa?" kata gue pelan. "Kenapa sekarang enggak bisa?"
 
-Echo tidak menjawab. Dan kali ini diamnya bukan diam orang yang menyimpan rahasia. Diamnya adalah diam orang yang juga tidak punya jawaban — atau tidak berani mengucapkannya.
+Echo enggak jawab.
 
-Tim penyelamat bekerja sampai pagi. Rina datang sendiri, membawa daftar nama itu, dan berdiri di samping LEAX tanpa berkata apa-apa untuk waktu yang lama. Itu bukan gaya Rina. Gaya Rina adalah prosedur, tabel, langkah berikutnya. Tapi pagi itu Rina hanya berdiri.
+Ada petugas nawarin gue air mineral. Gue ambil, gue pegang aja botolnya, enggak gue minum. Tangan gue masih gemetar dikit, gue baru sadar waktu lihat botolnya goyang.
 
-"Awakened pertama ditemukan," katanya akhirnya. "Pingsan di lokasi dua, tapi hidup. Lokasi satu evakuasi selesai, dinding penahanmu bertahan sampai Threshold menutup sendiri. Lokasi empat perimeter mundur dua kali, tidak ada korban. Malam ini—" Ia menatap daftar di tangannya. Dua puluh dua nama. Dua puluh satu tanda centang. "Malam ini hampir semua orang pulang, LEAX."
+Tim penyelamat kerja sampai pagi. Rina datang sendiri bawa daftar nama itu. Dia berdiri sebelah gue, lama, enggak ngomong apa-apa. Itu bukan gaya Rina. Gaya Rina itu prosedur, tabel, langkah berikutnya. Pagi itu dia cuma berdiri.
 
-"Hampir," kata LEAX.
+"Awakened pertama ditemukan," katanya akhirnya. "Pingsan di lokasi dua, tapi hidup. Lokasi satu evakuasi selesai, dinding penahanmu bertahan sampai Threshold menutup sendiri. Lokasi empat perimeter mundur dua kali, tidak ada korban. Malam ini—" Dia lihat daftar di tangannya. Dua puluh dua nama. Dua puluh satu tanda centang. "Malam ini hampir semua orang pulang, LEAX."
 
-Ia tidak pulang ke apartemennya pagi itu. Ia duduk di trotoar seberang reruntuhan sampai matahari naik, hoodie hitam polosnya penuh debu, dan Echo melayang di sampingnya tanpa mengomentari apa pun. Tidak soal hoodie. Tidak soal siang hari. Tidak soal apa pun.
+"Hampir," kata gue.
 
-"Eh," kata LEAX akhirnya.
+Gue enggak pulang pagi itu. Gue duduk di trotoar seberang reruntuhan sampai matahari naik. Hoodie gue penuh debu. Echo melayang di samping gue, enggak komentar apa-apa. Enggak soal hoodie. Enggak soal gue kena matahari pagi. Enggak soal apa pun.
+
+"Eh," kata gue akhirnya.
 
 "Hm?"
 
 "Lu tadi mau bilang apa? Soal gue selalu..."
 
-Echo memandang reruntuhan yang sama. "Nggak penting."
+Echo lihat reruntuhan yang sama. "Enggak penting."
 
 "Echo."
 
-"Lu selalu ngitung," kata Echo pelan. "Orang yang keluar. Nama demi nama. Kayak kalau hitungannya pas, semuanya beres." Ia berhenti, dan untuk sesaat LEAX merasa sabit itu akan mengatakan sesuatu yang lain, sesuatu yang lebih besar, sesuatu yang sudah lama ia tahan. "Kadang hitungannya nggak pas, LEAX. Itu bukan salah lu."
+"Lu selalu ngitung," katanya pelan. "Orang yang keluar. Nama demi nama. Kayak kalau hitungannya pas, semuanya beres." Dia berhenti sebentar. "Kadang hitungannya enggak pas, LEAX. Itu bukan salah lu."
 
 "Gue yang milih lokasi tiga. Gue yang janji ke dia yang lain sudah keluar. Gue yang—"
 
-"Lu yang nyelametin dua puluh satu orang malam ini. Dan lu yang masuk lagi ke gedung yang mau runtuh buat satu orang. Kalau lu mau nyalahin seseorang, salahin pintunya."
+"Lu yang nyelametin dua puluh satu orang malam ini. Lu juga yang masuk lagi ke gedung mau runtuh buat satu orang. Kalau mau nyalahin seseorang, salahin pintunya."
 
-LEAX tertawa. Kecil, retak, tidak seperti tawa.
+Gue ketawa dikit. Kecil, enggak enak dengarnya.
 
 "Gue benci pintu."
 
 "Gue tahu. Gue juga."
 
-Di seberang jalan, tim penyelamat masih bekerja. Di ruang koordinasi, peta itu masih penuh pin, dan daftar di layar besar masih bergerak. Dungeon tidak berhenti karena satu orang tidak pulang. Itu, LEAX sadari sambil memandang matahari pagi yang selama ini selalu ia hindari, adalah bagian terburuknya: dunia terus berputar, Threshold terus terbuka, dan mulai malam ini ia tahu — bukan mengira, bukan takut, tahu — bahwa suatu malam nanti hitungannya akan tidak pas lagi.
+Di seberang jalan tim penyelamat masih kerja. Di ruang koordinasi peta itu masih penuh pin, daftar di layar masih jalan terus. Enggak berhenti cuma karena satu orang enggak pulang.
 
-Ia berdiri. Debu jatuh dari hoodie-nya.
+Gue berdiri. Debu jatuh dari hoodie gue.
 
-"Ayo," katanya. "Rina pasti sudah bikin tabel baru."
+"Ayo," kata gue. "Rina pasti sudah bikin tabel baru."
 
 "Tabel apa?"
 
-"Tabel cara supaya ini nggak terjadi lagi. Dan gue mau baca tabel itu. Sampai habis. Dua kali."
+"Tabel cara supaya ini enggak terjadi lagi. Gue mau baca tabel itu. Sampai habis. Dua kali."
 
-Echo melayang ke bahunya, seperti biasa, seperti selalu. "Itu kalimat paling nggak LEAX yang pernah gue dengar."
+Echo melayang ke bahu gue. Kayak biasa. "Itu kalimat paling enggak LEAX yang pernah gue dengar."
 
 "Jangan biasain."
 
-**Bersambung.**
+Bersambung.

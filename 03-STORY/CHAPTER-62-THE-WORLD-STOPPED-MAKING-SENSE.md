@@ -1,20 +1,18 @@
 # Chapter 62 — The World Stopped Making Sense
 
-Awalnya, dunia tidak meledak.
+Gue belum tidur pas pagi datang.
 
-Itu bagian yang paling mengganggu LEAX, belakangan. Kalau dunia meledak, setidaknya ada satu momen yang jelas. Satu suara. Satu garis antara sebelum dan sesudah. Orang-orang bisa menunjuk ke momen itu dan berkata: di sana. Di sana semuanya berubah.
+Itu biasa sih buat gue. Yang enggak biasa, gue masih di balkon dan enggak ngantuk-ngantuk amat. Padahal badan gue biasanya langsung drop kalau matahari naik.
 
-Yang terjadi justru lebih pelan, dan karena itu jauh lebih menakutkan.
+Mungkin karena hujannya lagi naik.
 
-Dunia berhenti masuk akal.
+Gue lihatin dulu agak lama, takutnya mata gue yang salah. Jalanan di bawah basah sisa hujan semalam. Titik-titik airnya lepas dari aspal, naik pelan-pelan ke atas, ke langit yang cerah. Enggak ada awan. Matahari nyala kayak biasa, nyebelin kayak biasa.
 
-Pagi itu dimulai dari hujan yang jatuh ke atas.
+Airnya naik terus.
 
-LEAX berdiri di balkon apartemennya, hoodie ditarik menutupi kepala, menonton titik-titik air naik dari jalanan basah menuju awan yang tidak ada. Langit cerah. Matahari bersinar dengan cara yang menyebalkan seperti biasa. Dan di bawah sana, hujan semalam sedang pulang.
+"Echo," kata gue.
 
-"Echo," kata LEAX.
-
-Sabit itu melayang di sampingnya. Diam.
+Sabit itu melayang di samping gue. Diam.
 
 "Echo. Hujan lagi naik."
 
@@ -22,140 +20,172 @@ Sabit itu melayang di sampingnya. Diam.
 
 "Lu mau komentar? Biasanya lu komentar."
 
-Sabit itu tidak komentar. Dan entah kenapa, itu yang membuat perut LEAX terasa dingin, lebih dingin dari hujan yang salah arah di bawah sana.
+Dia enggak komentar.
 
-Ponselnya bergetar. Rina.
+Perut gue langsung enggak enak. Bukan karena hujannya. Karena Echo diam.
 
-*"Kamu sudah lihat berita?"*
+HP gue getar. Rina.
+
+"Kamu sudah lihat berita?"
 
 "Gue lagi lihat hujannya langsung. Lebih jelek dari berita."
 
-*"Bukan cuma hujan. Buka televisi. Atau jangan. Aku ke sana sekarang. Jangan keluar. Jangan dekati Threshold mana pun. Dan LEAX—"*
+"Bukan cuma hujan. Buka televisi. Atau jangan. Aku ke sana sekarang. Jangan keluar. Jangan dekati Threshold mana pun. Dan LEAX—"
 
 "Apa?"
 
-*"Kalau ada pintu yang tidak seharusnya ada, jangan dibuka. Apa pun yang kamu dengar dari baliknya."*
+"Kalau ada pintu yang tidak seharusnya ada, jangan dibuka. Apa pun yang kamu dengar dari baliknya."
 
-Sambungan terputus.
+Sambungannya putus. Bukan ditutup, putus aja, kayak sinyalnya hilang di tengah.
 
-LEAX menatap ponselnya. Lalu menatap jalanan.
+Gue lihat HP gue. Terus lihat jalanan lagi.
 
-Di seberang jalan, di dinding sebuah minimarket yang semalam masih berupa dinding biasa, sekarang ada pintu. Pintu kayu tua dengan engsel besi, berdiri di tengah tembok beton, tanpa bangunan di belakangnya. Seorang karyawan minimarket berdiri di depannya dengan sapu di tangan, menatap pintu itu seperti orang yang sedang mempertimbangkan apakah ini termasuk dalam deskripsi pekerjaannya.
+Di seberang jalan, di dinding minimarket yang semalam masih dinding biasa, sekarang ada pintu. Pintu kayu tua, engselnya besi, berdiri di tengah tembok beton. Di belakang tembok itu harusnya rak minuman sama gudang kecil minimarketnya. Gue tahu, gue sering beli camilan di situ jam dua pagi.
 
-Pintu itu bergetar pelan. Seperti ada sesuatu di baliknya yang bernapas.
+Karyawan minimarketnya berdiri di depan pintu itu megang sapu. Dia lihatin pintunya, terus lihat sapunya, terus lihat pintunya lagi. Kayak lagi mikir ini termasuk kerjaan dia atau bukan.
 
-"Jangan," bisik LEAX, entah kepada karyawan itu, entah kepada dirinya sendiri.
+Pintunya getar pelan.
 
-Karyawan itu mengangkat tangan ke gagang pintu.
+"Jangan," bisik gue. Entah ke dia, entah ke diri sendiri.
 
-LEAX sudah bergerak sebelum ia sempat berpikir. Ia melompat dari balkon lantai empat, mendarat di atap mobil, lalu di aspal, dan berlari menyeberang jalan sambil berteriak.
+Karyawan itu angkat tangan ke gagang pintu.
 
-"JANGAN DIBUKA!"
+Gue sudah gerak sebelum sempat mikir. Lompat dari balkon lantai empat, mendarat di atap mobil orang— maaf, siapa pun itu— terus ke aspal, lari nyeberang jalan.
 
-Karyawan itu tersentak dan mundur. Tepat pada saat itu, pintu kayu di dinding minimarket itu membuka sendiri — ke dalam, ke kegelapan yang jauh lebih dalam daripada ketebalan tembok mana pun — dan udara dingin menyembur keluar, membawa bau tanah basah dan sesuatu yang manis membusuk, bau yang LEAX kenal dari dungeon-dungeon yang pernah ia masuki.
+"Jangan dibuka!"
 
-Threshold. Di dinding minimarket. Di tengah kota. Di pagi hari yang cerah, di depan orang-orang yang sedang berangkat kerja.
+Karyawan itu kaget, mundur dua langkah, sapunya jatuh.
 
-"Echo!" teriak LEAX.
+Pintunya kebuka sendiri.
 
-Sabit itu sudah ada di tangannya. Ia tidak ingat kapan sabit itu sampai di sana. Bilahnya bergetar, dan untuk pertama kalinya sejak LEAX mengenalnya, getaran itu bukan getaran semangat.
+Ke dalam. Ke gelap yang jauh lebih dalam dari tebal tembok mana pun. Udara dingin nyembur keluar, kena muka gue, baunya tanah basah sama sesuatu yang manis tapi busuk. Bau itu gue kenal. Bau dungeon.
 
-Itu getaran takut.
+Threshold. Di dinding minimarket. Di tengah kota. Pagi-pagi, orang lagi berangkat kerja, ada ibu-ibu bawa kantong belanja berhenti di trotoar lihatin kami.
+
+"Echo!" teriak gue.
+
+Sabitnya sudah di tangan gue. Gue enggak ingat kapan dia sampai di situ. Bilahnya getar di genggaman gue, dan getarnya bukan getar semangat kayak biasanya kalau ada dungeon.
+
+Dia takut. Gue bisa rasa dari gagangnya.
 
 "Jangan masuk," kata Echo. Suaranya kecil. "LEAX, jangan masuk. Tutup pintunya dari luar. Sekarang."
 
 "Gimana caranya nutup Threshold dari luar?!"
 
-"Bayangin pintunya nggak pernah ada. Bayangin dindingnya utuh. Lu awakened keenam. IMAGINATION. Pakai."
+"Bayangin pintunya enggak pernah ada. Bayangin dindingnya utuh. Lu awakened keenam. IMAGINATION. Pakai."
 
-LEAX menatap pintu yang menganga itu. Dari kegelapan di dalamnya, sesuatu bergerak. Bukan langkah kaki. Lebih seperti gesekan banyak hal kecil yang bergerak bersamaan, mendekat.
+Gue lihat pintu yang kebuka itu. Di gelap di dalamnya ada yang gerak. Bukan langkah kaki. Gesekan, banyak hal kecil gerak barengan, makin dekat ke mulut pintu.
 
-Ia mengangkat tangannya. Tanda di telapak tangannya menyala — bukan terang, tapi cukup untuk membuat bayangannya sendiri terlihat aneh di aspal.
+Gue angkat tangan. Tanda di telapak tangan gue nyala redup. Bayangan gue sendiri di aspal jadi aneh bentuknya.
 
-Ia membayangkan dinding. Beton abu-abu. Cat putih yang mengelupas. Poster promo minuman energi yang sudah pudar. Dinding yang membosankan. Dinding yang normal. Dinding yang tidak pernah punya pintu, tidak akan pernah punya pintu, dan tidak tertarik pada konsep pintu sama sekali.
+Gue bayangin dindingnya. Beton abu-abu. Cat putih yang ngelupas di pojok bawah. Poster promo minuman energi yang sudah pudar, yang gambarnya orang megang kaleng sambil senyum. Dinding yang membosankan. Dinding yang dari dulu di situ dan enggak pernah punya pintu.
 
-Sesuatu di dalam kegelapan itu menjerit — bukan dengan suara, tapi dengan tekanan, seperti udara yang dipaksa masuk ke telinga.
+Sesuatu di dalam gelap itu jerit. Bukan pakai suara. Tekanannya yang kena, kayak udara dipaksa masuk ke telinga gue dua-duanya sekaligus. Gue sampai merem.
 
-Pintu itu berderit. Menyempit. Kayunya retak, lalu meleleh kembali menjadi beton, seperti lilin yang mengingat bentuk aslinya.
+Pintunya derit. Menyempit. Kayunya retak, terus pelan-pelan balik jadi beton, engsel besinya hilang duluan, gagangnya terakhir.
 
-Lalu dinding itu hanya dinding lagi.
+Terus dinding itu dinding lagi.
 
-Karyawan minimarket itu duduk di trotoar, sapunya tergeletak di sampingnya. "Mas," katanya dengan suara gemetar, "itu tadi apa?"
+Karyawan minimarketnya duduk di trotoar. Sapunya geletak di samping dia. Dia lihat gue, lihat dinding, lihat gue lagi.
 
-LEAX menatap tangannya yang masih menyala redup. "Nggak tahu," katanya jujur. "Tapi jangan buka pintu yang nggak seharusnya ada. Bilang ke semua orang."
+"Mas," katanya, suaranya gemetar, "itu tadi apa?"
 
-Di sekeliling mereka, kota mulai berteriak.
+Gue lihat tangan gue yang masih nyala redup. Panas rasanya, sampai ke siku.
 
-Bukan satu teriakan. Banyak. Dari berbagai arah, pada saat yang bersamaan, seperti orkestra yang semua pemainnya baru menyadari partitur mereka terbakar.
+"Enggak tahu," kata gue. Jujur itu. "Tapi jangan buka pintu yang enggak seharusnya ada. Bilang ke semua orang di dalam."
 
-Sirene mulai meraung di kejauhan. Lalu sirene lain. Lalu terlalu banyak sirene untuk dihitung.
+Dia angguk-angguk cepat. Terus dia masuk minimarket, masih enggak bawa sapunya.
 
-Ponsel LEAX bergetar tanpa henti di sakunya. Notifikasi berita, pesan, panggilan. Ia mengeluarkannya dengan tangan yang masih gemetar.
+Di sekeliling kami kota mulai teriak.
 
-Judul-judul berita bermunculan lebih cepat daripada yang bisa ia baca. Pintu-pintu muncul di stasiun. Tangga menuju ke bawah di tengah jalan tol. Di sebuah sekolah, bayangan semua murid bergerak beberapa detik lebih lambat daripada muridnya. Di tempat lain, gravitasi berhenti bekerja di satu gang, dan seorang tukang bakso beserta gerobaknya melayang perlahan ke atas, masih memegang mangkuk.
+Teriakannya dari mana-mana. Sirene bunyi di kejauhan, terus sirene lain nyusul, terus banyak banget sampai gue enggak bisa bedain mana yang dekat mana yang jauh.
 
-Hukum alam tidak runtuh sekaligus. Hukum alam seperti lupa, di sana-sini, bagaimana cara menjadi hukum alam.
+HP gue getar terus di kantong. Gue keluarin. Tangan gue masih gemetar, layarnya susah gue baca.
 
-"Ini bukan satu Threshold," kata LEAX pelan. "Ini di mana-mana."
+Berita masuk lebih cepat dari yang bisa gue baca. Pintu-pintu muncul di stasiun. Tangga turun di tengah jalan tol, mobil-mobil berhenti mendadak di depannya. Di satu sekolah bayangan murid-muridnya gerak beberapa detik lebih lambat dari muridnya. Di gang lain gravitasinya berhenti, tukang bakso sama gerobaknya melayang pelan-pelan ke atas, dia masih megang mangkuk, mangkuknya enggak tumpah.
 
-Echo melayang di sampingnya, bilahnya masih bergetar.
+Mangkuknya enggak tumpah. Detail itu yang nempel di kepala gue.
 
-"Echo." LEAX menoleh menatap sabitnya. "Lu tahu ini akan terjadi."
+"Ini bukan satu Threshold," kata gue pelan. "Ini di mana-mana."
 
-Bukan pertanyaan.
+Echo melayang di samping gue. Bilahnya masih getar.
 
-"Gue tahu polanya," kata Echo akhirnya. Suaranya nyaris tidak terdengar di tengah sirene. "Gue kenal... urutannya. Hujan yang pulang. Pintu di tempat yang salah. Bayangan yang terlambat. Ini—" Ia berhenti. "Ini sudah pernah mulai. Dengan cara yang sama persis."
+"Echo." Gue nengok ke dia. "Lu tahu ini bakal terjadi."
+
+Echo diam dulu. Sirene di mana-mana, orang lari-lari kecil di trotoar seberang, ada yang nelpon sambil nangis.
+
+"Gue tahu polanya," kata Echo akhirnya. Suaranya hampir enggak kedengaran. "Gue kenal urutannya. Hujan yang pulang. Pintu di tempat yang salah. Bayangan yang terlambat. Ini... ini sudah pernah mulai. Dengan cara yang sama persis."
 
 "Di mana? Kapan?"
 
-"Gue nggak bisa jelasin."
+"Gue enggak bisa jelasin."
 
 "Echo—"
 
-"GUE NGGAK BISA!" Sabit itu berputar menghadapnya, dan LEAX tersentak mundur selangkah, karena Echo tidak pernah berteriak padanya seperti itu. Tidak pernah. "Lu pikir gue nggak mau?! Lu pikir gue senang nyimpen ini sendiri?! Kalau gue jelasin sekarang, lu akan lari ke arah yang salah, dan gue—" Suaranya pecah. Sabit tidak seharusnya bisa terdengar seperti mau menangis. "Gue nggak mau lihat itu lagi. Gue nggak sanggup lihat itu lagi."
+"Gue enggak bisa!"
+
+Sabitnya muter madep gue. Gue mundur selangkah, kaget. Echo enggak pernah teriak ke gue kayak gitu. Enggak pernah, selama gue kenal dia.
+
+"Lu pikir gue enggak mau?!" kata dia. "Lu pikir gue senang nyimpen ini sendiri?! Kalau gue jelasin sekarang, lu bakal lari ke arah yang salah, dan gue—"
+
+Suaranya pecah di situ.
+
+Sabit enggak seharusnya bisa kedengaran kayak mau nangis. Tapi dia kedengaran begitu.
+
+"Gue enggak mau lihat itu lagi," katanya, lebih pelan. "Gue enggak sanggup lihat itu lagi."
 
 Lagi.
 
-Kata itu menggantung di udara di antara mereka, di tengah kota yang sedang berhenti masuk akal.
+Gue mau nanya. Semua bagian dari gue mau nanya. Lagi itu maksudnya apa. Pernah lihat apa. Siapa yang dulu lari ke arah yang salah.
 
-LEAX ingin bertanya. Setiap bagian dari dirinya ingin bertanya. Lagi artinya apa. Pernah lihat apa. Siapa yang dulu berlari ke arah yang salah.
+Terus di ujung jalan ada bus berhenti mendadak. Aspal di depan bus itu berubah jadi tangga turun yang gelap, anak tangganya masuk ke bawah jalan. Penumpangnya teriak-teriak di dalam. Sopirnya buka pintu belakang, orang-orang turun satu-satu sambil pegangan, ada yang gendong anak, ada yang tasnya ketinggalan terus balik lagi mau ambil, ditarik temannya.
 
-Tapi di ujung jalan, sebuah bus berhenti mendadak karena aspal di depannya tiba-tiba berubah menjadi tangga menurun yang gelap, dan penumpang-penumpangnya berteriak, dan tidak ada waktu untuk pertanyaan yang jawabannya tidak akan menyelamatkan siapa pun hari ini.
+Gue lihatin mereka sampai semuanya turun. Enggak ada yang jatuh ke tangga itu. Tangga itu diam aja di situ, gelap, enggak ngapa-ngapain. Untuk sekarang.
 
-"Oke," kata LEAX. Ia menelan semua pertanyaannya. "Oke. Lu nggak bisa jelasin. Tapi lu bisa bantu gue, kan? Lu kenal polanya. Bilang ke gue apa yang akan terjadi berikutnya, sebelum terjadi. Itu aja. Nggak usah alasannya."
+Enggak ada waktu buat pertanyaan yang jawabannya enggak nyelametin siapa-siapa hari ini.
 
-Sabit itu diam sejenak.
+"Oke," kata gue. Gue telan semua pertanyaan gue, rasanya enggak enak di tenggorokan. "Oke. Lu enggak bisa jelasin. Tapi lu bisa bantu gue, kan? Lu kenal polanya. Bilang ke gue apa yang bakal terjadi berikutnya, sebelum terjadi. Itu aja. Enggak usah alasannya."
 
-"...Itu bisa," kata Echo pelan. "Itu gue bisa."
+Echo diam sebentar.
 
-Rina tiba dua puluh menit kemudian, dengan mobil yang penyok di satu sisi dan ekspresi orang yang sudah berhenti terkejut dan mulai bekerja. Ia membawa ransel, senter, kotak P3K, dan — karena ini Rina — papan klip.
+"...Itu bisa," katanya pelan. "Itu gue bisa."
 
-"Status," katanya, tanpa basa-basi. "Laporan masuk dari seluruh kota. Mungkin seluruh negara. Threshold muncul di tempat acak. Sebagian pintu menutup sendiri. Sebagian tidak. Sebagian orang yang masuk tidak keluar. Sebagian keluar, tapi—" Ia berhenti.
+Kami nunggu di depan minimarket itu. Gue duduk di trotoar dekat sapu karyawan tadi. Dia keluar lagi bawa air mineral, dikasih ke gue tanpa ngomong apa-apa. Gue minum.
 
-"Tapi apa?" tanya LEAX.
+Dua puluh menit kemudian Rina datang. Mobilnya penyok di satu sisi. Dia turun bawa ransel, senter, kotak P3K, sama papan klip. Papan klip. Di tengah kota yang lagi berhenti masuk akal, dia bawa papan klip.
 
-"Tapi tidak sama. Atau tidak di tempat yang sama. Ada laporan seorang pria masuk pintu di Jakarta dan keluar di—" Rina menatap catatannya seperti catatan itu yang bersalah. "Kita tidak verifikasi dulu. Fokus. Prioritas satu: pintu yang terbuka di tempat ramai. Prioritas dua: orang yang terjebak. Prioritas tiga: jangan sampai kamu tumbang, karena sejauh yang kita tahu, kamu satu-satunya yang bisa menutup pintu-pintu ini dari luar."
+"Status," katanya, langsung, tanpa basa-basi. "Laporan masuk dari seluruh kota. Mungkin seluruh negara. Threshold muncul di tempat acak. Sebagian pintu menutup sendiri, sebagian tidak. Sebagian orang yang masuk tidak keluar. Sebagian keluar, tapi—"
 
-"Gue nggak tahu gue bisa sampai kapan," kata LEAX. Tangannya masih terasa panas. "Tadi satu pintu aja rasanya kayak... narik sesuatu dari dalam gue."
+Dia berhenti.
 
-"Maka kita pakai dengan hemat. Hanya pintu yang mengancam orang banyak." Rina menatapnya tajam. "Dan kamu bilang padaku kalau kamu mulai tidak sanggup. Itu prosedur. Bukan saran."
+"Tapi apa?" kata gue.
+
+"Tapi tidak sama. Atau tidak di tempat yang sama. Ada laporan pria masuk pintu di Jakarta dan keluar di—" Rina lihat catatannya kayak catatan itu yang salah. "Belum terverifikasi. Fokus dulu. Prioritas satu, pintu terbuka di tempat ramai. Prioritas dua, orang yang terjebak. Prioritas tiga, jangan sampai kamu tumbang. Sejauh yang kita tahu kamu satu-satunya yang bisa menutup pintu-pintu ini dari luar."
+
+"Gue enggak tahu gue bisa sampai kapan," kata gue. Tangan gue masih panas. "Tadi satu pintu aja rasanya kayak narik sesuatu dari dalam gue."
+
+"Maka kita pakai dengan hemat. Hanya pintu yang mengancam orang banyak." Rina lihat gue tajam. "Dan kamu bilang ke aku kalau kamu mulai tidak sanggup. Itu prosedur. Bukan saran."
 
 "Siap, Bu Prosedur."
 
-Itu seharusnya jadi lelucon. Kedengarannya tidak seperti lelucon. Tidak ada yang tertawa.
+Itu harusnya bercanda. Kedengarannya enggak kayak bercanda. Enggak ada yang ketawa. Rina juga enggak, biasanya dia minimal senyum dikit kalau gue ngomong gitu.
 
-Di atas mereka, hujan yang naik itu berhenti, menggantung sebagai ribuan titik air yang berkilau. Lalu titik-titik itu mulai jatuh lagi — tidak ke bawah, tapi ke samping.
+Di atas kami hujan yang naik tadi berhenti. Titik-titik airnya menggantung di udara, ribuan, kena matahari pagi, kelip-kelip. Terus titik-titik itu mulai jatuh lagi.
 
-"Echo," kata LEAX, menonton hujan yang jatuh menyamping di atas kota yang berteriak. "Apa yang terjadi berikutnya?"
+Enggak ke bawah. Ke samping.
 
-Sabit itu melayang sangat dekat ke bahunya. Seperti dulu. Seperti selalu.
+Airnya kena pipi gue dari arah yang salah. Gue usap muka pakai lengan hoodie.
 
-"Berikutnya," bisik Echo, "orang-orang mulai minta tolong dari tempat-tempat yang nggak bisa lu jangkau semuanya. Dan lu harus milih."
+"Echo," kata gue, lihatin hujan yang jatuh menyamping di atas kota yang lagi teriak-teriak. "Apa yang terjadi berikutnya?"
 
-LEAX menatap kota itu. Sirene di mana-mana. Pintu-pintu di tempat yang salah. Hujan yang lupa arah.
+Sabit itu melayang dekat banget ke bahu gue. Kayak dulu. Kayak selalu.
 
-"Gue nggak mau milih," katanya.
+"Berikutnya," bisik Echo, "orang-orang mulai minta tolong dari tempat-tempat yang enggak bisa lu jangkau semuanya. Dan lu harus milih."
+
+Gue lihat kota itu. Sirene di mana-mana. Pintu di tempat yang salah. Hujan yang lupa arahnya ke mana. Tangga gelap di ujung jalan, bus kosong di depannya.
+
+"Gue enggak mau milih," kata gue.
 
 "Gue tahu," kata Echo. "Itu masalahnya. Itu selalu masalahnya."
 
-**Bersambung.**
+Bersambung.

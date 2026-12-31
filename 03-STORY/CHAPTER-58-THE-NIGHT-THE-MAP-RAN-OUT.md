@@ -1,12 +1,16 @@
 # Chapter 58 — The Night the Map Ran Out
 
-Peta di ruang koordinasi itu sudah tidak muat.
+Gue ini gampang banget bilang iya.
 
-Dulu, kata Rina, peta itu hanya punya tiga pin. Tiga Threshold, tiga lokasi, tiga tim yang bisa bergiliran tidur. Sekarang pinnya berdesakan sampai menutupi nama-nama jalan, dan seseorang — Rina mencurigai petugas shift malam — sudah mulai menempelkan catatan tempel di dinding di sebelah peta, karena petanya sendiri sudah menyerah.
+Orang minta tolong, gue iya. Ada kejadian, gue datang. Ada yang teriak, gue lari ke sana dulu, mikirnya belakangan. Dulu itu enggak terlalu masalah. Kejadiannya satu-satu, ada jedanya, gue masih sempat tidur.
 
-LEAX berdiri di depan peta itu dengan hoodie hitam polos.
+Malam itu petanya sudah enggak muat.
 
-Echo melayang di bahunya. "Lu pakai hoodie sedih."
+Peta di ruang koordinasi, maksud gue. Dulu kata Rina pinnya cuma tiga. Tiga Threshold, tiga lokasi, timnya bisa giliran tidur. Sekarang pinnya desak-desakan sampai nama jalan ketutup. Ada yang nempel catatan tempel di dinding sebelah peta karena petanya sendiri sudah penuh. Rina curiga itu petugas shift malam.
+
+Gue berdiri depan peta pakai hoodie hitam polos.
+
+Echo melayang di bahu gue. "Lu pakai hoodie sedih."
 
 "Ini hoodie kerja."
 
@@ -16,114 +20,120 @@ Echo melayang di bahunya. "Lu pakai hoodie sedih."
 
 "Oke. Hoodie kerja."
 
-Rina masuk membawa tiga map dan satu tablet, dan wajah orang yang sudah berhenti menghitung jam tidurnya sendiri karena hasilnya selalu mengecewakan. Di belakangnya, layar besar menampilkan daftar yang terus bergerak: lokasi, waktu kemunculan, perkiraan ukuran, status evakuasi. Daftar itu tidak pernah berhenti bergerak sejak dua minggu lalu. Dulu Threshold muncul seperti tamu yang sopan — satu, lalu jeda, lalu satu lagi. Sekarang mereka datang seperti orang-orang yang berebut pintu keluar.
+Rina masuk bawa tiga map sama tablet. Mukanya muka orang yang sudah berhenti ngitung jam tidurnya sendiri. Di belakang dia layar gede isinya daftar yang jalan terus. Lokasi, waktu muncul, perkiraan ukuran, status evakuasi. Daftar itu enggak pernah berhenti jalan sejak dua minggu lalu.
 
-"Empat malam ini," kata Rina. "Dua di dalam kota, satu di pinggiran, satu lagi baru terkonfirmasi sepuluh menit lalu. Ukurannya—" Ia berhenti, memilih kata yang paling tidak menakutkan, lalu menyerah. "Ukurannya naik lagi. Yang terbesar malam ini lebih besar dari yang terbesar minggu lalu. Dan minggu lalu lebih besar dari minggu sebelumnya. Grafiknya tidak melandai, LEAX. Grafiknya menanjak."
+"Empat malam ini," kata Rina. "Dua di dalam kota, satu di pinggiran, satu lagi baru terkonfirmasi sepuluh menit lalu. Ukurannya—" Dia berhenti. "Ukurannya naik lagi. Yang terbesar malam ini lebih besar dari yang terbesar minggu lalu. Minggu lalu lebih besar dari minggu sebelumnya. Grafiknya tidak melandai, LEAX."
 
-"Tim lain?" tanya LEAX.
+"Tim lain?" kata gue.
 
-"Awakened pertama dan ketiga sudah di lokasi dua sejak sore, belum keluar. Awakened kedua menolak panggilan ketiga minggu ini — dan sebelum kamu bertanya, tidak, lembaga tidak bisa memaksanya. Sama seperti kamu. Kalian semua sukarelawan, ingat? Itu kesepakatannya."
+"Awakened pertama dan ketiga sudah di lokasi dua sejak sore, belum keluar. Awakened kedua menolak panggilan ketiga minggu ini. Dan sebelum kamu tanya, tidak, lembaga tidak bisa memaksanya. Sama seperti kamu. Kalian sukarelawan. Itu kesepakatannya."
 
-LEAX ingat. Itu memang kesepakatannya, dan dulu kesepakatan itu terasa adil. Enam orang membangkitkan kekuatan yang tidak mereka minta, pemerintah membentuk lembaga koordinasi untuk mengatur respons, dan tidak ada yang dijadikan personel. Tidak ada yang bisa diperintah masuk ke dalam dungeon.
+Gue ingat kesepakatan itu. Dulu kedengarannya adil. Enam orang dapat kekuatan yang enggak mereka minta, pemerintah bikin lembaga koordinasi, enggak ada yang jadi personel tetap. Enggak ada yang bisa diperintah masuk dungeon.
 
-Dulu, itu terasa adil karena dungeonnya kecil.
+Dulu dungeonnya kecil, sih.
 
-"Sekarang kesepakatan itu yang bikin kita kewalahan," kata Rina pelan, seolah membaca pikirannya. "Kita punya enam awakened. Empat Threshold dalam satu malam. Dan tidak satu pun dari kalian bisa berada di dua tempat sekaligus. Kecuali—" Ia menatap LEAX. "Kecuali kamu mau mencoba hal-hal aneh lagi."
+"Sekarang kesepakatan itu yang bikin kita kewalahan," kata Rina pelan. "Kita punya enam awakened. Empat Threshold dalam satu malam. Tidak ada yang bisa di dua tempat sekaligus. Kecuali—" Dia lihat gue. "Kecuali kamu mau coba hal-hal aneh lagi."
 
-"Gue sudah coba membelah diri minggu lalu," kata LEAX. "Hasilnya dua LEAX yang sama-sama capek dan sama-sama lupa sudah makan atau belum. IMAGINATION gue absurd, Rin, tapi tetap ada batasnya. Batasnya ternyata: gue."
+"Gue sudah coba belah diri minggu lalu," kata gue. "Hasilnya dua LEAX sama-sama capek, sama-sama lupa sudah makan apa belum. IMAGINATION gue absurd, Rin, tapi ada batasnya. Batasnya gue."
 
-"Bagus. Jangan diulangi. Laporan insidennya masih belum selesai kutulis."
+"Bagus. Jangan diulangi. Laporan insidennya belum selesai kutulis."
 
-Di layar, satu baris berubah warna menjadi merah.
+Di layar, satu baris berubah jadi merah.
 
-Rina langsung berbalik. Petugas-petugas di ruangan itu bergerak dengan cara orang-orang yang sudah terlalu sering bergerak cepat: tanpa panik, tanpa suara keras, hanya lelah yang terlatih. Seseorang membaca koordinat. Seseorang lain menghubungi tim evakuasi daerah. Seseorang lagi berkata, dengan nada datar yang lebih menakutkan daripada teriakan, "Lokasi empat meluas. Perimeter lama tidak cukup."
+Rina langsung nengok. Petugas-petugas di ruangan gerak cepat, enggak panik, enggak teriak-teriak. Ada yang baca koordinat. Ada yang nelepon tim evakuasi daerah. Ada yang bilang datar banget, "Lokasi empat meluas. Perimeter lama tidak cukup."
 
-LEAX menatap peta. Pin-pin itu. Catatan tempel di dinding.
+Gue lihat peta lagi. Pinnya. Catatan tempelnya.
 
-"Yang mana yang paling buruk?" tanyanya.
+"Yang mana paling buruk?" kata gue.
 
-Rina tidak langsung menjawab, dan itu sendiri adalah jawaban. Rina selalu punya jawaban prosedural. Rina punya tabel untuk segala hal. Kalau Rina diam, berarti tabelnya sudah tidak cukup.
+Rina enggak langsung jawab. Itu saja sudah aneh. Rina selalu punya jawaban prosedural. Rina punya tabel buat semuanya.
 
-"Semua buruk dengan cara yang berbeda," katanya akhirnya. "Lokasi satu: dekat permukiman padat, evakuasi belum selesai. Lokasi tiga: kecil, tapi muncul di dalam gedung yang masih beroperasi. Lokasi empat: yang terbesar, tapi daerahnya relatif kosong. Prosedur bilang kita prioritaskan berdasarkan kepadatan penduduk dan kecepatan perluasan. Prosedur juga bilang—" Ia berhenti.
+"Semua buruk dengan cara yang berbeda," katanya akhirnya. "Lokasi satu dekat permukiman padat, evakuasi belum selesai. Lokasi tiga kecil, tapi muncul di dalam gedung yang masih beroperasi. Lokasi empat yang terbesar, daerahnya relatif kosong. Prosedur bilang prioritaskan kepadatan penduduk dan kecepatan perluasan. Prosedur juga bilang—"
+
+Dia berhenti.
 
 "Prosedur bilang apa?"
 
 "Prosedur ditulis waktu kita masih mengira satu malam hanya akan ada satu Threshold."
 
-Echo melayang turun, sejajar dengan wajah LEAX. Suaranya, untuk sekali ini, tidak bercanda.
-
-"Lu nggak bisa semuanya, LEAX."
+Echo melayang turun, sejajar muka gue. "Lu enggak bisa semuanya, LEAX."
 
 "Gue tahu."
 
-"Lu bilang gitu sekarang. Nanti di lapangan lu bakal lupa."
+"Lu bilang gitu sekarang. Nanti di lapangan lu lupa."
 
-"Gue nggak akan lupa."
+"Gue enggak akan lupa."
 
-Echo diam. Diam yang sekarang LEAX kenal: bukan diam karena tidak ada yang mau dikatakan, melainkan diam karena terlalu banyak yang tidak bisa dikatakan. Sejak pengakuan soal CAM-02, diam seperti itu muncul lebih sering. LEAX sudah belajar untuk tidak bertanya. Sebagian karena Echo tidak akan menjawab. Sebagian lagi karena ia takut Echo akan menjawab.
+Dia diam. Diam yang belakangan ini sering. Sejak pengakuan soal CAM-02 itu. Gue sudah belajar enggak nanya. Sebagian karena dia enggak bakal jawab. Sebagian lagi... ya gitu deh.
 
-"Gue ke lokasi satu," kata LEAX. "Permukiman padat. Itu yang paling banyak orangnya."
+"Gue ke lokasi satu," kata gue. "Permukiman padat. Paling banyak orangnya di sana."
 
-"Dan lokasi empat?" tanya Rina.
+"Dan lokasi empat?" kata Rina.
 
-"Tim evakuasi daerah pegang perimeter. Kalau meluas melewati garis kedua, panggil gue. Gue pindah."
+"Tim evakuasi daerah pegang perimeter. Kalau meluas lewat garis kedua, panggil gue. Gue pindah."
 
-"Dan kalau lokasi satu belum selesai waktu itu terjadi?"
+"Kalau lokasi satu belum selesai waktu itu terjadi?"
 
-LEAX menarik tudung hoodie-nya. "Berarti gue harus milih. Dan gue benci milih."
+Gue tarik tudung hoodie. "Berarti gue harus milih. Gue benci milih."
 
-Ia berangkat sebelum Rina sempat mencatat keberatannya secara resmi, yang bagi Rina adalah bentuk kekalahan tersendiri.
+Gue berangkat sebelum Rina sempat nyatat keberatannya resmi. Buat Rina itu kekalahan, kayaknya.
 
-Lokasi satu adalah kampung di tepi rel yang separuhnya sudah dikosongkan dan separuhnya lagi menolak pergi. Orang-orang berdiri di gang dengan tas, dengan anak, dengan kucing dalam keranjang, menatap sesuatu yang tidak seharusnya ada di ujung gang mereka: sebuah pintu yang tidak menempel pada bangunan apa pun, berdiri di tengah jalan setapak, dan dari celahnya keluar cahaya yang salah — bukan terang, bukan gelap, hanya salah, seperti warna yang lupa caranya jadi warna.
+Lokasi satu itu kampung di tepi rel. Separuhnya sudah dikosongkan, separuhnya lagi enggak mau pergi. Orang-orang berdiri di gang bawa tas, gendong anak, ada yang bawa kucing di keranjang. Semua lihat ke ujung gang mereka.
 
-Threshold itu lebih besar dari yang pernah LEAX lihat di dalam kota. Pintunya setinggi dua lantai. Dan ia masih bertumbuh, perlahan, seperti napas.
+Di sana ada pintu. Enggak nempel bangunan apa pun. Berdiri di tengah jalan setapak. Dari celahnya keluar cahaya yang salah. Bukan terang, bukan gelap. Salah aja lihatnya.
+
+Gedenya setinggi dua lantai. Lebih gede dari yang pernah gue lihat di dalam kota. Dan masih bertumbuh, pelan-pelan.
 
 "Oke," kata Echo. "Itu besar."
 
 "Lu pernah lihat yang lebih besar?"
 
-Echo tidak menjawab.
+Dia enggak jawab.
 
 "Echo."
 
 "Pertanyaan lu jelek. Fokus."
 
-LEAX bekerja. IMAGINATION adalah kekuatan yang absurd: ia membayangkan, dan dunia menurut. Ia membayangkan dinding penahan di sekeliling pintu itu, dan dinding itu ada. Ia membayangkan gang-gang yang melipat menjadi jalan keluar yang pendek, dan orang-orang menemukan diri mereka sudah di titik kumpul tanpa ingat berjalan sejauh itu. Ia membayangkan suara yang tenang dan jelas di kepala setiap orang yang panik — bukan perintah, hanya arah — dan kerumunan mulai bergerak seperti air yang menemukan alirannya.
+Gue kerja.
 
-Itu bagian yang mudah. Bagian yang mudah selalu membuatnya curiga.
+Gue bayangin dinding penahan keliling pintu itu. Dindingnya ada. Gue bayangin gang-gang di situ jadi jalan keluar yang pendek, orang-orang tiba-tiba sudah di titik kumpul, enggak ingat jalan sejauh apa. Gue bayangin suara yang tenang di kepala orang-orang yang panik. Bukan perintah, cuma arah. Kerumunannya mulai gerak.
 
-Seorang ibu menarik lengannya. "Mas, anak saya. Anak saya masih di dalam rumah. Dia tidur, saya kira— saya kira cuma sebentar—"
+Bagian itu gampang. Bagian gampang selalu bikin gue curiga.
 
-Rumah itu berada di dalam perimeter. Di dalam garis yang sudah ia gambar sendiri. Pintu Threshold berdiri tidak jauh dari sana, dan cahayanya yang salah sudah menyentuh atap rumah itu seperti tangan yang sedang meraba.
+Terus ada ibu narik lengan gue. "Mas, anak saya. Anak saya masih di dalam rumah. Dia tidur, saya kira— saya kira cuma sebentar—"
 
-LEAX tidak berpikir. Itu, kata Echo selalu, adalah bakat sekaligus cacat terbesarnya.
+Rumahnya di dalam perimeter. Di dalam garis yang gue gambar sendiri. Pintu Threshold-nya enggak jauh dari situ, cahayanya sudah kena atap rumah itu.
 
-Ia membayangkan dirinya sudah di dalam rumah itu, dan ia ada di sana. Anak itu — perempuan, mungkin tujuh tahun — tertidur di kasur lantai dengan boneka kelinci, tidak tahu apa-apa. LEAX menggendongnya. Ia membayangkan gang di luar rumah itu kosong dan aman, dan—
+Gue enggak mikir. Gue bayangin gue sudah di dalam rumah itu, terus gue ada di sana.
 
-Gang itu tidak kosong.
+Anaknya perempuan, mungkin tujuh tahun. Tidur di kasur lantai, meluk boneka kelinci. Enggak tahu apa-apa. Gue gendong dia. Gue bayangin gang di luar rumah kosong dan aman, terus—
 
-Sesuatu berdiri di gang itu. Bukan monster seperti di film. Bukan makhluk dengan taring dan cakar. Hanya bentuk yang salah, seperti bayangan yang berdiri tanpa pemiliknya, dan ia menoleh ke arah LEAX dengan cara yang membuat LEAX yakin bahwa ia dilihat — dilihat dari sudut yang tidak boleh diisi manusia.
+Gangnya enggak kosong.
 
-Echo bergerak lebih dulu. Sabit itu melesat, membelah udara, dan bentuk itu tercerai seperti asap yang dipotong angin. Tidak ada suara. Tidak ada darah. Hanya gang yang kembali menjadi gang.
+Ada sesuatu berdiri di gang itu. Bukan monster kayak di film. Enggak ada taring, enggak ada cakar. Bentuknya salah aja. Bayangan yang berdiri sendiri, enggak ada pemiliknya. Terus dia nengok ke gue.
 
-"Jangan lihat lama-lama," kata Echo, dan suaranya keras dengan cara yang jarang. "Ambil anaknya. Jalan. Jangan nengok."
+Gue yakin gue dilihat. Dari sudut yang enggak boleh ada orang di situ.
 
-LEAX jalan. Ia tidak nengok. Anak itu terbangun di gendongannya dan bertanya, dengan suara mengantuk, apakah ini mimpi.
+Echo gerak duluan. Dia melesat, belah udara, bentuk itu tercerai. Enggak ada suara. Enggak ada darah. Gangnya balik jadi gang biasa.
 
-"Iya," kata LEAX. "Mimpi yang ada kelincinya. Tidur lagi aja."
+"Jangan lihat lama-lama," kata Echo. Suaranya keras, jarang dia kayak gitu. "Ambil anaknya. Jalan. Jangan nengok."
 
-Di titik kumpul, ibu itu menangis sambil memeluk anaknya, dan LEAX berdiri di sana merasa seperti orang yang baru saja menang. Perasaan itu bertahan kira-kira empat puluh detik.
+Gue jalan. Gue enggak nengok. Anaknya bangun di gendongan gue, nanya pelan ini mimpi apa bukan.
 
-Lalu radionya berbunyi.
+"Iya," kata gue. "Mimpi yang ada kelincinya. Tidur lagi aja."
 
-Rina. Suaranya datar, dan kedataran itu lebih menakutkan daripada teriakan.
+Sampai titik kumpul ibunya nangis sambil meluk anaknya. Gue berdiri di situ, rasanya kayak baru menang sesuatu.
 
-"LEAX. Lokasi empat meluas melewati garis kedua. Dan lokasi tiga—" Ia berhenti. Di latar belakang terdengar suara orang-orang, banyak orang, dan tidak satu pun dari mereka terdengar tenang. "Lokasi tiga runtuh sebagian. Gedungnya. Ada orang di dalam yang belum keluar. Awakened ketiga masih di lokasi dua. Awakened pertama tidak bisa dihubungi sejak dua puluh menit lalu."
+Rasanya bertahan kira-kira empat puluh detik.
 
-LEAX menatap pintu raksasa di ujung gang. Dinding penahannya masih berdiri. Evakuasi di sini belum selesai — masih ada rumah-rumah di dalam perimeter, masih ada orang yang menolak pergi, masih ada bentuk-bentuk salah yang mungkin berdiri di gang-gang lain.
+Radio gue bunyi. Rina. Suaranya datar.
 
-"Gue harus milih," katanya pelan.
+"LEAX. Lokasi empat meluas melewati garis kedua. Dan lokasi tiga—" Dia berhenti. Di belakang suaranya ada banyak orang, enggak ada yang kedengaran tenang. "Lokasi tiga runtuh sebagian. Gedungnya. Ada orang di dalam yang belum keluar. Awakened ketiga masih di lokasi dua. Awakened pertama tidak bisa dihubungi sejak dua puluh menit lalu."
+
+Gue lihat pintu gede di ujung gang. Dinding penahan gue masih berdiri. Evakuasi di sini belum selesai. Masih ada rumah di dalam perimeter. Masih ada orang yang enggak mau pergi. Masih mungkin ada bentuk-bentuk salah di gang lain.
+
+"Gue harus milih," kata gue pelan.
 
 "Iya," kata Echo. "Dan lu benci milih. Gue tahu. Pilih juga."
 
-**Bersambung.**
+Bersambung.

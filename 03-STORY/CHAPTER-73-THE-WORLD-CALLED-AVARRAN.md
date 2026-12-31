@@ -1,113 +1,175 @@
 # Chapter 73 — The World Called Avarran
 
-Tidak ada yang tahu persis kapan orang berhenti menyebutnya "dunia baru".
+Gue balik sekali. Enggak masuk, cuma lihat dari bukit.
 
-Suatu pagi, seorang anak bertanya kepada ibunya di mana mereka tinggal, dan ibunya menjawab tanpa berpikir, seperti menjawab nama jalan sendiri:
+Sudah lama banget sejak gue pergi. Berapa tahun gue enggak hitung. Echo yang hitung, tapi dia kalau ditanya jawabnya berubah-ubah, jadi percuma.
+
+"Lu ingat enggak kita pergi tahun berapa?" kata gue waktu itu.
+
+"Ingat."
+
+"Berapa?"
+
+"...Lama pokoknya."
+
+"Nah kan."
+
+Pemukiman kecil itu sudah jadi kota kecil. Dari bukit kelihatan atap-atapnya sudah beneran atap, bukan tambal-tambalan. Ada bengkel, asapnya naik pelan. Ada kios-kios pasar di sekitar alun-alun. Jalan-jalannya sudah enggak jadi bubur tiap hujan. Jalan dekat kebun masih, kelihatan dari sini cokelatnya beda sendiri.
+
+Sumurnya masih di tengah. Sudah diperbaiki berkali-kali, kata Echo yang kemarin ngintip lebih dekat. Bagian aslinya mungkin sudah enggak ada. Orang-orang tetap manggil dia Sumur Pertama.
+
+Gue duduk di rumput. Echo melayang di sebelah gue, enggak bisa diam.
+
+"Lu mau turun enggak sih sebenarnya?"
+
+"Enggak."
+
+"Dari tadi lihat terus."
+
+"Ya gue lihat doang."
+
+"Kalau cuma lihat, dari kemarin juga bisa."
+
+"Kemarin hujan."
+
+Dia diam sebentar. "Iya juga."
+
+Sore itu pasar lagi tutup. Ada anak nanya ke ibunya, suaranya sampai ke atas bukit samar-samar, entah kenapa. Anak itu nanya mereka tinggal di mana. Ibunya jawab sambil beresin kios, enggak pakai mikir:
 
 "Di Avarran."
 
-Begitu saja. Tidak ada upacara. Tidak ada pengumuman. Nama itu menyelinap masuk lewat pasar, lewat lagu pengantar tidur, lewat anak-anak yang menggambar peta di tanah dan menuliskan huruf-huruf besar di tengahnya dengan tongkat, mengejanya salah, lalu memperbaikinya sambil berdebat.
+Gue diam.
+
+Echo nengok ke gue. "Tuh."
+
+"Iya, gue dengar."
+
+"Nama usulan lu dipakai."
+
+"Iya."
+
+"Lu senang?"
+
+Gue enggak jawab langsung. Di bawah, anak itu lari nyusul temannya, terus mereka gambar peta di tanah pakai tongkat. Huruf gede-gede di tengahnya, dieja salah, dibenerin sambil debat. Salah satu dari mereka ngotot huruf terakhirnya dobel. Enggak, kata yang lain. Ributnya serius banget buat urusan huruf.
+
+Enggak ada upacara waktu nama itu mulai dipakai, kayaknya. Enggak ada pengumuman. Dia masuk lewat pasar, lewat anak-anak, lewat orang jawab pertanyaan sambil beresin kios. Ya sudah. Memang gitu maunya gue dulu.
+
+Anak-anak di kota itu lahir beda-beda sekarang. Itu sudah biasa, kelihatannya.
+
+Ada anak telinganya panjang runcing, dia dengar ember sumur lepas dari ujung alun-alun, terus lari duluan sebelum orang dewasa sadar. Ada anak badannya pendek kokoh, tangannya kuat, diajak ayahnya ke bengkel, dia ketuk-ketuk logam terus bilang yang ini bunyinya capek. Ayahnya angguk-angguk saja. Ada anak telinga berbulu di atas kepala, ekornya gerak-gerak sendiri waktu dia bilang PR-nya sudah selesai. Ibunya lihat ekornya, dia langsung ngaku belum.
+
+Ada juga yang biasa saja, kayak orang tuanya dulu.
+
+Enggak ada nama resmi buat semua itu. Orang cuma bilang anaknya si anu yang telinganya runcing, atau keluarga bengkel yang badannya kokoh-kokoh, atau yang ekornya enggak bisa diam. Di sekolah kecil dekat alun-alun, semua anak duduk di bangku yang sama, bukunya sama. Echo ngintip dari jendela kemarin, dia cerita sambil makan camilan yang entah dia dapat dari mana.
+
+"Di dinding kelas ada papan," kata dia.
+
+"Isinya?"
+
+"Tulisan lu itu."
+
+"Yang mana?"
+
+"Yang semua mulai dari nol itu. Disalin tangan. Hurufnya sudah beda-beda, kayaknya disalin ulang berkali-kali."
+
+"Terus?"
+
+"Anak baru nanya artinya apa. Gurunya jawab... apa ya kemarin. Pokoknya enggak ada yang lahir lebih penting. Kalau mau dihormati bantu orang, gitu-gitu."
+
+"Terus anaknya nanya lagi?"
+
+"Nanya siapa yang bilang begitu."
+
+Gue ketawa dikit. "Gurunya jawab apa?"
+
+"Katanya dulu ada yang nitip kalimat itu di sini. Namanya sudah enggak jelas. Ada yang bilang penjaga sumur. Ada yang bilang pengembara. Ada yang bilang enggak pernah menua."
+
+"Penjaga sumur..."
+
+"Anak-anaknya langsung ribut. Ada yang bilang yang pakai hoodie itu kan. Ada yang bilang sabitnya bisa ngomong. Ada yang bilang sabit enggak bisa ngomong. Terus mereka debat kakek siapa yang ngarang."
+
+"Lu tersinggung enggak?"
+
+"Dikit. Gue berisik gini dibilang enggak bisa ngomong."
+
+Ruang arsipnya sekarang bangunan batu kecil. Kering, rapi. Jauh lebih pantas disebut arsip daripada pondok dulu. Keluarga penjaganya turun-temurun, masih bikin daftar inventaris kota tiap pagi. Echo dengar dari jendela juga, katanya kalau daftar berhenti dibuat, orang bakal mulai percaya enggak ada yang bisa diatur lagi. Itu omongan keluarga itu, bukan gue. Kedengarannya kayak omongan Rina sih. Mungkin memang turun ke mereka.
+
+Di rak tengahnya masih ada jilidan tua itu. Dokumen desain game gue, halamannya kuning, disalin ulang tiap kertasnya mulai rapuh. Kata demi kata, kata Echo. Dia lihat anak paling kecil di keluarga itu nanya ke ibunya, ini beneran pernah ada, sambil nunjuk gambar alun-alun di salinannya.
+
+Ibunya lagi nyatat inventaris. "Game-nya pernah ada. Mesinnya sudah lama enggak bisa dinyalakan."
+
+"Kenapa disimpan kalau enggak bisa dimainkan?"
+
+Ibunya berhenti nulis. Lihat keluar jendela. Alun-alun, sumur, anak-anak muter-muter di sekitarnya.
+
+"Karena kita sedang memainkannya," kata dia. "Bedanya yang ini enggak bisa dimatikan. Jadi aturannya harus dijaga beneran."
+
+Echo cerita bagian itu pelan-pelan. Enggak pakai ledek-ledekan. Jarang-jarang dia gitu.
+
+Di dinding arsip ada peta. Banyak kosongnya. Pengembara sama pedagang yang sesekali datang bawa cerita soal pesisir jauh, pegunungan yang enggak habis-habis, hutan yang pohonnya lebih tua dari kota mana pun, tanah di seberang air yang cuma digambar dari cerita orang. Bagian kosong di peta itu dibiarin kosong. Anak-anak suka nunjuk bagian kosong terus ngarang nama, habis itu dihapus lagi. Kata mereka, ngarang nama buat tanah yang belum dilihat itu kayak mengaku punya sesuatu yang bukan punya mereka.
+
+Siapa yang ngajarin itu, gue enggak tahu. Bukan gue. Gue cuma ninggalin nama satu, itu pun usulan.
+
+Senja mulai turun. Lampu kota nyala satu-satu. Pasar sudah tutup, kios-kios diberesin, ada bau masakan dari dapur bersama yang sampai ke bukit. Perut gue bunyi. Echo langsung nengok.
+
+"Lapar kan lu."
+
+"Enggak."
+
+"Bunyi itu."
+
+"Itu... angin."
+
+"Angin dari perut lu?"
+
+"Diam."
+
+Di atap gudang arsip ada anak perempuan duduk. Telinganya runcing. Itu tempat terlarang, kata Echo, makanya jadi tempat favorit semua anak. Anak itu lihat ke arah bukit.
+
+Ke arah gue.
+
+Gue enggak gerak. Dia juga enggak. Dia pasti sudah dengar legenda itu seratus kali. Di cerita, habis ini sosoknya melambai, atau sabitnya ngomong, atau langit berubah warna. Sesuatu yang gede pokoknya.
+
+Echo gerak-gerak kecil di sebelah gue. "Dia lihat kita tuh."
+
+"Iya."
+
+"Lu mau lambai?"
+
+"Enggak usah."
+
+"Dia bakal cerita ke semua orang."
+
+"Biarin."
+
+"Terus setengahnya enggak percaya, setengahnya percaya, kakek penjaga arsip angguk-angguk bilang memang gayanya dia enggak masuk—"
+
+"Lu sudah ngarang duluan."
+
+"Gue hafal pola orang sini."
+
+Gue angkat bahu. Terus balik badan, jalan turun bukit sisi satunya. Echo ikut, masih ngomentarin hoodie gue, katanya dari jauh hoodie gue kelihatan kayak bayangan pohon, makanya orang gampang enggak percaya. Gue biarin saja dia ngomong. Dia memang begitu.
+
+Di belakang, anak itu turun dari atap, lari ke dapur bersama. Kedengaran suaranya kecil dari sini. Sebagian percaya, sebagian bilang bayangan pohon. Kakek penjaga arsip bilang kalau dia memang datang, dia memang enggak akan masuk. Itu gayanya, kata cerita.
+
+"Kenapa enggak masuk?" tanya anak itu. "Ini kan kotanya juga."
+
+"Bukan," kata kakek itu. "Kota ini milik orang yang tinggal di dalamnya. Yang jagain tiap hari. Dia cuma mampir memastikan kita masih ingat."
+
+Gue jalan terus. Enggak nengok.
+
+Malam itu, kata Echo yang sempat balik ngintip sebentar — dia memang enggak bisa dilarang — anak itu gambar di tanah dekat sumur pakai tongkat sebelum dipanggil ibunya pulang. Orang kecil bertudung. Sabit melayang, digambar jauh lebih gede dari aslinya. Di bawahnya satu kata, dieja hati-hati:
 
 Avarran.
 
-Pemukiman pertama itu sekarang adalah kota kecil. Sumur lama masih ada di tengah, sudah diperbaiki berkali-kali sampai tidak ada lagi bagian aslinya yang tersisa, tapi semua orang tetap menyebutnya Sumur Pertama. Di sekelilingnya ada alun-alun tanah yang dipadatkan, papan pengumuman, kios-kios pasar, dan jalan-jalan yang tidak lagi berubah jadi bubur setiap hujan — sebagian besar. Jalan dekat kebun masih setia pada tradisinya.
+Angin malam ngapus gambarnya pelan-pelan. Besok anak lain gambar lagi. Begitu terus, kayaknya.
 
-Rumah-rumah sudah punya atap yang benar. Ada bengkel. Ada sekolah kecil dengan guru yang mengajar membaca dari buku-buku salinan tangan. Ada keluarga penjaga arsip, turun-temurun, yang masih memperbarui daftar inventaris kota setiap pagi karena, kata mereka, kalau daftar berhenti dibuat, orang akan mulai percaya tidak ada yang bisa diatur lagi.
+Lampu kota padam satu-satu. Daftar inventaris besok pagi sudah disiapkan. Benih musim berikutnya sudah dicatat. Anak-anak yang beda-beda itu tidur di rumah yang atapnya benar, di dunia yang namanya dulu cuma usulan gue, sekarang nama rumah mereka.
 
-Tidak ada yang ingat lagi siapa yang pertama kali mengucapkan kalimat itu. Kalimatnya tetap tinggal.
+Apa yang bakal datang buat tempat ini, gue enggak tahu. Dunia ini luas, ceritanya enggak bakal selalu sehangat senja ini. Itu bukan urusan gue buat janji-janji.
 
-Anak-anak Avarran lahir berbeda-beda, dan itu sudah biasa.
+Malam ini saja dulu. Alun-alunnya utuh. Sumurnya di tengah. Orang-orangnya mulai dari nol, dan masih ingat.
 
-Ada anak dengan telinga yang memanjang runcing, yang bisa mendengar ember sumur lepas dari ujung alun-alun. Ada anak yang tumbuh pendek dan kokoh, tangannya kuat, yang sejak kecil sudah diajak ayahnya ke bengkel karena ia bisa membedakan bunyi logam bagus dan logam capek. Ada anak dengan telinga berbulu halus di atas kepala dan ekor yang bergerak sendiri kalau ia sedang berbohong soal sudah mengerjakan PR. Ada anak yang tidak berubah sama sekali, persis seperti orang tua dan kakek-nenek mereka dulu.
-
-Tidak ada nama resmi untuk semua itu.
-
-Orang-orang cuma bilang "anaknya si anu, yang telinganya runcing itu", atau "keluarga bengkel, yang badannya kokoh-kokoh", atau "yang ekornya nggak bisa diam". Di sekolah, guru mengajar semua anak dengan buku yang sama, di bangku yang sama, dan kalau ada yang mengejek telinga temannya, guru itu akan menunjuk papan di dinding kelas.
-
-Di papan itu, disalin dengan tulisan tangan yang sudah diperbarui berkali-kali, tertulis:
-
-**SEMUA MULAI DARI NOL. TIDAK ADA YANG BISA MEMBELI DUNIA.**
-
-"Artinya apa, Bu Guru?" tanya anak yang baru masuk sekolah, setiap tahun, seperti ritual.
-
-"Artinya tidak ada yang lahir lebih penting dari yang lain," kata guru itu. "Yang telinganya runcing, yang badannya kokoh, yang ekornya bergerak, yang biasa saja — semua mulai dari titik yang sama. Kalau mau dihormati, bantu orang. Kalau mau kuat, berlatih. Tidak ada jalan pintas yang bisa dibeli."
-
-"Siapa yang bilang begitu?"
-
-Guru itu tersenyum dengan cara orang yang sudah menjawab pertanyaan ini berkali-kali dan masih menyukai jawabannya.
-
-"Katanya, dulu ada yang menitipkan kalimat itu di sini. Namanya sudah tidak jelas. Ada yang bilang dia penjaga sumur. Ada yang bilang dia pengembara. Ada yang bilang dia tidak pernah menua."
-
-Anak-anak langsung ribut, seperti biasa.
-
-"Yang pakai hoodie itu, kan?"
-
-"Yang sabitnya bisa ngomong!"
-
-"Sabit nggak bisa ngomong."
-
-"Bisa! Kakekku bilang bisa. Sabitnya berisik. Katanya sabitnya suka ngeledek hoodie-nya."
-
-"Kakekmu ngarang."
-
-"Kakekmu yang ngarang!"
-
-Guru itu membiarkan mereka ribut sebentar. Legenda memang begitu: makin samar, makin keras anak-anak membelanya.
-
-Di ruang arsip kota — sekarang bangunan batu kecil yang kering dan rapi, jauh lebih pantas disebut arsip daripada pondok dulu — keluarga penjaga masih menyimpan kotak-kotak berlabel. Di rak paling tengah, di antara catatan benih dan daftar nama kota, ada jilidan tua yang halamannya menguning, disalin ulang setiap kali kertasnya mulai rapuh, kata demi kata, supaya tidak ada yang hilang.
-
-Dokumen desain sebuah game.
-
-Anak-anak penjaga arsip tumbuh dengan membacanya seperti membaca dongeng yang aneh: tentang dunia bernama Avarran di dalam mesin, tentang alun-alun tempat semua pemain baru membuka mata, tentang NPC tua yang menyapa semua orang sama rata, tentang harga roti yang harus adil supaya pemain baru tidak kelaparan dan petani tetap berguna.
-
-"Ini beneran pernah ada?" tanya yang paling kecil suatu hari, sambil menunjuk gambar alun-alun di salinan dokumen itu.
-
-"Game-nya pernah ada," kata ibunya, sambil mencatat inventaris. "Mesinnya sudah lama tidak bisa dinyalakan. Tapi dokumennya disimpan."
-
-"Kenapa disimpan kalau nggak bisa dimainkan?"
-
-Ibunya berhenti menulis. Ia memandang ke luar jendela arsip: alun-alun, Sumur Pertama, papan pengumuman, kios pasar, anak-anak berlarian mengelilingi sumur persis seperti anak-anak di mana pun.
-
-"Karena kita sedang memainkannya," katanya akhirnya. "Bedanya, yang ini tidak bisa dimatikan. Jadi aturannya harus dijaga beneran."
-
-Di luar kota, dunia membentang lebih luas dari yang pernah dilihat siapa pun di sana. Para pengembara dan pedagang yang sesekali datang membawa cerita: tentang pesisir yang jauh, pegunungan yang tidak habis-habis, hutan yang pohonnya lebih tua dari kota mana pun, dan tanah-tanah lain di seberang air yang cuma pernah digambar dari cerita orang. Peta di dinding arsip masih banyak kosongnya. Anak-anak suka menunjuk bagian kosong itu dan mengarang nama, lalu menghapusnya lagi, karena mengarang nama untuk tanah yang belum dilihat terasa seperti mengaku memiliki sesuatu yang bukan milik mereka.
-
-Itu juga, entah bagaimana, sudah jadi kebiasaan Avarran.
-
-Suatu senja, waktu pasar mulai tutup dan lampu-lampu kota kecil mulai menyala satu per satu, seorang anak perempuan dengan telinga runcing duduk di atap gudang arsip — tempat yang dilarang, yang tentu saja membuatnya jadi tempat favorit semua anak — dan memandang ke arah bukit di luar kota.
-
-Di sana, di kejauhan, ada sosok berdiri.
-
-Hoodie hitam. Tudung terangkat. Berdiri diam memandang kota, seperti seseorang yang sedang memeriksa apakah tempat yang ia tinggalkan masih baik-baik saja.
-
-Di sampingnya, melayang di udara, ada sabit.
-
-Anak itu menahan napas. Ia sudah mendengar legenda itu seratus kali. Ia tahu persis apa yang harus terjadi selanjutnya dalam cerita: sosok itu akan melambai, atau sabitnya akan bicara, atau langit akan berubah warna.
-
-Yang terjadi jauh lebih sederhana, dan karena itu jauh lebih sulit dilupakan.
-
-Sabit itu bergerak-gerak kecil, seperti sedang mengomentari sesuatu dengan berisik. Sosok berhoodie itu menoleh ke arah sabitnya, mengangkat bahu dengan cara yang sangat manusiawi — cara orang yang baru saja diledek dan sudah terlalu terbiasa untuk membalas — lalu berbalik dan berjalan pergi menuruni bukit.
-
-Waktu anak itu berkedip dan memandang lagi, bukit itu kosong.
-
-Ia turun dari atap dengan jantung berdebar dan menceritakannya ke semua orang di dapur bersama. Sebagian percaya. Sebagian bilang itu cuma bayangan pohon. Kakek penjaga arsip cuma mengangguk pelan dan bilang, "Kalau dia memang datang, dia memang tidak akan masuk. Itu gayanya, kata cerita."
-
-"Kenapa nggak masuk?" tanya anak itu. "Ini kan kotanya juga."
-
-"Bukan," kata kakek itu. "Itu justru pesannya. Kota ini bukan milik dia. Bukan milik siapa-siapa yang bisa membelinya. Kota ini milik orang-orang yang tinggal di dalamnya dan menjaganya setiap hari. Dia cuma... mampir memastikan kita masih ingat."
-
-Malam itu, anak perempuan bertelinga runcing itu menggambar di tanah dekat Sumur Pertama dengan tongkat, sebelum ibunya memanggilnya pulang: sosok kecil bertudung, sabit melayang yang digambar jauh lebih besar dari aslinya, dan di bawahnya, dengan huruf yang dieja hati-hati, satu kata.
-
-AVARRAN.
-
-Angin malam menghapus gambar itu pelan-pelan. Tidak apa-apa. Besok anak lain akan menggambarnya lagi.
-
-Di kota kecil itu, lampu-lampu padam satu per satu. Daftar inventaris besok pagi sudah disiapkan. Benih untuk musim berikutnya sudah dicatat. Anak-anak yang berbeda-beda tidur di rumah-rumah yang atapnya benar, di dunia yang namanya dulu cuma usulan seorang pengembara berhoodie, dan sekarang adalah nama rumah mereka.
-
-Tidak ada yang tahu apa yang akan datang untuk Avarran. Dunia yang luas selalu menyimpan cerita berikutnya, dan tidak semua cerita berikutnya akan sehangat senja ini.
-
-Tapi untuk malam ini, di alun-alun dengan sumur di tengahnya, di kota yang dibangun oleh orang-orang yang mulai dari nol, semuanya utuh, adil, dan sabar.
-
-Seperti yang dulu dititipkan.
+Sudah. Itu cukup buat gue jalan lagi.
 
 **— Akhir The Last Human Era —**

@@ -1,91 +1,135 @@
 # Chapter 68 — The Door to the Sky
 
-Pintu ke permukaan tidak dibuka karena semua orang sudah berani.
+Pintu ke permukaan enggak dibuka karena semua orang sudah berani.
 
-Pintu itu dibuka karena Rina akhirnya kehabisan alasan prosedural untuk menundanya.
+Dibuka karena Rina kehabisan alasan buat nunda.
 
-Selama ini, setiap usulan naik selalu berhenti di daftar yang sama. Udara belum terukur. Jalur belum terpetakan. Tangga darurat belum diperiksa. Setiap kali seseorang bertanya kapan mereka bisa melihat langit lagi, Rina membuka mapnya dan bilang, "Belum. Dan 'belum' itu bukan hukuman. Itu prosedur."
+Tiga puluh hari sensor luar bacaannya sama terus. Suhu permukaan naik turun ikut siang malam. Tekanan udara stabil. Kamera luar yang masih hidup sempat ngerekam hujan dua kali, hujannya berhenti sendiri.
 
-Tapi prosedur, kata Rina suatu pagi — pagi menurut jadwal generator — juga berarti sesuatu harus diperiksa satu per satu sampai tidak ada lagi yang bisa diperiksa dari bawah.
+Setiap ada yang nanya kapan bisa lihat langit lagi, Rina buka mapnya.
 
-"Sensor luar memberi bacaan yang sama selama tiga puluh hari berturut-turut," katanya di ruang makan, di depan semua kepala keluarga. "Suhu permukaan naik turun mengikuti pola siang dan malam. Tekanan udara stabil. Kamera luar yang masih hidup menunjukkan hujan turun dua kali dan berhenti sendiri. Itu bukan jaminan aman. Itu alasan untuk memeriksa, dengan cara yang benar."
+"Belum. Belum itu bukan hukuman. Itu prosedur."
 
-"Dengan cara yang benar itu maksudnya apa?" tanya seorang ibu.
+Tapi pagi itu, pagi menurut jadwal generator, dia berdiri di ruang makan depan kepala keluarga semua.
 
-"Maksudnya tidak semua orang naik sekaligus sambil menangis dan berlari. Maksudnya tim kecil. Jalur ditandai. Waktu dibatasi. Satu orang mencatat. Satu orang menjaga pintu. Dan kalau saya bilang turun, semua turun, tanpa debat, tanpa 'sebentar lagi'. Langit tidak akan kabur. Kita yang bisa celaka."
+"Prosedur juga artinya diperiksa satu-satu," kata dia. "Sampai enggak ada lagi yang bisa diperiksa dari bawah. Bacaan sensor tiga puluh hari sama. Itu bukan jaminan aman. Itu alasan buat memeriksa, pakai cara yang benar."
 
-LEAX, yang duduk di ujung meja dengan hoodie yang sudah ditambal di tiga tempat, mengangkat tangan. "Gue ikut."
+"Cara yang benar itu gimana?" tanya seorang ibu.
 
-"Anda memang ikut," kata Rina. "Anda yang paling kuat di sini, dan satu-satunya yang kalau tertimpa reruntuhan masih bisa mengeluh soal itu sesudahnya. Echo juga ikut."
+"Enggak semua orang naik sekaligus sambil nangis dan lari. Tim kecil. Jalur ditandai. Waktu dibatasi. Satu orang catat. Satu orang jaga pintu. Kalau saya bilang turun, semua turun. Enggak pakai debat, enggak pakai sebentar lagi. Langitnya enggak kabur. Kita yang bisa celaka."
 
-Tim ekspedisi pertama cuma lima orang: LEAX, Rina, dua teknisi yang mengenal tangga darurat seperti mengenal rumah sendiri, dan seorang penjaga pintu yang tugasnya, kata Rina, adalah menjadi orang paling membosankan di dunia — duduk, menunggu, dan tidak membuka pintu untuk siapa pun selain tim yang kembali dengan tanda yang disepakati.
+Gue duduk di ujung meja, hoodie sudah ditambal tiga tempat. Gue angkat tangan.
 
-Persiapan memakan waktu dua hari. Tangga diperiksa anak tangga demi anak tangga. Tali penanda kuning pudar diikat di setiap belokan, supaya jalur pulang bisa diikuti bahkan dalam gelap total. Masker disiapkan, bukan karena Rina yakin udara di atas beracun, tapi karena, katanya, "kita tidak tahu, dan tidak tahu itu sendiri adalah data yang harus dihormati."
+"Gue ikut."
 
-Malam sebelum naik, LEAX tidak bisa tidur. Terlalu lama hidup di bawah tanah, langit baginya berubah jadi sesuatu yang ia simpan di dalam game: senja yang ia atur sendiri, hujan sesuai musim yang ia tulis.
+"Anda memang ikut," kata Rina. "Anda paling kuat di sini. Kalau ketimpa reruntuhan masih bisa ngeluh sesudahnya. Echo juga ikut."
 
-Langit beneran tidak pernah ia atur. Langit beneran bisa saja sudah tidak seperti yang ia ingat.
+Timnya lima orang. Gue, Rina, dua teknisi yang hafal tangga darurat, sama satu penjaga pintu. Tugas penjaga pintu kata Rina jadi orang paling membosankan di dunia. Duduk, nunggu, enggak buka pintu buat siapa pun selain tim yang balik pakai tanda yang sudah disepakati.
 
-"Echo," katanya dalam gelap. "Kalau di atas sana nggak ada apa-apa lagi gimana? Bukan runtuh. Bukan terbakar. Cuma... kosong. Kayak dunia yang ditinggalin."
+Persiapannya dua hari. Tangga diperiksa satu-satu anak tangganya. Tali kuning pudar diikat di tiap belokan, biar jalur pulang bisa diikuti walau gelap total. Masker disiapin.
 
-Echo diam lebih lama dari biasanya. "Terus kita isi lagi," katanya akhirnya. "Pelan-pelan. Kayak lu ngisi alun-alun itu. Satu sumur dulu. Satu papan pengumuman. Sisanya nyusul."
+"Udara di atas beracun?" tanya teknisi yang lebih muda.
 
-Pagi menurut jadwal generator, tim naik.
+"Enggak tahu," kata Rina. "Enggak tahu itu juga data. Masker tetap dipakai."
 
-Di setiap lantai perantara, Rina berhenti, mencatat nomor penanda, memeriksa tali, memeriksa napas semua orang dengan cara yang membuat tidak ada yang berani berbohong soal sesak. Udara berubah pelan-pelan. Bau besi dan debu berganti bau lain — bau tanah basah, bau yang tidak pernah ada di fasilitas, yang membuat dua teknisi itu berhenti melangkah tanpa disuruh.
+Malam sebelum naik gue enggak bisa tidur.
 
-"Itu bau apa?" bisik salah satu dari mereka.
+Sudah lama banget di bawah tanah. Langit di kepala gue sekarang langit yang gue atur sendiri di game. Senjanya gue atur. Hujannya ikut musim yang gue tulis.
 
-"Hujan," kata LEAX. "Itu bau sesudah hujan."
+Langit beneran enggak pernah gue atur.
 
-Pintu luar ada di ujung lorong terakhir, setengah terkubur tanah yang masuk dari celah-celahnya. Engselnya menjerit waktu LEAX mendorongnya, pelan, sedikit demi sedikit, sementara Rina menghitung dengan suara keras supaya semua orang tahu persis seberapa jauh pintu sudah terbuka.
+"Echo," kata gue di gelap. "Kalau di atas enggak ada apa-apa lagi gimana? Bukan runtuh, bukan kebakar. Kosong aja. Kayak ditinggalin."
 
-Cahaya masuk seperti air.
+Dia diam lebih lama dari biasanya.
 
-Bukan cahaya lampu. Bukan cahaya layar. Cahaya yang membuat mata sakit dan membuat semua orang, termasuk Rina, mengangkat tangan menutupi wajah. LEAX yang vampir, yang dulu membenci matahari pagi dan hidup dari malam ke malam, berdiri di ambang pintu dengan mata berair dan tertawa seperti orang bodoh.
+"Ya kita isi lagi," kata dia akhirnya. "Pelan-pelan. Satu sumur dulu. Satu papan pengumuman. Sisanya nyusul."
 
-"Jangan langsung keluar," kata Rina, dan suaranya sedikit bergetar, yang untuk ukuran Rina sama saja dengan berteriak. "Masker tetap dipakai. Satu orang dulu. LEAX. Tiga langkah. Berhenti. Laporkan."
+Gue enggak jawab. Merem aja, enggak tidur-tidur juga.
 
-LEAX melangkah keluar.
+Pagi menurut jadwal, kami naik.
 
-Tanah di bawah sepatunya bukan aspal. Bukan beton. Tanahnya lunak, gelap, ditumbuhi rumput tinggi yang tidak ia kenali, dengan bunga-bunga kecil berwarna pucat yang membuka ke arah matahari. Di kejauhan, tempat dulu ada jalan raya dan deretan gedung, sekarang ada perbukitan hijau yang tidak pernah ada dalam ingatannya, dan sungai yang membelah reruntuhan seperti pita perak. Langitnya biru — biru yang terlalu bersih, terlalu luas, dengan burung-burung yang bentuknya asing, bersayap lebar, berputar jauh di atas tanpa suara.
+Di tiap lantai perantara Rina berhenti. Catat nomor penanda, periksa tali, periksa napas semua orang. Caranya nanya bikin enggak ada yang berani bohong soal sesak.
+
+Udara berubah pelan-pelan. Bau besi sama debu hilang, ganti bau lain. Dua teknisi berhenti jalan tanpa disuruh.
+
+"Itu bau apa?" bisik salah satu.
+
+"Hujan," kata gue. "Bau habis hujan."
+
+Pintu luar di ujung lorong terakhir, setengah ketimbun tanah yang masuk dari celah. Engselnya bunyi keras waktu gue dorong. Pelan-pelan aja gue dorongnya, dikit-dikit. Rina ngitung keras-keras, biar semua tahu pintu sudah kebuka seberapa.
+
+Cahaya masuk.
+
+Bukan cahaya lampu. Bukan cahaya layar. Mata gue langsung sakit. Semua orang angkat tangan nutup muka, Rina juga.
+
+Gue ini vampir. Dulu matahari pagi aja gue hindarin, hidup malam ke malam. Sekarang gue berdiri di ambang pintu, mata berair, ketawa sendiri kayak orang bodoh.
+
+"Jangan langsung keluar," kata Rina. Suaranya getar dikit. Buat Rina itu sudah termasuk teriak. "Masker tetap. Satu orang dulu. LEAX, tiga langkah. Berhenti. Lapor."
+
+Gue melangkah keluar.
+
+Tanah di bawah sepatu gue bukan aspal. Bukan beton. Lunak, gelap, rumputnya tinggi, gue enggak kenal rumput apa. Ada bunga kecil-kecil warna pucat, kebuka ke arah matahari.
+
+Jauh di sana, dulu jalan raya sama deretan gedung, sekarang bukit hijau. Bukit itu enggak ada di ingatan gue. Ada sungai juga, motong reruntuhan. Dulu di situ enggak ada sungai.
+
+Langitnya biru. Bersih banget, luas banget. Burung-burung sayapnya lebar muter jauh di atas, enggak ada suaranya. Bentuknya asing.
 
 "LEAX," kata Rina dari ambang pintu. "Laporan."
 
-"Udara bersih, Rin. Lebih bersih dari yang pernah gue hirup di kota dulu. Tanahnya lunak. Ada rumput. Ada bunga. Ada sungai di sana, di tempat yang dulu—" Ia berhenti. "Di tempat yang dulu nggak ada sungai."
+"Udara bersih, Rin. Lebih bersih dari kota dulu. Tanah lunak. Ada rumput, ada bunga. Sungai di sana, di tempat yang dulu—" Gue berhenti. "Dulu enggak ada sungai di situ."
 
-Dunia di atas sudah berubah.
+Reruntuhan kota lama masih ada. Rangka gedung ditelan tanaman merambat. Jembatan putus jadi sarang burung asing itu. Menara miring, pohon tumbuh sampai puncaknya.
 
-Bukan cuma rusak. Berubah. Reruntuhan kota lama masih ada — rangka gedung yang ditelan tanaman merambat, jembatan putus yang jadi sarang burung-burung asing itu, menara miring yang ditumbuhi pohon sampai ke puncaknya. Tapi di antara reruntuhan itu, tanahnya seperti sudah memutuskan jadi tempat lain. Pohon-pohon yang batangnya terlalu besar untuk umur reruntuhan di sekitarnya. Tumbuhan berdaun lebar yang berkilau seperti menyimpan cahaya. Di tepi sungai, seekor hewan berkaki panjang mengangkat kepala memandang mereka, telinganya bergerak-gerak, lalu pergi dengan tenang, seolah manusia cuma hewan lain yang kebetulan lewat.
+Tapi tanahnya sudah jadi tempat lain. Pohon batangnya gede banget, enggak masuk akal buat umur reruntuhan di sekitarnya. Daun lebar-lebar, berkilau kena cahaya. Di tepi sungai ada hewan kaki panjang angkat kepala lihat kami, telinganya gerak-gerak, terus pergi tenang aja.
 
-"Jangan dekati hewan apa pun," kata Rina cepat. "Kita tidak tahu apa-apa tentang mereka. Catat saja. Jarak, ukuran, perilaku. Tidak ada yang menyentuh tumbuhan yang tidak dikenal. Tidak ada yang minum dari sungai. Sampel diambil dengan sarung tangan, dimasukkan ke wadah berlabel, dan tidak ada yang membawa pulang apa pun di kantong pribadi. Mengerti?"
+"Jangan dekati hewan apa pun," kata Rina cepat. "Kita enggak tahu apa-apa soal mereka. Catat saja, jarak, ukuran, perilaku. Jangan sentuh tumbuhan yang enggak dikenal. Jangan minum dari sungai. Sampel pakai sarung tangan, masuk wadah berlabel. Enggak ada yang bawa pulang apa pun di kantong pribadi. Mengerti?"
 
-Mereka berjalan mengikuti pita kuning Rina, tidak lebih jauh dari yang disepakati. Setiap lima belas menit Rina memeriksa waktu dan memanggil nama mereka satu per satu.
+"Mengerti," kata dua teknisi barengan.
 
-Di atas sebuah bukit kecil, mereka berhenti. Dari sana, fasilitas bawah tanah mereka tidak terlihat sama sekali — cuma pintu luar yang setengah terkubur dan pita-pita kuning penanda jalan pulang. Di sekeliling mereka terbentang dunia yang tidak mereka kenali: hutan di satu sisi, padang rumput berbunga di sisi lain, pegunungan jauh yang puncaknya putih, dan di antara semuanya, sisa-sisa kota lama yang pelan-pelan ditelan hijau, seperti ingatan yang sedang dipelajari ulang oleh bumi.
+Gue masih lihat sungai itu. "Iya, iya."
 
-"Ini bukan Bumi yang kita tinggalkan," kata salah satu teknisi pelan.
+Kami jalan ikut pita kuningnya Rina. Enggak lebih jauh dari yang disepakati. Tiap lima belas menit dia periksa waktu, panggil nama kami satu-satu.
 
-"Bukan," kata Rina. "Catat itu juga. Bukan sebagai kesimpulan. Sebagai pengamatan."
+Di bukit kecil kami berhenti. Dari situ fasilitas kami enggak kelihatan sama sekali. Cuma pintu luar setengah ketimbun, sama pita kuning penanda jalan pulang.
 
-Echo melayang lebih tinggi dari biasanya, berputar pelan-pelan. Biasanya Echo akan berkomentar tentang segalanya, tapi kali ini ia diam cukup lama sampai LEAX menoleh.
+Di sekeliling hutan di satu sisi, padang rumput berbunga di sisi lain. Gunung jauh puncaknya putih. Di tengah-tengahnya sisa kota lama, pelan-pelan ditelan hijau.
+
+"Ini bukan Bumi yang kita tinggalin," kata teknisi yang lebih tua, pelan.
+
+"Bukan," kata Rina. "Catat juga. Bukan kesimpulan, pengamatan."
+
+Echo melayang lebih tinggi dari biasanya. Muter pelan-pelan. Biasanya dia komentar semua hal. Kali ini diamnya lama sampai gue nengok.
 
 "Kenapa lu?"
 
-"Gue..." Echo berhenti, seperti mencari kata yang tidak biasa ia cari. "Gue merasa pernah lihat tempat ini. Bukan kota ini. Bukan bukit ini. Tapi... rasanya. Langit yang kayak gini. Tanah yang kayak gini. Kayak gue pernah berdiri di dunia yang begini, terus pergi, terus balik lagi dan semuanya sudah mulai lagi dari awal."
+"Gue..." Dia berhenti. "Gue merasa pernah lihat tempat ini. Bukan kota ini, bukan bukit ini. Rasanya. Langit kayak gini, tanah kayak gini. Kayak gue pernah berdiri di dunia yang begini, terus pergi, terus balik lagi, semuanya sudah mulai lagi dari awal."
 
-"Lu pernah ke sini?" tanya LEAX.
+"Lu pernah ke sini?"
 
-"Gue nggak tahu," kata Echo, dan untuk sabit yang biasanya tahu segalanya atau pura-pura tahu, pengakuan itu terdengar aneh dan jujur. "Jangan tanya gue kenapa. Gue juga nggak suka nggak tahu."
+"Enggak tahu," kata Echo. "Jangan tanya kenapa. Gue juga enggak suka enggak tahu."
 
-LEAX merasakan hal yang sama, samar dan mengganggu: familiar. Bukan ingatan, lebih seperti lagu dari ruangan lain. Ia pernah membangun dunia seperti ini di layar, malam demi malam, di ruang server yang sempit — pegunungan, sungai, hutan, jalan setapak menuju desa berikutnya.
+Gue juga ngerasain itu, samar. Familiar. Bukan ingatan, lebih mirip lagu dari ruangan sebelah.
 
-Tapi berdiri di sini sekarang, dengan angin beneran di wajahnya, LEAX tidak yakin lagi mana yang lebih dulu: dunia yang ia buat, atau dunia yang sedang menunggunya ini.
+Gue pernah bangun dunia kayak gini di layar. Malam demi malam, di ruang server sempit itu. Gunung, sungai, hutan, jalan setapak ke desa berikutnya.
 
-Waktu habis. Rina memanggil nama mereka satu per satu, memeriksa pita kuning, dan memimpin jalan turun dengan urutan yang sama seperti naik. Pintu luar ditutup lagi — bukan dikunci untuk selamanya, kata Rina, cuma ditutup sesuai prosedur sampai ekspedisi berikutnya.
+Sekarang angin beneran kena muka gue. Gue enggak yakin lagi mana yang duluan. Dunia yang gue buat, atau dunia yang lagi nunggu ini.
 
-"Ekspedisi pertama selesai. Semua kembali. Udara permukaan dapat dihirup. Jalur aman untuk tim kecil dengan penanda. Dunia di atas sudah berubah dari yang kita kenal, dan perubahan itu belum kita pahami." Ia berhenti, memandang wajah-wajah yang menunggunya, anak-anak yang lahir di bawah tanah dan belum pernah melihat matahari. "Besok kita periksa sampel. Lusa kita naik lagi, lebih jauh, dengan prosedur yang sama. Dan setelah jalurnya terbukti..."
+Waktunya habis. Rina panggil nama kami satu-satu, periksa pita kuning, mimpin jalan turun urutan yang sama kayak naik.
 
-Di koridor itu, untuk pertama kalinya sejak pintu ditutup — sejak kapan tepatnya, tidak ada yang berani menghitung dengan suara keras — orang-orang membicarakan permukaan bukan sebagai tempat yang hilang, melainkan sebagai tempat yang menunggu.
+Pintu luar ditutup lagi. Bukan dikunci selamanya, kata Rina. Ditutup sesuai prosedur sampai ekspedisi berikutnya.
+
+Di bawah, orang-orang sudah nunggu di koridor. Anak-anak yang lahir di bawah tanah, belum pernah lihat matahari, berdiri paling depan.
+
+"Ekspedisi pertama selesai," kata Rina. "Semua kembali. Udara permukaan bisa dihirup. Jalur aman buat tim kecil pakai penanda. Dunia di atas sudah berubah dari yang kita kenal, perubahannya belum kita pahami."
+
+Dia berhenti. Lihat muka orang-orang itu.
+
+"Besok periksa sampel. Lusa naik lagi, lebih jauh, prosedur sama. Sesudah jalurnya terbukti..."
+
+Dia enggak lanjutin kalimatnya. Enggak perlu juga.
+
+Di koridor itu orang-orang mulai ngomongin permukaan. Bukan sebagai tempat yang hilang. Sebagai tempat yang nunggu.
+
+Gue lepas masker. Tangan gue masih bau tanah basah.
 
 **Bersambung.**

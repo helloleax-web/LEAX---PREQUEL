@@ -1,111 +1,145 @@
 # Chapter 70 — The First Well Above Ground
 
-Permukaan tidak menyambut mereka kembali.
+Gue bisa bikin sumur dalam sekejap.
 
-Tidak ada kota. Tidak ada jalan yang masih bisa disebut jalan. Yang ada cuma tanah yang bentuknya tidak lagi persis seperti peta lama, langit yang warnanya berubah terlalu cepat di sore hari, dan hutan muda yang tumbuh di tempat yang dulu — entah berapa musim yang lalu — adalah lapangan parkir.
+Serius. Gue bayangin lubangnya, dinding batunya, katrolnya, airnya naik sendiri juga bisa. Gue udah pernah ngelakuin hal yang jauh lebih enggak masuk akal dari sumur.
 
-Rina berdiri di mulut pintu fasilitas dengan map di tangan, memandang dunia baru itu seperti memandang formulir yang kolomnya tidak cukup.
+Makanya gue enggak ngelakuin itu. Kedengarannya aneh ya. Nanti.
 
-"Kita mulai dari air," katanya. "Bukan dari rumah. Bukan dari pagar. Air dulu. Rumah tanpa air hanya tempat orang menunggu haus dengan atap."
+Permukaan enggak nyambut kami. Enggak ada kota, enggak ada jalan yang masih pantas disebut jalan. Tanahnya bentuknya udah enggak persis peta lama. Ada hutan muda tumbuh di tempat yang dulu, entah kapan, kayaknya lapangan parkir. Gue masih bisa lihat sisa garisnya di bawah rumput, samar.
 
-"Lu dengar itu, Echo?" kata LEAX. "Peradaban dimulai dari sumur. Bukan dari pedang legendaris. Bukan dari takhta."
+Rina berdiri di mulut pintu fasilitas, map di tangan, lihat sekeliling lama banget.
 
-"Kecewa berat gue," kata Echo, melayang di atas bahunya. "Gue udah siap jadi sabit pusaka kerajaan. Ternyata jabatan pertama gue: mandor sumur."
+"Kita mulai dari air," kata dia. "Bukan rumah. Bukan pagar."
 
-Mereka menggali dengan tangan, dengan sekop tumpul, dengan ember yang diwariskan dari inventaris fasilitas. LEAX bisa saja membayangkan sumur itu jadi dalam sekejap — IMAGINATION di dalam dirinya masih utuh, masih penuh, masih menunggu seperti sungai yang ditahan bendungan. Ia bisa membayangkan dinding batu, timba, katrol, bahkan air jernih yang naik sendiri menyapa matahari.
+Echo melayang di atas bahu gue. "Dengar tuh. Peradaban mulai dari sumur."
 
-Ia tidak melakukannya.
+"Lu kecewa?"
 
-"Kenapa?" tanya seorang pemuda, tangannya lecet, keringatnya menetes ke tanah yang belum bernama. "Kakak bisa bikin ini selesai sebelum makan siang."
+"Gue udah siap jadi sabit pusaka. Ternyata jabatan pertama gue mandor sumur."
 
-"Bisa," kata LEAX. "Terus besok kalau katrolnya rusak, siapa yang benerin? Gue? Lusa kalau dindingnya retak? Gue lagi? Sepuluh tahun lagi sumur ini bukan sumur kalian. Ini sumur gue, dan kalian cuma numpang minum di dunia gue."
+"Mandor jangan banyak ngomong."
 
-Pemuda itu diam. Lalu ia mengambil sekopnya lagi.
+Kami gali pakai tangan, sekop tumpul, ember dari inventaris fasilitas. Tanahnya keras di beberapa tempat, lembek di tempat lain. Gue ikut gali. Tangan gue lecet juga, sama kayak yang lain. Agak memalukan sih, vampir lecet gara-gara sekop, tapi ya sudah.
 
-"Ajari gue cara ngikat talinya yang benar," kata LEAX, berlutut di sampingnya. "Yang kemarin lu ikat itu simpul apa, simpul pasrah?"
+Seorang pemuda berhenti di sebelah gue, napasnya berat. Tangannya lecet lebih parah.
+
+"Kak," kata dia. "Kakak bisa bikin ini selesai sebelum makan siang, kan."
+
+"Bisa."
+
+"Terus kenapa kita gali manual gini?"
+
+Gue berhenti. Sekop gue tancepin ke tanah.
+
+"Besok katrolnya rusak, siapa yang benerin?"
+
+Dia diam.
+
+"Lusa dindingnya retak. Tahun depan talinya putus. Kalau semua gue yang bikin, semua gue yang benerin. Lama-lama ini bukan sumur kalian. Ini sumur gue, kalian numpang minum."
+
+Dia lihat lubang galian itu. Terus dia ambil sekopnya lagi.
+
+Gue jongkok di sebelah dia. "Eh, ajari gue ngikat tali yang benar dong. Yang kemarin lu ikat itu simpul apa sih."
 
 "Simpul darurat."
 
-"Daruratnya yang pasrah."
+"Daruratnya pasrah banget."
 
-Echo berputar kecil di udara. "Catat tanggal ini. Vampir berusia entah berapa, ngajarin simpul tali. Sejarah akan mengingatnya sebagai era keemasan."
+Dia ketawa, terus nunjukin gue caranya. Gue salah dua kali. Yang ketiga baru benar, itu pun dia yang benerin ujungnya.
 
-"Diam lu, mandor."
+Echo muter kecil di udara. "Catat tanggal ini. Dia belajar simpul tali. Sejarah bakal ingat."
 
-Sumur itu selesai tidak dalam sehari. Selesai dalam banyak hari, dengan dua kali dinding tanah runtuh, satu ember hilang ke dasar, dan perdebatan panjang soal siapa yang berhak minum duluan — perdebatan yang diselesaikan Rina dengan cara paling Rina yang pernah ada: ia membuat jadwal.
+"Diam, mandor."
 
-"Anak-anak dan orang sakit pertama. Lalu yang bekerja menggali. Lalu sisanya bergiliran. Yang melanggar antrean dicatat."
+Sumurnya enggak selesai sehari. Banyak hari. Dinding tanahnya runtuh dua kali, untung enggak ada yang di dalam pas runtuh. Satu ember hilang ke dasar, sampai sekarang enggak ketemu, Rina nulis itu di daftar barang hilang. Terus ada ribut kecil soal siapa yang boleh minum duluan kalau airnya udah naik.
 
-"Dicatat di mana?" tanya seseorang.
+Ributnya selesai karena Rina bikin jadwal.
+
+"Anak-anak dan orang sakit pertama. Lalu yang menggali. Lalu bergiliran. Yang melanggar antrean dicatat."
+
+"Dicatat di mana?" kata seseorang.
 
 "Di daftar."
 
 "Daftar apa?"
 
-Rina menatapnya seperti pertanyaan itu menyinggung secara pribadi. "Daftar segalanya."
+Rina lihat orang itu lama. "Daftar segalanya."
 
-Waktu air pertama akhirnya naik — keruh, dingin, berbau tanah — orang-orang bersorak seperti baru memenangkan perang. Seorang anak perempuan kecil, yang dulu pernah duduk di kursi terlalu besar di ruang server dan berlari mengelilingi sumur di dalam game, kini sudah lebih tinggi, memegang gelas kaleng dengan dua tangan.
+Orang itu langsung angguk-angguk. "Siap. Daftar segalanya."
 
-"Kak," katanya. "Ini mirip."
+Waktu air pertama naik, keruh, dingin, bau tanah, orang-orang sorak kayak habis menang sesuatu yang gede. Padahal cuma seember air keruh. Gue ikut sorak juga sih.
+
+Orang-orang gantian cuci muka pakai air itu, padahal jadwalnya bilang minum dulu. Rina lihat, mulutnya kebuka mau negur, terus dia tutup lagi. Dia catat sesuatu di mapnya. Entah apa. Mungkin pelanggaran pertama, mungkin dia cuma nulis tanggal sumurnya jadi.
+
+Gue minum terakhir. Airnya bau tanah banget. Enak juga ternyata.
+
+Anak perempuan yang dulu kecil banget, yang pernah duduk di kursi kegedean di ruang server, sekarang udah lebih tinggi. Dia megang gelas kaleng pakai dua tangan, minum pelan-pelan, terus lihat gue.
+
+"Kak. Ini mirip."
 
 "Mirip apa?"
 
-"Sumur di Avarran. Yang di alun-alun. Yang ada bapak-bapak tua nyapa pemain baru."
+"Sumur di game Kakak. Yang di alun-alun. Yang ada bapak tua nyapa pemain baru."
 
-LEAX memandang sumur mereka: batu seadanya, tali yang diikat pemuda tadi — sekarang ikatannya benar — dan tanah lapang yang mulai diratakan orang-orang untuk berkumpul, menaruh barang, membagi makanan. Tanpa ada yang merencanakan, tanah lapang itu berada tepat di tengah, dan rumah-rumah pertama — tenda, gubuk, dinding dari reruntuhan yang disusun ulang — mulai menghadap ke sana, seperti mengelilingi sesuatu yang penting.
+Gue lihat sumur kami. Batu seadanya, tali yang ikatannya sekarang benar, tanah lapang di sekelilingnya yang mulai diratain orang buat naruh barang dan bagi makanan. Rumah-rumah pertama, masih tenda dan gubuk dan dinding susunan batu reruntuhan, mulai madep ke tanah lapang itu. Enggak ada yang ngerencanain. Orang bangun rumah ya madep ke tempat orang kumpul, gitu aja.
 
-Alun-alun kecil. Sumur di tengahnya. Papan kayu tempat Rina menempelkan jadwal dan pengumuman.
+Tapi tetap aja. Alun-alun kecil. Sumur di tengah. Papan kayu tempat Rina nempel jadwal.
 
-LEAX merasakan sesuatu yang dingin dan aneh di tengkuknya, bukan takut, bukan senang. Seperti mendengar lagu yang ia tulis sendiri dinyanyikan orang asing di kota yang belum pernah ia datangi.
+Tengkuk gue dingin sebentar. Bukan takut. Bukan senang juga.
 
-"Kebetulan," katanya pelan. "Sumur memang di tengah. Di mana-mana juga begitu."
+"Kebetulan," kata gue pelan. "Sumur memang di tengah. Di mana-mana gitu."
 
-"Iya," kata Echo, terlalu cepat. "Kebetulan. Dunia memang suka... meniru."
+"Iya," kata Echo, cepat banget. "Kebetulan. Dunia memang suka... niru."
 
-LEAX menoleh. "Meniru apa?"
+Gue nengok. "Niru apa?"
 
-Echo melayang menjauh sedikit, pura-pura memeriksa tali katrol. "Meniru sumur. Sumur lain. Di tempat lain. Lupakan."
+Dia melayang menjauh dikit, pura-pura periksa tali katrol. "Niru sumur. Sumur lain. Di tempat lain. Lupakan."
 
-LEAX tidak melupakan. Tapi ia juga tidak mengejar. Ada hal-hal yang, kata Echo sejak dulu, kalau dikejar terlalu cepat akan lari lebih cepat.
+Gue enggak lupa. Tapi gue enggak ngejar juga. Echo kalau ditanya pas dia lagi enggak mau jawab, jawabannya makin ngawur. Gue udah belajar itu.
 
-Anak-anak adalah yang pertama membuat orang dewasa berhenti pura-pura tidak melihat.
+Malam itu kami kumpul di sekitar api kecil di tanah lapang. Ada yang ngomong, awalnya pelan-pelan, soal gue jadi pemimpin pemukiman.
 
-Tidak ada yang berubah secara dramatis. Tidak ada sayap, tidak ada tanduk, tidak ada pengumuman dari langit. Cuma hal-hal kecil yang menumpuk: seorang bocah yang telinganya sedikit lebih runcing dari kakaknya, dan yang bisa mendengar langkah di hutan sebelum orang dewasa mendengarnya. Seorang anak perempuan yang badannya pendek dan kokoh, yang mengangkat batu yang membuat dua pemuda mengerang, lalu bertanya apakah boleh membantu lagi. Seorang anak laki-laki yang matanya menangkap cahaya sore dengan cara yang membuat ibunya memeluknya lebih erat, dan yang selalu tahu dari arah mana angin membawa bau hujan.
+Terus ada yang nambahin, lebih pelan lagi, atau lebih dari pemimpin. Yang menjaga. Yang disembah kalau perlu.
 
-"Ini dicatat juga?" tanya seorang ibu kepada Rina, suaranya pelan, takut pada jawabannya sendiri.
+Gue dengarin sampai selesai. Itu kemajuan, kata Echo belakangan. Dulu gue pasti langsung motong.
 
-Rina membuka mapnya. Rambutnya sudah beruban di pelipis, tangannya tidak secepat dulu, tapi tulisannya masih rapi seperti dicetak.
+"Kalian serius?" kata gue akhirnya.
 
-"Semua dicatat," kata Rina. "Nama. Umur. Yang berubah. Yang tidak berubah. Bukan untuk ditakuti. Supaya kalau suatu hari mereka bertanya siapa mereka, ada yang bisa menjawab dengan benar, bukan dengan dongeng."
+Orang yang ngusulin itu garuk kepala. "Kakak yang bawa kami keluar. Kekuatan Kakak juga... ya gitu. Anak-anak mulai berubah. Mungkin dunia baru ini butuh—"
 
-"Dan kalau dongengnya lebih baik?"
+"Gue bukan dewa," kata gue. "Gue bangun pagi aja enggak rajin. Dulu gue begadang bikin game sampai lupa makan. Kalau gue jadi dewa, agama pertama di sini isinya ngeluh harga roti."
 
-"Kalau begitu mereka boleh memilih dongengnya sendiri. Tugas kita hanya memastikan pilihan itu ada."
+Ada yang ketawa, ragu-ragu.
 
-Malam itu, di sekitar api kecil di alun-alun, seseorang mengusulkan hal yang sudah lama beredar sebagai bisik-bisik: LEAX jadi pemimpin pemukiman. Atau — kata orang itu, lebih pelan — sesuatu yang lebih dari pemimpin. Yang menjaga. Yang disembah kalau perlu. Bukankah ia yang membawa mereka keluar? Bukankah kekuatannya tidak masuk akal? Bukankah anak-anak mulai berubah, dan bukankah itu tanda dunia baru butuh dewa baru?
+"Gue bantu. Gue jaga. Yang gue bisa, gue ajari. Tapi jadwal air, rumah siapa di mana, keputusan apa-apa, itu kalian. Rina punya daftar, kalian punya mulut. Pakai."
 
-LEAX mendengarkan sampai selesai. Itu sudah kemajuan, kata Echo kemudian.
+Pemuda pengikat tali itu nanya, "Kalau ada bahaya yang cuma Kakak bisa lawan?"
 
-"Gue bukan dewa," kata LEAX. "Gue bahkan bukan orang yang rajin bangun pagi. Gue vampir yang dulu begadang bikin game dan lupa makan. Kalau kalian jadikan gue dewa, agama pertama dunia baru ini isinya ngeluh soal harga roti."
+"Kalau itu datang, gue di depan. Janji. Tapi yang bisa kalian lawan sendiri, lawan sendiri. Kalau enggak, gue cuma jadi alasan kalian enggak belajar apa-apa."
 
-Beberapa orang tertawa, ragu-ragu.
+Orang-orang diam. Api bunyi kretek-kretek.
 
-"Gue bantu. Gue jaga. Gue ajari yang gue bisa. Tapi yang mutusin jadwal air, yang mutusin siapa bangun rumah di mana, yang mutusin apa-apa — kalian. Rina punya daftar, kalian punya mulut. Pakai dua-duanya."
+Terus obrolannya pindah ke pagar, ke kebun, ke siapa jaga malam besok. Kayak usulan tadi enggak pernah ada. Gue lega, jujur aja.
 
-"Dan kalau ada bahaya yang cuma Kakak bisa lawan?" tanya pemuda pengikat tali.
+Echo melayang turun sampai sejajar muka gue. Suaranya pelan, cuma buat gue.
 
-"Kalau itu datang, gue berdiri di depan. Itu janji. Tapi bahaya yang bisa kalian lawan sendiri, kalian lawan sendiri. Kalau nggak, gue bukan pelindung. Gue cuma alasan kalian nggak pernah belajar."
+"Rem," kata dia. "Ingat remnya."
 
-Echo melayang turun sampai sejajar dengan wajah LEAX. Untuk sekali ini, suaranya tidak mengejek.
+"Rem apa."
 
-"Rem," katanya pelan, hanya untuk LEAX. "Ingat remnya. Kekuatan sebesar itu... dulu gue pernah lihat apa jadinya kalau nggak ada yang nginjak rem. Nggak ada yang tersisa buat diceritain."
+"Kekuatan sebesar itu. Dulu gue pernah lihat jadinya kalau enggak ada yang nginjak rem. Enggak ada yang tersisa buat diceritain."
 
-LEAX memandangnya. "Lu pernah lihat di mana?"
+Gue lihat dia. "Lu lihat di mana?"
 
-Echo diam sesaat terlalu lama. "Di tempat yang udah nggak ada. Udah, tidur sana. Besok lu ngajarin orang bikin pagar. Pagar, LEAX. Peradaban memang mundur jauh."
+Dia diam kelamaan.
 
-LEAX tertawa, dan orang-orang di sekitar api ikut tertawa, dan untuk malam itu pemukiman pertama di permukaan dunia baru tidur dengan perut tidak sepenuhnya kenyang, tapi dengan sumur di tengahnya, dan jadwal air di papan kayu, dan daftar Rina yang kini bukan lagi daftar inventaris fasilitas bawah tanah.
+"Di tempat yang udah enggak ada." Dia naik lagi, suaranya balik normal. "Udah, tidur sana. Besok lu ngajarin orang bikin pagar. Pagar, coba. Peradaban mundur jauh banget."
 
-Daftar itu sudah berubah menjadi arsip sebuah tempat yang mulai berani menyebut dirinya rumah.
+Gue ketawa. Orang-orang di sekitar api ikut ketawa, entah dengar apanya.
+
+Malam itu pemukiman pertama di permukaan tidur dengan perut enggak kenyang-kenyang amat. Tapi ada sumur di tengahnya. Ada jadwal air di papan kayu. Ada daftar Rina, yang isinya udah bukan inventaris fasilitas lagi.
+
+Gue tidur paling akhir. Kayak biasa.
 
 **Bersambung.**

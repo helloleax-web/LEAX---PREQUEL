@@ -1,114 +1,122 @@
 # Chapter 55 — The Observer Was Never a Camera
 
-Mereka bicara di apartemen LEAX, pukul sembilan pagi.
+Gue ini kalau disuruh bangun pagi, biasanya gue nego dulu.
 
-Pukul sembilan pagi adalah pengorbanan besar bagi LEAX. Tirai ditutup rapat, lampu dinyalakan, dan ia duduk di sofa dengan hoodie menutupi kepala seperti makhluk yang sedang dihukum oleh konsep siang hari.
+Enggak ada yang bisa dinego pagi itu. Rina sudah bilang jam sembilan, di apartemen gue, semua catatan di meja. Dia datang bawa map, tabelnya yang di dinding itu dia copot bawa sekalian, sama kopi. Kopinya buat dia sendiri kayaknya. Gue enggak dikasih.
 
-Rina datang membawa map, tabel, dan kopi. Sabit melayang di tengah ruangan, tidak menempel di bahu LEAX seperti biasanya.
+Jam sembilan pagi itu pengorbanan besar buat gue. Tirai gue tutup rapat. Lampu gue nyalain. Gue duduk di sofa pakai hoodie nutupin kepala, mata gue perih kena cahaya lampu aja sudah perih.
 
-Jarak kecil itu terasa besar.
+Sabit melayang di tengah ruangan.
 
-"Oke," kata Rina, membuka mapnya. "Kita lakukan ini dengan rapi. Fakta dulu. Satu: catatan margin di Attachment 04 sudah ada sebelum kotak penyimpanan disegel tanggal dua puluh lima September. Dua: isinya merangkum informasi yang baru kita telusuri berbulan-bulan kemudian. Tiga: pesan anonim selalu menunjuk ke dokumen berikutnya. Empat: sabit mengetahui hal-hal sebelum seharusnya. Lima: pesan peringatan terakhir diterima saat kita bertiga di koridor, dan tidak ada orang lain di sana."
+Biasanya dia nempel di dekat bahu gue. Pagi itu enggak. Jaraknya cuma segitu, tapi kerasa. Gue lihat jarak itu terus, enggak tahu kenapa.
 
-Ia menutup mapnya.
+"Oke," kata Rina, buka map-nya. "Kita lakukan ini dengan rapi. Fakta dulu. Satu, catatan margin di Attachment 04 sudah ada sebelum kotak penyimpanan disegel tanggal dua puluh lima September. Dua, isinya ringkasan informasi yang baru kita telusuri berbulan-bulan kemudian. Tiga, pesan anonim selalu nunjuk ke dokumen berikutnya. Empat, sabit tahu hal-hal sebelum seharusnya. Lima, pesan peringatan terakhir diterima pas kita bertiga di koridor, dan enggak ada orang lain di sana."
 
-"Sabit. Kami tidak akan menuduh tanpa bukti. Tapi kami butuh jawaban."
+Dia tutup map-nya.
+
+"Sabit. Kami enggak akan nuduh tanpa bukti. Tapi kami butuh jawaban."
 
 Sabit diam lama.
 
-Lalu ia berkata, "Iya. Gue yang kirim pesan-pesannya."
+Lama banget. Gue sampai dengar suara kulkas gue bunyi, berhenti, bunyi lagi.
 
-LEAX mengangkat kepala dari hoodie-nya.
+Terus dia ngomong.
+
+"Iya. Gue yang kirim pesan-pesannya."
+
+Gue angkat kepala dari hoodie.
 
 "...Semua?"
 
 "Semua. Yang pertama soal jangan lihat dari depan. Yang soal CAM-02 bukan kamera. PAPERCLIP. Bayangan kedua. Semuanya gue."
 
-"Dan catatan margin?"
+"Catatan margin?"
 
-"Gue juga. Gue nulisnya... dengan cara gue. Jangan tanya gue nggak punya tangan, gue sudah dengar lelucon itu dari diri gue sendiri."
+"Gue juga. Gue nulisnya... pakai cara gue." Tangan kecil transparannya muncul sebentar, terus hilang. "Jangan mulai soal enggak punya tangan. Gue sudah dengar itu dari mulut gue sendiri."
 
-Rina mencatat, karena mencatat adalah cara Rina menghadapi kenyataan yang tidak masuk akal. "Dan suara di radio Nur Aini? Bertahun-tahun lalu?"
+Rina catat. Dia memang begitu, kalau ada hal enggak masuk akal dia catat dulu, paniknya belakangan. Atau enggak panik sama sekali.
+
+"Suara di radio Nur Aini?" tanya dia. "Bertahun-tahun lalu?"
 
 Sabit melayang turun sedikit.
 
 "Itu juga gue."
 
-Ruangan menjadi sunyi.
+Gue lihat dia. Partner gue. Senjata gue yang bisa ngomong, yang komentarin hoodie gue, yang nemenin gue main game sampai subuh, yang minta camilan terus padahal mulutnya cuma ruang kecil yang dia buka sendiri.
 
-LEAX menatap sabitnya — partnernya, senjata hidupnya, makhluk berisik yang mengomentari hoodie-nya dan menemaninya main game sampai subuh — dan untuk pertama kalinya, ia tidak tahu harus berkata apa.
+Gue enggak tahu mau ngomong apa. Mulut gue kebuka, terus ketutup lagi.
 
-"Lu," katanya akhirnya, "sudah ngawasin semua ini dari sebelum gue tahu dungeon itu ada?"
+"Lu," kata gue akhirnya, "sudah ngawasin semua ini dari sebelum gue tahu dungeon itu ada?"
 
-"Gue ngawasin lu," kata sabit. "Dari posisi pengamat. CAM-02. Posisi ketiga. Titik yang tidak boleh diisi manusia, karena manusia yang berdiri di sana akan melihat hal yang tidak seharusnya mereka lihat, dan hal itu akan melihat mereka balik."
+"Gue ngawasin lu," kata dia. "Dari posisi pengamat. CAM-02. Posisi ketiga. Titik yang enggak boleh diisi manusia, karena manusia yang berdiri di sana bakal lihat hal yang enggak seharusnya mereka lihat. Dan hal itu bakal lihat mereka balik."
 
 "Jadi CAM-02 itu... lu."
 
-"CAM-02 itu posisi gue. Orang-orang teknis itu memberi nama ke sesuatu yang mereka tidak pahami. Comparative Angle Marker. Kedengarannya resmi. Padahal itu cuma tempat gue berdiri waktu gue ngelihatin pintu itu, bertahun-tahun, nunggu..."
+"CAM-02 itu posisi gue. Orang-orang teknis itu kasih nama ke sesuatu yang mereka enggak paham. Comparative Angle Marker. Kedengaran resmi. Padahal itu cuma tempat gue berdiri waktu gue lihatin pintu itu, bertahun-tahun, nunggu..."
 
 "Nunggu apa?" tanya Rina.
 
-Sabit tidak menjawab.
+Sabit enggak jawab.
 
-LEAX berdiri. Hoodie-nya jatuh dari kepala. Di cahaya lampu apartemen, ia terlihat seperti vampir berusia dua puluh empat tahun yang baru saja mengetahui sahabatnya menyimpan rahasia sebesar dunia.
+Gue berdiri. Hoodie gue jatuh dari kepala. Cahaya lampu kena muka gue, mata gue makin perih, gue biarin.
 
-"Kenapa?" tanyanya. "Kenapa lu kirim pesan-pesan itu? Kenapa nggak bilang langsung? Kita ngobrol tiap hari. Lu bisa bilang, 'Eh LEAX, jangan lihat pintu dari depan,' sambil kita main game. Kenapa harus anonim? Kenapa harus muter-muter lewat arsip, dokumen hilang, segel kotak, semua itu?"
+"Kenapa?" tanya gue. "Kenapa lu kirim pesan-pesan itu? Kenapa enggak bilang langsung? Kita ngobrol tiap hari. Lu bisa bilang, eh LEAX jangan lihat pintu dari depan, sambil kita main game. Kenapa harus anonim? Kenapa harus muter lewat arsip, dokumen hilang, segel kotak, semua itu?"
 
-"Karena kalau gue bilang langsung, lu nggak akan percaya."
+"Karena kalau gue bilang langsung, lu enggak akan percaya."
 
 "Gue percaya sama lu!"
 
-"Lu percaya sama gue soal game. Soal makanan. Soal hoodie." Sabit berputar pelan. "Kalau gue bilang, 'LEAX, ada posisi pengamat yang tidak tercatat dan lu jangan pernah berdiri di sana,' lu akan berdiri di sana dalam lima menit cuma buat buktiin gue salah. Gue kenal lu."
+"Lu percaya sama gue soal game. Soal makanan. Soal hoodie." Dia putar pelan. "Kalau gue bilang ada posisi pengamat yang enggak tercatat dan lu jangan pernah berdiri di sana, lu bakal berdiri di sana dalam lima menit cuma buat buktiin gue salah. Gue kenal lu."
 
-LEAX membuka mulut. Menutupnya lagi.
+Gue buka mulut. Ketutup lagi.
 
-"...Itu tuduhan yang sangat akurat dan menyebalkan."
+"...Itu tuduhan yang akurat banget dan nyebelin."
 
-"Gue tahu. Makanya gue bikin lu menemukan sendiri. Dokumen demi dokumen. Biar lu sampai ke kesimpulan itu dengan kepala lu sendiri, bukan karena gue yang bilang."
+"Gue tahu. Makanya gue bikin lu nemukan sendiri. Dokumen demi dokumen. Biar lu sampai ke kesimpulan itu pakai kepala lu sendiri, bukan karena gue yang bilang."
 
-Rina menatap tabelnya di dinding. Semua panah, semua kolom, semua urutan kejadian yang ia susun dengan rapi.
+Rina lihat tabelnya. Semua kolom yang dia susun rapi itu.
 
-"Jadi penelusuran ini," katanya pelan, "dari awal memang dituntun."
+"Jadi penelusuran ini," kata dia pelan, "dari awal memang dituntun."
 
 "Dituntun biar aman," kata sabit. "Ada hal-hal yang kalau lu temukan terlalu cepat, atau dari sudut yang salah..."
 
-Ia berhenti.
+Dia berhenti.
 
-"Dari sudut yang salah, apa?" desak LEAX.
+"Dari sudut yang salah, apa?" kata gue.
 
-Sabit diam. Dan kali ini diamnya bukan diam orang yang keceplosan. Diamnya adalah diam orang yang memutuskan.
+Sabit diam.
 
-"Gue nggak akan jelasin alasannya," katanya. "Belum. Mungkin nggak akan pernah. Kalau gue jelasin sekarang, lu bakal nyoba benerin sesuatu yang belum rusak, dan itu... itu cara tercepat buat ngerusaknya beneran."
+Diamnya kali ini bukan diam keceplosan. Dia memang mutusin enggak ngomong. Gue bisa bedain sekarang. Kemarin-kemarin gue enggak bisa.
+
+"Gue enggak akan jelasin alasannya," kata dia. "Belum. Mungkin enggak akan pernah. Kalau gue jelasin sekarang, lu bakal nyoba benerin sesuatu yang belum rusak, dan itu cara tercepat buat ngerusaknya beneran."
 
 "Lu ngomong kayak orang yang sudah lihat apa yang terjadi kalau gue tahu."
 
-Sabit tidak menjawab.
+Dia enggak jawab.
 
-Itu juga jawaban.
+Gue duduk lagi. Tangan gue gue lihat. Tanda di telapak tangan gue, yang muncul sejak gue jadi awakened keenam. Asalnya dari mana gue enggak pernah tahu. Gue usap-usap tanda itu pakai jempol, enggak hilang juga, ya iyalah.
 
-LEAX duduk kembali. Ia menatap tangannya, tanda di telapak tangannya yang muncul sejak ia menjadi awakened keenam, yang asal-usulnya tidak pernah ia ketahui.
+"Satu pertanyaan lagi," kata gue. "Ini penting. Lu itu apa, sebenarnya?"
 
-"Satu pertanyaan lagi," katanya. "Dan ini penting. Lu itu apa, sebenarnya?"
+Sabit melayang mendekat. Pelan. Sampai dia ada tepat di depan gue, kayak biasanya.
 
-Sabit melayang mendekat. Pelan. Sampai ia berada tepat di depan LEAX, seperti biasa, seperti selalu.
-
-"Gue sabit lu," katanya. "Gue partner lu. Gue yang nemenin lu begadang, yang ngatain hoodie lu, yang kalah debat soal karakter game padahal gue benar. Itu semua beneran. Itu bukan akting."
+"Gue sabit lu," kata dia. "Gue partner lu. Gue yang nemenin lu begadang, yang ngatain hoodie lu, yang kalah debat soal karakter game padahal gue bener. Itu semua beneran. Itu bukan akting."
 
 "Tapi lu juga—"
 
-"Gue juga yang ngawasin lu dari posisi pengamat, jauh sebelum lu tahu gue ada. Dua-duanya beneran, LEAX. Manusia bisa jadi dua hal sekaligus. Sabit juga bisa."
+"Gue juga yang ngawasin lu dari posisi pengamat, jauh sebelum lu tahu gue ada. Dua-duanya beneran, LEAX."
 
-Rina menutup mapnya perlahan. Di halaman terakhir catatannya, ia menulis satu baris, lalu menggarisbawahinya dua kali.
+Rina tutup map-nya pelan-pelan. Di halaman terakhir catatannya dia nulis satu baris, terus dia garis bawahi dua kali.
 
-**CAM-02: posisi pengamat sabit. Pengirim anonim: sabit. Alasan: belum dijelaskan.**
+CAM-02 posisi pengamat sabit. Pengirim anonim sabit. Alasan belum dijelaskan.
 
-"Untuk arsip DUNGEON FILES," katanya, "kita tidak bisa mempublikasikan ini. Tidak ada bukti yang bisa diverifikasi publik. Ini akan tercatat sebagai UNVERIFIED."
+"Buat arsip DUNGEON FILES," kata dia, "kita enggak bisa publikasikan ini. Enggak ada bukti yang bisa diverifikasi publik. Ini tercatat sebagai unverified."
 
-"Bagus," kata sabit. "Gue nggak mau jadi thumbnail."
+"Bagus," kata sabit. "Gue enggak mau jadi thumbnail."
 
-LEAX tertawa. Kecil, lelah, tapi tawa beneran.
+Gue ketawa. Kecil. Capek. Tapi ketawa beneran.
 
-"Judulnya pasti 'SABIT GUE TERNYATA STALKER?!?!'"
+"Judulnya pasti sabit gue ternyata stalker."
 
 "Jangan."
 
@@ -116,34 +124,36 @@ LEAX tertawa. Kecil, lelah, tapi tawa beneran.
 
 "Gue tahu. Tapi lu sudah buka aplikasi edit."
 
-Dan untuk sesaat, ruangan itu kembali seperti biasa. Vampir yang menghindari siang, peneliti yang membuat tabel untuk segala hal, dan sabit berisik yang mengomentari semuanya.
+HP gue memang sudah di tangan. Kapan gue ambilnya gue enggak ingat.
 
-Tetapi LEAX tahu ada sesuatu yang berubah. Bukan rusak. Berubah.
+Sebentar ruangan itu balik kayak biasa. Rina beresin map-nya. Sabit komentar soal kopi Rina yang sudah dingin. Gue masih pakai hoodie, masih ngantuk berat, jam sembilan pagi memang bukan jam gue.
 
-Malam itu, setelah Rina pulang, LEAX duduk di balkon memandang kota. Sabit melayang di sampingnya, diam dengan cara yang sekarang terasa berbeda — bukan diam karena tidak ada yang mau dikatakan, melainkan diam karena terlalu banyak yang tidak bisa dikatakan.
+Tapi ada yang berubah. Gue enggak bisa jelasin berubahnya di mana. Pokoknya berubah.
 
-"Eh," kata LEAX.
+Malamnya, sesudah Rina pulang, gue duduk di balkon lihat kota. Sabit melayang di samping gue. Dia diam. Diamnya sekarang kerasa beda, tapi gue enggak bilang apa-apa soal itu.
+
+"Eh," kata gue.
 
 "Hm?"
 
 "Lu sudah ngawasin gue berapa lama?"
 
-Sabit memandang kota yang sama. Lampu-lampu. Jalanan. Dunia modern yang masih berputar, tidak tahu apa yang akan datang.
+Dia lihat kota yang sama. Lampu-lampu. Jalanan di bawah. Ada motor lewat, suaranya naik terus hilang.
 
-"Cukup lama," katanya, "sampai gue hafal hoodie mana yang lu pakai kalau lagi sedih."
+"Cukup lama," kata dia, "sampai gue hafal hoodie mana yang lu pakai kalau lagi sedih."
 
-LEAX menatap hoodie-nya.
+Gue lihat hoodie gue.
 
 "Ini hoodie sedih gue?"
 
 "Ini hoodie Selasa. Hoodie sedih lu yang hitam polos. Lu pakai itu waktu—"
 
-Sabit berhenti.
+Dia berhenti.
 
-LEAX tidak bertanya waktu apa.
+Gue enggak tanya waktu apa.
 
-Di suatu tempat di kota itu, sebuah Threshold mungkin sedang terbuka. Di suatu tempat, orang-orang sedang membangkitkan kekuatan yang tidak mereka pahami. Dan di balkon sebuah apartemen, seorang vampir dan sabitnya duduk berdampingan, memandang dunia yang sama, dengan pengetahuan yang tidak sama.
+Gue masuk ambil camilan. Satu buat gue, satu gue masukin ke ruang kecil yang dia buka di sebelahnya. Dia kunyah entah pakai apa, bunyinya ada.
 
-Misteri CAM-02 sudah tertutup.
+Kami duduk lagi. Enggak ngomong apa-apa lagi malam itu.
 
-Misteri yang lebih besar baru saja membuka pintunya — dan kali ini, LEAX tahu persis dari sudut mana ia tidak boleh melihatnya.
+Bersambung.
