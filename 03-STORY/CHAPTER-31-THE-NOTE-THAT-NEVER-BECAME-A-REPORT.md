@@ -1,277 +1,273 @@
 # Chapter 31 — The Note That Never Became a Report
 
-Pukul 22.14. LEAX duduk di depan laptop dengan sebungkus keripik terbuka di samping touchpad, sementara sabit hidupnya melayang terbalik di atas sofa, menatap layar ponsel yang menampilkan halaman pembaruan game.
+Jam 22.14 gue lagi buka laptop. Keripik di samping touchpad, bungkusnya kebuka, remahnya entah ke mana aja.
 
-"Ini lucu," kata sabit itu.
+Sabit melayang terbalik di atas sofa. Dia lihat HP gue. Halaman update game.
 
-"Apa?"
+"Orang marah-marah," kata dia.
 
-"Orang-orang marah karena karakter favorit mereka belum dapat rerun."
+"Soal apa."
 
-"Setiap patch begitu."
+"Karakter favoritnya belum— rerun. Belum rerun."
 
-"Kalau gue jadi developer, semua karakter rerun bersamaan."
+"Ya tiap patch juga gitu."
 
-"Server-nya meledak."
+"Kalau gue developernya gue rerun semua sekalian."
 
-"Berarti masalahnya bukan rerun. Masalahnya server kurang kuat."
+"Servernya—"
 
-LEAX menggeser jendela browser-nya. "Kalau semua masalah bisa selesai cuma dengan nambah kapasitas, dunia bakal sederhana banget."
+"Servernya kuat-kuat aja kalau gue yang—"
 
-"Termasuk masalah kita?"
+"Enggak."
 
-"Nggak. Kita perlu cari buku serah-terima."
+Dia diam. Gue geser jendela browser. Ada pesan dari Rina masuk, dari tadi sebenarnya, baru gue baca beneran.
 
-Sabit itu diam sebentar.
+Pusat koordinasi ngasih izin dia ngubek arsip operasional fasilitas lama. Dokumen kerja doang. Bukan akun pribadi orang, bukan pesan privat, bukan HP petugas. Rina nulisnya rapi banget, kayak biasa.
 
-"Gue benci kalau lu balikin obrolan ke kerjaan."
+Ada buku serah-terima shift yang belum pernah dipindai. Disimpan di ruang administrasi lama. Besok bisa diperiksa bareng petugas arsip.
 
-"Lu yang mulai."
+Gue balas, oke, jangan lupa daftar indeksnya.
 
-"Gue lagi bangun suasana."
+Sabit nengok. "Buku serah-terima."
 
-Pusat koordinasi sudah memberi izin pada Rina untuk menelusuri arsip operasional fasilitas lama. Bukan akun pribadi. Bukan pesan privat. Bukan perangkat milik petugas. Hanya dokumen kerja yang memang disimpan sebagai bagian dari administrasi fasilitas — yang, jujur saja, kedengarannya jauh lebih membosankan daripada kenyataannya, dan kenyataannya pun sudah cukup membosankan.
+"Iya."
 
-Rina mengirim satu pesan.
+"Kedengarannya... apa ya. Membosankan."
 
-**RINA:** Ada buku serah-terima shift yang belum pernah dipindai. Penyimpanannya tercatat di ruang administrasi lama. Kita bisa periksa besok dengan petugas arsip.
+"Memang."
 
-**LEAX:** Oke. Jangan lupa bawa daftar indeks.
+"Hadiahnya apa kalau ketemu."
 
-Sabit itu menoleh. "Buku serah-terima. Kedengarannya kayak item quest yang hadiahnya cuma pengalaman kerja."
+"Enggak ada hadiah. Ini bukan—"
 
-"Setidaknya bukan artefak yang minta kita ngorbanin tiga orang."
+"Ya udah."
 
-"Jangan kasih ide ke dungeon."
+Besoknya kami ke ruang administrasi lama itu. Isinya lemari besi, rak dokumen, meja kayu, kardus-kardus label tahun tulisannya sudah pudar. Enggak ada yang kelihatan kayak tempat nyimpan rahasia. Bau kertas lama aja.
 
-Ruang administrasi lama itu sama sekali tidak terlihat seperti tempat menyimpan rahasia. Hanya lemari besi, rak dokumen, meja kayu, dan beberapa kardus berlabel tahun yang tulisannya sudah mulai pudar.
+Petugas arsipnya namanya Seno. Dia jelasin buku serah-terima itu buat apa. Catatan rutin pergantian shift. Lampu mati, pintu macet, barang dipindah, kerjaan belum selesai. Biar petugas berikutnya enggak mulai shift sambil bingung.
 
-Petugas arsip bernama Seno menyambut mereka. Buku serah-terima shift, katanya, dipakai untuk mencatat kondisi rutin: lampu mati, pintu macet, barang dipindahkan, pekerjaan yang belum selesai. Hal-hal kecil yang perlu diketahui petugas berikutnya supaya mereka tidak mulai shift dengan kebingungan.
+"Bukan laporan insiden?" kata gue.
 
-"Bukan laporan insiden?" tanya LEAX.
+"Bukan. Kalau ada kejadian yang perlu ditindaklanjuti, petugas bikin tiket atau laporan terpisah. Buku ini cuma catatan pergantian shift."
 
-"Bukan. Kalau ada kejadian yang perlu ditindaklanjuti, petugas seharusnya bikin tiket atau laporan terpisah. Buku ini cuma catatan pergantian shift."
+"Kalau catatannya enggak pernah ditindaklanjuti?"
 
-"Kalau catatan di sini nggak pernah ditindaklanjuti?"
+"Ya tetap tertulis aja. Enggak semua catatan dianggap masalah."
 
-"Bisa saja tetap tertulis. Nggak semua catatan dianggap masalah."
+Sabit melayang dekat rak. "Jadi masalah kecil-kecil pensiunnya di sini."
 
-Sabit itu melayang mendekati rak. "Jadi ini tempat semua masalah kecil pensiun."
+Seno senyum tipis. "Kurang lebih."
 
-Seno tersenyum tipis. "Kurang lebih."
+Rina sudah bawa tanggal-tanggalnya. Catatan patroli zona L-04B, tiket housekeeping Yuni, sama PRELIMINARY OBSERVATION / 00. Dia cocokkan, Seno ambil dua buku yang rentangnya beberapa bulan sebelum catatan patroli itu.
 
-Mereka mulai dari indeks tanggal yang berkaitan dengan zona L-04B. Rina mencocokkan tanggal catatan patroli, tiket housekeeping Yuni, dan PRELIMINARY OBSERVATION / 00. Seno mengambil dua buku yang rentang waktunya mencakup beberapa bulan sebelum catatan patroli itu.
+Terus kami baca berurutan. Iya, berurutan. Enggak ada halaman yang langsung loncat bilang ini jawabannya.
 
-Tidak ada halaman yang langsung menunjuk dirinya sendiri sebagai jawaban. Tentu saja tidak. Mereka membaca berurutan.
+Lampu koridor diganti. Pintu lemari enggak bisa dikunci. Troli kebersihan dipindahkan. Keluhan suara dengung dari ruang utilitas.
 
-Lampu koridor diganti. Pintu lemari tidak bisa dikunci. Troli kebersihan dipindahkan. Keluhan suara dengung dari ruang utilitas. Semuanya biasa. Semuanya sangat, sangat biasa, sampai LEAX berhenti pada satu baris.
+Biasa semua. Biasa banget, sampai gue berhenti di satu baris.
 
-Tulisan tangan itu ada di bagian catatan tambahan. Bukan kolom insiden.
+Tulisan tangan, di bagian catatan tambahan. Bukan kolom insiden.
 
-**"Dari tangga servis, garis di lantai terlihat sampai dekat belokan. Kalau didekati, tidak kelihatan. Jangan tandai sebagai noda."**
+Dari tangga servis, garis di lantai terlihat sampai dekat belokan. Kalau didekati, tidak kelihatan. Jangan tandai sebagai noda.
 
-Tanggalnya lebih tua daripada catatan patroli yang mereka temukan sebelumnya.
+Tanggalnya lebih tua dari catatan patroli yang kami temukan sebelumnya.
 
-Sabit itu mendekat. "NAH."
+Sabit mendekat cepat. "Nah, ini—"
 
-"Jangan teriak di ruang arsip."
+"Jangan teriak."
 
-"Ini bukan teriak. Ini penemuan arkeologi."
+"Gue enggak teriak. Gue... nemu."
 
-Seno membaca halaman itu. "Saya tidak ingat catatan ini."
+Seno baca halamannya. "Saya tidak ingat catatan ini."
 
-"Bisa kita dokumentasikan?" tanya Rina.
+"Bisa kita dokumentasikan?" kata Rina.
 
 "Bisa. Kita foto halaman, nomor buku, dan halaman sebelum-sesudahnya. Jangan dilepas dari jilid."
 
-LEAX tidak menyentuh buku itu. Ia menunggu Seno mengambil foto dokumentasi sesuai prosedur, karena Rina pasti akan membunuhnya kalau ia asal pegang — bukan secara harfiah, tapi tatapannya cukup dekat.
+Gue enggak pegang bukunya. Seno yang foto, sesuai prosedur. Rina ngawasin. Gue ngawasin Rina ngawasin, kurang lebih.
 
-Satu baris pendek.
+Satu baris doang itu. Enggak ada foto garisnya, enggak ada ukuran, enggak ada nama fenomenanya, enggak ada tiket lanjutannya.
 
-Tidak ada foto garis. Tidak ada ukuran. Tidak ada nama fenomena. Tidak ada tiket tindak lanjut.
-
-Tapi untuk pertama kalinya, mereka menemukan catatan yang memang tidak pernah masuk sebagai laporan.
-
-Di halaman identitas shift, inisial penulisnya tercatat sebagai **R.K.**, petugas malam pada jadwal tersebut. Nama lengkapnya tidak dicantumkan di buku. Seno memeriksa indeks personel yang masih menjadi bagian dari arsip fasilitas, dan menemukan dua kemungkinan nama, karena format pencatatan pada masa itu tidak konsisten.
+Di halaman identitas shift, inisial penulisnya R.K. Petugas malam di jadwal itu. Nama lengkapnya enggak ditulis di buku. Seno cek indeks personel yang masih ada di arsip fasilitas, ketemu dua kemungkinan nama. Format pencatatan waktu itu enggak konsisten, katanya.
 
 "Belum cukup untuk memastikan siapa penulisnya," kata Rina.
 
-"Dan kita nggak perlu nebak," jawab LEAX.
+"Ya jangan ditebak," kata gue.
 
-Sabit itu mengangguk dengan gagangnya. "Betul. Kita nggak mau salah nuduh orang cuma gara-gara dua huruf."
+Sabit angguk-angguk pakai gagangnya. "Dua huruf doang soalnya. Salah nuduh orang nanti."
 
-Jadi yang mereka punya sekarang sederhana saja: buku itu memuat catatan yang lebih tua dari catatan patroli, tentang garis yang terlihat dari tangga servis sampai dekat belokan tapi hilang kalau didekati, lengkap dengan instruksi jangan menandainya sebagai noda. Sisanya — siapa penulisnya, titik persisnya, terang atau gelap garisnya, hubungannya dengan MNT-04 — semuanya belum ada yang bisa dijawab.
+Rina perbesar foto halamannya di HP-nya. "Kalimat terakhirnya. Dia tidak menulis tidak ada noda. Dia menulis jangan tandai sebagai noda."
 
-Rina memperbesar foto halaman itu. "Kalimat terakhirnya menarik. Penulisnya tidak menulis 'tidak ada noda'. Dia menulis jangan tandai sebagai noda."
+"Berarti menurut dia itu bukan noda."
 
-"Berarti dia lihat sesuatu yang menurutnya bukan noda," kata LEAX.
+"Atau dia tidak yakin apa yang dia lihat. Dan tidak ingin petugas berikutnya membersihkannya."
 
-"Atau dia tidak yakin apa yang dia lihat, dan tidak ingin petugas berikutnya membersihkannya."
+"Oh. Iya juga."
 
-Sabit itu berputar pelan. "Dua kemungkinan. Satu garis. Nol jawaban."
+Sabit muter pelan. "Jadi garisnya..."
 
-"Selamat datang di investigasi."
+"Enggak tahu," kata gue, sebelum dia selesai. "Belum tahu apa-apa kita."
 
-Seno menunjukkan satu detail lain. Di halaman berikutnya, ada catatan bahwa petugas shift pagi memeriksa area tersebut dan tidak menemukan sesuatu yang perlu ditindaklanjuti. Tidak ada keterangan apakah mereka berdiri di tangga servis, atau memakai sudut pandang yang sama.
+Di halaman berikutnya ada catatan petugas shift pagi sudah memeriksa area itu dan enggak nemu sesuatu yang perlu ditindaklanjuti. Enggak ditulis dia berdirinya di mana. Di tangga servis atau bukan, sudutnya sama atau bukan, enggak ada.
 
-Rina mencatatnya sebagai respons pemeriksaan. Bukan bantahan.
+Rina catat itu sebagai respons pemeriksaan. Bukan bantahan, katanya.
 
-"Kalau orang kedua tidak melihatnya, itu belum otomatis berarti orang pertama salah," katanya. "Mereka mungkin tidak mengamati dari tempat yang sama."
+"Kalau orang kedua tidak melihatnya, itu belum otomatis berarti orang pertama salah. Mereka mungkin tidak mengamati dari tempat yang sama."
 
-LEAX mengangguk. "Dan kita belum tahu garisnya masih ada atau nggak waktu pemeriksaan kedua."
+"Dan garisnya masih ada atau enggak waktu dicek kedua, kita juga enggak tahu," kata gue.
 
-Sabit itu menatap halaman. "Garis ini punya jadwal kerja sendiri."
+Sabit lihat halaman itu lagi. "Garisnya punya jadwal sendiri kali."
 
-Sebelum pulang, Rina menerima kabar dari tim riset lapangan. Sampel Choir Mites dari Threshold lorong bawah tanah sudah ditempatkan di fasilitas observasi. Mereka butuh bantuan LEAX untuk menguji satu pertanyaan sederhana: makhluk itu meniru suara secara spontan, atau hanya mengulang suara yang pernah didengarnya?
+"Jangan mulai."
 
-LEAX bersedia datang. Sabit itu ikut melayang di sampingnya.
+Sebelum pulang Rina dapat kabar dari tim riset lapangan. Sampel Choir Mites dari Threshold lorong bawah tanah sudah ditaruh di fasilitas observasi. Mereka minta gue bantu nguji satu hal. Makhluk itu niruin suara sendiri-sendiri, atau cuma ngulang suara yang pernah dia dengar.
 
-"Kalau mereka bisa niru suara gue, tolong jangan biarin mereka punya channel."
+Gue bilang bisa datang. Sabit ikut, ya iyalah ikut.
 
-"Kenapa?"
+"Kalau mereka bisa niru suara gue, jangan biarin mereka punya channel."
 
-"Dunia belum siap dengar dua suara gue."
+"Kenapa."
 
-"Dunia bahkan belum siap dengar satu."
+"Dunia belum siap dengar dua—"
 
-"Fitnah."
+"Dunia dengar satu aja belum siap."
 
-Fasilitas observasi itu memakai ruang tertutup, dengan pemisahan antara area sampel dan ruang peneliti. Tidak ada petugas yang masuk ke ruang sampel selama pengujian. Tim memakai pengeras suara eksternal dan rekaman uji yang sudah disiapkan.
+"Fitnah itu."
 
-Dr. Maya, peneliti perilaku yang memimpin sesi itu, menjelaskan prosedurnya. "Kita tidak akan menyimpulkan kemampuan spesies dari satu respons. Hari ini hanya menguji apakah mereka menghasilkan tiruan dari sampel suara yang diberikan."
+Fasilitas observasinya ruang tertutup. Area sampel sama ruang peneliti kepisah. Selama pengujian enggak ada petugas yang masuk ke ruang sampel. Tim pakai pengeras suara dari luar sama rekaman uji yang sudah disiapin.
 
-LEAX melihat daftar rekamannya. "Nggak ada suara orang hilang?"
+Yang mimpin sesi namanya Dr. Maya, peneliti perilaku. Dia jelasin prosedurnya dulu ke tim, lumayan panjang. Intinya hari ini cuma nguji apakah mereka ngeluarin tiruan dari sampel suara yang dikasih. Satu respons enggak cukup buat nyimpulkan kemampuan spesiesnya.
+
+Gue lihat daftar rekamannya. "Enggak ada suara orang hilang kan?"
 
 "Tidak. Kita menggunakan rekaman sintetis dan suara pengumuman buatan. Tidak ada data pribadi atau suara korban."
 
 "Bagus."
 
-Sabit itu mendekati panel observasi. "Putar suara paling aneh."
+Sabit mendekat ke panel observasi. "Putar yang paling aneh."
 
-Dr. Maya memilih rekaman pendek: tiga nada, jeda, lalu suara sintetis yang berkata, "Pintu sebelah kiri sedang diperiksa."
+Dr. Maya pilih rekaman pendek. Tiga nada, jeda, terus suara sintetis bilang, pintu sebelah kiri sedang diperiksa.
 
-Rekaman diputar satu kali.
+Diputar sekali.
 
-Di dalam ruang sampel, beberapa Choir Mites bergerak mendekati dinding. Tubuh mereka bergetar. Tidak ada respons langsung.
+Di dalam ruang sampel beberapa Choir Mites gerak mendekati dinding. Badannya bergetar. Enggak ada respons langsung.
 
-Dua puluh detik kemudian, salah satu makhluk itu mengeluarkan rangkaian suara.
+Dua puluh detik kemudian salah satu ngeluarin suara.
 
 Tiga nada.
 
 Jeda.
 
-Lalu kalimat yang sama.
+Terus kalimat yang sama. Intonasinya enggak persis, tapi urutannya kedengaran.
 
-Intonasinya tidak sempurna, tapi urutannya bisa dikenali.
+"Respons terekam," kata Dr. Maya. Dia catat.
 
-"Respons terekam," kata Dr. Maya.
+Tim ulang pakai urutan suara beda. Kali ini yang ditiru dua nada pertama doang, kalimat sesudahnya enggak keluar. Percobaan lain potongan suaranya diulang tapi jedanya beda. Enggak ada pola yang cukup konsisten buat bilang mereka ngerti isi kalimatnya.
 
-Tim mengulang uji dengan urutan suara berbeda. Kali ini Choir Mites meniru dua nada pertama, tapi tidak menghasilkan kalimat setelahnya. Di percobaan lain, mereka mengulang potongan suara dengan jeda yang berbeda. Tidak ada pola yang cukup konsisten untuk menyimpulkan mereka memahami isi kalimatnya.
-
-Sabit itu memiringkan bilahnya. "Jadi mereka bisa jadi pengeras suara rusak."
+Sabit miringin bilahnya. "Jadi mereka kayak pengeras suara rusak."
 
 "Jangan tulis begitu di laporan," kata Dr. Maya.
 
-"Kenapa? Akurat secara emosional."
+"Kenapa. Kan akurat."
 
-LEAX tertawa kecil.
+"Secara emosional," kata gue.
 
-Pengujian hampir selesai ketika speaker mengeluarkan bunyi klik singkat. Itu bukan bagian dari rekaman uji. Operator segera memeriksa konsol dan memastikan tidak ada file tambahan yang diputar.
+"Ya itu maksud gue."
 
-Beberapa detik kemudian, Choir Mites mengeluarkan suara.
+Pengujian hampir selesai waktu speakernya bunyi klik singkat. Itu bukan bagian rekaman uji. Operator langsung cek konsol, mastiin enggak ada file tambahan yang kepura— kepencet, maksud gue. Enggak ada.
 
-"Pemeriksaan selesai."
+Beberapa detik kemudian Choir Mites-nya bersuara.
 
-Kalimat itu pernah diucapkan Dr. Maya sebelum pengujian dimulai, waktu ia menjelaskan prosedur kepada tim. Rekaman briefing itu tidak dimasukkan ke daftar sampel suara. Tapi para peneliti dan petugas di luar ruang sampel memang berbicara di area yang sama sebelum pengujian.
+Pemeriksaan selesai.
 
-Dr. Maya memeriksa catatan waktunya. "Berarti mereka mungkin menangkap suara dari percakapan di luar ruang sampel."
+Kalimat itu pernah diucapin Dr. Maya sebelum pengujian mulai, waktu dia jelasin prosedur ke tim. Rekaman briefing itu enggak masuk daftar sampel suara. Tapi orang-orang di luar ruang sampel memang ngobrol di area yang sama sebelum pengujian.
 
-"Jadi bukan hanya dari speaker," kata Rina.
+Dr. Maya cek catatan waktunya. "Berarti mereka mungkin menangkap suara dari percakapan di luar ruang sampel."
 
-"Untuk sesi ini, kita hanya bisa menyatakan bahwa suara dari area luar terdengar dan kemudian ditiru. Kita belum tahu jarak efektif, durasi ingatan, atau apakah semua individu bisa melakukannya."
+"Jadi bukan cuma dari speaker," kata Rina.
 
-LEAX melihat makhluk-makhluk kecil itu. "Dan kita belum tahu mereka paham kalimatnya atau nggak."
+"Untuk sesi ini, kita hanya bisa menyatakan suara dari area luar terdengar dan kemudian ditiru. Kita belum tahu jarak efektifnya, durasi ingatannya, atau apakah semua individu bisa melakukannya."
+
+Gue lihat makhluk kecil-kecil itu. "Paham kalimatnya atau enggak juga belum tahu."
 
 "Benar."
 
-Sabit itu mendekat ke kaca. "Kalau gue bilang 'jangan tiru gue', mereka bakal—"
+Sabit mendekat ke kaca. "Kalau gue bilang jangan tiru gue, mereka bakal—"
 
 "Jangan."
 
-Sabit itu menghadap koloni. "Jangan tiru gue."
+Dia madep koloninya. "Jangan tiru gue."
 
 Salah satu Choir Mite bergetar.
 
-Lalu terdengar suara sabit itu, sedikit lebih cempreng.
+Terus kedengaran suara sabit, agak lebih cempreng.
 
-"Jangan tiru gue."
+Jangan tiru gue.
 
-Hening.
+Diam semua.
 
-LEAX menoleh perlahan.
+Gue nengok pelan ke dia.
 
-Sabit itu membeku. "...Oke. Itu agak personal."
+Sabit membeku. "...Oke. Itu agak— personal."
 
-Dr. Maya menahan tawa sambil tetap mencatat hasil pengamatan. Pengujian dihentikan sesuai jadwal. Tidak ada yang mencoba memancing respons lebih jauh hanya demi rekaman lucu, sebagus apa pun itu untuk konten.
+Dr. Maya nahan ketawa sambil tetap nyatat. Pengujiannya dihentikan sesuai jadwal. Enggak ada yang mancing respons lagi cuma buat rekaman lucu. Padahal lucu sih. Tapi ya sudah.
 
-Catatan sementaranya: Choir Mites bisa meniru sebagian suara yang terdengar di sekitar area observasi. Mereka tidak selalu menyalin seluruh rangkaian, dan belum ada bukti mereka memahami makna ucapan yang ditiru. Satu temuan tambahan. Bukan klasifikasi final.
+Malam sudah larut waktu gue sampai rumah.
 
-Malam sudah larut lagi waktu LEAX tiba di rumah.
+Gue unggah video pendek ke DUNGEON FILES. Bukan teori asal-usul Choir Mites. Cuma penjelasan suara yang kedengaran di dalam dungeon enggak selalu dari manusia yang minta tolong. Contoh rekaman sintetis yang boleh dipublikasikan gue tampilin. Jangkauan dengarnya, lama dia nyimpan suara, paham bahasa atau enggak, semua koloni sama atau enggak — itu semua belum diketahui, gue tulis begitu aja.
 
-Ia mengunggah potongan video pendek ke DUNGEON FILES. Isinya bukan teori soal asal-usul Choir Mites, melainkan penjelasan bahwa suara yang terdengar di dalam dungeon tidak selalu berasal dari manusia yang meminta pertolongan. Ia menampilkan contoh rekaman sintetis yang sudah diizinkan untuk dipublikasikan: Choir Mites meniru sebagian suara yang terdengar di area observasi, tapi jangkauan pendengarannya, lama mereka menyimpan suara, kemampuan memahami bahasa, dan apakah semua koloni berperilaku sama — semuanya belum diketahui.
+Sabit duduk di samping monitor. "Tambahin catatan."
 
-Sabit itu duduk di samping monitor. "Tambahin satu catatan."
+"Apa."
 
-"Apa?"
+"Jangan debat sama makhluk yang bisa ngulang omongan lu."
 
-"Jangan berdebat sama makhluk yang bisa ngulang omongan lu."
+"Kenapa."
 
-"Kenapa?"
+"Nanti dia yang— argumen terakhirnya dia."
 
-"Karena dia bakal punya argumen terakhir."
+Gue tambahin catatan yang lebih serius aja. Jangan ikuti suara minta tolong di dalam Threshold tanpa verifikasi visual dan koordinasi tim.
 
-LEAX menambahkan catatan keselamatan yang lebih serius: jangan mengikuti suara minta tolong di dalam Threshold tanpa verifikasi visual dan koordinasi tim.
+Video gue jadwalkan. Terus gue buka lagi foto buku serah-terima tadi.
 
-Setelah video dijadwalkan, ia membuka foto buku serah-terima yang tadi didokumentasikan.
-
-Ponselnya bergetar.
+HP gue getar.
 
 Pesan anonim.
 
-**"Kalian menemukan catatan yang benar."**
+Kalian menemukan catatan yang benar.
 
-LEAX membaca kalimat itu dua kali.
+Gue baca dua kali.
 
-Sabit itu langsung mendekat. "Dia tahu."
+Sabit langsung mendekat. "Dia tahu."
 
-"Ya."
+"Iya."
 
 Pesan kedua masuk.
 
-**"Jangan cari nama penulisnya dulu. Cari siapa yang menerima serah-terima shift setelah catatan itu dibuat."**
+Jangan cari nama penulisnya dulu. Cari siapa yang menerima serah-terima shift setelah catatan itu dibuat.
 
-LEAX menatap foto halaman berikutnya. Petugas shift pagi memang sudah memeriksa area itu. Tapi buku itu tidak mencatat apakah ia menerima penjelasan langsung dari petugas malam — hanya mencatat area sudah diperiksa.
+Gue lihat foto halaman berikutnya. Petugas shift pagi memang sudah meriksa area itu. Tapi bukunya enggak nyatat dia dapat penjelasan langsung dari petugas malam atau enggak. Cuma area sudah diperiksa.
 
-Sabit itu melayang turun. "Jadi petunjuk berikutnya bukan orang yang nulis."
+Sabit melayang turun dikit. "Jadi bukan yang nulis."
 
-"Tapi orang yang nerima catatannya."
+"Yang nerima catatannya."
 
-"Kalau begitu, kita punya daftar shift."
+"Berarti daftar shift."
 
-"Dan satu pertanyaan baru."
+"Iya."
 
-Sabit itu memiringkan gagangnya. "Apakah orang berikutnya lihat garis yang sama?"
+"Terus orang berikutnya itu lihat garis yang sama enggak."
 
-LEAX menutup laptop. "Kita belum tahu."
+"Belum tahu."
 
-"Jawaban favorit lu."
+Dia diam sebentar. "Jawaban lu itu terus."
 
-"Karena itu jawaban yang benar."
+"Ya memang belum tahu."
 
-Sabit itu menghela napas dramatis. "Gue kangen game. Di game, kalau quest marker muncul, kita tinggal jalan ke sana."
+Dia ngeluh soal game, quest marker, tinggal jalan ke sana. Gue ambil camilan dari ruang dimensi, kasih ke dia lewat ruang kecilnya. Besok kami jalan ke daftar shift, kata gue.
 
-LEAX mengambil camilan dari ruang dimensinya. "Kalau begitu, besok kita jalan ke daftar shift."
+"Semoga hadiahnya bukan dokumen lagi," kata dia, sambil ngunyah.
 
-"Semoga hadiahnya bukan dokumen lagi."
+Enggak gue jawab. Kemungkinan besar dokumen lagi sih.
 
 **Bersambung.**

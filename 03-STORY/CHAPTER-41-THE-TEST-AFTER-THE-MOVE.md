@@ -1,171 +1,225 @@
 # Chapter 41 — The Test After the Move
 
-Nomor MO-17 membawa mereka ke bagian arsip yang berbeda.
+Gue enggak suka arsip.
 
-Bukan ruang penyimpanan denah. Bukan rak pekerjaan instalasi. Paket dokumen pemindahan disimpan bersama berita acara pekerjaan lapangan, lengkap dengan daftar personel, lembar pemeriksaan, dan tanda tangan penanggung jawab. Satu map untuk semuanya.
+Bukan karena isinya. Isinya kadang penting, gue tahu. Gue cuma enggak suka cara arsip bikin gue ngerasa semua jawaban sebenarnya ada, cuma disembunyiin di map yang salah.
 
-Rina sudah mengirim permintaan akses sebelum mereka datang, jadi petugas arsip bernama Lestari menyambut mereka dengan map tebal itu dan ekspresi seseorang yang tahu hari kerjanya baru saja menjadi lebih panjang.
+Terus Rina datang bawa nomor MO-17.
 
-"Paket MO-17," katanya. "Ada empat dokumen utama dan dua lampiran."
+Mapnya tebal. Petugas arsipnya namanya Lestari. Dia nyambut kami sambil megang map itu, terus bilang isinya empat dokumen utama sama dua lampiran.
 
-LEAX melirik ketebalan mapnya.
+Gue lihat mapnya.
 
-"Dua lampiran. Berarti dua episode filler."
+"Empat sama dua."
 
-"Kalau lu menyebut dokumen sebagai filler sekali lagi, gue tutup map ini," kata Rina.
+"Iya," kata Lestari.
 
-Sabit hidup di bahu LEAX mengangkat bilahnya. "Dia cuma takut ada recap episode sebelumnya."
+"Berarti enam."
 
-"Gue justru berharap ada recap," kata LEAX. "Biar penonton yang baru datang nggak bingung."
+Rina lihat gue. "Lu ngitung buat apa."
 
-Lestari menyerahkan map itu kepada Rina. Mereka memeriksa daftar isinya dulu, baru membuka dokumen satu per satu. Rina memang begitu. LEAX sudah berhenti protes soal itu sejak lama.
+"Enggak, gue cuma— ya udah, buka aja."
 
-Dokumen pertama adalah permintaan pemindahan TP-04. Alasannya tercatat singkat: **penataan ulang jalur servis dan pengosongan area panel distribusi lama**. Tidak ada keterangan tentang suara. Tidak ada gangguan komunikasi. Tidak ada kejadian yang dianggap tidak biasa.
+Sabit gue sandar di bahu. Dia enggak ngomong apa-apa. Lagi main HP pakai tangan transparannya. HP gue, tentu saja.
 
-Dokumen kedua adalah berita acara pekerjaan. TP-04 dilepas dari lokasi awalnya, lalu dipasang ulang di landing tangga servis bagian atas. Pekerjaannya dilakukan tim instalasi jaringan, memakai portable service coupler yang sama jenisnya dengan yang tercantum dalam konfigurasi EXT-00.
+"Eh," kata gue.
 
-"Ini mengonfirmasi titiknya memang dipindahkan," kata Rina. "Bukan sekadar perubahan label di denah."
+"Pinjam bentar."
 
-LEAX melihat daftar personel. "Ada nama yang kita kenal?"
+"Dari tadi bentar."
 
-Rina menelusuri kolom teknisi.
+Dia enggak jawab.
 
-Ada tiga nama. Salah satunya Maya Aditya, yang sebelumnya sudah mereka wawancarai. Dua lainnya teknisi lapangan bernama Nadia Prameswari dan supervisor pekerjaan, Hendra Saputra.
+Rina periksa daftar isinya dulu. Selalu begitu dia. Gue dulu protes, sekarang enggak. Bukan karena gue setuju, gue cuma capek protes hal yang sama.
 
-"Nama Maya muncul lagi," kata Rina. "Tapi dia bukan satu-satunya orang yang mengerjakan pemindahan."
+Dokumen pertama permintaan pemindahan TP-04.
 
-"Berarti kita punya dua orang baru untuk ditanya."
+Alasannya ditulis pendek. Penataan ulang jalur servis dan pengosongan area panel distribusi lama.
 
-"Kalau dokumennya memang menunjukkan mereka terlibat langsung dalam pengujian. Bukan hanya pekerjaan fisik."
+Udah. Itu doang.
 
-Dokumen ketiga adalah lembar pemeriksaan setelah pemindahan. Pemeriksaan mekanis selesai. Sambungan selesai. Semuanya terlihat rapi sampai mata Rina berhenti di bagian pengujian jalur.
+Enggak ada soal suara. Enggak ada gangguan komunikasi. Enggak ada tulisan kejadian tidak biasa atau apa pun yang bikin gue bisa bilang nah kan.
 
-Di sana ada catatan.
+Gue baca ulang sekali. "Beneran cuma ini?"
 
-**POST-MOVE RETURN TEST — REPEAT REQUIRED**
+"Di dokumen permintaan, iya," kata Rina.
 
-Di bawahnya tertulis:
+"Orang mindahin barang alasannya rapi banget ya."
 
-**Return detected before operator confirmation.**
+"Orang mindahin barang memang biasanya begitu."
 
-LEAX mencondongkan badan. "Lagi?"
+Dokumen kedua berita acara pekerjaan. TP-04 dilepas dari lokasi awal, dipasang ulang di landing tangga servis bagian atas. Yang ngerjain tim instalasi jaringan. Coupler portabel yang dipakai jenisnya sama kayak yang ada di konfigurasi EXT-00.
 
-"Ini catatan setelah TP-04 dipindahkan," kata Rina. "Bukan hasil uji U-1 yang sebelumnya kita temukan."
+Rina nunjuk bagian itu. "Jadi titiknya memang dipindahkan. Bukan cuma labelnya yang berubah di denah."
 
-Sabit mengangkat bilahnya sedikit. "Jadi suara itu ikut pindah?"
+"Oh. Oke."
 
-"Jangan simpulkan begitu." Rina mengetuk halaman itu sekali. "Catatan ini hanya menyebut ada sinyal balik sebelum konfirmasi operator. Tidak ada rekaman suara, tidak ada identifikasi pembicara, dan belum tentu sinyalnya sama dengan kejadian sebelumnya."
+Gue sebenarnya mau bilang sesuatu yang lebih pintar. Enggak nemu.
 
-LEAX mengangguk. "Oke. Belum tentu suara. Bisa jadi noise, loop, atau teknisi yang salah pencet."
+Daftar personelnya ada tiga nama. Maya Aditya, yang sudah pernah kami tanya sebelumnya. Terus Nadia Prameswari. Terus Hendra Saputra, supervisor pekerjaannya.
 
-"Betul."
+"Maya lagi," kata gue.
 
-Mereka memeriksa waktu pengujiannya. Tes pertama dilakukan pukul 14.20. Tes kedua tercatat pukul 14.47, tetapi kolom hasilnya kosong. Di bagian catatan, seseorang menulis:
+"Iya. Tapi bukan dia sendiri yang ngerjain."
 
-**Second test not completed. Awaiting line isolation.**
+"Berarti ada dua orang lagi yang bisa ditanya."
 
-Rina membaca kalimat itu sekali lagi.
+"Kalau dokumennya nunjukin mereka terlibat langsung di pengujian. Bukan cuma pekerjaan fisiknya."
 
-"Pengujian kedua tidak diselesaikan karena mereka menunggu isolasi jalur."
+Gue angguk. Sabit masih scroll HP gue.
 
-"Artinya mereka ingin memisahkan TP-04 dari jalur lain sebelum mengulang tes," kata LEAX.
+"Lu denger enggak sih," kata gue.
 
-"Itu interpretasi yang masuk akal, tapi kita perlu melihat prosedurnya. Bisa saja isolasi jalur adalah langkah rutin."
+"Denger."
 
-Lestari membuka lampiran pertama. Isinya daftar pemeriksaan sambungan setelah pemindahan. Lampiran kedua adalah formulir permintaan isolasi jalur, tetapi bagian persetujuannya belum ditandatangani.
+"Apa yang barusan Rina bilang."
 
-Tidak ada hasil isolasi.
+"Soal Maya."
 
-Tidak ada hasil tes kedua.
+"Terus."
 
-Tidak ada berita acara penutupan pengujian.
+Dia diam. "Lupa sisanya."
 
-"Paket ini tidak lengkap," kata Rina.
+Dokumen ketiga lembar pemeriksaan setelah pemindahan. Pemeriksaan mekanis selesai. Sambungan selesai. Semuanya kelihatan beres sampai Rina berhenti di bagian pengujian jalur.
 
-"Bukan berarti hilang," ujar Lestari. "Bisa jadi dokumen penutupan disimpan berdasarkan nomor pekerjaan lanjutan."
+Di situ ada catatan.
 
-Rina mencatat nomor referensi yang tertulis di sudut formulir: **MO-17B**.
+POST-MOVE RETURN TEST — REPEAT REQUIRED
 
-LEAX mengangkat satu jari. "Nah. DLC."
+Di bawahnya:
 
-Sabit menyahut, "Expansion pack."
+Return detected before operator confirmation.
 
-"Jangan kasih ide," kata Rina.
+Gue deketin muka ke kertas. "Lagi?"
 
-Mereka belum bisa menghubungi Maya lagi saat itu, jadi Rina memilih memeriksa catatan teknisi lain terlebih dahulu. Nadia Prameswari masih tercatat bekerja di bidang pemeliharaan fasilitas, meskipun sudah pindah unit. Lestari membantu menemukan nomor surat tugas lama dan jalur permintaan wawancara resminya.
+"Ini sesudah TP-04 dipindahkan," kata Rina. "Bukan hasil uji U-1 yang kemarin kita temukan."
 
-Sambil menunggu, Rina meminta salinan terverifikasi dari empat dokumen MO-17. Ia tidak ingin membawa kesimpulan berdasarkan foto halaman yang belum dicocokkan dengan arsip asli. Itu juga sudah tidak diprotes LEAX.
+Sabit akhirnya berhenti main HP. "Berarti suaranya ikut pindah?"
 
-LEAX berjalan ke dekat jendela ruang pemeriksaan. Matahari sore menembus kaca buram.
+"Jangan langsung simpulkan begitu." Rina ketuk halamannya sekali. "Catatan ini cuma bilang ada sinyal balik sebelum konfirmasi operator. Enggak ada rekaman suara. Enggak ada siapa yang ngomong. Belum tentu juga sinyalnya sama kayak kejadian sebelumnya."
 
-"Gue mulai nggak suka jam kerja manusia," katanya.
+"Jadi bisa noise," kata gue. "Atau loop. Atau ada yang salah pencet."
 
-"Lu memang nggak suka pagi sampai sore," jawab sabit.
+"Bisa."
 
-"Ini bukan soal pagi. Ini soal matahari yang terlalu percaya diri."
+Waktu pengujiannya juga ada. Tes pertama jam 14.20. Tes kedua tercatat jam 14.47, tapi kolom hasilnya kosong.
 
-Rina tetap membaca formulir. "Kita bisa lanjut besok malam kalau perlu."
+Di catatan bawahnya ada tulisan orang.
 
-"Jangan. Gue masih bisa. Cuma matahari ini kayak admin yang nggak tahu kapan harus logout."
+Second test not completed. Awaiting line isolation.
 
-Sabit tertawa.
+Rina baca itu dua kali. Gue tahu dia baca dua kali karena bibirnya gerak dikit pas bacaan kedua.
 
-Beberapa jam kemudian, Nadia membalas permintaan wawancara melalui jalur resmi. Ia bersedia berbicara, tetapi meminta mereka mengirim nomor dokumen yang hendak dibahas agar ia bisa memeriksa catatan pribadinya terlebih dahulu.
+"Pengujian kedua enggak diselesaikan," katanya. "Nunggu isolasi jalur."
 
-Mereka mengirim nomor MO-17 dan MO-17B.
+"Artinya mereka mau misahin TP-04 dari jalur lain dulu sebelum tesnya diulang."
 
-Balasannya datang tidak lama kemudian.
+"Itu masuk akal. Tapi kita perlu lihat prosedurnya. Bisa aja isolasi jalur itu langkah rutin."
 
-Nadia mengingat pemindahan TP-04. Ia juga mengingat bahwa pengujian setelah pemindahan tidak berjalan normal, tetapi ia tidak bersedia menjelaskan berdasarkan ingatan saja. Ia masih menyimpan salinan catatan lapangan yang pernah dibuat untuk pekerjaan tersebut.
+Lestari buka lampiran pertama. Isinya daftar pemeriksaan sambungan setelah pemindahan. Lampiran kedua formulir permintaan isolasi jalur.
 
-Mereka menjadwalkan pertemuan pada hari berikutnya.
+Bagian persetujuannya belum ditandatangani.
 
-Sebelum meninggalkan arsip, Rina memeriksa sekali lagi daftar dokumen. Di halaman terakhir ada catatan kecil di kolom distribusi:
+Gue tunggu Rina ngomong sesuatu. Dia enggak ngomong. Dia bolak-balik halamannya, nyari halaman lain yang sebenarnya enggak ada.
 
-**MO-17B — line isolation and repeat test. Copy to Network Maintenance.**
+Enggak ada hasil isolasi.
 
-Tidak ada nama penerima salinan. Hanya nama unit.
+Enggak ada hasil tes kedua.
 
-Rina memotret bagian itu.
+Enggak ada berita acara penutupan pengujian.
 
-"Jadi dokumen berikutnya bukan sekadar lampiran yang hilang," katanya. "Ada pekerjaan lanjutan yang secara resmi dibuat untuk mengisolasi jalur dan mengulang pengujian."
+"Paket ini enggak lengkap," kata Rina.
 
-"Dan kita punya orang yang masih menyimpan catatan lapangan," kata LEAX.
+Lestari geleng kepala dikit. "Belum tentu hilang. Dokumen penutupannya bisa disimpan pakai nomor pekerjaan lanjutan."
 
-Sabit memutar tubuhnya sedikit. "Semoga catatannya bukan cuma 'hari ini kabel dipindah, cuaca cerah'."
+Di sudut formulir ada nomor referensi. MO-17B.
 
-"Kalau begitu kita minta dia bikin director's cut," kata LEAX.
+Rina catat nomor itu.
 
-Rina menutup map dan menyerahkannya kembali kepada Lestari. Semua salinan yang mereka perlukan sudah dicatat dalam daftar permintaan. Dokumen aslinya tetap berada di arsip, di tempat dokumen asli memang seharusnya berada.
+"Oh," kata gue. "Ada lanjutannya."
 
-Di luar ruang pemeriksaan, Rina berhenti sebentar.
+Sabit nyahut, "Kayak—"
 
-"Ada satu hal yang harus kita jaga," katanya. "Kita sekarang tahu ada sinyal balik sebelum konfirmasi operator pada pengujian setelah TP-04 dipindahkan. Tapi kita belum tahu apa yang menghasilkan sinyal itu. Dan kita belum tahu apakah kejadian ini berhubungan dengan suara yang didengar Aini."
+"Jangan," kata Rina.
 
-LEAX memasukkan tangan ke saku hoodie.
+"Gue belum ngomong."
 
-"Gue tahu."
+"Lu mau ngomong sesuatu yang enggak perlu."
 
-"Jangan nanti di video lu bilang kita menemukan sumber suara."
+Sabit diam. Terus dia buka ruang kecil di sebelahnya. "Camilan."
 
-"Gue nggak akan bilang begitu."
+Gue masukin satu bungkus ke situ. Ruang kecilnya nutup. Dia enggak punya mulut beneran, jadi ya begitu caranya dia makan. Gue sudah berhenti mikirin itu lama.
 
-Sabit menyela, "Dia paling bilang menemukan suara yang belum menemukan sumber."
+Maya belum bisa dihubungi lagi waktu itu. Rina milih periksa catatan teknisi lain dulu.
 
-Rina menatap mereka berdua.
+Nadia Prameswari masih tercatat kerja di pemeliharaan fasilitas, walaupun sudah pindah unit. Lestari bantu nyari nomor surat tugas lama sama jalur permintaan wawancara resminya.
 
-"Gue bercanda," kata LEAX.
+Sambil nunggu, Rina minta salinan terverifikasi dari empat dokumen MO-17. Dia enggak mau kami bikin kesimpulan dari foto halaman yang belum dicocokkan sama arsip aslinya.
 
-"Gue juga," kata sabit.
+Gue jalan ke jendela ruang pemeriksaan. Kaca buram, matahari sore nembus dikit.
 
-Mereka berjalan menuju pintu keluar. Urutannya sekarang lebih jelas: TP-04 dipindahkan, pengujian setelah pemindahan menerima sinyal balik sebelum konfirmasi operator, lalu pengujian kedua dihentikan sambil menunggu isolasi jalur.
+"Gue ngantuk," kata gue.
 
-Dokumen lanjutan MO-17B belum ditemukan.
+"Lu memang jam segini ngantuk," kata sabit.
 
-Nadia Prameswari mungkin memiliki catatan lapangan yang bisa menjelaskan apa yang terjadi setelah itu.
+"Iya, tapi ini— gue masih bisa sih. Cuma mata gue perih."
 
-Untuk saat ini, satu hal yang bisa dipastikan hanyalah bahwa pengujian itu tidak pernah dinyatakan selesai dalam paket MO-17 yang mereka periksa.
+Rina enggak angkat kepala dari formulir. "Kita bisa lanjut besok malam kalau perlu."
 
-Dan seseorang, pada saat itu, memilih untuk tidak mengulanginya sebelum jalurnya diisolasi.
+"Jangan. Nanggung. Udah di sini juga."
+
+Beberapa jam kemudian Nadia balas lewat jalur resmi. Dia bersedia ngomong, tapi minta nomor dokumen yang mau dibahas dikirim dulu, biar dia bisa periksa catatan pribadinya.
+
+Kami kirim MO-17 sama MO-17B.
+
+Balasannya enggak lama.
+
+Dia ingat pemindahan TP-04. Dia juga ingat pengujian setelah pemindahan itu enggak berjalan normal. Tapi dia enggak mau jelasin dari ingatan doang. Dia masih nyimpan salinan catatan lapangan yang dia buat buat pekerjaan itu.
+
+Pertemuannya dijadwalkan besoknya.
+
+Sebelum pulang, Rina periksa daftar dokumennya sekali lagi. Di halaman terakhir, kolom distribusi, ada catatan kecil.
+
+MO-17B — line isolation and repeat test. Copy to Network Maintenance.
+
+Enggak ada nama orang yang nerima salinannya. Cuma nama unit.
+
+Rina foto bagian itu.
+
+"Jadi dokumen berikutnya bukan cuma lampiran yang hilang," katanya. "Ada pekerjaan lanjutan yang resmi dibuat buat isolasi jalur sama ngulang pengujian."
+
+"Dan Nadia masih punya catatannya."
+
+"Iya."
+
+Sabit gerak dikit di bahu gue. "Semoga catatannya jelas."
+
+"Kalau enggak jelas gimana."
+
+"Ya kita baca pelan-pelan."
+
+Rina tutup mapnya, kasih balik ke Lestari. Salinan yang kami perlu sudah masuk daftar permintaan. Dokumen aslinya tetap di arsip.
+
+Di luar ruang pemeriksaan Rina berhenti.
+
+"Ada yang harus kita jaga," katanya. "Kita tahu ada sinyal balik sebelum konfirmasi operator pas pengujian setelah TP-04 dipindahkan. Tapi kita belum tahu apa yang bikin sinyal itu. Dan kita belum tahu ini nyambung apa enggak sama suara yang didengar Aini."
+
+Gue masukin tangan ke saku hoodie. "Iya, gue tahu."
+
+"Jangan nanti di video lu bilang kita nemuin sumber suaranya."
+
+"Enggak akan."
+
+Sabit nyela. "Dia paling bilang—"
+
+"Gue enggak akan bilang apa-apa," kata gue cepat.
+
+Rina lihat kami berdua. Gue lihat lantai. Sabit pura-pura lihat HP lagi padahal HP-nya sudah gue ambil.
+
+Kami jalan ke pintu keluar.
+
+Besok Nadia. Gue harap catatannya enggak hilang di tengah jalan, atau ketinggalan di rumah, atau apa pun yang biasanya terjadi kalau gue sudah berharap.
+
+Di paket MO-17 itu pengujiannya enggak pernah dinyatakan selesai. Itu yang kepikiran terus sama gue sampai kami keluar gedung.
 
 **Bersambung.**

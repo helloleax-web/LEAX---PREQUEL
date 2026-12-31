@@ -1,239 +1,229 @@
 # Chapter 47 — The Operator Who Was Requested
 
-Arsip operasi teknis berada di gedung yang sama dengan gudang, tetapi suasananya berbeda.
+Gue baru sadar satu hal soal investigasi dokumen.
 
-Gudang menyimpan benda. Arsip operasi menyimpan alasan kenapa benda-benda itu pernah digunakan.
+Setiap dokumen yang ketemu itu isinya nunjuk dokumen lain.
 
-Rina berjalan di depan sambil memegang nomor referensi OPS-STAT-14. LEAX mengikuti dengan kedua tangan di saku hoodie. Sabit hidupnya melayang di samping, sesekali memiringkan bilah untuk membaca papan petunjuk.
+Bukan jawabannya. Dokumen lain.
+
+Arsip operasi teknis gedungnya sama kayak gudang. Rina jalan di depan pegang nomor referensi OPS-STAT-14. Gue di belakang, tangan di saku hoodie. Sabit melayang di samping, sesekali miring-miring baca papan petunjuk. Dia baca beneran atau gaya doang, gue enggak tahu.
 
 "Unit Operasi Teknis, lantai dua," kata Rina.
 
-"Kenapa semua hal penting selalu di lantai dua?" tanya LEAX.
+"Kenapa yang penting-penting selalu lantai dua ya."
 
-"Karena lantai satu dipakai untuk layanan umum."
+"Karena lantai satu untuk layanan umum."
 
-"Berarti misteri memang harus naik tangga."
+"Oh. Iya juga."
 
-Sabit mengangguk. "Kalau misterinya di lantai tiga, kita sudah masuk kategori endgame."
+Sabit nyusul dari samping. "Kalau lantai tiga gimana."
 
-Rina tidak menoleh. "Kalian berdua bisa berhenti membuat klasifikasi gedung?"
+"Kenapa emang."
 
-"Bisa," jawab LEAX.
+"Enggak, nanya aja."
 
-Sabit menyusul, "Tapi kami tidak mau."
+Rina enggak nengok. "Kalian bisa berhenti mengomentari gedungnya?"
 
-Di meja penerimaan arsip, seorang petugas bernama Siska memeriksa nomor permintaan. Ia tidak langsung membuka folder. Ia meminta surat akses, tujuan penelusuran, dan salinan QA-RT6-09 yang menjadi dasar permintaan.
+"Bisa," kata gue.
 
-Rina menyerahkan semuanya.
+Sabit diam sebentar. "Tapi enggak mau."
 
-Siska membaca dokumen tersebut dengan teliti. "OPS-STAT-14 bukan nomor laporan operator. Ini nomor permintaan pernyataan."
+Di meja penerimaan arsip ada Siska lagi. Dia periksa nomor permintaan kami. Dia enggak langsung buka folder. Dia minta surat akses, tujuan penelusuran, sama salinan QA-RT6-09 yang jadi dasar permintaannya.
 
-"Pernyataan dari siapa?" tanya Rina.
+Rina serahkan semuanya. Urut. Sudah disiapin dari tadi memang.
 
-"Itu yang harus kita lihat di register permintaan."
+Siska baca dokumennya pelan-pelan. "OPS-STAT-14 ini bukan nomor laporan operator, Bu. Ini nomor permintaan pernyataan."
 
-Ia masuk ke sistem arsip, mencocokkan nomor referensi, lalu membuka formulir yang dipindai.
+"Pernyataan dari siapa?" kata Rina.
 
-Di bagian atas tertulis:
+"Itu yang harus dilihat di register permintaan."
 
-**REQUEST FOR OPERATOR STATEMENT — OPS-STAT-14**
+Dia masuk ke sistem arsip, cocokkan nomor referensinya, terus buka formulir hasil pindai.
 
-Tujuan permintaan: melengkapi tinjauan mutu RT-6 setelah pengujian MO-17.
+Di bagian atasnya tertulis:
 
-Kolom subjek tidak berisi nama lengkap. Hanya jabatan:
+REQUEST FOR OPERATOR STATEMENT — OPS-STAT-14
 
-**PRIMARY INSTRUMENT OPERATOR**
+Tujuan permintaannya melengkapi tinjauan mutu RT-6 habis pengujian MO-17.
 
-Rina mengerutkan dahi. "Bukan field technician?"
+Kolom subjeknya enggak ada nama lengkap. Cuma jabatan.
 
-"Bukan," jawab Siska. "Formulir ini meminta keterangan dari orang yang mengoperasikan instrumen. Teknisi lapangan bisa saja orang berbeda."
+PRIMARY INSTRUMENT OPERATOR
 
-LEAX menoleh ke sabitnya.
+Rina kerutkan dahi. "Bukan field technician?"
 
-"Berarti Nadia bukan otomatis operatornya."
+"Bukan, Bu," kata Siska. "Formulir ini meminta keterangan dari orang yang mengoperasikan instrumennya. Teknisi lapangan bisa orang yang berbeda."
 
-"Betul," kata sabit. "Dia yang kita wawancarai karena punya catatan. Tapi itu belum menjawab siapa yang menekan tombol alat."
+Gue nengok ke sabit.
 
-"Gue mulai merasa tombol adalah karakter paling penting di cerita ini."
+"Berarti Nadia belum tentu operatornya."
 
-Siska memperbesar bagian bawah formulir. Di sana terdapat daftar dokumen yang diminta untuk mendukung pernyataan:
+"Iya," kata sabit. "Dia kita wawancarai karena dia punya catatan. Siapa yang tekan tombol alatnya, itu belum kejawab."
+
+"Tombolnya penting banget ternyata."
+
+"Dari kemarin juga penting."
+
+"Iya sih."
+
+Siska perbesar bagian bawah formulir. Ada daftar dokumen yang diminta buat mendukung pernyataan itu.
 
 1. Original field-test record, MO-17.
 2. Instrument operation sheet.
 3. Operator statement, signed.
 4. Supporting observation notes, if applicable.
 
-Rina membaca daftar itu dengan perlahan.
+Rina baca daftarnya pelan. "Mereka meminta empat hal. Kita baru melihat catatan pribadi Nadia."
 
-"Jadi mereka meminta empat hal. Kita baru melihat catatan pribadi Nadia."
+"Dan itu hanya bisa masuk sebagai supporting observation notes," kata Siska. "Belum tentu memenuhi permintaan dokumen utamanya."
 
-"Dan itu hanya bisa masuk sebagai supporting observation notes," kata Siska. "Belum tentu memenuhi permintaan dokumen utama."
+"Nama penerima permintaannya ada?"
 
-"Apakah ada nama penerima permintaan?" tanya Rina.
+Siska buka halaman berikutnya. Ada kolom distribusi internal, tapi sebagian datanya enggak ditampilkan di salinan publik. Dia periksa versi arsip yang bisa diakses lewat prosedur permintaan resmi.
 
-Siska membuka halaman berikutnya. Ada kolom distribusi internal, tetapi sebagian data tidak ditampilkan pada salinan publik. Ia memeriksa versi arsip yang dapat diakses melalui prosedur permintaan resmi.
+Kami nunggu. Gue lihat-lihat meja, ada stapler, ada tumpukan map. Sabit tangan transparannya muncul, mau pegang staplernya, gue geleng. Tangannya hilang lagi.
 
-Setelah beberapa menit, satu entri muncul.
+Beberapa menit kemudian satu entri muncul.
 
-**Assigned to: Instrument Operations — MO Series**
-**Attention: Primary Instrument Operator, shift record attached.**
+Assigned to: Instrument Operations — MO Series
+Attention: Primary Instrument Operator, shift record attached.
 
-Tidak ada nama pada formulir utama. Namun ada nomor indeks yang merujuk ke daftar penugasan operasi.
+Nama orangnya tetap enggak ada di formulir utama. Tapi ada nomor indeks yang nunjuk ke daftar penugasan operasi.
 
-Siska menjelaskan bahwa permintaan itu dikirim kepada fungsi kerja, bukan langsung kepada individu. Identitas operator harus dicocokkan dengan log pelaksanaan MO-17.
+Siska jelasin permintaannya dikirim ke fungsi kerja, bukan langsung ke orangnya. Identitas operatornya harus dicocokkan sama log pelaksanaan MO-17.
 
-"Bisa kita lihat log-nya?" tanya Rina.
+"Log-nya bisa kita lihat?" kata Rina.
 
 "Kalau masih ada di seri arsip lapangan."
 
-Mereka berpindah ke terminal pencarian lain. Siska memasukkan kode FIELD-LOG / MO SERIES. Sistem menampilkan beberapa bundel berdasarkan tanggal pekerjaan, nomor alat, dan lokasi.
+Kami pindah ke terminal pencarian lain. Siska masukin kode FIELD-LOG / MO SERIES. Sistemnya tampilin beberapa bundel, disusun dari tanggal pekerjaan, nomor alat, sama lokasi.
 
-Satu bundel memuat MO-17.
+Satu bundel isinya MO-17.
 
-Namun daftar isinya tidak sama dengan daftar dokumen yang diminta oleh OPS-STAT-14.
+Tapi daftar isinya enggak sama kayak daftar dokumen yang diminta OPS-STAT-14.
 
-Ada laporan pemindahan, daftar personel, lembar pemeriksaan, catatan Nadia yang kemudian disalin ke arsip, dan satu halaman indeks yang menyebut:
+Ada laporan pemindahan. Daftar personel. Lembar pemeriksaan. Catatan Nadia yang kemudian disalin ke arsip. Terus satu halaman indeks yang tulisannya:
 
-**OPERATION SHEET — ORIGINAL COPY RETAINED IN CONTROL PACKET.**
+OPERATION SHEET — ORIGINAL COPY RETAINED IN CONTROL PACKET.
 
-Rina berhenti membaca.
+Rina berhenti baca. "Control packet?"
 
-"Control packet?"
-
-Siska membuka catatan klasifikasi. Control packet merupakan kumpulan dokumen yang disimpan bersama formulir pengendalian pekerjaan. Berkas itu tidak berada di folder field log biasa, karena pengelola arsip memisahkan dokumen operasional asli dari salinan dokumentasi lapangan.
+Siska buka catatan klasifikasinya. Control packet itu kumpulan dokumen yang disimpan bareng formulir pengendalian pekerjaan. Berkasnya enggak di folder field log biasa, soalnya pengelola arsip misahin dokumen operasional asli dari salinan dokumentasi lapangan.
 
 "Ini bisa jadi salinan yang diminta," kata Rina.
 
-"Bisa," jawab Siska. "Tapi kita belum melihat isinya. Indeks hanya menyatakan bahwa dokumen asli pernah ditempatkan di control packet."
+"Bisa, Bu. Tapi isinya belum kita lihat. Indeksnya hanya menyatakan dokumen asli pernah ditempatkan di control packet."
 
-LEAX mengangkat tangan.
+Gue angkat tangan. "Jadi dari kemarin kita ngejar kertas yang rumahnya beda."
 
-"Jadi selama ini kita mengejar satu kertas yang punya rumah berbeda."
+"Bukan satu kertas," kata sabit. "Banyak kertas."
 
-"Bukan satu kertas," kata sabit. "Satu keluarga kertas."
+"Ya maksud gue—"
 
-"Wah. Dokumen berkeluarga."
+"Gue tahu maksud lu."
 
-Rina menatap mereka.
+Rina lihat kami berdua. "Lanjutkan pencariannya."
 
-"Lanjutkan pencarian," katanya datar.
+Gue keluarin penanda cahaya kecil-kecil di atas meja, bentuk panah, muter-muter pelan. Gue susun tiga label arsipnya jadi satu urutan biar gampang dibandingin jalur simpannya. Bukan buat maksa sistemnya buka apa-apa. Cuma peta kecil dari yang sudah ada.
 
-LEAX tersenyum kecil. Ia mengangkat satu jari, lalu memunculkan beberapa penanda bercahaya berbentuk panah kecil yang berputar seperti kompas mainan. Panah-panah itu bergerak di atas meja, menyusun tiga label arsip menjadi satu urutan visual.
+Sabit muter ngelilingi penandanya. "Kayak mini game."
 
-Ia tidak sedang memaksa sistem arsip membuka sesuatu. Ia hanya membuat peta kecil dari informasi yang sudah tersedia agar mereka bisa membandingkan jalur penyimpanan.
+"Quest-nya nyari map salah folder."
 
-Sabit berputar mengelilingi penanda itu.
+"Hadiahnya kertas."
 
-"Bagus. Kayak mini game."
+"Kertas langka."
 
-"Kalau ini game, quest-nya nyari map yang salah masuk folder."
+Rina foto susunan referensinya buat catatannya. "Sudah?"
 
-"Reward-nya satu lembar kertas."
+"Sudah." Gue biarin panah-panahnya bubar. "Gue cuma... ya, menikmati aja."
 
-"Legendary paper."
+Siska arahin kami ke daftar penugasan MO-17. Dari situ ketemu tiga peran yang tercatat terpisah.
 
-Rina memotret susunan referensi tersebut untuk catatannya. "Kalian selesai?"
-
-"Sudah," kata LEAX. Ia membiarkan panah-panah itu bubar menjadi serpihan cahaya. "Gue menikmati prosesnya."
-
-Siska mengarahkan mereka ke daftar penugasan MO-17. Dari sana, mereka menemukan tiga peran yang tercatat terpisah:
-
-- Field technician.
-- Instrument operator.
-- Site observer.
+Field technician.
+Instrument operator.
+Site observer.
 
 Nadia Prameswari tercatat sebagai field technician.
 
-Nama operator tercantum pada baris kedua:
+Baris operatornya:
 
-**R. ADITYA — PRIMARY INSTRUMENT OPERATOR.**
+R. ADITYA — PRIMARY INSTRUMENT OPERATOR
 
-Baris site observer memuat nama lain. Tidak ada alasan untuk menganggap observer, operator, dan teknisi lapangan sebagai orang yang sama.
+Baris site observer nama orang lain lagi. Jadi observer, operator, sama teknisi lapangan itu memang bukan orang yang sama. Enggak ada alasan buat anggap mereka sama juga sih, dari awal daftarnya sudah dipisah.
 
-Rina mencatat nama itu, lalu membandingkannya dengan formulir OPS-STAT-14.
+Rina catat namanya, bandingkan sama formulir OPS-STAT-14. "Permintaan pernyataannya ditujukan ke primary instrument operator. Jadi yang diminta memberi keterangan R. Aditya."
 
-"Permintaan pernyataan ditujukan kepada primary instrument operator. Jadi orang yang diminta memberi keterangan adalah R. Aditya."
+"Nama lengkapnya?" kata gue.
 
-"Nama lengkapnya?" tanya LEAX.
+Siska buka indeks personel yang nyambung sama jadwal MO-17. Di situ ada dua pegawai inisial sama nama keluarganya mirip. Satu di administrasi alat, satu lagi operator instrumen.
 
-Siska membuka indeks personel yang terhubung dengan jadwal MO-17. Namun indeks itu menampilkan dua pegawai dengan inisial dan nama keluarga yang mirip. Salah satunya bekerja di bagian administrasi alat; yang lain tercatat sebagai operator instrumen.
-
-Siska tidak memilih berdasarkan kemiripan nama. Ia mencocokkan nomor personel yang tercantum di daftar penugasan dengan daftar pegawai pada tanggal tersebut.
+Siska enggak milih dari kemiripan nama. Dia cocokkan nomor personel di daftar penugasan sama daftar pegawai tanggal itu.
 
 Hasilnya:
 
-**Rendra Aditya.**
+Rendra Aditya.
 
-Identitas itu cocok dengan nomor personel dan jadwal operasi MO-17.
+Cocok nomor personelnya, cocok jadwal operasi MO-17-nya.
 
-"Berarti kita punya orangnya," kata LEAX.
+"Berarti orangnya ketemu," kata gue.
 
-"Kita punya identitas operator yang ditugaskan," koreksi Rina. "Belum berarti dia benar-benar menjalankan semua langkah atau sudah memberikan pernyataan."
+"Kita punya identitas operator yang ditugaskan," kata Rina. "Belum berarti dia menjalankan semua langkahnya, atau sudah memberi pernyataan."
 
-Siska membuka status OPS-STAT-14.
+"Iya. Itu juga maksud gue."
 
-**REQUEST SENT — ACKNOWLEDGED.**
-**STATEMENT RECEIVED — NOT ATTACHED.**
-**FOLLOW-UP — REFER TO CONTROL PACKET.**
+Enggak, maksud gue orangnya ketemu. Tapi sudahlah.
 
-Rina membaca baris terakhir.
+Siska buka status OPS-STAT-14.
 
-"Pernyataannya tidak dilampirkan."
+REQUEST SENT — ACKNOWLEDGED.
+STATEMENT RECEIVED — NOT ATTACHED.
+FOLLOW-UP — REFER TO CONTROL PACKET.
 
-"Status acknowledged hanya menunjukkan permintaan diterima," jelas Siska. "Bukan bukti jawaban sudah diserahkan."
+Rina baca baris terakhirnya. "Pernyataannya tidak dilampirkan."
 
-LEAX menunjuk bagian *control packet*. "Dan dokumen aslinya ada di sana?"
+"Status acknowledged hanya menunjukkan permintaannya diterima, Bu," kata Siska. "Bukan bukti jawabannya sudah diserahkan."
 
-"Indeks menunjukkan operation sheet asli disimpan di sana. Tapi status pernyataan operator tetap tidak lengkap."
+Gue tunjuk tulisan control packet di layar. "Dokumen aslinya di sana?"
 
-Rina meminta akses untuk melihat control packet. Siska memeriksa otorisasi dan menemukan bahwa bundel tersebut berada di ruang arsip operasi lama. Mereka dapat mengajukan pemeriksaan dengan pendamping petugas, tetapi tidak bisa mengambil atau membawa dokumen keluar.
+"Indeksnya menunjukkan operation sheet asli disimpan di sana. Status pernyataan operatornya tetap tidak lengkap."
 
-Permintaan itu dicatat.
+Rina minta akses buat lihat control packet-nya. Siska periksa otorisasinya. Bundelnya ada di ruang arsip operasi lama. Kami boleh periksa didampingi petugas, tapi enggak boleh ambil atau bawa dokumennya keluar.
 
-Sebelum mereka meninggalkan terminal, Rina memeriksa kembali daftar dokumen yang telah diberikan kepada tim selama penyelidikan.
+Permintaannya dicatat. Antre lagi. Ya sudah.
 
-Catatan Nadia berasal dari salinan pribadi yang ia simpan. Dokumen itu berguna untuk memahami apa yang ia amati, tetapi bukan operation sheet asli yang diminta unit mutu. Sementara itu, OPS-STAT-14 secara khusus meminta keterangan dari operator instrumen.
+Sebelum ninggalin terminal, Rina periksa lagi daftar dokumen yang sudah dikasih ke kami selama penyelidikan ini. Catatan Nadia itu dari salinan pribadi yang dia simpan. Berguna buat ngerti apa yang dia amati, tapi bukan operation sheet asli yang diminta unit mutu. OPS-STAT-14 mintanya keterangan operator instrumen.
 
-Dua dokumen berbeda. Dua peran berbeda.
+Dua dokumen beda. Dua peran beda.
 
-Dan satu control packet yang belum mereka buka.
+Control packet-nya belum kebuka.
 
-Ponsel LEAX bergetar.
+HP gue getar.
 
 Nomor tak dikenal.
 
-Pesannya singkat:
+Jangan mulai dari orangnya. Periksa apa yang diminta untuk ia tandatangani.
 
-**Jangan mulai dari orangnya. Periksa apa yang diminta untuk ia tandatangani.**
+Gue kasih lihat ke Rina.
 
-LEAX memperlihatkannya kepada Rina.
+"Sekarang pesannya nyuruh lihat dokumen yang harus ditandatangani," kata gue.
 
-"Sekarang pesannya menyuruh kita melihat dokumen yang harus ditandatangani," katanya.
+Rina enggak langsung jawab. Dia lihat lagi status OPS-STAT-14 di layarnya.
 
-Rina tidak langsung menjawab. Ia kembali melihat status OPS-STAT-14.
-
-"Bisa jadi pernyataan itu punya format khusus. Kita perlu tahu apakah operator diminta menjelaskan hasil pengujian, mengesahkan operation sheet, atau mengakui sesuatu yang tercatat di sana."
+"Pernyataannya mungkin punya format khusus. Kita perlu tahu operatornya diminta menjelaskan hasil pengujian, mengesahkan operation sheet, atau mengakui sesuatu yang tercatat di sana."
 
 "Jadi bukan wawancara biasa," kata sabit.
 
-"Belum tentu," jawab Rina. "Kita belum melihat formulir pernyataannya."
+"Belum tentu. Formulir pernyataannya belum kita lihat."
 
-LEAX memasukkan ponsel ke saku.
+Gue masukin HP ke saku. "Ya sudah, control packet dulu. Baru ngomong sama Rendra."
 
-"Kalau begitu kita lihat control packet dulu. Baru bicara sama Rendra."
+Siska konfirmasi permintaan pemeriksaannya sudah masuk antrean. Dia ingetin lagi dokumen aslinya harus diperiksa di tempat, halaman yang disalin nanti dikasih nomor salinan arsip.
 
-Siska mengonfirmasi bahwa permintaan pemeriksaan sudah masuk antrean. Ia juga mengingatkan bahwa dokumen asli harus diperiksa di tempat dan setiap halaman yang disalin akan diberi nomor salinan arsip.
-
-Mereka keluar dari ruang operasi teknis tanpa membawa dokumen baru, tetapi dengan identitas yang sebelumnya tidak mereka miliki.
-
-Rendra Aditya adalah primary instrument operator yang ditugaskan untuk MO-17. OPS-STAT-14 meminta pernyataan darinya, tetapi arsip yang diperiksa hanya membuktikan permintaan diterima—bukan bahwa pernyataan pernah diberikan.
+Kami keluar dari ruang operasi teknis enggak bawa dokumen baru. Bawa nama doang. Rendra Aditya, primary instrument operator yang ditugaskan buat MO-17. OPS-STAT-14 minta pernyataan dari dia, arsipnya cuma buktiin permintaan itu diterima. Pernyataannya pernah dikasih atau enggak, belum ada buktinya.
 
 Catatan Nadia bukan pengganti operation sheet asli.
 
-Dan sebelum mereka menemui Rendra, ada satu dokumen yang harus dilihat: formulir atau lembar yang diminta untuk ia tandatangani.
-
-Untuk pertama kalinya, penyelidikan itu tidak hanya mencari siapa yang berada di lokasi.
-
-Mereka mulai mencari apa yang sebenarnya diminta untuk diakui oleh orang tersebut.
+Sebelum ketemu Rendra, ada satu dokumen yang harus dilihat dulu. Formulir yang diminta buat dia tandatangani itu.
 
 **Bersambung.**

@@ -1,264 +1,244 @@
 # Chapter 48 — The Box of Originals
 
-Ruang arsip operasi lama tidak terlihat seperti tempat yang menyimpan jawaban.
+Gue pikir ruang arsip yang nyimpan dokumen asli itu bakal terasa penting.
 
-Ruangan itu lebih mirip tempat yang menyimpan alasan kenapa seseorang tidak boleh membuang kertas.
+Enggak juga. Rak besi, lemari datar, kotak-kotak arsip label tahun, meja pemeriksaan lampu putih. Di dekat pintu ada papan, dokumen asli enggak boleh dikeluarkan dari ruangan tanpa izin khusus.
 
-Ada rak besi, lemari datar, kotak arsip berlabel tahun, dan meja pemeriksaan dengan lampu putih. Di dekat pintu, sebuah papan mengingatkan bahwa dokumen asli tidak boleh dikeluarkan dari ruangan tanpa izin khusus.
+Gue baca papan itu dua kali. "Kalau gue bawa pulang selembar, jadi kriminal arsip dong."
 
-LEAX membaca papan itu.
+"Kalau membawa dokumen tanpa izin, iya," kata Rina.
 
-"Kalau gue bawa pulang satu lembar, langsung jadi kriminal arsip?"
-
-"Kalau lu membawa dokumen tanpa izin, iya," jawab Rina.
-
-Sabit melayang mendekati papan. "Kalau dokumennya ikut kita secara sukarela?"
+Sabit melayang dekat papan. "Kalau dokumennya ikut sendiri gimana."
 
 "Dokumen tidak punya kehendak."
 
-"Belum tentu. Kita belum wawancara."
+"Belum tentu. Belum diwawancara."
 
-Petugas arsip yang mendampingi mereka, Siska, membuka daftar permintaan. Pemeriksaan CONTROL PACKET MO-17 sudah disetujui untuk dilakukan di tempat. Mereka hanya boleh mencatat nomor halaman dan meminta salinan resmi dari bagian yang relevan.
+Siska dampingi kami hari ini. Dia buka daftar permintaan. Pemeriksaan CONTROL PACKET MO-17 sudah disetujui, dilakukan di tempat. Kami cuma boleh catat nomor halaman sama minta salinan resmi bagian yang relevan.
 
-Siska membawa sebuah kotak datar dari lemari penyimpanan. Segel arsipnya masih utuh. Ia memeriksa nomor paket, mencocokkan label, lalu mencatat kondisi segel sebelum membukanya.
+Siska bawa satu kotak datar dari lemari penyimpanan. Segel arsipnya masih utuh. Dia periksa nomor paketnya, cocokkan labelnya, catat kondisi segelnya sebelum dibuka. Rina nunggu, enggak nyentuh apa-apa. Gue juga enggak. Sabit... gue lihat dia, dia diam aja. Bagus.
 
-**MO-17 — CONTROL PACKET**
-**Asset: RT-6**
-**Worksite: Upper Service Landing**
-**Archive status: Original records retained**
+Label kotaknya:
 
-Rina memotret label kotak setelah mendapat izin.
+MO-17 — CONTROL PACKET
+Asset: RT-6
+Worksite: Upper Service Landing
+Archive status: Original records retained
 
-"Ini paket yang sama dengan referensi di indeks?" tanyanya.
+Rina minta izin foto labelnya. Dikasih. Dia foto.
 
-Siska mencocokkan nomor registrasi. "Sama. Kita periksa isi berdasarkan daftar inventaris."
+"Ini paket yang sama dengan referensi di indeks?" katanya.
 
-Di dalamnya terdapat beberapa map tipis yang dipisahkan dengan pembatas. Siska tidak menyerahkan semuanya sekaligus. Ia membuka satu map, membaca daftar dokumen, lalu meletakkannya di meja.
+Siska cocokkan nomor registrasinya. "Sama, Bu. Isinya kita periksa berdasarkan daftar inventaris."
 
-Dokumen pertama adalah lembar kendali pekerjaan. Dokumen kedua berisi daftar personel dan pembagian peran. Dokumen ketiga diberi label:
+Di dalam kotak ada beberapa map tipis dipisah pembatas. Siska enggak serahkan semuanya sekaligus. Dia buka satu map, baca daftar dokumennya, taruh di meja.
 
-**INSTRUMENT OPERATION SHEET — RT-6**
+Dokumen pertama lembar kendali pekerjaan. Dokumen kedua daftar personel sama pembagian peran. Dokumen ketiga labelnya:
 
-Rina langsung mendekat.
+INSTRUMENT OPERATION SHEET — RT-6
 
-"Ini operation sheet asli?"
+Rina langsung dekat. "Ini operation sheet aslinya?"
 
-"Nomor formulir dan nomor paket cocok," kata Siska. "Kita tetap akan cocokkan tanda registrasinya."
+"Nomor formulir dan nomor paketnya cocok," kata Siska. "Tanda registrasinya tetap kita cocokkan."
 
-LEAX memandang lembar itu dari sisi meja.
+Gue lihat lembar itu dari sisi meja. Kertas biasa. Agak kuning dikit di pinggirnya, atau itu lampu ruangannya, gue enggak yakin.
 
-"Legendary paper akhirnya muncul."
+"Kertas langkanya muncul juga akhirnya," kata gue pelan.
 
-Sabit berbisik, "Jangan sentuh. Level item-nya mungkin lebih tinggi dari kita."
+Sabit bisik, "Jangan sentuh."
 
-"Gue bisa mengalahkan kertas."
+"Gue enggak nyentuh."
 
-"Bukan dengan gunting kuku."
+"Levelnya tinggi itu."
 
-Rina mulai membaca bagian atas formulir. Tanggal dan kode pekerjaan cocok dengan MO-17. Nomor asetnya RT/06/118. Kolom operator mencantumkan Rendra Aditya. Nama Nadia berada pada kolom field technician.
+"Gue bisa lawan kertas."
 
-Mereka akhirnya memiliki dokumen asli yang membedakan peran keduanya.
+"Pakai apa."
 
-Di bagian prosedur, ada urutan pemeriksaan instrumen. Sebagian besar langkah berupa pemeriksaan kondisi awal, koneksi, dan respons indikator. Tidak ada catatan bahwa alat telah menjalani pengujian diagnostik penuh. Itu sesuai dengan status RT-6 yang kemudian ditahan untuk pemeriksaan lebih lanjut.
+Gue enggak jawab. Enggak kepikiran jawaban yang bagus.
 
-Namun bagian catatan kejadian membuat Rina berhenti.
+Rina mulai baca bagian atas formulir. Tanggal sama kode pekerjaannya cocok MO-17. Nomor asetnya RT/06/118. Kolom operator Rendra Aditya. Nama Nadia di kolom field technician.
 
-**14:46:58 — SELF-CHECK INITIATED.**
-**14:47:02 — RETURN INDICATOR ACTIVE.**
-**14:47:09 — TEST LEAD OPENED.**
-**14:47:12 — COUPLER REMOVED.**
-**14:47:18 — OPERATION SUSPENDED.**
+Nah. Dokumen asli yang misahin peran mereka berdua, akhirnya ada di depan mata.
 
-Rina membaca urutannya sekali lagi.
+Bagian prosedurnya urutan pemeriksaan instrumen. Kebanyakan langkah pemeriksaan kondisi awal, koneksi, respons indikator. Enggak ada catatan alatnya sudah menjalani pengujian diagnostik penuh. Cocok sama status RT-6 yang habis itu ditahan buat pemeriksaan lebih lanjut.
 
-"Indikator return aktif sebelum test lead dibuka."
+Terus Rina berhenti di bagian catatan kejadian.
 
-Siska mengangguk. "Itu yang tertulis pada operation sheet."
+14:46:58 — SELF-CHECK INITIATED.
+14:47:02 — RETURN INDICATOR ACTIVE.
+14:47:09 — TEST LEAD OPENED.
+14:47:12 — COUPLER REMOVED.
+14:47:18 — OPERATION SUSPENDED.
 
-"Catatan Nadia menyebut indikator aktif saat pemeriksaan ulang setelah coupler dilepas dan test lead terbuka."
+Dia baca urutannya sekali lagi. Gue ikut baca. Pelan-pelan, soalnya jam-jamnya mirip semua.
 
-"Dua catatan itu tidak harus saling meniadakan," kata Siska. "Nadia mungkin mencatat pengamatan pada tahap berikutnya. Tetapi urutan awal yang tercatat di sini memang berbeda dari kesan yang bisa didapat jika kita hanya membaca catatan pribadinya."
+"Indikator return aktif sebelum test lead dibuka," kata Rina.
 
-LEAX mencondongkan kepala.
+Siska angguk. "Itu yang tertulis di operation sheet, Bu."
 
-"Jadi indikatornya sudah aktif duluan?"
+"Catatan Nadia menyebut indikator aktif waktu pemeriksaan ulang, setelah coupler dilepas dan test lead terbuka."
 
-"Menurut urutan pada lembar ini, ya."
+"Dua catatan itu tidak harus saling meniadakan. Nadia mungkin mencatat pengamatan di tahap berikutnya. Tapi urutan awal yang tercatat di sini memang berbeda dari kesan kalau kita hanya membaca catatan pribadinya."
 
-"Berarti alatnya sudah melakukan sesuatu sebelum kabelnya dilepas."
+Gue condongkan kepala ke lembarnya. "Jadi indikatornya sudah aktif duluan."
 
-Rina menggeleng kecil. "Kita belum tahu apa yang dimaksud 'aktif' pada tahap itu. Bisa jadi indikator menunjukkan kondisi internal, bisa jadi ada sinyal balik, atau bisa jadi pembacaan yang salah. Formulir ini mencatat status indikator, bukan penyebabnya."
+"Menurut urutan di lembar ini, ya."
 
-Sabit mengangguk. "Jadi jangan langsung nuduh ada suara dari dimensi lain."
+"Berarti alatnya sudah ngelakuin sesuatu sebelum kabelnya dilepas."
 
-"Gue belum nuduh," kata LEAX. "Gue baru mau bikin poster filmnya."
+Rina geleng kecil. "Kita belum tahu 'aktif' di tahap itu maksudnya apa. Bisa kondisi internal, bisa sinyal balik, bisa pembacaan yang salah. Formulir ini mencatat status indikatornya, bukan penyebabnya."
 
-Rina menunjuk bagian catatan teknis. Di bawah urutan waktu terdapat satu baris tambahan:
+Sabit angguk. "Jadi jangan langsung nuduh ada suara dari... tempat lain."
 
-**RETURN SOURCE: NOT ISOLATED.**
+"Gue belum nuduh," kata gue. "Gue baru mau—" Terus gue lupa mau bilang apa. "Ya pokoknya belum nuduh."
 
-Baris itu ditulis dengan tinta berbeda dari entri waktu. Di sampingnya ada paraf operator, tetapi tidak ada keterangan tambahan.
+Rina tunjuk bagian catatan teknis. Di bawah urutan waktu ada satu baris tambahan.
 
-Siska menjelaskan bahwa paraf tersebut mengesahkan pencatatan operasi pada lembar itu. Ia tidak otomatis berarti operator telah menyatakan penyebab indikator.
+RETURN SOURCE: NOT ISOLATED.
 
-Rina meminta izin untuk memeriksa bagian belakang formulir. Di sana terdapat kolom verifikasi:
+Baris itu tintanya beda dari entri waktunya. Di sampingnya ada paraf operator, tapi keterangan tambahan enggak ada.
 
-- Operator review.
-- Field technician observation.
-- Supervisor acceptance.
+Siska jelasin paraf itu mengesahkan pencatatan operasi di lembar tersebut. Enggak otomatis berarti operatornya menyatakan penyebab indikatornya apa.
 
-Kolom field technician observation memiliki tanda tangan Nadia. Kolom supervisor acceptance memiliki paraf petugas pengawas. Kolom operator review hanya berisi paraf singkat: **RA**.
+Rina minta izin periksa bagian belakang formulir. Di sana ada kolom verifikasi.
 
-"Ini paraf Rendra?" tanya Rina.
+Operator review.
+Field technician observation.
+Supervisor acceptance.
 
-Siska mencocokkannya dengan daftar contoh tanda tangan yang boleh digunakan untuk verifikasi arsip. Ia tidak menyimpulkan hanya dari dua huruf. Setelah mencocokkan nomor personel yang dicantumkan di lembar dan register tanda tangan pada periode itu, ia mengonfirmasi bahwa paraf tersebut terdaftar atas nama Rendra Aditya.
+Kolom field technician observation ada tanda tangan Nadia. Kolom supervisor acceptance ada paraf petugas pengawas. Kolom operator review isinya paraf singkat doang.
 
-"Berarti dia melihat dan memaraf operation sheet," kata LEAX.
+RA
 
-"Yang bisa kita pastikan adalah parafnya tercatat pada kolom operator review," jawab Rina. "Belum berarti dia menyetujui semua interpretasi kita."
+"Ini paraf Rendra?" kata Rina.
 
-Sabit memutar bilahnya. "Dokumen ini punya banyak cara untuk bilang 'jangan buru-buru'."
+Siska cocokkan sama daftar contoh tanda tangan yang boleh dipakai buat verifikasi arsip. Dia enggak simpulkan dari dua huruf itu doang. Dia cocokkan nomor personel di lembarnya sama register tanda tangan periode itu. Hasilnya paraf itu terdaftar atas nama Rendra Aditya.
 
-"Dan kalian berdua punya banyak cara untuk mengabaikannya," kata Rina.
+"Berarti dia lihat operation sheet-nya, terus paraf," kata gue.
 
-"Tidak benar," ujar LEAX. "Kami mengabaikannya dengan penuh pertimbangan."
+"Yang bisa dipastikan parafnya tercatat di kolom operator review," kata Rina. "Belum berarti dia menyetujui semua interpretasi kita."
 
-Rina tidak menanggapi.
+Sabit putar bilahnya pelan. "Dokumen ini banyak cara bilang jangan buru-buru ya."
 
-Siska membuka map berikutnya. Di dalamnya terdapat formulir yang sebelumnya hanya disebut dalam indeks:
+"Dan kalian banyak cara mengabaikannya," kata Rina.
 
-**OPERATOR STATEMENT — ATTACHMENT TO OPS-STAT-14**
+"Enggak benar," kata gue. "Kami mengabaikannya pakai pertimbangan."
 
-Formulir itu sudah terisi sebagian. Nomor aset, tanggal pekerjaan, dan nama Rendra telah diketik. Di bagian pernyataan terdapat satu kalimat:
+Rina enggak tanggapi. Dia balik lihat map berikutnya.
 
-**I confirm that the return indication observed during MO-17 was not produced by an externally supplied return signal.**
+Siska buka map itu. Di dalamnya ada formulir yang kemarin cuma disebut di indeks.
 
-Di bawah kalimat itu ada kolom tanda tangan operator.
+OPERATOR STATEMENT — ATTACHMENT TO OPS-STAT-14
+
+Formulirnya sudah terisi sebagian. Nomor aset, tanggal pekerjaan, nama Rendra, sudah diketik. Di bagian pernyataan ada satu kalimat.
+
+I confirm that the return indication observed during MO-17 was not produced by an externally supplied return signal.
+
+Di bawah kalimat itu kolom tanda tangan operator.
 
 Kosong.
 
-Rina tidak langsung bicara.
+Rina enggak langsung ngomong. Gue baca kalimat Inggrisnya lagi, pelan-pelan. Gue ngerti maksudnya. Gue cuma pengen yakin gue enggak salah baca kata not-nya.
 
-Siska memeriksa nomor formulir dan memastikan bahwa dokumen itu memang berada dalam CONTROL PACKET MO-17. Pada bagian status, tertulis:
+Siska periksa nomor formulirnya, pastikan dokumen itu memang ada di CONTROL PACKET MO-17. Di bagian status tertulis:
 
-**DRAFTED FOR OPERATOR REVIEW — SIGNATURE PENDING.**
+DRAFTED FOR OPERATOR REVIEW — SIGNATURE PENDING.
 
-LEAX membaca kalimatnya dua kali.
+"Mereka minta Rendra memastikan indikator itu bukan dari sinyal return eksternal?" kata gue.
 
-"Mereka minta Rendra memastikan bahwa indikator itu bukan berasal dari sinyal return eksternal?"
+"Ya," kata Rina. "Bukan sekadar menceritakan yang dia lihat. Dia diminta mengesahkan satu kesimpulan tertentu."
 
-"Ya," kata Rina. "Bukan sekadar menceritakan apa yang dia lihat. Dia diminta mengesahkan satu kesimpulan tertentu."
+"Tapi dia enggak tanda tangan."
 
-"Tapi dia tidak menandatanganinya," kata LEAX.
+"Kolom tanda tangannya kosong. Dia menolak, belum sempat meninjau, atau formulirnya ditarik sebelum ditandatangani, kita belum tahu."
 
-"Kolom tanda tangannya kosong," koreksi Rina. "Kita belum tahu apakah dia menolak, belum sempat meninjau, atau formulir itu ditarik sebelum ditandatangani."
+Siska nemu catatan kecil di bagian bawah halaman.
 
-Siska menemukan catatan kecil di bagian bawah halaman.
+Do not close QA review until source isolation is documented.
 
-**Do not close QA review until source isolation is documented.**
+Rina lihat kalimat itu lama.
 
-Rina memandang kalimat tersebut.
+"Unit mutu meminta operator mengonfirmasi tidak ada sinyal eksternal," katanya. "Di saat yang sama sumber return-nya belum diisolasi."
 
-"Jadi unit mutu meminta operator mengonfirmasi tidak ada sinyal eksternal, tetapi pada saat yang sama sumber return belum diisolasi."
+"Kalimat itu memang tampak seperti kesimpulan yang belum didukung catatan teknis," kata Siska. "Tapi siapa yang menyusun drafnya, atau kalimat itu dimaksudkan sebagai pertanyaan verifikasi, kita tidak tahu."
 
-"Kalimat itu memang tampak seperti kesimpulan yang belum didukung oleh catatan teknis," kata Siska. "Namun kita tidak tahu siapa yang menyusun draf atau apakah kalimat tersebut dimaksudkan sebagai pertanyaan verifikasi."
+Gue angkat alis. "Kalau sumbernya belum tahu, kenapa minta orang tanda tangan sumbernya bukan dari luar?"
 
-LEAX mengangkat alis.
+Rina tatap formulirnya. "Itu pertanyaan yang tepat. Tapi riwayat dokumennya perlu dilihat sebelum menuduh ada yang memaksa operator."
 
-"Kalau belum tahu sumbernya, kenapa minta orang menandatangani bahwa sumbernya bukan dari luar?"
+Siska buka daftar distribusinya. Formulir pernyataan itu dibuat habis QA-RT6-09 minta keterangan operator. Statusnya cuma DRAFTED FOR OPERATOR REVIEW. Enggak ada catatan formulirnya dikirim ke Rendra, diterima dia, ditolak dia, atau ditandatangani.
 
-Rina menatap formulir itu cukup lama.
+Jadi kolom kosong itu enggak buktiin Rendra nolak. Bisa aja dokumennya belum pernah sampai ke dia.
 
-"Itu pertanyaan yang tepat. Tapi kita perlu melihat riwayat dokumennya sebelum menuduh ada yang memaksa operator."
+Rina minta salinan resmi operation sheet sama formulir pernyataannya, sekalian halaman indeks sama riwayat statusnya. Siska catat nomor halaman yang diminta.
 
-Siska membuka daftar distribusi. Formulir pernyataan tersebut dibuat setelah QA-RT6-09 meminta keterangan operator. Statusnya hanya DRAFTED FOR OPERATOR REVIEW. Tidak ada catatan bahwa formulir dikirim kepada Rendra, diterima olehnya, ditolak, atau ditandatangani.
-
-Dengan demikian, status kosong itu tidak membuktikan Rendra menolak pernyataan. Bisa jadi dokumen belum pernah sampai kepadanya.
-
-Rina meminta salinan resmi operation sheet dan formulir pernyataan, termasuk halaman indeks dan riwayat status. Siska mencatat nomor halaman yang diminta.
-
-LEAX memperhatikan formulir yang belum ditandatangani itu.
-
-"Jadi yang dicari bukan cuma pernyataan Rendra. Kita juga perlu tahu kenapa drafnya sudah punya kesimpulan sebelum dia menjawab."
+Gue masih lihat formulir yang belum ditandatangani itu. "Jadi yang dicari bukan cuma pernyataan Rendra. Kenapa drafnya sudah punya kesimpulan sebelum dia jawab, itu juga perlu tahu."
 
 "Betul," kata Rina.
 
-Sabit melayang sedikit lebih dekat.
-
-"Dan kita perlu tahu apakah Rendra pernah melihat kalimat itu."
+Sabit melayang agak dekat ke meja. "Rendra pernah lihat kalimat itu atau enggak, itu juga."
 
 "Betul."
 
-"Kalau dia belum pernah melihatnya?"
+"Kalau belum pernah lihat?"
 
 "Kita tanya."
 
-"Kalau dia sudah melihatnya?"
+"Kalau sudah?"
 
 "Kita tetap tanya."
 
-LEAX mengangguk. "Metode investigasi yang sangat revolusioner."
+Gue angguk. "Oke. Metode yang... ya, masuk akal sih."
 
-Rina menutup map dengan hati-hati setelah Siska mencatat posisi dan kondisi dokumen.
+Rina tutup mapnya hati-hati habis Siska catat posisi sama kondisi dokumennya.
 
-Sebelum kotak dikembalikan, LEAX mengangkat kedua tangan. Sebuah lingkaran kecil bercahaya muncul di atas meja, lalu berubah menjadi tiga ikon sederhana: indikator, kabel terbuka, dan tanda tangan kosong. Ia memutar ikon-ikon itu seperti sedang menyusun urutan puzzle.
+Sebelum kotaknya dikembalikan, gue angkat dua tangan. Lingkaran kecil bercahaya muncul di atas meja, berubah jadi tiga ikon sederhana. Indikator, kabel terbuka, tanda tangan kosong. Gue putar ikon-ikonnya pelan, nyusun urutannya.
 
-Sabit ikut bermain, menggeser ikon tanda tangan ke ujung.
+Sabit geser ikon tanda tangannya ke ujung pakai tangan transparannya. "Yang ini belum aktif."
 
-"Yang ini belum diaktifkan."
+"Quest-nya belum selesai," kata gue.
 
-"Quest belum complete," kata LEAX.
+"Objective berikutnya ketemu operator."
 
-"Objective: temui operator."
+"Bonusnya jangan tanda tangan dokumen yang belum dibaca."
 
-"Bonus objective: jangan sampai disuruh tanda tangan dokumen yang belum dibaca."
+Rina hela napas. Terus dia senyum tipis, dikit banget. "Setidaknya kalian mengerti satu hal."
 
-Rina menghela napas, tetapi kali ini ia tersenyum tipis.
-
-"Setidaknya kalian mengerti satu hal."
-
-"Apa?"
+"Apa?" kata gue.
 
 "Jangan tanda tangan sesuatu yang belum dibaca."
 
-LEAX menghilangkan ikon-ikon itu dengan satu jentikan jari.
+Gue hilangin ikon-ikonnya pakai jentikan jari. "Gue bahkan enggak mau tanda tangan kalau hadiahnya cuma—" Gue berhenti. "Ya pokoknya enggak mau."
 
-"Gue bahkan nggak mau tanda tangan kalau hadiahnya cuma satu bintang."
+Kami keluar ruang arsip habis Siska pastikan semua dokumen asli balik ke kotak dan segelnya dipasang lagi sesuai prosedur. Gue lihat dia pasang segelnya. Rapi. Enggak ada yang keburu-buru.
 
-Mereka meninggalkan ruang arsip setelah Siska memastikan semua dokumen asli kembali ke kotak dan segelnya dipasang sesuai prosedur.
+Di luar ruangan Rina susun ulang catatannya.
 
-Di luar ruangan, Rina menyusun ulang catatannya.
+Operation sheet asli nunjukkin return indicator tercatat aktif jam 14:47:02, sebelum test lead dibuka jam 14:47:09. Catatan Nadia nyatat pengamatan lanjutan habis coupler dilepas. Bedanya itu belum jelasin sumber indikatornya apa, tapi urutan kejadian yang kami pahami kemarin berubah.
 
-Operation sheet asli menunjukkan bahwa return indicator tercatat aktif pada 14:47:02, sebelum test lead dibuka pada 14:47:09. Catatan Nadia mencatat pengamatan lanjutan setelah coupler dilepas. Perbedaan ini belum menjelaskan sumber indikator, tetapi mengubah urutan kejadian yang sebelumnya mereka pahami.
+CONTROL PACKET-nya juga nyimpan draf pernyataan yang minta Rendra konfirmasi enggak ada sinyal return eksternal. Kolom tanda tangannya kosong, statusnya cuma draf disiapkan buat ditinjau. Unit mutu sendiri nyatat sumber return belum diisolasi.
 
-Lebih penting lagi, CONTROL PACKET memuat draf pernyataan yang meminta Rendra mengonfirmasi bahwa tidak ada sinyal return eksternal. Kolom tanda tangan kosong dan status dokumen hanya menunjukkan bahwa draf disiapkan untuk ditinjau.
+Rina tutup buku catatannya. "Kita harus bicara dengan Rendra. Tapi bukan untuk meminta dia mengulang kesimpulan dari formulir ini."
 
-Unit mutu sendiri mencatat bahwa sumber return belum diisolasi.
-
-Rina menutup buku catatannya.
-
-"Kita harus bicara dengan Rendra. Tapi bukan untuk meminta dia mengulang kesimpulan dari formulir ini."
-
-"Terus?" tanya LEAX.
+"Terus?" kata gue.
 
 "Kita tanya apa yang dia lihat, apa yang dia lakukan, dan apakah dia pernah menerima draf ini. Jangan berikan kalimat jawabannya terlebih dahulu."
 
-Sabit mengangguk. "Wawancara tanpa bocoran jawaban."
+Sabit angguk. "Wawancara tanpa bocoran jawaban."
 
-"Seperti ujian," kata LEAX.
+"Kayak ujian," kata gue.
 
-"Bedanya, kali ini yang diuji bukan kita."
+"Bedanya yang diuji bukan kita kali ini."
 
-Mereka berjalan menuju lift.
+Kami jalan ke lift. HP gue diam aja. Enggak ada pesan anonim baru.
 
-Ponsel LEAX tetap diam. Tidak ada pesan anonim baru.
+Buat sementara kami enggak butuh pesan itu juga.
 
-Untuk sementara, mereka tidak membutuhkannya.
+Dokumen aslinya ketemu. Urutan pencatatan indikatornya ketemu. Pernyataan yang minta operator mengesahkan kesimpulan yang belum didukung isolasi sumber, itu juga ketemu.
 
-Mereka telah menemukan dokumen asli, urutan pencatatan indikator, dan sebuah pernyataan yang meminta operator mengesahkan kesimpulan yang belum didukung isolasi sumber.
+Sekarang pertanyaannya tinggal satu, dan pertanyaannya sederhana.
 
-Sekarang ada pertanyaan yang jauh lebih sederhana untuk diajukan kepada Rendra:
-
-**Apakah ia pernah diminta menandatangani kesimpulan yang belum bisa dibuktikan?**
+Rendra pernah diminta tanda tangan kesimpulan yang belum bisa dibuktikan itu, atau enggak?
 
 **Bersambung.**

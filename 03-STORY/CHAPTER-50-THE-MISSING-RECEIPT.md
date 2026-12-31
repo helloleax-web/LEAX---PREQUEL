@@ -1,150 +1,142 @@
 # Chapter 50 — The Missing Receipt
 
-Nomor penerimaan pada salinan karbon Rendra terlihat jelas setelah Rina memindai dokumen dengan resolusi lebih tinggi.
+Gue pernah kehilangan struk belanja dan nyari-nyari di semua kantong.
 
-**OPS-IN/0918/044.**
+Kantong celana, kantong hoodie, tas, jok motor orang— eh, yang terakhir enggak. Pokoknya gue cari ke mana-mana, padahal struknya cuma buat bukti gue beli camilan. Enggak penting-penting amat.
 
-Empat digit terakhir ditulis dengan tinta biru. Di sebelahnya ada cap administrasi operasi, tanggal 18 September, dan paraf petugas penerima.
+Nomor penerimaan di salinan karbon Rendra itu beda. Itu penting. Makanya Rina scan ulang dokumennya dengan resolusi lebih tinggi, biar nomornya kebaca jelas, enggak ada digit yang gue tebak-tebak.
+
+Hasilnya:
+
+OPS-IN/0918/044.
+
+Empat digit terakhir ditulis tinta biru. Di sebelahnya ada cap administrasi operasi, tanggal 18 September, sama paraf petugas penerima.
 
 "Setidaknya nomor ini bisa dibaca," kata Rina.
 
-LEAX duduk menyamping di kursi ruang kerja. Sabit hidupnya melayang terbalik di dekat meja, seolah sedang tidur sambil berdiri.
+Gue duduk menyamping di kursi ruang kerja, kaki gue naik sebelah. Sabit melayang terbalik di dekat meja. Entah dia tidur entah cuma gaya-gayaan, gue enggak pernah bisa bedain.
 
-"Kalau nomornya nggak kebaca, kita bisa tebak?"
-
-"Tidak."
-
-"Bisa pakai intuisi?"
+"Kalau nomornya enggak kebaca, kita bisa tebak?"
 
 "Tidak."
 
-"Bisa tanya sabit?"
+"Pakai intuisi?"
 
-Sabit membuka mata—atau bagian yang biasa mereka anggap sebagai mata.
+"Tidak."
 
-"Gue menyarankan kita makan dulu."
+"Tanya sabit?"
 
-"Intuisi sabit ternyata masuk akal," kata LEAX.
+Sabit gerak dikit. "Gue menyarankan kita makan dulu."
 
-Rina mengabaikan keduanya dan mengirim permintaan pemeriksaan ke unit registrasi administrasi operasi. Ia melampirkan nomor penerimaan, identitas dokumen, dan surat persetujuan Rendra untuk verifikasi. Permintaannya dibatasi pada status penerimaan serta riwayat distribusi dokumen, bukan isi komunikasi lain yang tidak berkaitan.
+"Nah, intuisi sabit masuk akal tuh."
 
-Mereka mendapat jadwal pemeriksaan pada sore berikutnya.
+Rina enggak nanggepin. Dia kirim permintaan pemeriksaan ke unit registrasi administrasi operasi. Dilampirin nomor penerimaan, identitas dokumen, sama surat persetujuan Rendra buat verifikasi. Permintaannya dibatasi, cuma status penerimaan dan riwayat distribusi dokumen itu. Bukan isi komunikasi lain yang enggak nyambung.
 
-***
+Kami dapat jadwal pemeriksaan sore besoknya.
 
-Unit registrasi berada di gedung administrasi lama, terpisah dari ruang Quality Assurance teknis. Ruangannya tidak besar, tetapi tertata. Rak dokumen diberi kode, formulir peminjaman tersedia di meja depan, dan setiap permintaan pencarian harus memiliki nomor referensi.
+Unit registrasinya ada di gedung administrasi lama, terpisah dari ruang Quality Assurance teknis. Ruangannya enggak besar. Rak dokumennya dikasih kode semua, formulir peminjaman ada di meja depan, dan tiap permintaan pencarian harus punya nomor referensi. Gue lihat rak-rak itu sebentar, terus langsung nyerah buat ngerti sistemnya.
 
-Petugas registrasi yang menangani permintaan mereka bernama Niken Pramesti. Ia memeriksa surat kuasa, mencocokkan identitas Rendra, lalu membuka indeks penerimaan untuk periode September.
+Petugas yang nanganin kami namanya Niken Pramesti. Dia periksa surat kuasa, cocokin identitas Rendra, terus buka indeks penerimaan periode September.
 
-"Saya bisa mengonfirmasi nomor dan jalur yang tercatat," jelas Niken. "Tapi saya tidak akan menyebut dokumen sudah diterima unit tujuan hanya karena ada catatan pengiriman. Untuk itu kita perlu bukti penerimaan di sisi tujuan."
+"Saya bisa mengonfirmasi nomor dan jalur yang tercatat," kata dia. "Tapi saya tidak akan menyebut dokumen sudah diterima unit tujuan hanya karena ada catatan pengiriman. Untuk itu kita perlu bukti penerimaan di sisi tujuan."
 
 "Bagus," kata Rina. "Kami memang ingin membedakan keduanya."
 
-LEAX mencondongkan tubuh ke arah layar.
+Gue condongin badan ke layar. "Kalau ada kolom sudah sampai, berarti ada kolom belum tentu sampai dong?"
 
-"Kalau ada kolom 'sudah sampai', berarti ada kolom 'belum tentu sampai'?"
+Niken lihat gue sebentar. "Ada kolom status pengiriman dan ada tanda terima tujuan."
 
-Niken menatapnya sebentar. "Ada kolom status pengiriman dan ada tanda terima tujuan."
-
-"Dua hal berbeda."
+"Dua hal beda ya."
 
 "Betul."
 
-Sabit berputar kecil. "Dia baru saja menemukan konsep surat-menyurat."
+Sabit muter kecil. "Dia baru aja nemuin konsep surat-menyurat."
 
-"Gue sedang belajar," kata LEAX. "Tolong hargai proses pendidikan gue."
+"Gue lagi belajar. Hargai prosesnya dong."
 
-Niken mulai mencari nomor tersebut.
+Niken mulai nyari nomornya. Indeks pertama enggak nampilin judul dokumen, jadi dia pakai nomor penerimaan, tanggal, sama unit pengirim. Beberapa menit kemudian satu baris muncul di layar.
 
-Indeks pertama tidak menampilkan judul dokumen. Ia menggunakan nomor penerimaan, tanggal, dan unit pengirim. Setelah beberapa menit, satu baris muncul.
+OPS-IN/0918/044 — RECEIVED.
 
-**OPS-IN/0918/044 — RECEIVED.**
+Tanggal dan waktunya cocok sama cap di salinan karbon Rendra. Deskripsi dokumennya:
 
-Tanggal dan waktunya cocok dengan cap pada salinan karbon Rendra. Deskripsi dokumen tercatat sebagai:
+OPERATOR RESPONSE — OPS-STAT-14 / MO-17 / RT-6.
 
-**OPERATOR RESPONSE — OPS-STAT-14 / MO-17 / RT-6.**
-
-Niken membuka detail registrasi. Nama pengirim sesuai dengan Rendra Aditya. Jumlah halaman juga cocok dengan salinan yang dibawa Rendra.
+Detail registrasinya dibuka. Nama pengirimnya Rendra Aditya. Jumlah halamannya cocok sama salinan yang dia bawa kemarin.
 
 "Nomornya valid," kata Niken. "Dokumen ini memang diterima oleh registrasi administrasi operasi."
 
-Rina meminta agar detail tersebut dicatat dalam berita pemeriksaan.
+Rina minta detail itu dicatat di berita pemeriksaan.
 
-"Apakah ada nomor tanda terima dari unit mutu?" tanyanya.
+"Ada nomor tanda terima dari unit mutu?" tanya dia.
 
-Niken tidak langsung menjawab. Ia membuka bagian distribusi.
+Niken enggak langsung jawab. Dia buka bagian distribusi dulu.
 
 Satu baris tujuan muncul di bawah catatan penerimaan:
 
-**ROUTED TO: TECHNICAL OPERATIONS — SOURCE ISOLATION HOLD.**
+ROUTED TO: TECHNICAL OPERATIONS — SOURCE ISOLATION HOLD.
 
-Di sebelahnya terdapat kode klasifikasi:
+Di sebelahnya ada kode klasifikasi:
 
-**SI-RT6 / QUALIFICATION NOTE.**
+SI-RT6 / QUALIFICATION NOTE.
 
-Rina membaca baris itu dua kali.
+Rina baca baris itu dua kali. Gue baca sekali aja, terus gue baca lagi karena gue kira gue salah lihat.
 
-"Bukan Quality Assurance."
+"Bukan Quality Assurance," kata Rina.
 
 "Bukan pada entri distribusi ini," jawab Niken. "Dokumen diklasifikasikan sebagai catatan kualifikasi teknis yang berkaitan dengan isolasi sumber. Bukan sebagai lampiran final untuk penutupan review."
 
 "Siapa yang menetapkan klasifikasinya?"
 
-"Unit penerima awal mengajukan klasifikasi. Registrasi memeriksa kesesuaian kode dan meneruskan ke tujuan yang tercatat. Saya bisa bantu cari identitas unit pemohon, tetapi itu ada di indeks klasifikasi, bukan indeks penerimaan."
+"Unit penerima awal mengajukan klasifikasi. Registrasi memeriksa kesesuaian kode dan meneruskan ke tujuan yang tercatat. Saya bisa bantu cari identitas unit pemohon, tapi itu ada di indeks klasifikasi, bukan indeks penerimaan."
 
 "Bisa kita periksa?"
 
 "Bisa, selama permintaannya tetap dalam lingkup dokumen ini."
 
-LEAX menunjuk layar.
-
-"Jadi jawaban Rendra masuk, tapi masuk ke jalur yang beda."
+Gue tunjuk layarnya. "Jadi jawaban Rendra masuk, tapi masuknya ke jalur yang beda."
 
 "Catatan registrasi menunjukkan dokumen diterima dan diarahkan ke Technical Operations," kata Rina. "Belum membuktikan unit itu benar-benar menerima berkasnya."
 
-Niken mengangguk. "Tepat."
+Niken angguk. "Tepat."
 
-Ia mencetak lembar riwayat yang boleh dibagikan. Di bagian bawah terdapat keterangan bahwa dokumen telah dimasukkan ke paket distribusi internal pada hari yang sama. Namun kolom penerimaan tujuan kosong pada salinan indeks yang tersedia.
+Dia cetak lembar riwayat yang boleh dibagikan. Di bagian bawahnya ada keterangan dokumennya sudah dimasukkan ke paket distribusi internal di hari yang sama. Tapi kolom penerimaan tujuannya kosong di salinan indeks yang tersedia.
 
-"Apakah itu berarti dokumennya tidak pernah sampai?" tanya LEAX.
+"Berarti dokumennya enggak pernah sampai?" tanya gue.
 
-"Tidak," jawab Niken. "Artinya indeks ini tidak memiliki tanda terima tujuan. Bisa jadi ada register terpisah, bisa jadi penerimaan dicatat dalam paket kerja, atau bisa jadi pengiriman belum diselesaikan. Saya tidak bisa memilih salah satunya tanpa dokumen pendukung."
+"Tidak," jawab Niken. "Artinya indeks ini tidak punya tanda terima tujuan. Bisa jadi ada register terpisah, bisa jadi penerimaan dicatat dalam paket kerja, atau bisa jadi pengiriman belum diselesaikan. Saya tidak bisa memilih salah satunya tanpa dokumen pendukung."
 
-Sabit mengangguk serius.
+Sabit angguk-angguk serius. "Jangan nuduh kurir sebelum nemuin kurirnya."
 
-"Bagus. Jangan menuduh kurir sebelum menemukan kurirnya."
-
-"Lu pernah nuduh kurir?" tanya LEAX.
+"Lu pernah nuduh kurir?"
 
 "Pernah. Ternyata gue sendiri yang salah lihat alamat."
 
-"Kasus besar."
+"Kasus besar tuh."
 
-"Masih dalam penyelidikan."
+"Masih diselidiki."
 
-Rina meminta satu pencarian tambahan: apakah kode SI-RT6 memiliki indeks berkas tersendiri. Niken memeriksa daftar klasifikasi, lalu menemukan rujukan ke sebuah paket kerja Technical Operations.
+Rina minta satu pencarian tambahan, kode SI-RT6 itu punya indeks berkas sendiri enggak. Niken periksa daftar klasifikasinya, terus nemu rujukan ke paket kerja Technical Operations.
 
-**SI-RT6 — SOURCE ISOLATION WORK FILE.**
+SI-RT6 — SOURCE ISOLATION WORK FILE.
 
-Paket itu tercatat sebagai berkas aktif yang terpisah dari QA-RT6-09. Nomor penerimaan OPS-IN/0918/044 tercantum sebagai dokumen yang seharusnya menjadi bagian dari paket tersebut.
+Paket itu tercatat sebagai berkas aktif yang terpisah dari QA-RT6-09. Nomor penerimaan OPS-IN/0918/044 tercantum sebagai dokumen yang seharusnya jadi bagian dari paket tersebut.
 
-Namun Niken tidak dapat membuka isi paket tanpa persetujuan unit pemilik.
+Tapi Niken enggak bisa buka isi paketnya tanpa persetujuan unit pemilik. Ya sudah, memang aturannya begitu. Gue juga enggak maksa, gue bukan orang yang bisa buka-buka berkas orang cuma karena penasaran. Penasaran sih, tapi enggak gitu juga.
 
-"Ini cukup untuk permintaan lanjutan," katanya. "Kita sudah tahu dokumen tidak diklasifikasikan sebagai lampiran QA. Ia diarahkan ke berkas isolasi sumber."
+"Ini cukup untuk permintaan lanjutan," kata Niken. "Kita sudah tahu dokumen tidak diklasifikasikan sebagai lampiran QA. Ia diarahkan ke berkas isolasi sumber."
 
-Rina menandai temuan itu sebagai hasil pemeriksaan registrasi, bukan bukti bahwa dokumen telah dibaca atau dipakai oleh tim teknis.
+Rina tandai temuan itu sebagai hasil pemeriksaan registrasi. Bukan bukti dokumennya sudah dibaca atau dipakai tim teknis. Dia selalu begitu, semua kalimatnya dikasih batas. Capek dengernya kadang, tapi gue ngerti kenapa.
 
-LEAX memperhatikan dua lembar hasil cetak di meja.
+Gue lihat dua lembar hasil cetak di meja.
 
-"Lucu juga. Kita nyari jawaban yang hilang, ternyata jawabannya punya alamat lain."
+"Kita nyari jawaban yang hilang, ternyata jawabannya punya alamat lain."
 
 "Alamat tujuan yang tercatat," koreksi Rina.
 
-"Benar. Jangan sampai gue kena revisi."
+"Iya, iya. Yang tercatat. Jangan sampai gue kena revisi."
 
-***
-
-Dalam perjalanan pulang, LEAX berhenti di minimarket untuk membeli camilan. Ia memasukkan beberapa bungkus ke ruang dimensinya, lalu mengeluarkan satu bungkus lagi hanya untuk diberikan kepada sabit.
+Pulang dari situ gue mampir minimarket beli camilan. Beberapa bungkus gue masukin ke ruang dimensi, terus satu bungkus gue keluarin lagi buat sabit. Yang di dimensi buat persediaan, yang ini buat sekarang.
 
 "Buat apa beli banyak kalau bisa disimpan?" tanya sabit.
 
@@ -158,31 +150,31 @@ Dalam perjalanan pulang, LEAX berhenti di minimarket untuk membeli camilan. Ia m
 
 "Strategi."
 
-Sabit menerima camilan itu. "Gue dukung strategi ini."
+Sabit terima camilannya. Ruang kecilnya kebuka, bungkusnya gue masukin ke situ. "Gue dukung strategi ini."
 
-Malamnya, Rina mengirim ringkasan pemeriksaan kepada Rendra. Ia menjelaskan bahwa nomor penerimaan pada salinan karbon valid dan cocok dengan indeks registrasi. Dokumen tercatat diterima oleh administrasi operasi pada 18 September, lalu diarahkan ke Technical Operations dengan klasifikasi SOURCE ISOLATION HOLD / QUALIFICATION NOTE.
+Malamnya Rina kirim ringkasan pemeriksaan ke Rendra. Nomor penerimaan di salinan karbonnya valid, cocok sama indeks registrasi. Dokumennya tercatat diterima administrasi operasi tanggal 18 September, terus diarahkan ke Technical Operations dengan klasifikasi SOURCE ISOLATION HOLD / QUALIFICATION NOTE.
 
-Ia juga menegaskan bahwa belum ada tanda terima tujuan yang ditemukan dalam indeks tersebut.
+Dia juga tegasin, tanda terima tujuannya belum ketemu di indeks itu.
 
-Rendra membalas singkat: ia mengonfirmasi bahwa tanggal dan nomor itu sesuai dengan salinan yang disimpannya.
+Rendra balas singkat. Tanggal sama nomornya sesuai sama salinan yang dia simpan, kata dia. Udah, segitu doang. Orang itu memang enggak banyak ngomong kalau enggak perlu.
 
-Tidak ada tuduhan. Belum ada bukti bahwa seseorang sengaja mengubah jalur dokumen. Klasifikasi itu mungkin mengikuti kebutuhan teknis saat itu: jawaban Rendra menyatakan bahwa ia tidak memberikan sinyal eksternal, tetapi juga tidak bisa mengesampingkan pengaruh lain sebelum isolasi dilakukan. Secara administratif, jawaban tersebut memang berkaitan langsung dengan pekerjaan isolasi sumber.
+Enggak ada tuduhan apa-apa. Belum ada bukti ada orang yang sengaja ngubah jalur dokumennya. Klasifikasinya juga, kalau dipikir-pikir, masuk akal buat kebutuhan teknis waktu itu. Jawaban Rendra kan bilang dia enggak ngasih sinyal eksternal, tapi dia juga enggak bisa ngesampingin pengaruh lain sebelum isolasi dilakukan. Secara administrasi, jawaban kayak gitu memang nyambungnya ke pekerjaan isolasi sumber.
 
-Namun ada konsekuensi penting.
+Cuma akibatnya jadi begini.
 
-QA-RT6-09 menunggu operator statement. Jawaban operator ternyata tercatat sebagai qualification note di berkas kerja isolasi sumber, bukan sebagai lampiran pada paket QA yang mereka periksa.
+QA-RT6-09 nunggu operator statement. Jawaban operatornya ternyata tercatat sebagai qualification note di berkas kerja isolasi sumber. Bukan lampiran di paket QA yang selama ini kami periksa. Pantas aja enggak ketemu-ketemu, kami nyarinya di tempat yang salah. Eh, bukan salah juga sih. Tempat yang dikira semua orang.
 
-Rina menutup catatannya.
+Rina telepon gue malam itu, nutup catatannya sambil ngomong.
 
-"Sekarang kita tahu kenapa pencarian di QA tidak menemukannya," katanya dalam panggilan dengan LEAX. "Setidaknya ada jalur administratif yang menjelaskan perbedaan klasifikasi."
+"Sekarang kita tahu kenapa pencarian di QA tidak menemukannya. Setidaknya ada jalur administratif yang menjelaskan perbedaan klasifikasinya."
 
-"Berarti kita tinggal cari paket SI-RT6?"
+"Berarti tinggal cari paket SI-RT6?"
 
 "Kita perlu izin dari pemilik berkas. Dan kita belum tahu apakah dokumen itu benar-benar masuk ke paket tersebut."
 
-Sabit menyela, "Kalau paketnya punya pintu, jangan taruh gue di CAM-02."
+Sabit nyela dari sebelah gue, "Kalau paketnya punya pintu, jangan taruh gue di CAM-02."
 
-LEAX tertawa. "Tenang. Ini cuma folder."
+Gue ketawa. "Tenang, ini cuma folder."
 
 "Folder juga bisa punya sisi yang mencurigakan."
 
@@ -192,18 +184,20 @@ LEAX tertawa. "Tenang. Ini cuma folder."
 
 "Makanya gue tahu."
 
-Rina mengakhiri panggilan setelah memastikan permintaan akses akan diajukan secara resmi. Di catatan investigasi, ia menulis satu perkembangan baru:
+Rina akhiri teleponnya setelah mastiin permintaan akses bakal diajukan resmi. Di catatan investigasinya dia nulis perkembangan baru, fotonya dikirim ke gue juga:
 
-**OPS-IN/0918/044 — nomor penerimaan valid. Dokumen diterima registrasi administrasi operasi pada 18 September dan diarahkan ke Technical Operations / SOURCE ISOLATION HOLD dengan klasifikasi QUALIFICATION NOTE. Tujuan tercatat: SI-RT6 / SOURCE ISOLATION WORK FILE. Tanda terima dari unit tujuan belum ditemukan.**
+OPS-IN/0918/044 — nomor penerimaan valid. Dokumen diterima registrasi administrasi operasi pada 18 September dan diarahkan ke Technical Operations / SOURCE ISOLATION HOLD dengan klasifikasi QUALIFICATION NOTE. Tujuan tercatat: SI-RT6 / SOURCE ISOLATION WORK FILE. Tanda terima dari unit tujuan belum ditemukan.
 
-Jawaban Rendra tidak lagi hilang tanpa jejak.
+Jawaban Rendra sekarang enggak hilang tanpa jejak lagi.
 
-Ia memiliki nomor penerimaan, klasifikasi, dan jalur distribusi yang tercatat. Tetapi belum ada bukti bahwa unit Technical Operations benar-benar menerima atau memasukkannya ke paket kerja.
+Dia punya nomor penerimaan. Punya klasifikasi. Jalur distribusinya tercatat.
 
-Untuk pertama kalinya, mereka memiliki nama berkas yang berbeda dari QA-RT6-09.
+Tapi belum ada bukti unit Technical Operations beneran nerima dokumen itu, apalagi masukin dia ke paket kerjanya.
 
-Dan kali ini, pencarian berikutnya bukan lagi tentang siapa yang menjawab.
+Buat pertama kalinya kami punya nama berkas yang beda dari QA-RT6-09.
 
-Melainkan tentang apa yang terjadi pada jawaban itu setelah diarahkan ke **SOURCE ISOLATION WORK FILE**.
+Dan pencarian berikutnya bukan lagi soal siapa yang menjawab.
+
+Soalnya yang jawab sudah ketemu. Tinggal jawabannya sendiri yang belum jelas habis diarahkan ke SOURCE ISOLATION WORK FILE itu dia ke mana.
 
 **Bersambung.**

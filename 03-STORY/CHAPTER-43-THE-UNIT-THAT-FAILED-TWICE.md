@@ -1,22 +1,24 @@
 # Chapter 43 — The Unit That Failed Twice
 
-Gudang teknis lama ternyata tidak berada di gedung lama.
+Gue kira gudang teknis lama itu adanya di gedung lama.
 
-Gudangnya berada di gedung baru, di belakang kantor pemeliharaan yang sudah direnovasi dua kali. Menurut petugas inventaris, perangkat lama dipindahkan ke sana saat konsolidasi. Menurut LEAX, itu berarti gudang tersebut adalah tempat semua barang yang tidak lagi diinginkan dikirim untuk menjalani kehidupan kedua.
+Ternyata enggak. Gudangnya di gedung baru, di belakang kantor pemeliharaan yang sudah direnovasi dua kali.
 
-"Barang-barang pensiun," katanya.
+Petugas inventarisnya bilang perangkat lama dipindah ke sana waktu konsolidasi.
 
-"Bukan pensiun," jawab Rina. "Sebagian menunggu keputusan penghapusan aset."
+"Oh," kata gue. "Jadi barang lamanya pindah rumah."
 
-"Jadi panti jompo elektronik."
+"Bukan pindah rumah," kata Rina. "Sebagian nunggu keputusan penghapusan aset."
 
-Sabit hidup mengangguk. "Gue mau ditempatkan di sana kalau udah tua."
+"Iya, itu maksud gue. Pindah rumah nunggu keputusan."
 
-"Lu nggak punya umur pensiun," kata LEAX.
+Sabit gue angguk-angguk. "Gue nanti kalau sudah tua taruh sini aja."
 
-"Justru itu. Gue bakal jadi penghuni abadi."
+"Lu enggak tua-tua."
 
-Petugas inventaris bernama Fajar membawa mereka ke meja pemeriksaan. Rina sudah mengirim permintaan berdasarkan kode RT-6, jadi Fajar sudah menyiapkan catatan inventaris dan daftar alat yang belum dihapus.
+"Ya siapa tahu."
+
+Petugasnya namanya Fajar. Rina sudah kirim permintaan pakai kode RT-6, jadi dia sudah nyiapin catatan inventaris sama daftar alat yang belum dihapus.
 
 "RT-6 tercatat sebagai return tester portabel," kata Fajar. "Unitnya masih ada, tapi statusnya sudah tidak layak pakai."
 
@@ -24,164 +26,168 @@ Petugas inventaris bernama Fajar membawa mereka ke meja pemeriksaan. Rina sudah 
 
 "Bisa. Tapi tidak boleh dinyalakan sebelum pemeriksaan awal. Perangkat ini sudah lama tidak dikalibrasi."
 
-Fajar membawa kotak logam dari rak penyimpanan. Di sisi kotak terdapat label inventaris yang mulai pudar:
+Fajar bawa kotak logam dari rak penyimpanan. Di sisi kotaknya ada label inventaris yang sudah mulai pudar.
 
-**RT-6 — RETURN TESTER**
-**ASSET NO. RT/06/118**
-**STATUS: HOLD**
+RT-6 — RETURN TESTER
+ASSET NO. RT/06/118
+STATUS: HOLD
 
-Rina mencocokkan nomor asetnya dengan catatan Nadia. Kode RT-6 cocok, dan nomor aset itu muncul pada daftar peralatan yang dipakai dalam pekerjaan MO-17.
+Rina cocokkan nomor asetnya sama catatan Nadia. Kode RT-6-nya cocok. Nomor aset itu juga muncul di daftar peralatan yang dipakai di pekerjaan MO-17.
 
-Fajar membuka kotak itu dengan hati-hati. Di dalamnya ada alat uji portabel, dua kabel penghubung, dan buku manual yang sampulnya sudah terlepas.
+Fajar buka kotaknya pelan-pelan. Di dalamnya ada alat uji portabel, dua kabel penghubung, sama buku manual yang sampulnya sudah lepas.
 
-LEAX melihat perangkat itu.
+Gue lihat alatnya.
 
-"Ini yang bikin kita keliling arsip berbulan-bulan?"
+"Ini doang?"
 
-"Bukan alatnya," kata Rina. "Informasi tentang apa yang terjadi saat alat itu digunakan."
+"Ini alatnya," kata Rina.
 
-"Bentuknya kayak kalkulator yang pernah ikut perang."
+"Gue kira lebih gede. Ini kecil banget."
 
-Sabit mencondongkan bilah. "Jangan hina senior."
+Sabit condongin bilahnya. "Jangan hina senior."
 
-Fajar memeriksa segel penyimpanan dan mencatat kondisinya sebelum alat dikeluarkan. Tidak ada tanda bahwa kotak itu dibuka setelah masuk ke gudang. Mereka memotret label, nomor seri, dan kondisi fisik alatnya.
+"Gue enggak hina. Gue bilang kecil."
 
-Rina kemudian meminta riwayat inventaris.
+Fajar periksa segel penyimpanannya, catat kondisinya sebelum alatnya dikeluarin. Enggak ada tanda kotak itu pernah dibuka setelah masuk gudang. Kami foto labelnya, nomor serinya, kondisi fisik alatnya.
 
-Catatan menunjukkan RT-6 digunakan dalam beberapa pekerjaan pemeliharaan, termasuk MO-17. Setelah itu, alat dikembalikan ke gudang dan diajukan untuk pemeriksaan kalibrasi. Statusnya berubah menjadi **HOLD — CALIBRATION REVIEW**.
+Terus Rina minta riwayat inventarisnya.
 
-"Kenapa tidak langsung dihapus?" tanya Rina.
+Catatannya nunjukin RT-6 dipakai di beberapa pekerjaan pemeliharaan, termasuk MO-17. Setelah itu alatnya dikembalikan ke gudang, diajukan buat pemeriksaan kalibrasi. Statusnya berubah jadi HOLD — CALIBRATION REVIEW.
 
-"Karena unit belum dinyatakan rusak permanen," jawab Fajar. "Status hold berarti tidak boleh digunakan sampai pemeriksaan selesai."
+"Kenapa enggak langsung dihapus?" tanya Rina.
+
+"Karena unitnya belum dinyatakan rusak permanen," kata Fajar. "Status hold artinya tidak boleh dipakai sampai pemeriksaannya selesai."
 
 "Pemeriksaan kalibrasinya ada?"
 
-Fajar membuka folder digital inventaris dan menemukan satu nomor dokumen: **CAL-RT6-221**.
+Fajar buka folder digital inventarisnya. Ada satu nomor dokumen.
 
-Dokumen itu memiliki dua halaman. Halaman pertama berisi hasil pemeriksaan rutin. Akurasi pengukurannya berada di dalam toleransi untuk sebagian besar rentang uji. Namun pada pengujian return input, ada dua hasil yang tidak konsisten.
+CAL-RT6-221.
 
-Rina membaca catatan teknisinya:
+Dokumennya dua halaman. Halaman pertama hasil pemeriksaan rutin. Akurasi pengukurannya masuk toleransi buat sebagian besar rentang uji.
 
-**TEST 04 — RETURN INDICATOR ACTIVE WITHOUT APPLIED RETURN SIGNAL.**
-**REPEAT TEST — SAME RESULT.**
-**UNIT WITHDRAWN FROM SERVICE PENDING DIAGNOSTIC REVIEW.**
+Tapi di pengujian return input, ada dua hasil yang enggak konsisten.
 
-"Dua kali," kata LEAX.
+Rina baca catatan teknisinya.
 
-"Dua kali dalam pemeriksaan kalibrasi," jawab Rina. "Bukan berarti sama dengan kejadian di MO-17."
+TEST 04 — RETURN INDICATOR ACTIVE WITHOUT APPLIED RETURN SIGNAL.
+REPEAT TEST — SAME RESULT.
+UNIT WITHDRAWN FROM SERVICE PENDING DIAGNOSTIC REVIEW.
 
-"Gue tahu. Tapi alat ini memang pernah menunjukkan indikator return tanpa sinyal return yang diberikan."
+"Dua kali," kata gue.
 
-Fajar mengangguk. "Itu sebabnya alat ditahan. Hasilnya tidak bisa dipercaya untuk pengukuran berikutnya."
+"Dua kali di pemeriksaan kalibrasi," kata Rina. "Bukan berarti sama kayak kejadian di MO-17."
 
-Rina mencatat nomor dokumen itu dan meminta halaman kedua.
+"Iya, gue tahu. Tapi alat ini memang pernah nunjukin indikator return tanpa sinyal return yang dikasih."
 
-Halaman kedua berisi tanda tangan teknisi kalibrasi, tanggal pemeriksaan, dan catatan pengiriman untuk pemeriksaan diagnostik lebih lanjut. Namun kolom hasil diagnostiknya kosong. Tidak ada laporan vendor atau berita acara perbaikan yang terlampir.
+Fajar angguk. "Makanya alatnya ditahan. Hasilnya tidak bisa dipercaya buat pengukuran berikutnya."
 
-"Berarti alat ini tidak pernah selesai diperiksa?" tanya Rina.
+Rina catat nomor dokumennya. Terus dia minta halaman kedua.
 
-"Dalam sistem kami, tidak ada hasil akhir yang masuk," kata Fajar. "Bisa jadi unit dikirim keluar dan dokumennya tersimpan di bagian pengadaan atau pemeliharaan. Bisa juga pengiriman dibatalkan. Saya tidak bisa memastikan dari inventaris ini."
+Halaman kedua isinya tanda tangan teknisi kalibrasi, tanggal pemeriksaan, sama catatan pengiriman buat pemeriksaan diagnostik lanjutan.
 
-Rina menatap catatan pengiriman. Ada nomor referensi di sana:
+Kolom hasil diagnostiknya kosong.
 
-**SERVICE REQUEST: SR-88**
+Enggak ada laporan vendor. Enggak ada berita acara perbaikan yang dilampirkan.
 
-Ia menyalin nomor itu.
+"Berarti alat ini enggak pernah selesai diperiksa?" tanya Rina.
 
-LEAX menunjuk bagian hasil uji. "Jadi RT-6 memang pernah error di meja kalibrasi."
+"Di sistem kami, tidak ada hasil akhir yang masuk," kata Fajar. "Bisa unitnya dikirim keluar dan dokumennya ada di pengadaan atau pemeliharaan. Bisa juga pengirimannya dibatalkan. Dari inventaris ini saya tidak bisa pastikan."
 
-"Ya," kata Rina. "Ini memperkuat kemungkinan bahwa kejadian di MO-17 berasal dari alat. Tapi belum membuktikan bahwa kejadian pada 14:47 disebabkan kerusakan yang sama."
+Di catatan pengirimannya ada nomor referensi.
 
-Sabit mengangkat bilah. "Kalau alatnya rusak, misterinya selesai?"
+SERVICE REQUEST: SR-88
 
-"Tidak," jawab Rina. "Kita masih perlu tahu apakah alat itu rusak sebelum atau sesudah MO-17, dan apakah kerusakan tersebut menjelaskan catatan Nadia. Selain itu, kita belum tahu kenapa pengujian kedua tidak dilanjutkan."
+Rina salin nomor itu.
 
-LEAX mengangguk. "Jadi kita punya kemungkinan biasa yang makin kuat, tapi belum punya rantai waktunya."
+Gue tunjuk bagian hasil ujinya. "Jadi RT-6 memang pernah error di meja kalibrasi."
+
+"Iya," kata Rina. "Ini bikin kemungkinan kejadian di MO-17 berasal dari alatnya makin kuat. Tapi belum buktiin kejadian jam 14.47 itu disebabkan kerusakan yang sama."
+
+Sabit angkat bilahnya. "Kalau alatnya rusak, misterinya selesai dong?"
+
+"Enggak," kata Rina. "Kita masih perlu tahu alat itu rusak sebelum atau sesudah MO-17, dan kerusakan itu jelasin catatan Nadia apa enggak. Kita juga belum tahu kenapa pengujian kedua enggak dilanjutkan."
+
+Gue angguk. "Jadi kemungkinan biasanya makin kuat, tapi urutan waktunya belum ada."
 
 "Benar."
 
-Fajar membantu mereka mencari riwayat SR-88. Nomor itu tidak muncul dalam sistem inventaris, tetapi ada catatan singkat di indeks pengiriman lama. Permintaan diagnostik dibuat beberapa minggu setelah MO-17. Tujuan pengirimannya tercatat sebagai **Central Instrument Service**, tanpa alamat pada salinan indeks.
+Fajar bantu cari riwayat SR-88. Nomor itu enggak muncul di sistem inventaris, tapi ada catatan singkat di indeks pengiriman lama.
+
+Permintaan diagnostiknya dibuat beberapa minggu setelah MO-17. Tujuan pengirimannya tertulis Central Instrument Service. Di salinan indeksnya enggak ada alamat.
 
 "Nama perusahaan atau unit?" tanya Rina.
 
-"Nama penyedia jasa yang digunakan waktu itu," kata Fajar. "Arsip kontraknya kemungkinan di bagian pengadaan."
+"Nama penyedia jasa yang dipakai waktu itu," kata Fajar. "Arsip kontraknya kemungkinan di pengadaan."
 
-"Apakah ada bukti barang benar-benar dikirim?"
+"Ada bukti barangnya benar-benar dikirim?"
 
-Fajar memeriksa kolom status. Di sana tertulis **PICKUP REQUESTED**. Tidak ada nomor resi, tanda terima, atau tanggal pengembalian.
+Fajar periksa kolom statusnya.
 
-"Ini hanya menunjukkan permintaan penjemputan dibuat," katanya. "Belum membuktikan RT-6 benar-benar keluar dari gudang."
+PICKUP REQUESTED.
 
-LEAX menyandarkan punggung. "Jadi alatnya ditahan, diperiksa, lalu mungkin dijemput, mungkin enggak."
+Enggak ada nomor resi. Enggak ada tanda terima. Enggak ada tanggal pengembalian.
 
-"Begitulah catatannya."
+"Ini cuma nunjukin permintaan penjemputan dibuat," kata Fajar. "Belum buktiin RT-6 benar-benar keluar dari gudang."
 
-"Dokumen ini punya lebih banyak cliffhanger daripada anime mingguan."
+Gue sandarin punggung ke kursi. "Jadi alatnya ditahan, diperiksa, terus mungkin dijemput, mungkin enggak."
 
-Sabit tertawa. "Bedanya, ini tidak ada opening song."
+"Begitu catatannya."
 
-"Bisa gue bikin."
+Sabit ngomong, "Dokumennya gantung semua."
 
-"Jangan," kata Rina.
+"Iya," kata gue. "Gue juga capek."
 
-Mereka memeriksa alat RT-6 tanpa menyalakannya. Nomor seri fisiknya cocok dengan inventaris. Tidak ada kabel yang hilang dari daftar penyimpanan. Kondisi alat menunjukkan usia dan penyimpanan panjang, tetapi tidak cukup untuk menentukan apakah kerusakan yang tercatat masih ada sejak dulu atau muncul kemudian.
+Rina enggak nanggepin. Dia periksa alat RT-6-nya tanpa nyalain. Nomor seri fisiknya cocok sama inventaris. Kabelnya enggak ada yang hilang dari daftar penyimpanan.
 
-Rina meminta agar RT-6 tetap berstatus hold. Mereka tidak akan melakukan pengujian sendiri. Pemeriksaan harus dilakukan teknisi yang kompeten dengan prosedur dan alat kalibrasi yang sesuai.
+Kondisi alatnya kelihatan tua, lama disimpan. Tapi itu enggak cukup buat nentuin kerusakan yang tercatat itu sudah ada dari dulu atau baru muncul belakangan.
 
-Fajar menyetujui dan menambahkan catatan bahwa unit sedang ditelusuri untuk kebutuhan investigasi arsip.
+Rina minta RT-6 tetap status hold. Kami enggak akan uji sendiri. Pemeriksaannya harus teknisi yang kompeten, prosedurnya benar, alat kalibrasinya sesuai.
 
-Sebelum pergi, Rina meminta salinan catatan kalibrasi dan indeks SR-88 yang sudah dilegalisasi oleh bagian inventaris. Fajar menjanjikan salinan setelah proses verifikasi.
+Fajar setuju. Dia tambah catatan unit itu lagi ditelusuri buat kebutuhan investigasi arsip.
 
-Di luar gudang, LEAX membuka ponsel.
+Sebelum pergi Rina minta salinan catatan kalibrasi sama indeks SR-88 yang dilegalisasi bagian inventaris. Fajar janji kasih salinannya setelah verifikasi.
+
+Di luar gudang gue buka HP.
 
 "Gue cari Central Instrument Service."
 
-"Jangan hubungi siapa pun dulu," kata Rina. "Kita perlu memastikan nama itu merujuk ke penyedia yang tepat. Bisa jadi unit bisnisnya sudah berubah atau nama kontraknya berbeda."
+"Jangan hubungi siapa pun dulu," kata Rina. "Kita perlu pastikan nama itu penyedia yang tepat. Bisa unit bisnisnya sudah berubah, bisa nama kontraknya beda."
 
 "Gue cuma cari informasi publik."
 
-"Boleh. Tapi jangan mengirim data investigasi atau menghubungi pihak luar sebelum kita tahu kontraknya."
+"Boleh. Tapi jangan kirim data investigasi atau hubungi pihak luar sebelum kita tahu kontraknya."
 
-Sabit mengintip layar. "Kalau ternyata perusahaan itu tutup?"
+Sabit ngintip layar pakai tangan transparannya, mau scroll sendiri.
 
-"Berarti kita cari arsip pengadaan."
+"Eh," kata gue.
 
-"Kalau arsip pengadaan hilang?"
+"Lihat doang."
 
-LEAX menatap sabit. "Kita bikin dungeon."
+"Kalau perusahaannya tutup gimana," kata dia.
 
-"Tidak," kata Rina.
+"Berarti kita cari arsip pengadaan," kata Rina.
 
-"Gue tahu. Bercanda."
+"Kalau arsip pengadaannya hilang?"
 
-Sabit menambahkan, "Mungkin."
+Gue lihat sabit. "Ya kita— enggak tahu. Jangan tanya yang itu dulu."
 
-Mereka kini memiliki dua temuan yang harus dipisahkan.
+Rina masukin SR-88 ke daftar tindak lanjut.
 
-Pertama, RT-6 memang pernah gagal dalam pengujian kalibrasi: indikator return aktif tanpa sinyal return yang diberikan, dan hasil yang sama muncul saat tes diulang. Ini membuat kerusakan alat menjadi penjelasan yang masuk akal untuk catatan Nadia.
+Gue sebenarnya pengen langsung bilang oh, alatnya rusak, selesai. Rina pasti motong gue sebelum kalimatnya habis. Dan dia benar juga sih, kalibrasinya sesudah MO-17. Sebelumnya alat itu gimana, kami belum tahu.
 
-Kedua, setelah kalibrasi, dibuat permintaan diagnostik SR-88 kepada Central Instrument Service. Namun catatan yang ditemukan hanya menunjukkan permintaan penjemputan, bukan bukti bahwa alat benar-benar dikirim atau diperbaiki.
+"Kalau laporan diagnostiknya ketemu," katanya, "kita bisa tahu RT-6 memang punya kerusakan yang sama sejak MO-17 apa enggak."
 
-Rina memasukkan SR-88 ke daftar tindak lanjut.
+Gue masukin HP ke saku. "Dan kalau alatnya ternyata normal?"
 
-"Kalau kita bisa menemukan laporan diagnostiknya," katanya, "kita bisa tahu apakah RT-6 memang punya kerusakan yang sama sejak saat MO-17."
-
-LEAX memasukkan ponsel ke saku.
-
-"Dan kalau ternyata alatnya normal?"
-
-Rina menutup buku catatan.
+Rina tutup buku catatannya.
 
 "Baru kita punya pertanyaan yang lebih sulit."
 
-Sabit mengangkat bilahnya. "Akhirnya. Progress."
+Sabit angkat bilahnya. "Nah."
 
-Mereka meninggalkan gudang tanpa membawa RT-6. Alat itu tetap berada dalam status hold, menunggu pemeriksaan yang belum pernah tercatat selesai.
+Kami pergi dari gudang tanpa bawa RT-6. Alatnya tetap di sana, status hold.
 
-Untuk pertama kalinya, kemungkinan kerusakan alat bukan sekadar dugaan. Ada hasil kalibrasi yang menunjukkan gejala serupa.
-
-Tetapi belum ada bukti bahwa gejala tersebut sudah ada pada hari pengujian MO-17.
-
-Dan belum ada bukti bahwa alat itu pernah sampai ke tempat yang seharusnya memeriksanya.
+Gue sempat nengok sekali sebelum pintu gudangnya nutup. Kotaknya sudah balik ke rak.
 
 **Bersambung.**

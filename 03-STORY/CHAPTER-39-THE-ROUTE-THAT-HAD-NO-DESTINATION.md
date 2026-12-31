@@ -1,165 +1,221 @@
 # Chapter 39 — The Route That Had No Destination
 
-Rina membuka daftar permintaan arsip.
+Gue jelek kalau disuruh baca dokumen teknis.
 
-"Pengelola menemukan tiga dokumen yang menyebut EXT-00," katanya. "Satu inventaris, satu daftar perubahan jaringan, dan satu formulir penonaktifan."
+Bukan enggak bisa. Bisa, pelan-pelan. Masalahnya baru halaman kedua mata gue sudah loncat ke mana-mana, terus gue lupa halaman pertamanya ngomong apa.
 
-LEAX membuka dokumen pertama.
+Makanya Rina yang pegang daftarnya. Gue duduk di sebelahnya, pura-pura ikut baca. Kopi gue sudah dingin dari tadi, tapi tetap gue minum. Sayang kalau dibuang, bikinnya juga gue sendiri.
 
-EXT-00 muncul sebagai label jalur tanpa tujuan aktif. Pada daftar perubahan jaringan, label tersebut ditandai sebagai jalur yang pernah digunakan untuk pengujian komunikasi internal.
+"Pengelola nemu tiga dokumen yang nyebut EXT-00," kata Rina. "Inventaris, daftar perubahan jaringan, sama formulir penonaktifan."
 
-"Pernah digunakan buat apa?" tanya LEAX.
+"Tiga-tiganya beda?"
 
-"Belum ada keterangan rinci. Hanya disebut sebagai jalur uji dan rute cadangan."
+"Beda."
 
-Sabit itu melayang di atas meja. "Jadi dia bukan perangkat, bukan ruangan, bukan orang. Cuma jalur."
+"Yang paling gampang yang mana?"
+
+Dia geser laptopnya ke gue. Dokumen pertama kebuka. Isinya tabel. Banyak singkatan yang gue enggak tahu artinya, tapi EXT-00-nya kelihatan. Di kolom sebelahnya tertulis label jalur, tujuannya kosong. Enggak ada perangkat aktif yang ditunjuk.
+
+Dokumen kedua bilang jalur itu pernah dipakai buat pengujian komunikasi internal. Rute cadangan juga, katanya.
+
+"Pernah dipakai buat apa persisnya?" kata gue.
+
+"Belum ada keterangan rinci. Cuma disebut jalur uji sama rute cadangan."
+
+Sabit gue melayang di atas meja, ngintip layar. "Jadi dia bukan perangkat."
 
 "Betul," kata Rina.
 
-"Nama yang sangat nggak membantu."
+"Bukan ruangan juga."
 
-"Nama teknis memang bukan dibuat untuk membantu lu."
+"Bukan."
 
-Sabit itu berputar. "Gue tersinggung sebagai pengguna teknologi."
+"Bukan orang."
 
-Dokumen perubahan jaringan menunjukkan EXT-00 sudah ada sebelum interkom U-1 dipasang.
+"EXT-00 itu label jalur."
 
-Itu mengubah urutan yang mereka pahami.
+Sabitnya diam sebentar. "Nama yang enggak membantu."
 
-Sebelumnya, mereka mengira EXT-00 mungkin dibuat sebagai bagian dari konfigurasi U-1. Ternyata arsip menunjukkan jalur itu lebih tua.
+"Nama teknis memang—" Rina berhenti, lihat dia. "Sudah, jangan mulai."
 
-Rina membacakan urutan dokumennya. EXT-00 tercatat sebagai rute uji komunikasi pada konfigurasi lama. U-1 ditambahkan kemudian sebagai interkom pemeliharaan di landing atas. U-1 kemudian dihubungkan ke S-2. Lalu pengujian U-1 mencatat EXT-00 sebagai sumber panggilan balik.
+"Gue belum mulai apa-apa."
 
-LEAX menyandarkan punggung. "Berarti EXT-00 nggak dibuat buat U-1."
+Rina scroll dokumen perubahan jaringannya. Tanggal-tanggalnya gue baca dua kali. EXT-00 sudah tercatat di konfigurasi lama, sebelum interkom U-1 dipasang.
 
-"Benar. U-1 menggunakan jalur yang sudah ada."
+"Eh," kata gue. "Ini lebih tua dari U-1?"
 
-Sabit itu mengangguk. "Jadi jalur lama itu lebih tua dari perangkat yang lagi kita cari."
+"Iya."
 
-"Ya."
+"Jadi bukan dibuat buat U-1."
 
-"Gue mulai merasa kita lagi nggali sejarah keluarga kabel."
+"Bukan."
 
-"Kalau kabelnya punya silsilah, lu yang wawancara."
+Urutan di dokumennya begini. EXT-00 tercatat sebagai rute uji komunikasi di konfigurasi lama. U-1 ditambah belakangan, interkom pemeliharaan di landing atas. Terus U-1 disambungkan ke S-2. Habis itu pengujian U-1 mencatat EXT-00 sebagai sumber panggilan balik.
 
-Formulir penonaktifan EXT-00 punya tanggal yang lebih jelas daripada dokumen sebelumnya.
+Gue sandaran. "Berarti U-1 numpang jalur yang sudah ada."
 
-Jalur itu dinonaktifkan dalam proses perubahan jaringan internal. Alasannya tertulis:
+"Kurang lebih."
 
-**ROUTE CONSOLIDATION — REDUNDANT TEST PATH.**
+Sabit gue ngangguk-ngangguk. "Jalur lama, perangkat baru. Terus kita—"
 
-Tidak ada keterangan jalur tersebut berbahaya, rusak, atau mengalami gangguan anomali. Tidak ada apa-apa. Hanya birokrasi yang merapikan jaringan, seperti biasa.
+"Terus apa?"
 
-"Redundant test path," kata Rina. "Jalur uji yang dianggap tidak lagi diperlukan setelah rute komunikasi disederhanakan."
+"Enggak. Lupa."
 
-"Ada catatan apa yang gantiin jalur itu?" tanya LEAX.
+Formulir penonaktifannya tanggalnya lebih jelas. EXT-00 dinonaktifkan pas perubahan jaringan internal. Alasannya tertulis di kolom keterangan:
 
-"Ada nomor perubahan konfigurasi, tapi diagram penggantinya belum ditemukan."
+ROUTE CONSOLIDATION — REDUNDANT TEST PATH.
 
-Sabit itu memiringkan gagangnya. "Kalau udah dinonaktifkan, kenapa masih muncul sebagai sumber panggilan balik pada pengujian U-1?"
+Gue baca pelan-pelan. "Redundant..."
 
-"Itu pertanyaan yang tepat," kata Rina.
+"Jalur uji yang dianggap sudah enggak diperlukan," kata Rina. "Rute komunikasinya disederhanakan."
 
-Namun tanggal penonaktifan terjadi setelah pengujian U-1. Jadi pada saat pengujian berlangsung, EXT-00 masih tercatat sebagai jalur yang tersedia. Itu tidak membuktikan jalur tersebut benar-benar digunakan. Hanya berarti status penonaktifannya belum berlaku.
+Enggak ada keterangan jalur itu berbahaya. Enggak ada rusak, enggak ada gangguan aneh. Cuma dirapikan saja, terus dimatikan.
 
-LEAX menambahkan catatan itu apa adanya: di arsip, EXT-00 merupakan jalur uji komunikasi yang lebih tua daripada U-1 dan dinonaktifkan kemudian karena konsolidasi jaringan. Perangkat atau titik fisik yang terhubung ke EXT-00 pada tanggal pengujian U-1 — belum diketahui.
+"Yang gantiin jalur ini apa?" kata gue.
 
-Nomor perubahan konfigurasi mengarah pada satu nama: **M. Aditya**.
+"Ada nomor perubahan konfigurasinya. Diagram penggantinya belum ketemu."
 
-Daftar personel lama menunjukkan nama lengkapnya, **Maya Aditya**, seorang teknisi sistem komunikasi yang terlibat dalam konsolidasi jaringan.
+Sabit gue miring sedikit. "Kalau sudah dinonaktifkan, kenapa dia muncul di pengujian U-1?"
 
-Rina menghubungi pengelola untuk meminta bantuan mengatur wawancara. Maya sudah tidak bekerja di fasilitas tersebut, tapi bersedia memberikan keterangan lewat jalur resmi.
+Rina tunjuk tanggal di formulir. "Penonaktifannya sesudah pengujian. Waktu U-1 diuji, EXT-00 masih tercatat tersedia."
 
-Dalam wawancara, Maya mengonfirmasi ia pernah menangani perubahan jaringan lama.
+"Oh."
 
-"EXT-00 itu jalur pengujian," katanya. "Dulu dipakai untuk memeriksa apakah sistem bisa menerima dan mengembalikan komunikasi dari rute yang tidak terikat ke satu perangkat tetap."
+"Itu juga belum membuktikan jalurnya benar-benar dipakai waktu itu. Statusnya saja yang belum mati."
 
-"Jalur itu terhubung ke perangkat tertentu?" tanya LEAX.
+Gue catat di notes gue sendiri, pendek saja. EXT-00 jalur uji, lebih tua dari U-1, dimatikan belakangan karena jaringan dirapikan. Titik fisik yang nyambung ke dia pas hari pengujian U-1, belum tahu.
 
-"Tidak selalu. Itu tergantung konfigurasi pengujian."
+Nomor perubahan konfigurasinya ngarah ke satu nama. M. Aditya.
 
-"Jalur itu bisa nerima panggilan tanpa perangkat yang terdaftar?"
+Daftar personel lama bilang nama lengkapnya Maya Aditya. Teknisi sistem komunikasi, dulu ikut ngurus konsolidasi jaringan itu. Dia sudah enggak kerja di fasilitasnya. Rina hubungi pengelola, minta diaturkan wawancara lewat jalur resmi. Maya bersedia.
 
-Maya berpikir. "Kalau maksudnya panggilan muncul tanpa perangkat asal yang tercatat, itu mungkin terjadi jika pencatatan sumber tidak lengkap. Tapi jalurnya tetap harus punya titik sambungan atau konfigurasi yang mengirim sinyal."
+Nunggu jadwal wawancaranya enggak sebentar. Pengelola harus hubungi Maya dulu, Maya harus setuju, terus Rina harus catat siapa saja yang ikut bicara. Gue nunggu sambil buka-tutup dokumen yang sama. Sabit gue minta camilan dua kali.
 
-Sabit itu mengangkat gagangnya. "Jadi bukan jalur ajaib."
+"Yang tadi sudah habis?" kata gue.
 
-Maya tersenyum. "Sejauh yang saya tahu, bukan."
+"Sudah."
 
-LEAX menunjukkan formulir pengujian U-1 kepada Maya.
+"Cepat banget."
 
-Ia membaca catatan "VOICE RETURNED BEFORE OPERATOR RESPONSE", lalu memperhatikan kolom EXT-00.
+"Gue lapar."
+
+Gue rogoh ruang di samping kursi. Keluar bungkus lain. "Ini terakhir."
+
+"Kemarin lu juga bilang terakhir."
+
+"Kemarin beda hari."
+
+Rina lagi nulis sesuatu di catatannya. Dia enggak ikut campur. Mungkin sudah biasa dengar kami ribut soal camilan di tengah urusan serius.
+
+Pas jadwalnya dapat, kami bicara lewat layar. Maya di tempat lain, suaranya kadang putus sedikit. Awalnya Rina perkenalkan kami satu-satu, jelaskan wawancaranya dicatat buat keperluan pemeriksaan arsip. Maya angguk-angguk. Gue sempat salah dengar namanya, hampir manggil dia Mbak Adit. Untung enggak jadi.
+
+Dia ingat pernah menangani perubahan jaringan lama itu.
+
+"EXT-00 itu jalur pengujian," katanya. "Dulu dipakai buat memeriksa apakah sistem bisa menerima dan mengembalikan komunikasi dari rute yang tidak terikat ke satu perangkat tetap."
+
+"Jadi enggak selalu nyambung ke perangkat tertentu?" kata gue.
+
+"Tidak selalu. Tergantung konfigurasi pengujiannya."
+
+"Kalau panggilan muncul tanpa perangkat asal yang tercatat, bisa?"
+
+Dia mikir dulu. "Kalau pencatatan sumbernya tidak lengkap, bisa saja kelihatan begitu. Tapi jalurnya tetap harus punya titik sambungan, atau konfigurasi yang mengirim sinyal. Sesuatu harus mengirim."
+
+Sabit gue angkat gagangnya dikit. "Jadi bukan jalur ajaib."
+
+Maya senyum. "Sejauh yang saya tahu, bukan."
+
+Rina tunjukkan formulir pengujian U-1 ke layar. Maya baca catatan di situ, yang soal suara kembali sebelum operator merespons. Terus dia lihat kolom EXT-00-nya agak lama.
 
 "Ini aneh," katanya.
 
-"Apa yang aneh?" tanya Rina.
+"Yang mana?" kata Rina.
 
-"Dalam konfigurasi lama, EXT-00 memang bisa dipakai sebagai jalur uji tanpa tujuan perangkat tetap. Tapi kalau hasil receive mencatat suara kembali, seharusnya ada catatan sumber atau setidaknya identitas titik sambungan yang diuji."
+"Di konfigurasi lama, EXT-00 memang bisa dipakai sebagai jalur uji tanpa tujuan perangkat tetap. Tapi kalau hasil receive mencatat suara kembali, seharusnya ada catatan sumbernya. Atau minimal identitas titik sambungan yang diuji."
 
-"Formulir ini nggak lengkap?"
+"Formulirnya enggak lengkap berarti?" kata gue.
 
-"Bisa jadi. Atau lampiran lain yang menjelaskan konfigurasi pengujian tidak ikut disimpan."
+"Bisa jadi. Atau lampiran yang menjelaskan konfigurasi pengujiannya tidak ikut disimpan."
 
-"Ibu ingat siapa yang nentuin konfigurasi U-1 pada hari pengujian?"
+"Ibu ingat siapa yang nentuin konfigurasi U-1 hari itu?"
 
-Maya menggeleng. "Saya tidak ingat. Saya menangani penonaktifan EXT-00, bukan pengujian U-1."
+Maya geleng. "Saya tidak ingat. Saya menangani penonaktifan EXT-00, bukan pengujian U-1."
 
-Rina mencatat perbedaan tanggung jawab itu. Maya bukan orang yang melakukan pengujian. Ia hanya mengonfirmasi fungsi dan sejarah jalur.
+Rina catat itu. Maya bukan yang nguji. Dia cuma bisa cerita soal jalurnya, bukan soal hari pengujiannya.
 
-Namun ia memberikan satu arahan yang bisa diperiksa: setiap pengujian yang menggunakan EXT-00 seharusnya punya **lembar konfigurasi sementara**. Lembar itulah yang menentukan titik sambungan yang dipakai saat pengujian.
+Tapi dia kasih satu hal yang bisa dicek. Katanya, setiap pengujian yang pakai EXT-00 seharusnya punya lembar konfigurasi sementara. Lembar itu yang menentukan titik sambungan mana yang dipakai waktu pengujian.
 
-Pengelola memeriksa daftar dokumen yang seharusnya menyertai pengujian U-1.
+"Namanya memang begitu?" kata gue. "Lembar konfigurasi sementara?"
 
-Formulir utama dan lampiran hasil uji tersedia. Lembar konfigurasi sementara tidak tercantum sebagai dokumen yang diterima.
+"Iya. Kurang lebih begitu."
 
-Tidak ada nomor halaman yang hilang dari lampiran. Tidak ada bukti seseorang mengambil atau menghapusnya. Dokumen itu mungkin tidak pernah diserahkan ke arsip utama.
+Pengelola cek daftar dokumen yang seharusnya menyertai pengujian U-1. Formulir utama ada. Lampiran hasil uji ada. Lembar konfigurasi sementaranya enggak tercantum sebagai dokumen yang diterima arsip.
 
-Sabit itu memandang daftar itu. "Jadi kita nyari sesuatu yang mungkin nggak pernah masuk."
+Nomor halaman lampirannya juga enggak ada yang lompat. Enggak ada bekas halaman dicabut. Jadi enggak ada bukti ada yang ngambil atau ngapus. Bisa saja lembar itu memang enggak pernah diserahkan ke arsip utama.
 
-"Betul," kata LEAX.
+Sabit gue lihat daftarnya. "Jadi kita nyari kertas yang mungkin enggak pernah masuk."
 
-"Mirip laporan yang nggak pernah jadi laporan."
+"Ya," kata gue.
 
-Rina terdiam sebentar. "Catatan shift yang dulu kita temukan juga begitu."
+"Terus nyarinya di mana?"
 
-LEAX mengangguk. "Bedanya, kali ini kita tahu jenis dokumen yang seharusnya ada."
+"Enggak tahu."
 
-Pesan anonim masuk.
+Rina diam. Gue juga diam. Laptopnya masih kebuka di daftar dokumen itu.
 
-**"Jangan cari lembar itu di folder pengujian."**
+Terus HP gue bunyi. Pesan dari nomor yang enggak gue kenal.
 
-Sabit itu mendekat. "Wah. Lagi-lagi tahu apa yang kita cari."
+Jangan cari lembar itu di folder pengujian.
 
-Pesan kedua muncul.
+Gue baca dua kali. Sabit gue mendekat.
 
-**"Konfigurasi sementara disimpan bersama pekerjaan instalasi, bukan hasil uji."**
+"Siapa?" katanya.
 
-LEAX membaca pesan itu tanpa bereaksi berlebihan. "Ini petunjuk lokasi arsip."
+"Enggak tahu. Yang kemarin-kemarin juga enggak tahu."
 
-"Atau upaya mengarahkan kita," kata Rina.
+Pesan kedua masuk.
 
-"Dua-duanya mungkin."
+Konfigurasi sementara disimpan bersama pekerjaan instalasi, bukan hasil uji.
 
-Rina mengajukan permintaan baru kepada pengelola fasilitas: pemeriksaan arsip pekerjaan instalasi yang terkait dengan pemasangan U-1 dan perubahan jalur S-2. Mereka tidak meminta seluruh arsip teknis, hanya dokumen yang merujuk pada nomor pekerjaan dan periode yang relevan.
+Rina ikut baca dari sebelah gue. "Itu petunjuk lokasi arsip."
 
-Sabit itu menghela napas. "Gue berharap lembar itu ditemukan."
+"Atau orang ngarahin kita ke tempat tertentu," kata gue.
 
-"Kenapa?"
+"Dua-duanya bisa."
 
-"Supaya kita bisa berhenti nyari folder."
+"Terus gimana?"
 
-"Setelah itu kita nyari isi lembar."
+"Kita cek. Tapi tetap lewat pengelola, dan pesannya dicatat sebagai belum terverifikasi."
 
-Sabit itu terdiam. "Benar juga."
+Rina ajukan permintaan baru. Pemeriksaan arsip pekerjaan instalasi yang berhubungan sama pemasangan U-1 dan perubahan jalur S-2. Enggak minta seluruh arsip teknis, cuma dokumen yang nyebut nomor pekerjaan dan periode yang relevan.
 
-LEAX menutup laptop.
+Sabit gue menghela napas. Entah gimana caranya, dia bisa. "Gue berharap lembarnya ketemu."
 
-Mereka kini tahu EXT-00 bukan perangkat misterius, bukan ruangan tersembunyi, dan bukan bukti seseorang berbicara dari tempat yang mustahil. Ia adalah jalur uji lama yang pernah digunakan untuk menerima dan mengembalikan komunikasi.
+"Kenapa?" kata gue.
 
-Tetapi pada hari pengujian U-1, jalur itu mencatat suara yang kembali tanpa sumber yang teridentifikasi dalam formulir utama.
+"Biar berhenti nyari folder."
 
-Dan konfigurasi sementara yang seharusnya menjelaskan titik sambungannya tidak ditemukan di folder pengujian.
+"Habis itu kita baca isinya. Terus nyari lagi yang disebut di isinya."
 
-Mungkin sejak awal, mereka mencari dokumen itu di tempat yang salah.
+Dia diam. "Iya juga."
 
-**Bersambung.**
+Rina kirim permintaannya malam itu juga. Gue lihat dia periksa ulang nomor-nomor pekerjaannya sebelum pencet kirim. Satu nomor sempat dia hapus, ketik ulang. Gue enggak tahu salahnya di mana, angkanya mirip semua buat gue.
+
+"Besok mungkin baru dibalas," katanya.
+
+"Besok malam maksudnya, buat gue."
+
+"Iya. Besok malam."
+
+Sabit gue sudah melayang dekat pintu. "Pulang?"
+
+"Pulang," kata gue. "Makan dulu di rumah."
+
+"Di rumah ada apa?"
+
+"Enggak tahu. Lihat nanti."
+
+Gue tutup laptop. Di luar sudah malam, seperti biasa.
+
+Bersambung.

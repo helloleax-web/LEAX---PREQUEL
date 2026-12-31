@@ -1,199 +1,207 @@
 # Chapter 34 — The Voice on Channel Three
 
-Nur Aini memilih bertemu di kantor pengelola fasilitas, bukan di lokasi lama.
+Nur Aini mau ketemu, tapi enggak di lokasi lama. Di kantor pengelola fasilitas saja, katanya.
 
-Ia datang membawa tas kecil dan sebuah map plastik. Wajahnya menunjukkan ia sudah membaca ringkasan catatan yang dikirim Rina, tapi belum tentu mengingat semua detailnya — dan sejujurnya, siapa yang bisa menyalahkannya? Itu kejadian lama. Ingatan orang bukan arsip.
+Ya sudah. Kami yang datang.
 
-"Jadi kalian ingin tahu soal garis itu?" tanyanya.
+Dia bawa tas kecil sama map plastik. Ringkasan catatan yang dikirim Rina sudah dia baca, kelihatan dari cara dia pegang mapnya, dibuka-tutup terus. Ingat semua detailnya atau enggak, itu lain soal. Kejadian lama soalnya.
 
-"Kalau Ibu bersedia cerita," jawab Rina. "Kami tidak menganggap Ibu harus mengingat semuanya."
+Kami duduk di meja yang sama, Rina di sebelah gue, Bu Aini di seberang. Ada gelas air di depan masing-masing orang. Punya gue enggak gue sentuh, takut tumpah, gue lagi ceroboh-cerobohnya kalau kurang tidur. Sabit gue melayang agak ke belakang kursi gue.
 
-Aini mengangguk.
+Bu Aini buka map plastiknya sekali lagi, lihat halaman pertama, terus tutup lagi. Kayak orang yang sudah baca tapi tetap enggak yakin mau mulai dari mana. Gue paham sih perasaan itu.
 
-LEAX duduk agak menyamping. Sabit hidup melayang di dekat kursinya, berusaha terlihat tidak mengintimidasi.
+"Jadi kalian ingin tahu soal garis itu?" tanya dia.
 
-Usahanya gagal.
+"Kalau Ibu bersedia cerita," kata Rina. "Kami tidak menganggap Ibu harus mengingat semuanya."
 
-Aini melirik sabit itu. "Itu...?"
+Bu Aini angguk. Terus dia lihat ke sebelah gue.
 
-"Teman kerja," jawab LEAX.
+Sabit gue melayang di dekat kursi. Dia sudah berusaha kelihatan enggak mengintimidasi, katanya. Usahanya enggak berhasil, sabit gede melayang ya tetap sabit gede melayang.
 
-Sabit itu langsung menyela. "Rekan investigasi. Jabatan saya belum disepakati."
+"Itu...?" kata Bu Aini.
 
-LEAX menoleh. "Lu bahkan nggak punya kartu identitas."
+"Teman kerja," kata gue.
 
-"Diskriminasi terhadap pekerja independen."
+"Rekan investigasi," kata sabit gue. "Jabatan saya belum disepakati."
 
-Aini tertawa kecil. Suasana yang semula kaku sedikit mencair.
+"Lu bahkan enggak punya kartu identitas."
 
-Rina memulai dari hal paling sederhana. "Apakah Ibu ingat pernah menyampaikan sesuatu kepada Pak Raka tentang garis di lantai?"
+"Ya itu dia masalahnya."
 
-Aini mengangguk pelan. "Saya ingat ada garis. Tapi bukan seperti noda atau bekas cat."
+Bu Aini ketawa kecil. Lumayan, ruangan yang tadinya kaku jadi agak mendingan.
 
-"Bisa Ibu jelaskan?"
+Rina mulai dari yang paling gampang dulu. "Apakah Ibu ingat pernah menyampaikan sesuatu kepada Pak Raka tentang garis di lantai?"
+
+Bu Aini angguk pelan. "Saya ingat ada garis. Tapi bukan seperti noda atau bekas cat."
+
+"Tipis?" tanya gue.
 
 "Tipis. Gelap. Saya melihatnya dari bordes tangga servis. Waktu saya turun untuk mendekat, saya tidak bisa menemukannya."
 
-"Apakah Ibu yakin lokasinya sama dengan yang ada di catatan?"
+"Lokasinya sama dengan yang di catatan, Bu?"
 
-"Tidak seratus persen. Sudah lama. Saya ingat area tangga dan koridornya, tapi tidak bisa memastikan titik persisnya."
+"Tidak seratus persen. Sudah lama. Saya ingat area tangga dan koridornya, tapi titik persisnya saya tidak bisa pastikan."
 
-Rina menulis batas ingatan itu. Bukan menghapusnya.
+Rina nulis itu juga. Batas ingatannya ditulis, bukan dibuang.
 
-LEAX menunjukkan foto halaman buku serah-terima. "Pak Raka ingat Ibu minta lampu portabel nggak dinyalain sebelum lihat dari bordes. Dari mana instruksi itu berasal?"
+Gue tunjukin foto halaman buku serah-terimanya Pak Raka di tablet. "Pak Raka ingat Ibu minta lampu portabel enggak dinyalain sebelum lihat dari bordes. Ibu dapat instruksi itu dari mana?"
 
-Aini tidak langsung menjawab.
+Bu Aini enggak langsung jawab. Dia lihat tabletnya, terus lihat meja.
 
-"Dari radio."
+"Dari radio," kata dia akhirnya.
 
-Rina mengangkat kepala. "Radio komunikasi fasilitas?"
+Rina angkat kepala. "Radio komunikasi fasilitas?"
 
-"Iya. Waktu itu saya sedang bertugas membersihkan koridor. Ada suara dari radio genggam. Orang itu bilang jangan menyalakan lampu tambahan dulu. Lihat dari atas, dari bordes."
+"Iya. Waktu itu saya sedang membersihkan koridor. Ada suara dari radio genggam. Orang itu bilang jangan menyalakan lampu tambahan dulu. Lihat dari atas, dari bordes."
 
-"Siapa yang bicara?"
+"Siapa yang bicara, Bu?"
 
 "Saya tidak tahu namanya."
 
-"Apakah Ibu mengenali suaranya?"
+"Suaranya Ibu kenal?"
 
-Aini menggeleng. "Tidak. Saya tidak pernah melihat orangnya. Saya hanya menerima instruksi."
+Dia geleng. "Tidak. Saya tidak pernah melihat orangnya. Saya hanya menerima instruksi."
 
-Sabit itu berputar perlahan. "Jadi Raka nerima dari Ibu, Ibu nerima dari radio, dan suara di radio itu..."
+Sabit gue muter pelan di tempat. "Jadi Pak Raka dapat dari Ibu, Ibu dapat dari radio, terus yang di radio—"
 
-"Belum diketahui," kata LEAX.
+"Belum tahu," kata gue.
 
-"Gue tahu. Gue cuma lagi nyusun rantai."
+"Iya, gue tahu. Gue lagi nyusun aja di kepala."
 
-Aini melanjutkan. Radio yang ia pakai saat itu bukan perangkat pribadi. Perangkat itu dipinjamkan oleh pengelola untuk komunikasi antarpetugas. Ia ingat kanalnya menunjukkan angka tiga.
+Radio yang dipakai Bu Aini waktu itu bukan punya dia. Dipinjamkan pengelola buat komunikasi antarpetugas. Kanalnya, seingat dia, angka tiga.
 
 "Channel three," kata Rina.
 
-Aini mengangguk. "Seingat saya begitu. Saya tidak tahu apakah kanal itu khusus untuk petugas kebersihan atau dipakai bersama."
+"Seingat saya begitu. Saya tidak tahu kanal itu khusus petugas kebersihan atau dipakai bersama."
 
-Rina menandai kalimat itu. Yang mereka punya sekarang adalah ingatan Aini: instruksi datang lewat radio genggam, di kanal yang ia ingat sebagai kanal tiga. Siapa yang mengirim suara itu, kanal resmi apa yang dipakai saat itu, dan apakah perangkatnya merekam komunikasi — semuanya masih kosong.
+Rina tandai kalimat itu. Gue enggak ngomong apa-apa, lagi mikir. Kanal tiga. Kedengarannya sepele, tapi setidaknya itu sesuatu yang bisa dicek. Kalau arsipnya masih ada.
 
-"Setelah nerima instruksi, Ibu lihat garisnya?" tanya LEAX.
+"Habis dapat instruksi itu, Ibu lihat lagi garisnya?" tanya gue.
 
-Aini mengangguk. "Dari bordes. Saya tidak turun lagi. Garisnya terlihat di lantai koridor, memanjang sampai dekat belokan."
+"Iya. Dari bordes. Kali ini saya tidak turun lagi. Garisnya terlihat di lantai koridor, memanjang sampai dekat belokan."
 
-"Garisnya bergerak?"
+"Bergerak enggak, Bu?"
 
 "Saya tidak tahu. Saya hanya melihat sebentar."
 
-"Ada sumber cahaya yang bisa jelasin?"
+"Ada cahaya dari mana gitu yang bisa jelasin?"
 
 "Saya tidak ingat. Lampu koridor menyala seperti biasa."
 
-Rina menunjukkan sketsa lama, tapi tidak meminta Aini mencocokkan titik yang terlalu spesifik. Aini memperhatikan gambar itu cukup lama.
+Rina keluarin sketsa lama. Enggak diminta cocok-cocokin titik yang terlalu persis, cuma ditunjukin saja. Bu Aini lihat gambar itu lama.
 
-"Bentuknya mungkin mirip. Tapi saya tidak berani bilang sama."
+"Bentuknya mungkin mirip," kata dia. "Tapi saya tidak berani bilang sama."
 
 "Tidak apa-apa," kata Rina. "Kami tidak ingin Ibu menyesuaikan ingatan dengan gambar."
 
-Aini menunjuk bagian dekat belokan. "Yang saya ingat, garisnya berhenti sebelum sudut itu. Saya tidak melihatnya masuk ke koridor sebelah."
+Bu Aini tunjuk bagian dekat belokan di sketsa. "Yang saya ingat, garisnya berhenti sebelum sudut itu. Saya tidak melihatnya masuk ke koridor sebelah."
 
-LEAX memandang sketsa itu. "Berarti Ibu lihat satu garis dari posisi atas, bukan dua garis dari dua sisi pintu?"
+"Berarti Ibu lihat satu garis dari atas ya, Bu. Bukan dua garis di dua sisi pintu."
 
 "Betul. Saya tidak pernah melihat dua."
 
-Sabit itu mengangkat gagangnya. "Setidaknya kita nggak perlu bikin garisnya punya keluarga."
+Sabit gue angkat gagangnya dikit. "Untung. Kalau dua—"
 
-"Lu bisa diam sebentar?" kata LEAX.
+"Jangan," kata gue.
 
-"Bisa. Tapi nggak gratis."
+"Gue belum ngomong apa-apa."
 
-Rina kembali ke radio. "Apakah suara itu menyebut garis sebelum Ibu melaporkannya?"
+"Baru mau."
 
-Aini mengerutkan kening. "Sekarang setelah ditanya... iya. Orang itu bilang ada garis di dekat tangga servis."
+Rina balik ke soal radio. "Apakah suara itu menyebut garis sebelum Ibu melaporkannya?"
 
-"Padahal Ibu belum menyebutkannya?"
+Bu Aini kerutkan kening. Dia diam agak lama, kayak lagi ngurutin ingatannya sendiri.
+
+"Sekarang setelah ditanya... iya. Orang itu bilang ada garis di dekat tangga servis."
+
+"Padahal Ibu belum bilang apa-apa?"
 
 "Belum. Saya baru mau melaporkan setelah melihatnya."
 
-Ruangan menjadi hening.
+Ruangan diam. Gue juga diam. Di kepala gue sudah ada beberapa kemungkinan, tapi semuanya belum ada buktinya, jadi gue tahan saja dulu.
 
-LEAX tidak langsung menyimpulkan apa pun, walau kepalanya sudah menyimpulkan tiga hal sekaligus dan ia harus menahan semuanya.
-
-"Mungkin ada petugas lain yang udah lapor duluan?" tanyanya.
+"Mungkin petugas lain sudah lapor duluan?" tanya gue.
 
 "Mungkin. Saya tidak tahu."
 
-"Suara itu nyebut nama lokasi?"
+"Suara itu nyebut kode ruangan, Bu?"
 
-"Tidak menyebut kode ruangan. Hanya bilang dekat tangga servis dan meminta saya melihat dari atas."
+"Tidak. Hanya bilang dekat tangga servis, dan meminta saya melihat dari atas."
 
-"Orang itu minta Ibu ngejar atau nyentuh garis?"
+"Dia minta Ibu ngejar garisnya? Nyentuh?"
 
 "Tidak. Justru bilang jangan turun untuk mengejarnya."
 
-Rina menandai satu detail baru itu.
+Rina nulis lagi. Gue lihat catatannya sekilas, tulisannya rapi banget, beda jauh sama tulisan gue.
 
-Sebelum Aini menyampaikan pengamatan kepada Raka, seseorang lewat radio sudah menyebut keberadaan garis dan memberi instruksi untuk mengamatinya dari bordes. Itu belum membuktikan suara tersebut berasal dari orang yang pertama kali melihat garis. Bisa saja ada laporan lain yang masuk lebih dulu. Bisa juga informasi itu diteruskan dari petugas lain.
+Jadi sebelum Bu Aini cerita ke Pak Raka, sudah ada orang lewat radio yang nyebut ada garis dan ngasih tahu cara lihatnya. Itu belum berarti orang itu yang pertama lihat. Bisa saja ada laporan lain yang masuk duluan ke dia. Bisa juga dia nerusin dari orang lain lagi.
 
-Tapi urutannya kini lebih jelas.
+Tetap saja urutannya nambah satu orang. Atau satu suara, lebih tepatnya.
 
-**Aini menerima informasi tentang garis sebelum ia melaporkan pengamatannya sendiri.**
+Rina jelasin langkah berikutnya ke Bu Aini. Kami enggak akan cari nomor pribadi siapa pun, enggak akan ngulik identitas orang lewat sumber yang enggak nyambung. Yang dicek cuma arsip pengelola: daftar perangkat radio, pembagian kanal, jadwal petugas pos, catatan peminjaman perangkat kalau masih ada.
 
-Rina menjelaskan mereka tidak akan mencoba menghubungi nomor pribadi atau mencari identitas lewat sumber yang tidak berkaitan. Jalur yang tersedia adalah arsip pengelola fasilitas: daftar perangkat radio, pembagian kanal, jadwal petugas pos, dan kalau masih ada, catatan peminjaman perangkat.
+Bu Aini angguk. "Kalau memang masih ada."
 
-Aini menyetujui pengelola memeriksa arsip operasional yang relevan. "Kalau memang masih ada."
+"Kalau tidak ada, kami catat tidak tersedia," kata Rina.
 
-"Kalau tidak ada, kami catat tidak tersedia," jawab Rina.
+Sabit gue bisik-bisik ke gue. "Semoga log radionya ada."
 
-Sabit itu berbisik kepada LEAX. "Semoga ada log radio."
+"Kalau enggak ada?"
 
-"Kalau nggak ada?"
+"Ya cari cara lain."
 
-"Kita cari cara lain."
+"Bukan berarti boleh ngarang."
 
-"Bukan berarti kita boleh ngarang."
+"Gue tahu. Gue cuma berharap."
 
-"Gue tahu. Gue cuma berharap ada loot."
+Beberapa hari kemudian pengelola kirim hasil awal. Daftar inventarisnya ketemu. Radio genggam yang dipakai petugas kebersihan waktu itu dari kelompok perangkat R-3.
 
-LEAX menahan senyum.
+Sudah. Itu saja.
 
-Beberapa hari kemudian, pengelola mengirimkan satu hasil awal: daftar inventaris menunjukkan perangkat radio genggam yang dipakai petugas kebersihan saat itu berasal dari kelompok perangkat **R-3**.
+Daftar itu enggak nyatat siapa yang ngomong di kanal tiga malam itu. Arsip pembagian kanalnya buat tanggal itu juga belum ketemu.
 
-Tapi daftar inventaris itu tidak mencatat siapa yang berbicara di kanal tiga. Arsip pembagian kanal untuk tanggal itu juga belum ditemukan.
+Rina bilang kode R-3 itu jangan dianggap identitas pengirim. Itu cuma kode kelompok perangkat. Gue setuju, walaupun agak nyebelin. Setiap dapat label baru, isinya tetap kosong.
 
-Rina tidak menganggap kode R-3 sebagai identitas pengirim. Itu hanya kode kelompok perangkat. Satu label lagi. Investigasi ini mulai terasa seperti koleksi label tanpa isi.
+Malam itu gue lagi di kamar, buka daftar permintaan arsip yang mau dikirim besok. HP gue bunyi.
 
-Malam itu, LEAX menerima pesan baru.
+Pesan anonim lagi.
 
-**"Aini mendengar suara itu. Ia tidak pernah tahu siapa yang memegang radio."**
+Aini mendengar suara itu. Ia tidak pernah tahu siapa yang memegang radio.
 
-Sabit itu menatap layar. "Benar."
+Sabit gue baca dari sebelah. "Benar sih."
 
-Pesan kedua muncul.
+Pesan kedua masuk.
 
-**"Jangan cari pemilik perangkat. Cari siapa yang mengatur kanalnya malam itu."**
+Jangan cari pemilik perangkat. Cari siapa yang mengatur kanalnya malam itu.
 
-LEAX membaca kalimat itu dua kali.
+Gue baca dua kali.
 
-"Ini arah baru," kata Rina lewat panggilan.
+Rina gue telepon. Dia dengar, terus diam sebentar.
 
-"Ya. Tapi kita belum tahu kanal tiga memang punya operator khusus atau nggak."
+"Ini arah baru," kata dia.
 
-Sabit itu mengayunkan tubuhnya kecil. "Berarti bukan siapa yang punya radio."
+"Ya. Tapi kita belum tahu kanal tiga itu memang punya operator khusus atau enggak."
 
-"Tapi siapa yang ngatur komunikasi."
+"Berarti bukan siapa yang punya radio," kata sabit gue.
+
+"Bukan. Siapa yang ngatur komunikasinya malam itu."
 
 "Dan itu bisa dilacak dari jadwal pos?"
 
 "Kalau arsipnya ada."
 
-Sabit itu diam sebentar. "Gue suka bagian ini."
+Dia diam sebentar. "Gue suka bagian ini."
 
 "Bagian apa?"
 
-"Sekarang kita bisa nyelidiki sesuatu yang benar-benar punya jadwal."
+"Sekarang yang diselidiki sesuatu yang punya jadwal."
 
-LEAX menutup pesan anonim itu dan membuka daftar permintaan arsip.
+Gue tutup pesan anonimnya. Daftar permintaan arsip gue buka lagi, gue tambahin satu baris soal jadwal petugas pos dan pembagian kanal tanggal itu.
 
-Satu hal sudah berubah: Aini bukan sumber awal instruksi. Ia menerima instruksi lewat radio, dari suara yang menyebut garis sebelum ia melaporkan pengamatannya. Mereka belum tahu siapa yang berbicara.
+Bu Aini bukan awalnya. Dia dengar suara, lihat garisnya dari bordes, terus cerita ke Pak Raka. Yang ngomong di radio itu siapa, kami belum tahu.
 
-Tapi mereka sekarang punya sesuatu yang lebih spesifik daripada nama seseorang di buku serah-terima.
+Tapi sekarang ada yang bisa ditanya ke arsip. Kanal tiga, malam itu, siapa yang ngatur.
 
-**Kanal tiga. Malam itu.**
+Gue simpan daftarnya. Besok pagi Rina yang kirim, gue jam segitu biasanya baru tidur.
 
-**Bersambung.**
+Bersambung.

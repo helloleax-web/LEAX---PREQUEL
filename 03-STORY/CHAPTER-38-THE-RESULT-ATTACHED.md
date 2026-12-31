@@ -1,205 +1,225 @@
 # Chapter 38 — The Result Attached
 
-Rina akhirnya mendapat balasan dari pengelola arsip.
+Gue enggak sabaran kalau lagi nunggu balasan orang.
 
-Lampiran hasil pengujian U-1 tidak berada di folder perintah kerja. Dokumen itu tersimpan terpisah, di bawah kategori pemeriksaan perangkat komunikasi.
+HP gue cek, enggak ada apa-apa, gue taruh. Lima menit kemudian gue cek lagi. Padahal kalau ada balasan juga HP-nya bunyi sendiri. Gue tahu itu. Tetap aja gue cek.
 
-"Kenapa bisa terpisah?" tanya LEAX.
+Sabit gue sampai ngomong, "Lu lihat HP lagi gue lempar—"
 
-"Pada masa itu, hasil uji perangkat disimpan oleh bagian teknis. Perintah kerja hanya menyimpan nomor lampiran."
+"Lu enggak punya tangan tetap."
 
-Sabit itu melayang di atas meja. "Jadi dokumennya bukan hilang. Cuma salah rumah."
+"Punya manifestasi."
 
-"Kurang lebih," jawab Rina.
+"Itu buat main HP, bukan buat lempar HP orang."
 
-Pengelola fasilitas mengirim salinan digital setelah memastikan dokumen tersebut memang bagian dari arsip operasional yang boleh diperiksa. Ada dua halaman: formulir pengujian dan lembar hasil.
+Rina akhirnya dapat balasan dari pengelola arsip.
 
-Halaman pertama terlihat biasa. Nomor perangkat, tanggal pemeriksaan, kode U-1, dan nama teknisi.
+Lampiran hasil uji U-1 enggak ada di folder perintah kerja. Dokumennya disimpan terpisah, masuk kategori pemeriksaan perangkat komunikasi.
 
-Halaman kedua punya beberapa kolom tambahan yang tidak muncul di ringkasan pemeliharaan.
+"Kenapa bisa kepisah gitu?" kata gue.
 
-Rina memperbesar bagian bawah. "Ini menarik."
+"Dulu hasil uji perangkat disimpan bagian teknis," kata Rina. "Perintah kerja cuma menyimpan nomor lampirannya."
 
-Formulir itu mencatat dua pengujian. Transmit: U-1 mengirim panggilan uji lewat jalur S-2, hasilnya diterima. Receive: U-1 menerima panggilan uji dari jalur balik, hasilnya diterima.
+Sabit gue melayang di atas meja. "Jadi bukan hilang. Salah rumah doang."
 
-Tidak ada yang aneh pada dua hasil itu.
+"Kurang lebih begitu."
 
-Namun di kolom keterangan terdapat catatan tangan:
+Pengelola fasilitas ngirim salinan digitalnya sesudah memastikan dokumen itu memang arsip operasional yang boleh diperiksa. Dua halaman. Formulir pengujian sama lembar hasil.
 
-**RECEIVE TEST — VOICE RETURNED BEFORE OPERATOR RESPONSE. REPEAT REQUIRED.**
+Halaman pertama biasa aja. Nomor perangkat, tanggal pemeriksaan, kode U-1, nama teknisi. Gue scroll pelan-pelan, takut ada yang kelewat, padahal yang gue cari juga gue enggak tahu bentuknya kayak apa.
 
-Sabit itu berhenti bergerak. "Suara kembali sebelum operator menjawab?"
+Halaman kedua ada kolom-kolom tambahan yang enggak muncul di ringkasan pemeliharaan.
 
-Rina membaca kalimat itu sekali lagi. "Bukan sebelum operator menekan tombol. Tulisan ini hanya menyebut sebelum respons operator."
+"Ini," kata Rina. Dia memperbesar bagian bawahnya.
 
-LEAX mengangguk. "Jangan nambahin kata yang nggak ada."
+Pengujiannya dua. Transmit: U-1 ngirim panggilan uji lewat jalur S-2, diterima. Receive: U-1 nerima panggilan uji dari jalur balik, diterima juga.
 
-Mereka memeriksa kolom waktu. Pengujian receive tercatat selesai pukul 22.14. Catatan tangan itu tidak punya waktu tersendiri.
+Dua-duanya normal.
 
-"Bisa jadi ada suara dari jalur lain," kata Rina. "Bisa juga kesalahan prosedur atau catatan yang tidak lengkap."
+Terus di kolom keterangan ada catatan tangan.
 
-"Ada rekaman?" tanya LEAX.
+RECEIVE TEST — VOICE RETURNED BEFORE OPERATOR RESPONSE. REPEAT REQUIRED.
+
+Sabit gue berhenti bergerak. "Suara balik sebelum operatornya jawab?"
+
+Rina baca sekali lagi. "Catatannya bilang sebelum respons operator. Bukan sebelum operator menekan tombol."
+
+"Iya," kata gue. "Jangan nambahin kata yang enggak ada di situ."
+
+Kolom waktunya kami periksa. Pengujian receive selesai jam 22.14. Catatan tangannya enggak punya waktu sendiri. Jadi suara itu kedengaran jam berapa persisnya, enggak tertulis.
+
+"Bisa suara dari jalur lain," kata Rina. "Bisa kesalahan prosedur. Bisa juga catatannya yang tidak lengkap."
+
+"Ada rekamannya enggak?" kata gue.
 
 "Tidak ada keterangan rekaman."
 
-Sabit itu mendekat ke layar. "Jadi mereka dengar sesuatu, lalu ngulang tes?"
+Sabit gue mendekat ke layar. "Jadi mereka dengar sesuatu, terus tesnya diulang?"
 
-"Catatan ini bilang pengujian perlu diulang," jawab LEAX. "Belum tentu karena suara itu."
+"Catatannya bilang tes perlu diulang," kata gue. "Kenapa perlu diulangnya enggak ditulis. Belum tentu gara-gara suara itu."
 
-Rina menandai statusnya dengan hati-hati, seperti biasa. Yang tertulis di dokumen: formulir pengujian mencatat adanya suara yang kembali sebelum respons operator pada uji penerimaan U-1. Yang tidak diketahui: isi suara itu, sumbernya, waktu tepat kejadiannya, dan alasan pengujian perlu diulang. Dan apakah catatan itu berkaitan dengan fenomena garis — belum terbukti. Sama sekali.
+Rina ngetik statusnya di file kami. Pelan, hati-hati, kayak biasa. Gue baca yang dia ketik sekilas, kebanyakan tulisan tidak diketahui sama belum terbukti.
 
-Bagian tanda tangan menunjukkan nama teknisi yang bertanggung jawab atas pengujian: **M. Rahardjo**.
+Udah. Dia enggak nulis lebih dari yang ada di kertas.
 
-Rina membandingkannya dengan jadwal kerja yang sebelumnya mereka terima. Nama itu tidak muncul dalam daftar petugas komunikasi malam tersebut.
+Bagian tanda tangannya ada nama teknisi yang bertanggung jawab atas pengujian itu. M. Rahardjo.
 
-"Berarti dia bukan petugas yang bertanggung jawab pada malam ketika Aini mendengar suara," kata Rina.
+Rina bandingkan sama jadwal kerja yang sebelumnya kami terima. "Nama ini tidak ada di daftar petugas komunikasi malam itu."
 
-"Belum tentu," jawab LEAX. "Pengujian U-1 dilakukan beberapa hari sebelumnya. Kita harus bandingin sama jadwal pada tanggal pengujian, bukan jadwal malam kejadian."
+"Malam yang mana?" kata gue.
 
-Sabit itu berputar. "Gue suka kalau orang lain juga salah nyimpulin."
+"Malam Aini mendengar suara."
 
-"Lu tadi hampir nyimpulin suara itu datang dari hantu."
+"Oh. Ya jangan dibandingin ke situ."
+
+Rina diam sebentar. "Maksud Anda—"
+
+"Pengujian U-1 itu beberapa hari sebelumnya kan. Bandinginnya sama jadwal tanggal pengujian, bukan jadwal malam kejadian."
+
+"...Betul. Saya keliru."
+
+Sabit gue muter senang. "Akhirnya ada orang lain yang salah nyimpulin."
+
+"Lu tadi hampir nyimpulin suara itu hantu," kata gue.
 
 "Gue belum nyebut hantu."
 
-"Lu udah mikirin hantu."
+"Lu udah mikirin."
 
-"Nggak bisa dibuktikan."
+"Enggak bisa dibuktikan."
 
-Rina meminta daftar penugasan teknisi pada tanggal pengujian. Pengelola mengirimkan hasilnya kemudian: M. Rahardjo tercatat sebagai teknisi kontrak yang ditugaskan untuk pemeriksaan perangkat komunikasi. Identitas lengkapnya **Miko Rahardjo**.
+Rina minta daftar penugasan teknisi pada tanggal pengujian. Balasannya datang belakangan. M. Rahardjo tercatat sebagai teknisi kontrak yang ditugaskan memeriksa perangkat komunikasi. Nama lengkapnya Miko Rahardjo.
 
-Kecocokan nama dan tanda tangan menguatkan ia memang teknisi yang melakukan pengujian. Tapi belum ada catatan yang menunjukkan apakah ia mendengar suara itu sendiri, atau hanya menyalin laporan operator.
+Nama sama tanda tangannya cocok. Dia memang teknisi yang melakukan pengujian itu.
 
-Di bagian paling bawah formulir, terdapat kotak bertuliskan:
+Tapi dia dengar sendiri suaranya, atau dia cuma nyalin laporan operator, itu enggak ada catatannya.
 
-**REPEAT TEST / FOLLOW-UP**
+"Ditanya aja orangnya?" kata sabit gue.
 
-Kotak itu kosong.
+"Belum tentu masih bisa dihubungi. Dan belum tentu ingat."
 
-Tidak ada hasil pengujian kedua, tidak ada tanda tangan tambahan, dan tidak ada nomor laporan lanjutan. Rina memeriksa nomor dokumen. Tidak ada rujukan ke laporan lain.
+"Baru juga—" Dia berhenti. "Iya sih. Udah lama."
 
-"Kalau pengujian perlu diulang, kenapa nggak ada hasilnya?" tanya LEAX.
+Di bagian paling bawah formulir ada kotak kecil.
 
-"Mungkin dilakukan secara lisan dan tidak dilampirkan," jawab Rina. "Atau pengujian dibatalkan. Kita belum tahu."
+REPEAT TEST / FOLLOW-UP
 
-Sabit itu mencondongkan tubuhnya. "Bisa juga mereka lupa."
+Kotaknya kosong.
 
-"Bisa. Tapi itu bukan fakta."
+Hasil pengujian keduanya enggak ada. Tanda tangan tambahan juga enggak. Rina periksa nomor dokumennya, ternyata enggak ada rujukan ke laporan lain sama sekali.
 
-LEAX menunjuk satu kolom lain. "Formulir ini punya nomor perangkat yang nerima panggilan balik?"
+"Kalau tesnya perlu diulang, hasil ulangannya mana?" kata gue.
 
-Rina memperbesar lembar tersebut.
+"Mungkin dilakukan lisan dan tidak dilampirkan," kata Rina. "Atau dibatalkan. Kita belum tahu."
 
-Kolom **RETURN SOURCE** berisi kode yang ditulis tangan:
+"Mungkin mereka lupa," kata sabit gue.
 
-**EXT-00**
+"Bisa. Tapi itu bukan fakta, itu tebakan lu."
 
-Tidak ada nama perangkat atau lokasi. Kode itu tidak muncul pada daftar perangkat U-1 maupun pemetaan jalur S-2 yang sudah mereka miliki.
+"Tebakan gue masuk akal."
 
-"EXT biasanya extension?" tanya sabit itu.
+"Tetap tebakan."
 
-"Bisa berarti extension, tapi kita tidak boleh memastikan dari singkatan saja," kata Rina.
+Gue lihat formulirnya lagi. Ada kolom lain yang dari tadi belum gue perhatikan. "Ini... nomor perangkat yang nerima panggilan baliknya ada enggak?"
 
-LEAX menyimpan salinan bagian itu.
+Rina memperbesar lembarnya.
 
-Untuk pertama kalinya, mereka punya kode yang tercatat sebagai sumber panggilan balik dalam pengujian U-1, tapi tidak ditemukan dalam daftar perangkat yang sudah diperiksa.
+Kolom RETURN SOURCE isinya kode tulisan tangan:
 
-Rina menyusun ringkasan untuk tim kecil. "Temuan ini bisa membuat kita tergoda menghubungkan semuanya. U-1 diuji sebelum catatan garis. Ada suara yang kembali. Beberapa hari kemudian Aini menerima instruksi tentang garis. Tapi kita tidak punya bukti bahwa suara dalam dua kejadian itu sama."
+EXT-00
 
-LEAX mengangguk. "Jangan satuin dua peristiwa cuma karena sama-sama melibatkan suara."
+Enggak ada nama perangkat. Enggak ada lokasi. Kode itu juga enggak muncul di daftar perangkat U-1, enggak muncul di pemetaan jalur S-2 yang kami punya.
 
-Sabit itu mengangkat gagangnya. "Walaupun waktunya berdekatan?"
+"EXT itu extension?" kata sabit gue.
 
-"Waktu berdekatan bukan bukti hubungan sebab-akibat."
+"Bisa berarti extension," kata Rina. "Tapi kita tidak boleh memastikan hanya dari singkatan."
+
+Salinan bagian itu gue simpan.
+
+Gue lihat kode itu agak lama. EXT-00. Nol nol. Kayak nomor yang belum diisi, tapi ditulis tangan, jadi memang sengaja ditulis begitu.
+
+Rina lagi nyusun ringkasan buat tim kecil waktu dia ngomong, "Temuan ini gampang sekali membuat kita menghubungkan semuanya."
+
+"Gimana maksudnya," kata gue, padahal gue tahu maksudnya.
+
+"U-1 diuji beberapa hari sebelum catatan garis. Ada suara yang kembali. Beberapa hari kemudian Aini menerima instruksi soal garis. Tapi kita tidak punya bukti suara di dua kejadian itu sama."
+
+"Jangan disatuin cuma gara-gara sama-sama suara," kata gue.
+
+Sabit gue angkat gagangnya. "Walaupun waktunya dekat?"
+
+"Waktu dekat bukan bukti."
 
 "Walaupun sama-sama di area tangga?"
 
-"Lokasi berdekatan juga bukan bukti."
+"Lokasi dekat juga bukan bukti."
 
 "Walaupun—"
 
-"Lu mau bikin daftar?"
+"Lu mau bikin daftar sampai kapan."
 
-"Gue lagi nguji konsistensi."
+"Gue lagi ngetes konsistensi lu."
 
-Rina tertawa kecil.
+Rina ketawa kecil. Kedengaran dari panggilan.
 
-Ia lalu meminta arsip perangkat komunikasi lama diperiksa berdasarkan kode EXT-00. Permintaan itu dibatasi pada daftar inventaris dan pemetaan resmi, bukan pencarian data pribadi atau akses ke sistem yang sudah tidak digunakan.
+Sesudah itu dia minta arsip perangkat komunikasi lama diperiksa pakai kode EXT-00. Permintaannya dibatasi ke daftar inventaris sama pemetaan resmi. Bukan data pribadi, bukan masuk ke sistem lama yang sudah enggak dipakai.
 
-Balasan pengelola datang menjelang tengah malam.
+Balasan pengelola datang menjelang tengah malam. Gue sudah mau tidur waktu itu, sebenarnya. Enggak jadi.
 
-Kode EXT-00 memang tercatat dalam satu daftar inventaris lama. Namun barisnya tidak menjelaskan perangkat atau lokasi.
+Kode EXT-00 memang ada di satu daftar inventaris lama.
 
-Di kolom status hanya tertulis:
+Tapi barisnya enggak menjelaskan perangkat apa, lokasinya di mana. Di kolom status cuma tertulis:
 
-**UNASSIGNED — LEGACY ROUTE.**
+UNASSIGNED — LEGACY ROUTE.
 
-Kode itu bukan ekstensi aktif yang ditugaskan kepada ruangan atau petugas. Ia merupakan label jalur lama yang masih muncul dalam beberapa formulir pemeliharaan.
+Jadi EXT-00 bukan ekstensi aktif yang ditugaskan ke ruangan atau petugas mana pun. Itu label jalur lama. Labelnya masih muncul di beberapa formulir pemeliharaan, itu saja.
 
-Rina membaca keterangan tersebut. "Jadi EXT-00 bukan nomor orang."
+"Jadi EXT-00 bukan nomor orang," kata Rina.
 
-"Bukan berdasarkan daftar ini," jawab LEAX.
+"Bukan, berdasarkan daftar ini," kata gue.
 
-Sabit itu memiringkan gagangnya. "Jalur lama yang nggak ditugaskan, tapi bisa ngembaliin suara?"
+Sabit gue miringkan gagangnya. "Jalur lama yang enggak ditugaskan ke siapa-siapa. Tapi bisa ngembaliin suara?"
 
-"Formulir cuma mencatat kode itu sebagai sumber panggilan balik. Kita belum tahu apa arti teknisnya pada saat pengujian."
+"Formulirnya cuma nulis kode itu sebagai sumber panggilan balik. Arti teknisnya waktu pengujian itu apa, kita belum tahu."
 
-Pesan anonim masuk.
+HP gue bunyi.
 
-**"Jangan anggap EXT-00 sebagai perangkat."**
+Pesan anonim.
 
-LEAX menatap layar.
+"Jangan anggap EXT-00 sebagai perangkat."
 
-Pesan kedua muncul.
+Gue lihat layar. Pesan kedua masuk.
 
-**"Itu nama jalur yang sudah tidak digunakan."**
+"Itu nama jalur yang sudah tidak digunakan."
 
-Sabit itu mendekat. "Jadi pengirim tahu kode itu."
+Sabit gue mendekat. "Dia tahu kodenya."
 
-"Ya."
+"Iya."
 
-"Dan dia tahu kita nemu lampiran."
+"Dia juga tahu kita nemu lampirannya."
 
-"Ya."
+"Iya."
 
-Rina memandang LEAX. "Apakah ini berarti kita harus mencari dokumen sebelum jalur itu dinonaktifkan?"
+Rina lihat gue dari layar panggilan. "Berarti kita cari dokumen sebelum jalur itu dinonaktifkan?"
 
-LEAX mengangguk. "Sekarang kita punya alasan buat nyari riwayat EXT-00. Tapi kita belum tahu jalur itu berhubungan sama suara Aini atau nggak."
+"Sekarang ada alasannya buat nyari riwayat EXT-00," kata gue. "Tapi hubungannya sama suara yang didengar Aini, itu belum tahu. Jangan lompat dulu."
 
-Sabit itu berputar pelan. "Gue mulai merasa jalur lama ini lebih populer daripada jalur baru."
+Di file kronologi gue tambahkan tanggal pengujian U-1 sama kode EXT-00. Tanggal sama kode doang. Gue enggak nulis kalimat apa-apa di sebelahnya.
 
-"Karena jalur baru belum punya misteri."
+Formulirnya masih kebuka di layar. Kotak pengujian ulangnya masih kosong. Di atasnya, tulisan tangan itu masih di situ.
 
-"Bisa kita buat?"
+RETURN SOURCE: EXT-00.
 
-"Nggak."
+Sabit gue melayang dekat bahu gue. "Jadi besok kita cari sejarah jalur yang udah enggak dipakai."
 
-LEAX menambahkan temuan hari itu ke kronologi, satu per satu, tanpa melompat. U-1 menjalani pengujian transmit dan receive beberapa hari sebelum catatan awal garis. Formulir mencatat suara kembali sebelum respons operator pada pengujian receive. Sumber panggilan balik ditulis sebagai EXT-00. Inventaris lama menyebut EXT-00 sebagai jalur legacy yang tidak ditugaskan. Dan tidak ada bukti pengujian U-1 dan suara yang diterima Aini merupakan peristiwa yang sama.
+"Iya."
 
-Ia menutup dokumen.
+"Kalau ternyata cuma kabel tua gimana?"
 
-Sabit itu melayang ke dekat bahunya. "Jadi sekarang kita cari sejarah jalur yang udah nggak digunakan."
-
-"Betul."
-
-"Kalau ternyata jalurnya cuma kabel tua?"
-
-"Kita bakal tahu."
+"Ya udah. Kabel tua."
 
 "Kalau ternyata bukan?"
 
-"Kita juga bakal tahu lebih banyak."
-
-Sabit itu diam sebentar. "Gue suka jawaban itu."
-
-Di layar, formulir pengujian U-1 masih terbuka. Satu baris kecil di bagian bawah kini menjadi pusat perhatian mereka:
-
-**RETURN SOURCE: EXT-00.**
-
-Sebuah jalur yang tidak lagi digunakan.
-
-Sebuah suara yang tidak tercatat isinya.
-
-Dan satu pengujian yang tidak pernah punya hasil pengulangan dalam arsip.
+Gue enggak jawab. Gue juga enggak tahu jawabnya apa.
 
 **Bersambung.**

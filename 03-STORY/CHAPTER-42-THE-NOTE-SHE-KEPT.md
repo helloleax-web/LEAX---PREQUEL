@@ -1,197 +1,201 @@
 # Chapter 42 — The Note She Kept
 
-Nadia Prameswari datang membawa map plastik bening.
+Gue sebenarnya enggak enak wawancara orang.
 
-Bukan map arsip resmi. Bukan dokumen yang baru dicetak dari sistem. Map itu sudah kusam, sudutnya retak, dan di dalamnya ada beberapa lembar kertas yang dilipat dua kali.
+Bukan karena orangnya. Gue cuma enggak tahu harus naruh tangan di mana. Terus kalau gue diam kelamaan dikira enggak dengerin, kalau gue banyak ngomong malah ganggu.
+
+Makanya Rina yang nanya. Gue duduk aja. Itu pembagian yang bagus menurut gue.
+
+Nadia Prameswari datang bawa map plastik bening. Mapnya sudah kusam, sudutnya retak. Di dalamnya ada kertas-kertas dilipat dua kali.
 
 "Ini salinan catatan lapangan saya," katanya. "Saya simpan karena pekerjaan MO-17 waktu itu tidak pernah ditutup dengan cara yang biasa."
 
-Rina tidak langsung menyentuh map tersebut. Ia menjelaskan prosedurnya dulu: mereka akan mencatat kondisi dokumen, meminta izin sebelum memotret, dan membedakan isi catatan dari ingatan Nadia. Nadia menyetujuinya.
+Rina enggak langsung pegang mapnya. Dia jelasin dulu prosedurnya. Kondisi dokumen dicatat, minta izin sebelum foto, isi catatan dibedain dari ingatan Nadia.
 
-LEAX duduk di seberang meja. Sabit hidupnya bersandar di kursi kosong, seperti peserta rapat yang datang paling awal.
+Nadia angguk. "Silakan."
 
-Nadia melirik sabit itu.
+Gue duduk di seberang meja. Sabit gue sandar di kursi kosong sebelah gue.
+
+Nadia lihat sabit itu agak lama.
 
 "Maaf," katanya. "Itu...?"
 
-"Rekan kerja," jawab LEAX.
+"Rekan kerja," kata gue.
 
-Sabit mengangguk. "Saya bagian administrasi."
+Sabit angguk. "Saya bagian administrasi."
 
-"Dia nggak pernah mengurus administrasi," kata LEAX.
+"Dia enggak pernah ngurus administrasi."
 
-"Justru itu sebabnya semua dokumen selamat."
+"Justru itu dokumennya selamat."
 
-Rina membuka buku catatan. "Kita mulai dari pemindahan TP-04. Apa yang lu ingat?"
+Rina buka buku catatannya. "Kita mulai dari pemindahan TP-04. Apa yang lu ingat?"
 
-Nadia menjelaskan bahwa timnya menerima pekerjaan untuk memindahkan titik sambungan sementara dari koridor servis lama ke landing tangga bagian atas. Ia bertugas memeriksa sambungan dan membantu pengujian setelah pemindahan. Maya Aditya menangani konfigurasi jaringan, sedangkan Hendra Saputra mengawasi pekerjaan.
+Nadia jelasin timnya dapat pekerjaan mindahin titik sambungan sementara dari koridor servis lama ke landing tangga bagian atas. Dia tugasnya periksa sambungan sama bantu pengujian setelah pemindahan. Maya Aditya yang pegang konfigurasi jaringan. Hendra Saputra yang awasi pekerjaan.
 
-"TP-04 bukan perangkat," Nadia menegaskan. "Itu label titik sambungan. Coupler portabel dipasang di sana selama pengujian. Setelah pekerjaan selesai, coupler dilepas."
+"TP-04 bukan perangkat," kata Nadia. "Itu label titik sambungan. Coupler portabel dipasang di sana selama pengujian. Setelah pekerjaan selesai, coupler-nya dilepas."
 
-"Apakah titik itu tetap bisa digunakan setelah coupler dilepas?" tanya Rina.
+"Setelah coupler dilepas, titik itu masih bisa dipakai?" tanya Rina.
 
-"Tidak dengan konfigurasi pengujian yang sama. Setidaknya, bukan tanpa memasang alat lagi."
+"Tidak dengan konfigurasi pengujian yang sama. Setidaknya bukan tanpa pasang alat lagi."
 
-Rina mencatat jawaban itu sebagai keterangan narasumber, bukan fakta yang sudah diverifikasi secara terpisah. Bedanya penting. Rina selalu mengingatkan soal itu, biasanya sebelum LEAX sempat melupakannya.
+Rina catat itu sebagai keterangan narasumber. Bukan fakta yang sudah diverifikasi sendiri. Dia selalu bedain begitu. Gue kadang lupa bedanya, dia enggak.
 
-LEAX mengambil satu lembar keripik dari kantongnya.
+Gue ambil keripik dari kantong. Bunyinya keras banget di ruangan itu.
 
-Nadia berhenti bicara sejenak.
+Nadia berhenti ngomong.
 
-"Silakan lanjut," kata LEAX. "Gue bisa makan dan mendengarkan sekaligus. Skill pasif."
+"Eh, lanjut aja," kata gue. "Gue dengerin kok."
 
-Sabit menoleh kepadanya. "Skill pasifnya berisik."
+Sabit noleh. "Berisik."
 
-"Build gue memang begitu."
+"Iya, maaf. Ini terakhir." Gue ambil satu lagi. "Yang ini beneran terakhir."
 
-Rina meminta Nadia menjelaskan bagian pengujian yang tercatat di MO-17.
+Rina minta Nadia jelasin bagian pengujian yang ada di MO-17.
 
-Nadia mengingat tes pertama. Mereka memasang coupler, memeriksa sambungan, lalu menjalankan pengujian return-path. Indikator menunjukkan sinyal balik sebelum operator memberikan konfirmasi. Nadia tidak mendengar suara yang jelas. Ia hanya melihat hasil pada alat uji dan mendengar bunyi pendek dari perangkat.
+Nadia ingat tes pertamanya. Coupler dipasang, sambungan diperiksa, terus pengujian return-path dijalankan. Indikatornya nunjukin sinyal balik sebelum operator kasih konfirmasi.
+
+Dia enggak dengar suara yang jelas. Dia cuma lihat hasil di alat uji sama dengar bunyi pendek dari perangkatnya.
 
 "Jadi bukan suara orang?" tanya Rina.
 
-"Saya tidak bisa bilang begitu. Saya tidak mendengar kalimat atau suara manusia. Yang saya ingat adalah bunyi indikator alat. Catatan di formulir menyebut return detected."
+"Saya tidak bisa bilang begitu. Saya tidak dengar kalimat atau suara manusia. Yang saya ingat bunyi indikator alat. Di formulir ditulis return detected."
 
-"Kenapa tes kedua tidak dilanjutkan?"
+"Kenapa tes kedua enggak dilanjutkan?"
 
-"Karena kami diminta mengisolasi jalur. Kalau ada sinyal balik yang tidak sesuai urutan, kami tidak boleh terus mengulang pengujian sebelum memastikan jalurnya tidak menerima sinyal dari cabang lain."
+"Karena kami diminta isolasi jalur. Kalau ada sinyal balik yang urutannya tidak sesuai, kami tidak boleh terus ngulang pengujian sebelum yakin jalurnya tidak nerima sinyal dari cabang lain."
 
-Nadia membuka map plastiknya. Ada tiga lembar catatan tulisan tangan, satu sketsa sambungan, dan satu potongan kertas kecil berisi angka-angka.
+Nadia buka map plastiknya. Ada tiga lembar catatan tulisan tangan. Satu sketsa sambungan. Satu potongan kertas kecil isinya angka-angka.
 
-Ia menunjuk catatan bertanggal sama dengan MO-17.
+Dia tunjuk catatan yang tanggalnya sama kayak MO-17.
 
 "Ini yang saya tulis setelah tes pertama."
 
-Rina membacanya perlahan. Beberapa bagian sulit dibaca, tetapi satu baris terlihat jelas:
+Rina baca pelan-pelan. Sebagian tulisannya susah dibaca. Satu baris kelihatan jelas.
 
-**14:47 — COUPLER REMOVED / TEST LEAD OPEN. RETURN INDICATOR ACTIVE ON RECHECK.**
+14:47 — COUPLER REMOVED / TEST LEAD OPEN. RETURN INDICATOR ACTIVE ON RECHECK.
 
-Rina mengangkat pandangan.
+Rina angkat kepala. "Lu catat indikatornya aktif setelah coupler dilepas?"
 
-"Lu mencatat indikator aktif setelah coupler dilepas?"
-
-Nadia mengangguk. "Saya tidak ingat persis siapa yang meminta pemeriksaan ulang. Tapi saya ingat kami melepas coupler dari TP-04, membuka test lead, lalu memeriksa alat sekali lagi. Indikator return masih sempat menyala."
+Nadia angguk. "Saya tidak ingat persis siapa yang minta pemeriksaan ulang. Tapi saya ingat kami lepas coupler dari TP-04, buka test lead, terus periksa alatnya sekali lagi. Indikator return-nya masih sempat nyala."
 
 "Berapa lama?"
 
-"Tidak lama. Satu kali kedip, mungkin kurang dari satu detik. Saya tidak mengukur durasinya."
+"Tidak lama. Satu kali kedip, mungkin kurang dari satu detik. Saya tidak ukur durasinya."
 
 "Alatnya masih tersambung ke sumber daya?"
 
-"Ya. Alat uji masih menyala. Tapi jalur pengujian ke TP-04 sudah dibuka."
+"Iya, alat ujinya masih nyala. Tapi jalur pengujian ke TP-04 sudah dibuka."
 
-Rina menahan diri untuk tidak langsung menyimpulkan. "Apakah ada kemungkinan indikator itu menyala karena sisa muatan, gangguan alat, atau kesalahan pembacaan?"
+Rina diam sebentar. "Ada kemungkinan indikator itu nyala karena sisa muatan, gangguan alat, atau kesalahan pembacaan?"
 
-"Ada," jawab Nadia. "Itu sebabnya kami tidak menulis bahwa ada suara atau sinyal dari luar. Kami hanya menulis bahwa indikator return aktif saat test lead terbuka."
+"Ada," kata Nadia. "Makanya kami tidak tulis ada suara atau sinyal dari luar. Kami cuma tulis indikator return aktif waktu test lead terbuka."
 
-LEAX berhenti mengunyah.
+Gue berhenti ngunyah.
 
-"Jadi alatnya bilang ada balasan, padahal kabel uji udah diputus?"
+"Jadi alatnya bilang ada balasan, padahal kabel ujinya sudah diputus?"
 
-"Indikatornya sempat aktif," kata Nadia. "Itu yang bisa saya pastikan dari catatan saya. Saya tidak bisa memastikan sumbernya."
+"Indikatornya sempat aktif," kata Nadia. "Itu yang bisa saya pastikan dari catatan saya. Sumbernya saya tidak bisa pastikan."
 
-Sabit memiringkan kepala. "Kayak orang jawab telepon padahal teleponnya dicabut."
+Sabit miringin badannya dikit. "Kayak ada yang jawab padahal—"
 
-"Perumpamaan yang bagus," kata LEAX.
+"Jangan," kata Rina.
 
-"Jangan dipakai di laporan," ujar Rina.
+"Gue belum selesai ngomong."
 
-"Gue tahu."
+"Enggak usah diselesaikan."
 
-Rina memeriksa sketsa sambungannya. Nadia menggambar coupler, test lead, dan alat uji. Ada tanda silang pada satu jalur, disertai catatan **OPEN BEFORE RECHECK**. Di bagian bawah tertulis kode alat: **RT-6**.
+Rina periksa sketsa sambungannya. Nadia gambar coupler, test lead, sama alat uji. Ada tanda silang di satu jalur, tulisannya OPEN BEFORE RECHECK. Di bawahnya ada kode alat.
+
+RT-6.
 
 "RT-6 ini alat uji yang dipakai?" tanya Rina.
 
-"Ya. Return tester nomor enam. Bukan nomor seri lengkap, hanya nomor inventaris unit."
+"Iya. Return tester nomor enam. Bukan nomor seri lengkap, cuma nomor inventaris unit."
 
 "Masih ada?"
 
-Nadia menggeleng. "Saya tidak tahu. Waktu itu alatnya dikembalikan ke gudang teknis. Bisa jadi sudah diganti atau dihapus dari inventaris."
+Nadia geleng. "Saya tidak tahu. Waktu itu alatnya dikembalikan ke gudang teknis. Bisa sudah diganti, bisa sudah dihapus dari inventaris."
 
-Rina memotret sketsa dan catatan itu setelah Nadia memberikan izin. Ia meminta Nadia menandatangani daftar dokumen yang diperlihatkan, bukan isi catatan itu sendiri. Catatan aslinya tetap berada di tangan Nadia.
+Rina foto sketsa sama catatannya setelah Nadia kasih izin. Dia minta Nadia tanda tangan daftar dokumen yang diperlihatkan, bukan isi catatannya. Catatan aslinya tetap sama Nadia.
 
-"Apakah ada orang lain yang melihat indikator itu?" tanya Rina.
+"Ada orang lain yang lihat indikator itu?" tanya Rina.
 
-"Ada. Maya berada di dekat panel. Saya tidak ingat apakah Hendra melihat langsung. Saya juga tidak tahu apakah mereka mencatatnya di laporan resmi."
+"Ada. Maya ada di dekat panel. Saya tidak ingat Hendra lihat langsung apa tidak. Saya juga tidak tahu mereka catat itu di laporan resmi apa tidak."
 
 "Setelah itu?"
 
-"Kami menunggu instruksi isolasi jalur. Saya tidak ikut pengujian lanjutan. Saya dipindahkan ke pekerjaan lain beberapa hari kemudian."
+"Kami nunggu instruksi isolasi jalur. Saya tidak ikut pengujian lanjutan. Beberapa hari kemudian saya dipindah ke pekerjaan lain."
 
 "Lu pernah dengar hasil akhirnya?"
 
-"Tidak pernah menerima laporan penutupan MO-17B."
+"Tidak pernah terima laporan penutupan MO-17B."
 
-Rina menulis kode RT-6 dengan garis bawah.
+Rina tulis kode RT-6, digaris bawah.
 
-LEAX mencondongkan tubuh. "Kalau kita nemuin alat RT-6, kita bisa tahu apakah alatnya rusak?"
+Gue condongin badan. "Kalau alat RT-6-nya ketemu, kita bisa tahu alatnya rusak apa enggak?"
 
-"Mungkin bisa diperiksa, kalau unitnya masih ada dan kondisinya cukup baik," jawab Nadia. "Tapi alat lama tidak otomatis bisa menjelaskan apa yang terjadi saat itu. Kita butuh catatan kalibrasi dan hasil pemeriksaan setelah pengujian."
+"Mungkin bisa diperiksa, kalau unitnya masih ada dan kondisinya cukup baik," kata Nadia. "Tapi alat lama tidak otomatis bisa jelasin apa yang terjadi waktu itu. Kita butuh catatan kalibrasi sama hasil pemeriksaan setelah pengujian."
 
-"Berarti bukan langsung colok terus tanya siapa yang ngomong."
+"Berarti enggak bisa langsung colok terus— ya, oke, gue ngerti."
 
-"Tidak."
+Sabit ngomong pelan. "Padahal gue sudah nyiapin pertanyaan."
 
-Sabit menghela napas dramatis. "Padahal gue sudah menyiapkan pertanyaan wawancara."
+"Pertanyaan apa."
 
-"Pertanyaan apa?" tanya LEAX.
+"Kenapa kamu— enggak jadi. Lupa."
 
-"Kenapa kamu membalas sebelum dipanggil?"
+Rina abaikan kami. Dia nanya satu hal terakhir.
 
-LEAX tertawa.
+"Di catatan ini, kenapa lu tulis recheck? Siapa yang minta pemeriksaan ulang setelah test lead dibuka?"
 
-Rina mengabaikan mereka dan menanyakan satu hal terakhir. "Di catatan ini, kenapa lu menulis 'recheck'? Siapa yang meminta pemeriksaan ulang setelah test lead dibuka?"
+Nadia lihat tulisannya sendiri beberapa detik.
 
-Nadia melihat tulisan itu beberapa detik.
+"Saya tidak yakin. Saya ingat Maya minta kami berhenti ngulang tes dan periksa jalurnya terpisah. Tapi saya tidak bisa pastikan dia yang minta recheck dengan test lead terbuka, atau saya sendiri yang lakukan buat memastikan indikatornya tidak aktif lagi."
 
-"Saya tidak yakin. Saya ingat Maya meminta kami berhenti mengulang tes dan memeriksa jalur secara terpisah. Tapi saya tidak bisa memastikan apakah dia yang meminta recheck dengan test lead terbuka, atau saya melakukannya sendiri untuk memastikan indikator tidak aktif lagi."
-
-"Jadi urutan tindakan tepatnya belum bisa dipastikan."
+"Jadi urutan tindakannya persisnya belum bisa dipastikan."
 
 "Betul."
 
-Mereka menutup wawancara setelah memeriksa ulang tanggal dan kondisi catatan. Rina menyusun ringkasannya terpisah: satu bagian untuk isi dokumen, satu bagian untuk ingatan Nadia, dan satu bagian untuk hal yang masih belum diketahui.
+Wawancaranya ditutup setelah tanggal sama kondisi catatan diperiksa ulang. Rina susun ringkasannya terpisah. Isi dokumen sendiri, ingatan Nadia sendiri, yang belum diketahui sendiri.
 
-Sebelum berpisah, Nadia menyebut bahwa RT-6 pernah dipakai oleh tim jaringan lain. Ia tidak tahu apakah alat itu masih disimpan di gudang lama atau sudah dipindahkan saat konsolidasi inventaris.
+Sebelum pisah, Nadia bilang RT-6 pernah dipakai tim jaringan lain juga. Dia enggak tahu alat itu masih di gudang lama atau sudah dipindah waktu konsolidasi inventaris.
 
-Rina meminta izin untuk menelusuri catatan inventaris RT-6. Nadia menyetujuinya.
+Rina minta izin telusuri catatan inventaris RT-6. Nadia setuju.
 
-Di luar gedung, LEAX berhenti di bawah kanopi. Sinar matahari masih menyentuh halaman parkir.
+Di luar gedung gue berhenti di bawah kanopi. Mataharinya masih kena halaman parkir.
 
-"Gue punya teori," katanya.
+"Gue punya teori," kata gue.
 
-"Jangan dulu," jawab Rina.
+"Jangan dulu," kata Rina.
 
 "Belum gue bilang."
 
 "Karena gue tahu lu."
 
-Sabit mengangkat bilah. "Gue juga punya teori."
+Sabit angkat bilahnya dikit. "Gue juga punya teori."
 
-Rina menatap sabit itu. "Saya bahkan lebih tidak ingin mendengarnya."
+Rina lihat dia. "Saya bahkan lebih tidak ingin dengar."
 
-"Teori gue: alatnya punya masalah."
+"Teori gue alatnya bermasalah."
 
-Rina terdiam sejenak. "Itu justru kemungkinan yang harus kita periksa."
+Rina diam.
 
-LEAX menunjuk sabitnya. "Lihat? Dia kadang berguna."
+"Itu justru kemungkinan yang harus kita periksa," katanya.
 
-"Gue selalu berguna."
+Gue tunjuk sabit. "Tuh kan."
 
-"Lu tadi mau nanya alatnya kenapa bisa jawab telepon."
+"Gue memang kadang—" Sabit berhenti. "Eh, HP gue mana."
 
-"Dan itu pertanyaan bagus."
+"Itu HP gue."
 
-Mereka tidak menyimpulkan bahwa ada sesuatu yang berbicara melalui TP-04. Catatan Nadia hanya menunjukkan satu kejadian yang lebih spesifik: indikator return pada alat RT-6 sempat aktif setelah coupler dilepas dan test lead dibuka.
+"Oh iya."
 
-Kalau catatan itu akurat, pengujiannya tidak berhenti pada sinyal balik yang muncul saat jalur masih tersambung. Ada indikasi yang muncul ketika jalur uji seharusnya sudah terbuka.
+Rina masukin kode RT-6 ke daftar pencarian berikutnya.
 
-Namun satu kemungkinan biasa masih berdiri di depan mereka: kesalahan atau kerusakan pada alat uji.
+Gue masih kepikiran kedip indikator itu. Kurang dari satu detik, kata Nadia. Kecil banget. Tapi dia catat, terus dia simpan catatannya bertahun-tahun.
 
-Rina memasukkan kode RT-6 ke daftar pencarian berikutnya.
+Orang enggak nyimpan catatan sekecil itu kalau waktu itu enggak ada yang ganggu dia. Atau mungkin dia memang rapi aja orangnya. Gue enggak tahu.
 
-Mereka belum membutuhkan jawaban yang terdengar luar biasa.
-
-Mereka membutuhkan alat yang digunakan.
+Yang jelas sekarang kami harus nyari alatnya dulu.
 
 **Bersambung.**

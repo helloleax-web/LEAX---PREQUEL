@@ -1,225 +1,201 @@
 # Chapter 40 — The Point That Was Never There
 
-Folder pekerjaan instalasi berada di ruang arsip yang bahkan tidak punya papan nama.
+Ruang arsipnya enggak punya papan nama.
 
-Bukan karena ruang itu rahasia. Menurut petugas arsip, papan namanya dilepas saat renovasi dan belum pernah dipasang kembali. Menurut LEAX, itu bukti birokrasi bisa mengalahkan teknologi modern hanya dengan tidak membeli satu lembar akrilik.
+Gue kira memang sengaja. Ternyata kata petugasnya, papan namanya dilepas waktu renovasi, terus belum dipasang lagi sampai sekarang.
 
-"Tempat ini cocok jadi dungeon," katanya.
+"Oh," kata gue. "Kirain rahasia."
 
-Rina Wardani menatap lorong rak di hadapan mereka. "Karena gelap?"
+"Enggak," kata Rina. "Birokrasi saja."
 
-"Karena semua orang masuk dengan harapan nemuin sesuatu, lalu keluar bawa formulir."
+Petugas arsipnya namanya Lestari. Dia sudah nyiapin daftar pemindahan dokumen berdasarkan nomor pekerjaan instalasi yang disebut Maya. Kami enggak datang buat bongkar seluruh arsip. Cuma nyari satu lembar konfigurasi sementara yang seharusnya ikut pengujian EXT-00.
 
-Sabit hidup yang dibawanya mengangguk dari atas bahunya. "Final boss-nya pasti stempel."
+"Nomor pekerjaannya tidak ada di indeks EXT-00," kata Lestari. "Tapi konsolidasi jaringannya dilakukan beberapa tahap. Saya telusuri nomor pekerjaan yang berhubungan dengan U-1 dan jalur servis lama. Ada tiga map yang mungkin relevan."
 
-"Dan serangannya area-of-effect."
+"Yang mana dulu?" kata Rina.
 
-Petugas arsip, seorang perempuan bernama Lestari, tidak ikut tertawa. Ia sudah menyiapkan daftar pemindahan dokumen berdasarkan nomor pekerjaan instalasi yang disebut Maya Aditya. Mereka tidak datang untuk membongkar seluruh arsip. Mereka mencari satu lembar konfigurasi sementara yang semestinya menyertai pengujian EXT-00.
+"Yang punya lampiran pengujian komunikasi. Dua lainnya daftar material sama berita acara pemasangan."
 
-"Nomor pekerjaannya tidak ada di indeks EXT-00," kata Lestari. "Tapi Maya menyebut konsolidasi jaringan dilakukan dalam beberapa tahap. Saya telusuri nomor pekerjaan yang berhubungan dengan U-1 dan jalur servis lama. Ada tiga map yang mungkin relevan."
+Lestari taruh tiga map di meja pemeriksaan. Sampulnya cokelat semua, labelnya sudah pudar. Ada bekas staples yang ninggalin titik karat di pinggirnya.
 
-"Yang mana paling mungkin?" tanya Rina.
+Map pertama gue buka. Daftar kabel.
 
-"Yang punya lampiran pengujian komunikasi. Dua lainnya hanya daftar material dan berita acara pemasangan."
+Map kedua. Daftar material.
 
-Lestari meletakkan tiga map di meja pemeriksaan. Tidak ada yang tampak istimewa. Sampul cokelat, label pudar, dan bekas staples yang meninggalkan titik karat — seragam resmi dokumen yang sudah menunggu terlalu lama untuk dibuka lagi.
+Map ketiga gue buka, terus gue berhenti di satu halaman. Tulisan tangannya miring semua, hurufnya nyambung enggak jelas.
 
-LEAX membuka map pertama.
-
-Daftar kabel.
-
-Map kedua.
-
-Daftar material.
-
-Map ketiga.
-
-"HAH."
+"Ini tulisan apa..."
 
 Rina mendekat. "Ketemu?"
 
-"Bukan. Ada tulisan tangan yang bentuknya kayak orang nulis sambil dikejar utang."
+"Bukan. Tulisannya susah dibaca."
 
-Sabit itu mengintip. "Itu tulisan teknisi. Mereka punya bahasa sendiri."
+Sabit gue ngintip dari atas bahu gue. "Tulisan teknisi memang gitu."
 
-Di dalam map ketiga terdapat lembar kerja instalasi bertanggal beberapa tahun sebelum renovasi besar. Nomor pekerjaan cocok dengan salah satu referensi yang muncul pada arsip perubahan jaringan. Pada halaman kedua, ada daftar pengujian jalur komunikasi. EXT-00 tertulis di kolom *test route*.
+"Lu bisa baca?"
 
-Namun lembar yang mereka cari belum ada.
+"Enggak."
 
-Lestari membalik halaman satu per satu, lalu berhenti pada daftar lampiran. Di sana tertulis: Lampiran A, diagram jalur sementara. Lampiran B, hasil uji transmit/receive. Lampiran C, lembar konfigurasi titik uji. Lampiran D, berita acara pembongkaran.
+Di map ketiga ada lembar kerja instalasi, tanggalnya beberapa tahun sebelum renovasi besar. Nomor pekerjaannya cocok sama salah satu referensi di arsip perubahan jaringan. Halaman keduanya ada daftar pengujian jalur komunikasi. EXT-00 tertulis di kolom test route.
 
-Lampiran B sudah mereka temukan di arsip U-1. Lampiran C tidak berada di map.
+Tapi lembar yang kami cari belum ada di situ.
 
-"Bisa jadi dipisahkan saat pemindaian," kata Rina.
+Lestari balik halamannya satu-satu, berhenti di daftar lampiran. Di situ tertulis empat lampiran. Lampiran A diagram jalur sementara. Lampiran B hasil uji transmit/receive. Lampiran C lembar konfigurasi titik uji. Lampiran D berita acara pembongkaran.
 
-"Bisa," jawab Lestari. "Tapi daftar pemindahan menunjukkan map ini diterima dalam kondisi lengkap. Saya akan cek kotak lampiran lepas."
+Lampiran B sudah kami temukan di arsip U-1. Lampiran C enggak ada di map ini.
 
-LEAX mengangkat tangan. "Sebelum itu, boleh gue tanya sesuatu?"
+"Bisa kepisah waktu pemindaian," kata Rina.
 
-Lestari mengangguk.
+"Bisa," kata Lestari. "Tapi daftar pemindahannya menunjukkan map ini diterima dalam kondisi lengkap. Saya cek kotak lampiran lepas dulu."
 
-"Kalau dokumen dipisah dari map, apakah dia masih dokumen yang sama, atau udah jadi dokumen solo?"
+Dia pergi ke rak belakang. Kami nunggu di meja pemeriksaan. Gue duduk, rogoh ruang di samping kursi, keluar sekantong keripik. Gue tawarin ke Rina.
 
-Rina memejamkan mata sebentar.
+Dia geleng.
 
-Sabit itu menjawab, "Solo queue."
+"Yakin?"
 
-"Jangan," kata Rina.
+"Saya tidak makan keripik di ruang arsip."
 
-Mereka menunggu sementara Lestari memeriksa indeks penyimpanan lampiran. LEAX duduk di kursi, mengeluarkan sekantong keripik dari ruang dimensinya, lalu menawarkannya kepada Rina.
+"Kenapa? Dokumennya enggak akan protes."
 
-Rina menolak dengan gelengan kepala.
+"Justru itu masalahnya, kamu yang protes kalau remahnya—"
 
-"Yakin? Ini stok abadi."
+"Gue enggak protes."
 
-"Bukan berarti saya harus makan keripik di ruang arsip."
+Sabit gue buka ruang kecil di sebelahnya. "Sini, gue aja."
 
-"Justru ini tempat paling tepat. Biar dokumen-dokumen ini punya penonton."
+Gue masukin beberapa keripik ke ruang itu. Hilang. Dia memang makan begitu caranya.
 
-Sabit itu mengambil satu keripik. "Gue dukung. Arsip perlu hiburan."
-
-Beberapa menit kemudian, Lestari kembali membawa map tipis berisi lampiran yang dipisahkan dari sejumlah pekerjaan instalasi. Ia tidak langsung menyerahkannya. Ia mencocokkan nomor pekerjaan, tanggal, dan paraf penerimaan dengan daftar asli.
+Beberapa menit kemudian Lestari balik bawa map tipis. Isinya lampiran-lampiran yang kepisah dari beberapa pekerjaan instalasi. Dia enggak langsung kasih ke kami. Nomor pekerjaan, tanggal, sama paraf penerimaannya dicocokkan dulu sama daftar aslinya.
 
 "Ini lampiran C," katanya akhirnya. "Nomor pekerjaan dan parafnya cocok."
 
-Rina memakai sarung tangan arsip sebelum membuka lembar tersebut. Kertasnya lebih kecil dari halaman utama, dengan tabel konfigurasi dan sketsa sederhana. Tidak ada nama orang yang berbicara. Tidak ada rekaman suara. Hanya rincian teknis sebuah pengujian.
+Rina pakai sarung tangan arsip sebelum buka lembarnya. Kertasnya lebih kecil dari halaman utama. Isinya tabel konfigurasi sama sketsa sederhana. Enggak ada nama orang, enggak ada rekaman suara. Cuma rincian teknis pengujian.
 
-Di bagian atas tercetak:
+Di bagian atasnya tercetak:
 
-**TEMPORARY ROUTE CONFIGURATION — EXT-00**
+TEMPORARY ROUTE CONFIGURATION — EXT-00
 
-Di bawahnya: tujuannya verifikasi jalur balik, rute sumbernya EXT-00, titik ujinya **TP-04**, media sambungannya coupler servis portabel, tujuannya tidak ditugaskan, dan respons operator memerlukan konfirmasi manual.
+Di bawahnya ada tujuan verifikasi jalur balik. Rute sumbernya EXT-00. Titik ujinya TP-04. Media sambungannya coupler servis portabel. Tujuannya tidak ditugaskan. Respons operator perlu konfirmasi manual.
 
-Rina membaca ulang bagian *test point*. "TP-04."
+Rina baca ulang bagian titik ujinya. "TP-04."
 
-LEAX mendekat. "Titik uji empat."
+"Titik uji empat," kata gue.
 
-"Bukan nomor perangkat," Rina menegaskan. "Ini label titik sambungan sementara."
+"Bukan nomor perangkat. Ini label titik sambungan sementara."
 
-Lembar itu menyertakan sketsa kecil. Garis jalur EXT-00 berakhir pada sebuah simbol kotak yang diberi label TP-04. Dari kotak itu, satu garis putus-putus menuju tulisan *portable service coupler*. Tidak ada nomor ruangan atau nama perangkat tujuan. Di sisi kanan terdapat koordinat relatif terhadap denah instalasi: koridor servis, sisi utara, dekat panel distribusi lama.
+Sketsa kecilnya ada di bawah tabel. Garis jalur EXT-00 berhenti di kotak kecil berlabel TP-04. Dari kotak itu ada garis putus-putus ke tulisan portable service coupler. Enggak ada nomor ruangan, enggak ada nama perangkat tujuan. Di sisi kanan ada keterangan posisi terhadap denah instalasi: koridor servis, sisi utara, dekat panel distribusi lama.
 
-"Jadi sekarang kita tahu EXT-00 memang terhubung ke satu titik fisik saat pengujian," kata Rina. "Tapi kita belum tahu apakah titik itu dipakai pada malam Aini menerima pesan."
+"Jadi waktu pengujian, EXT-00 memang nyambung ke satu titik fisik," kata Rina.
 
-"Dan belum tahu apakah TP-04 masih ada," tambah Lestari.
+"TP-04 itu," kata gue.
 
-LEAX memiringkan kepala. "Kalau titiknya sementara, mungkin udah dicabut."
+"Iya. Tapi kita belum tahu titik itu dipakai atau tidak pada malam Aini menerima pesan."
 
-"Itu kemungkinan," kata Rina. "Kita perlu denah yang sesuai dengan tanggal pekerjaan. Bukan denah renovasi terbaru."
+"Dan belum tahu masih ada atau tidak," kata Lestari.
 
-Lestari memeriksa nomor gambar pada bagian bawah lembar. Ada referensi ke **INST-OLD / SHEET 7B**. Ia membuka katalog denah dan menemukan catatan lembar tersebut disimpan sebagai gambar ukuran besar, bukan bagian dari map pekerjaan.
+Gue lihat sketsanya lagi. "Kalau titiknya sementara, mungkin sudah dicabut."
 
-"Lokasinya di penyimpanan denah," katanya. "Saya bisa minta petugas membawanya ke sini."
+"Mungkin," kata Rina. "Kita perlu denah yang sesuai tanggal pekerjaannya. Bukan denah renovasi terbaru."
+
+Di bagian bawah lembar ada referensi gambar: INST-OLD / SHEET 7B. Lestari cek katalog denah. Lembar itu disimpan sebagai gambar ukuran besar, bukan bagian dari map pekerjaan.
+
+"Di penyimpanan denah," katanya. "Saya minta petugas bawakan ke sini."
 
 "Jangan dilipat," kata Rina.
 
 "Tidak akan."
 
-LEAX menatap sketsa TP-04 lagi. "Jadi selama ini kita nyari suara, padahal harusnya nyari colokan?"
+Sambil nunggu, Rina foto lembar konfigurasinya sesuai prosedur. Nomor pekerjaan, nomor lampiran, kondisi dokumennya dicatat. Lestari bikin salinan kerja. Aslinya tetap disimpan di ruang arsip, enggak ada yang bawa pulang.
 
-"Bukan colokan biasa," jawab Rina. "Coupler servis portabel. Dan kita belum tahu apakah titik uji itu berkaitan dengan suara yang didengar Aini."
+HP Rina getar.
 
-"Berarti side quest kita punya sub-side quest."
+Dia baca pesannya, diam, baca sekali lagi. Terus HP-nya ditaruh di meja, layarnya dihadapkan ke gue.
 
-Sabit itu mengangkat bilahnya sedikit. "Questception."
+Pesan dari nomor tak dikenal.
 
-Rina menunjuk mereka berdua. "Tolong jangan beri nama begitu di laporan."
+Jangan cari TP-04 di denah renovasi. Titik itu sudah dipindahkan sebelum renovasi dimulai.
 
-Sebelum denah datang, Rina memotret lembar konfigurasi sesuai prosedur dan mencatat nomor pekerjaan, nomor lampiran, serta kondisi dokumen. Lestari membuat salinan kerja dan tetap menyimpan dokumen asli di ruang arsip. Tidak ada yang membawa pulang kertas itu.
+Sabit gue bersiul pelan. "Dia tahu kita nemu TP-04."
 
-Ponsel Rina bergetar.
+"Belum tentu," kata Rina. "Bisa saja dia menduga kita akan menemukan lampirannya."
 
-Sebuah pesan masuk dari nomor tak dikenal.
+"Dia nyebut titiknya sudah dipindahkan," kata gue.
 
-**Jangan cari TP-04 di denah renovasi. Titik itu sudah dipindahkan sebelum renovasi dimulai.**
+"Informasi yang belum terverifikasi."
 
-Rina tidak langsung menunjukkan layar kepada LEAX. Ia membaca pesan itu dua kali, lalu meletakkan ponsel di meja.
+"Iya, gue enggak bilang itu fakta. Gue cuma bilang dia nyebut itu."
 
-"Pesan baru?" tanya LEAX.
+Rina tulis pesannya ke catatan investigasi sebagai komunikasi belum terverifikasi. Isinya enggak dimasukkan sebagai fakta arsip.
 
-Rina mengangguk dan memperlihatkannya.
+Nunggu denahnya lumayan lama. Lestari sempat balik sekali, bilang petugas penyimpanan lagi nyari tabung gambarnya. Gue kira denah segede itu gampang ketemu. Ternyata tabungnya banyak, labelnya mirip-mirip.
 
-Sabit itu bersiul. "Wah. Orang itu tahu kita nemu TP-04."
+"Yang INST-OLD ada beberapa," kata Lestari. "Harus dicocokkan nomor lembarnya."
 
-"Belum tentu," kata Rina. "Pesan ini bisa saja dikirim berdasarkan dugaan bahwa kita akan menemukan lampiran."
+"7B," kata Rina.
 
-"Dan dia nyebut titik itu udah dipindahkan," kata LEAX. "Itu informasi baru."
+"Iya, itu yang lagi dicari."
 
-"Informasi yang belum diverifikasi."
+Gue duduk lagi. Keripik gue sudah gue masukin ruang, jadi enggak ada yang bisa dikunyah. Sabit gue melayang dekat rak, baca label-label map entah buat apa.
 
-LEAX mengangkat kedua tangan. "Gue nggak bilang itu fakta. Gue cuma bilang ini petunjuk. Santai, Bu Label."
+"Lu nemu apa?" kata gue.
 
-Rina mengabaikan julukan itu dan menulis pesan tersebut ke catatan investigasi sebagai komunikasi yang belum terverifikasi. Isi pesannya tidak dimasukkan sebagai fakta arsip.
+"Enggak. Labelnya tahun semua."
 
-Denah INST-OLD / SHEET 7B tiba dua puluh menit kemudian. Kertasnya lebar, dengan beberapa lapisan anotasi dari periode berbeda. Lestari dan Rina mencocokkan nomor pekerjaan dan tanggal revisi. Versi yang tepat ditemukan pada lembar revisi kedua.
+"Terus kenapa dibaca?"
 
-TP-04 ditandai di koridor servis sisi utara, dekat panel distribusi lama.
+"Bosan."
 
-Namun ada dua tanda tambahan yang tidak muncul di konfigurasi awal.
+Rina buka tabletnya, periksa lagi foto lembar konfigurasi yang tadi dia ambil. Dia zoom bagian sketsanya, terus catat sesuatu. Gue lihat dari sebelah, tapi enggak nanya. Kalau penting dia bilang sendiri, biasanya.
 
-Satu garis menunjukkan jalur menuju ruang peralatan yang sudah tidak digunakan. Tanda kedua — ditulis dengan tinta berbeda — menunjukkan TP-04 dipindahkan ke **landing tangga servis bagian atas**. Di sampingnya tertulis tanggal pemindahan dan kode pekerjaan lain.
+Denahnya datang dua puluh menit kemudian. Kertasnya lebar banget, mejanya hampir enggak cukup. Ada beberapa lapisan catatan dari periode berbeda, tulisannya beda-beda tangan. Lestari sama Rina cocokkan nomor pekerjaan dan tanggal revisinya. Versi yang tepat ada di lembar revisi kedua.
 
-Rina memperbesar foto denah pada tablet. "Landing tangga atas."
+TP-04 ditandai di koridor servis sisi utara, dekat panel distribusi lama. Sama seperti keterangan di lembar konfigurasi.
 
-LEAX tidak langsung menjawab. Ia mengambil lembar konfigurasi U-1 yang sebelumnya mereka temukan dan meletakkannya di samping denah.
+Tapi ada dua tanda tambahan yang enggak ada di konfigurasi awal.
 
-U-1 juga berada di landing tangga atas.
+Satu garis nunjuk ke ruang peralatan yang sudah enggak dipakai. Tanda kedua ditulis pakai tinta yang beda: TP-04 dipindahkan ke landing tangga servis bagian atas. Di sebelahnya ada tanggal pemindahan sama kode pekerjaan lain.
 
-Tetapi kesamaan lokasi tidak membuktikan U-1 dan TP-04 adalah titik yang sama. Denah hanya menunjukkan TP-04 dipindahkan ke area yang sama. Tidak ada catatan yang menyatakan coupler portabel tetap terpasang setelah pengujian.
+Rina perbesar foto denahnya di tablet. "Landing tangga atas."
 
-"Ini bisa menjelaskan kenapa EXT-00 tidak punya tujuan perangkat tetap," kata Rina. "Jalur uji itu mungkin dihubungkan ke titik sementara yang berpindah-pindah."
+Gue enggak langsung jawab. Lembar konfigurasi U-1 yang kemarin kami temukan gue taruh di sebelah denah.
 
-"Dan titik terakhirnya ada di dekat U-1," kata LEAX.
+U-1 juga di landing tangga atas.
 
-"Dekat, bukan identik."
+"Eh," kata gue. "Sama tempatnya."
 
-Sabit itu mengangguk. "Jangan sampai kita nge-merge dua titik cuma karena tinggal satu lantai."
+"Area yang sama," kata Rina. "Bukan berarti titik yang sama. Denah ini cuma menunjukkan TP-04 dipindahkan ke area itu. Tidak ada catatan coupler portabelnya tetap terpasang sesudah pengujian."
 
-LEAX menunjuk sabit itu. "Tumben otak lu nyala."
+"Iya, iya. Dekat, bukan sama."
 
-"Gue selalu nyala. Lu aja sering skip tutorial."
+Sabit gue ngangguk. "Jangan digabung cuma gara-gara satu lantai."
 
-Lestari mencatat denah asli harus dikembalikan ke penyimpanan setelah pemeriksaan. Rina menyalin nomor pekerjaan pemindahan TP-04, lalu meminta indeks dokumen untuk pekerjaan tersebut.
+"Tumben bener," kata gue.
 
-Nomor itu berbeda dari nomor instalasi U-1.
+"Gue sering bener. Lu saja yang—"
 
-Artinya, pemindahan TP-04 merupakan pekerjaan tersendiri dan punya arsip sendiri.
+"Yang apa?"
 
-Di bagian bawah denah, kode pekerjaan itu terbaca jelas:
+"Enggak. Lupa."
 
-**MOVE ORDER: MO-17**
+Lestari ingatkan denah aslinya harus balik ke penyimpanan sesudah pemeriksaan. Rina salin nomor pekerjaan pemindahan TP-04, terus minta indeks dokumen buat pekerjaan itu.
 
-Rina mencari kode MO-17 pada katalog. Hasilnya menunjukkan satu paket dokumen yang belum mereka buka: berita acara pemindahan titik, daftar personel, dan catatan uji setelah pemindahan.
+Nomornya beda dari nomor instalasi U-1. Pemindahan TP-04 itu pekerjaan tersendiri, arsipnya juga sendiri.
+
+Di bagian bawah denah, kodenya terbaca jelas:
+
+MOVE ORDER: MO-17
+
+Rina cari kode itu di katalog. Ada satu paket dokumen yang belum kami buka. Isinya berita acara pemindahan titik, daftar personel, sama catatan uji sesudah pemindahan.
 
 "Ini langkah berikutnya," katanya.
 
-LEAX memasukkan kembali keripiknya ke ruang dimensi. "Akhirnya ada koordinat. Gue udah bosen nyari orang lewat dokumen yang nyari orang lewat dokumen."
+Gue masukin keripik gue balik ke ruang. "Oke. MO-17."
 
-Sabit itu menambahkan, "Kita sekarang punya lokasi, bukan jawaban."
+"Paketnya bisa menunjukkan siapa yang memindahkan TP-04, dan apakah titik itu diuji lagi sesudahnya," kata Rina. "Tapi kalaupun ada nama teknisi, itu belum membuktikan siapa yang mengirim suara ke Aini."
 
-"Betul," kata Rina. "MO-17 bisa menunjukkan siapa yang memindahkan TP-04 dan apakah titik itu diuji kembali. Tapi bahkan kalau ada nama teknisi, itu belum membuktikan siapa yang mengirim suara kepada Aini."
+"Iya."
 
-LEAX berdiri. "Oke. Kita cari MO-17."
+Kami keluar dari ruang arsip. Papan namanya tetap enggak ada.
 
-Ia berhenti di ambang pintu, menoleh ke sabit itu. "Kalau ternyata dokumennya hilang?"
-
-Sabit itu menjawab tanpa ragu, "Kita bikin dungeon di ruang arsip."
-
-"Jangan," kata Rina dari belakang mereka.
-
-"Bercanda," kata LEAX.
-
-Sabit itu menambahkan, "Mungkin."
-
-Mereka meninggalkan ruang arsip dengan satu temuan yang bisa diuji: TP-04 bukan perangkat, melainkan titik sambungan sementara yang pernah dipindahkan ke landing tangga servis bagian atas. Pemindahan itu tercatat dalam pekerjaan MO-17.
-
-Untuk pertama kalinya, pencarian mereka tidak hanya mengikuti rantai komunikasi di atas kertas. Mereka punya satu lokasi fisik dan satu nomor pekerjaan yang bisa ditelusuri.
-
-Mereka belum menemukan siapa yang berbicara.
-
-Mereka bahkan belum membuktikan suara Aini berasal dari EXT-00.
-
-Tetapi sekarang mereka tahu ke mana harus pergi berikutnya.
-
-**MO-17.**
-
-**Bersambung.**
+Bersambung.

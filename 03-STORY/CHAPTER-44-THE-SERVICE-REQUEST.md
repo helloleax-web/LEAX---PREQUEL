@@ -1,139 +1,161 @@
 # Chapter 44 — The Service Request
 
-Bagian pengadaan punya satu kelebihan dibanding ruang arsip teknis: semua orang di sana tahu cara menemukan dokumen.
+Gue sudah isi tiga lembar formulir sebelum Rina dapat nomor antrean.
 
-Bagian pengadaan juga punya satu kekurangan: semua orang di sana tahu cara meminta formulir tambahan.
+Tiga. Gue hitung sendiri, soalnya gue enggak percaya.
 
-LEAX sudah mengisi tiga lembar permintaan sebelum Rina berhasil mendapatkan nomor antrean pemeriksaan arsip.
+"Ini buat apa semua sih," kata gue.
 
-"Gue cuma mau tahu apakah alatnya dijemput," katanya.
+Petugas pengadaannya namanya Surya. Dia lihat tumpukan formulir di depan gue.
 
-Petugas pengadaan, seorang pria bernama Surya, melihat tumpukan formulir itu. "Untuk itu kami perlu nomor aset, nomor permintaan layanan, dan dasar permintaan akses."
+"Untuk itu kami perlu nomor aset, nomor permintaan layanan, dan dasar permintaan akses."
 
-"Nomor aset ada. Nomor permintaan ada. Dasar permintaan: rasa penasaran."
+"Nomor aset ada. Nomor permintaannya ada. Dasar permintaannya... gue penasaran."
 
 "Mohon ditulis secara formal."
 
-Sabit hidup berbisik, "Tulis: demi kepentingan ilmu pengetahuan dan menghindari plot hole."
+Sabit bisik di sebelah gue. "Tulis aja demi—"
 
-Rina mengambil formulir dari tangan LEAX. "Saya yang isi."
+"Jangan," kata Rina. Dia ambil formulirnya dari tangan gue. "Saya yang isi."
 
-Surya menerima permintaan mereka dan memeriksa nomor SR-88. Ia menjelaskan bahwa Central Instrument Service merupakan penyedia jasa eksternal yang pernah menangani beberapa alat ukur dan alat uji jaringan. Kontrak lamanya tidak lagi aktif, tetapi arsip pengadaan masih menyimpan daftar permintaan layanan.
+Bagian pengadaan itu orang-orangnya tahu cara nyari dokumen. Itu gue akui. Tapi mereka juga tahu cara minta formulir tambahan. Itu juga gue akui, agak kesal.
 
-"SR-88 tercatat sebagai permintaan diagnostik," kata Surya. "Tapi nomor itu bukan bukti transaksi selesai. Kita harus mencari dokumen penerimaan vendor atau berita acara pengiriman."
+Surya terima permintaan kami, periksa nomor SR-88.
+
+Dia jelasin Central Instrument Service itu penyedia jasa eksternal yang dulu pernah tangani beberapa alat ukur sama alat uji jaringan. Kontrak lamanya sudah enggak aktif, tapi arsip pengadaan masih nyimpan daftar permintaan layanannya.
+
+"SR-88 tercatat sebagai permintaan diagnostik," kata Surya. "Tapi nomor itu bukan bukti transaksinya selesai. Kita harus cari dokumen penerimaan vendor atau berita acara pengiriman."
 
 "Bisa dilacak dari nomor kontrak?" tanya Rina.
 
-Surya membuka indeks pengadaan. Ia menemukan satu referensi kontrak yang terkait dengan Central Instrument Service, lalu mencocokkannya dengan daftar permintaan layanan.
+Surya buka indeks pengadaan. Dia nemu satu referensi kontrak yang nyambung ke Central Instrument Service, terus cocokkan sama daftar permintaan layanan.
 
-"Ini dia. SR-88 terdaftar di bawah kontrak pemeliharaan instrumen tahun itu. Ada tiga dokumen yang relevan: permintaan layanan, persetujuan biaya pemeriksaan, dan catatan penjadwalan penjemputan."
+"Ini. SR-88 terdaftar di bawah kontrak pemeliharaan instrumen tahun itu. Ada tiga dokumen yang relevan. Permintaan layanan, persetujuan biaya pemeriksaan, dan catatan penjadwalan penjemputan."
 
-"Tidak ada tanda terima?" tanya Rina.
+"Tanda terima?" tanya Rina.
 
 "Belum terlihat di indeks ini."
 
-Surya mencetak daftar dokumen dan membawanya ke ruang pemeriksaan. Mereka memulai dari permintaan layanan. Isinya cocok dengan catatan inventaris RT-6: unit return tester ditahan karena indikator return aktif tanpa sinyal yang diberikan.
+Surya cetak daftar dokumennya, bawa ke ruang pemeriksaan.
+
+Kami mulai dari permintaan layanan. Isinya cocok sama catatan inventaris RT-6. Unit return tester ditahan karena indikator return-nya aktif tanpa sinyal yang dikasih.
 
 Di bagian deskripsi kerusakan tertulis:
 
-**Intermittent false return indication. Unit not approved for field use.**
+Intermittent false return indication. Unit not approved for field use.
 
-Rina menandai kalimat itu.
+Rina tandai kalimat itu.
 
-"Ini istilah yang lebih spesifik daripada catatan inventaris," katanya. "False return indication."
+"Istilahnya lebih spesifik dari catatan inventaris," katanya. "False return indication."
 
-"Ya," jawab Surya. "Itu deskripsi dari bagian teknis saat mengajukan layanan. Bukan hasil diagnosis vendor."
+"Iya," kata Surya. "Itu deskripsi dari bagian teknis waktu mengajukan layanan. Bukan hasil diagnosis vendor."
 
-Dokumen berikutnya adalah persetujuan biaya pemeriksaan. Nilai pemeriksaannya disetujui, tetapi kolom biaya perbaikan dibiarkan kosong. Artinya, pengadaan menyetujui pemeriksaan awal, bukan perbaikan apa pun yang mungkin diperlukan setelah diagnosis.
+Dokumen berikutnya persetujuan biaya pemeriksaan. Nilai pemeriksaannya disetujui. Kolom biaya perbaikannya kosong.
 
-Dokumen ketiga adalah penjadwalan penjemputan.
+Artinya pengadaan setuju pemeriksaan awal. Bukan perbaikan apa pun yang mungkin perlu setelah diagnosis.
 
-**Pickup requested: 18 September, 09:00–12:00.**
-**Collection point: Technical Warehouse, Bay 2.**
-**Vendor confirmation: Pending.**
+Gue lihat kolom kosongnya. "Jadi kalau alatnya perlu diperbaiki, itu urusan formulir lain."
 
-"Pending," kata LEAX.
+"Iya," kata Surya.
 
-Rina mengangguk. "Ini hanya jadwal yang diminta. Belum ada konfirmasi vendor."
+"Tentu saja."
 
-Surya membuka catatan komunikasi pengadaan. Ada satu entri dua hari setelah jadwal penjemputan:
+Dokumen ketiga penjadwalan penjemputan.
 
-**Vendor requested revised collection window.**
+Pickup requested: 18 September, 09:00–12:00.
+Collection point: Technical Warehouse, Bay 2.
+Vendor confirmation: Pending.
 
-Tidak ada tanggal baru di entri itu.
+"Pending," kata gue.
 
-"Apakah ada korespondensi lengkap?" tanya Rina.
+Rina angguk. "Ini cuma jadwal yang diminta. Belum ada konfirmasi vendor."
 
-"Ada kemungkinan di arsip surat keluar-masuk. Bagian pengadaan hanya menyimpan ringkasan."
+Surya buka catatan komunikasi pengadaan. Ada satu entri dua hari setelah jadwal penjemputan.
 
-Mereka meminta indeks korespondensi berdasarkan SR-88 dan nama vendor. Surya menemukan dua nomor surat: satu permintaan penjadwalan ulang dari vendor, satu balasan dari pengadaan yang meminta tanggal alternatif.
+Vendor requested revised collection window.
 
-Tidak ada jawaban lanjutan yang tercatat.
+Enggak ada tanggal baru di entri itu.
 
-LEAX menyandarkan kepala ke kursi. "Jadi vendor minta jadwal baru, pengadaan minta tanggal alternatif, terus semua orang menghilang."
+"Ada korespondensi lengkapnya?" tanya Rina.
 
-"Tidak," kata Rina. "Tidak adanya catatan di indeks ini bukan bukti tidak ada komunikasi. Bisa saja korespondensinya tercatat di sistem lain."
+"Mungkin di arsip surat keluar-masuk. Bagian pengadaan cuma simpan ringkasannya."
 
-Sabit mengangguk. "Dokumen punya multiverse."
+Kami minta indeks korespondensi pakai SR-88 sama nama vendornya. Surya nemu dua nomor surat. Satu permintaan penjadwalan ulang dari vendor. Satu balasan dari pengadaan yang minta tanggal alternatif.
+
+Enggak ada jawaban lanjutan yang tercatat.
+
+Gue sandarin kepala ke kursi. "Jadi vendor minta jadwal baru, pengadaan minta tanggal alternatif, terus... enggak ada lagi."
+
+"Enggak adanya catatan di indeks ini bukan bukti enggak ada komunikasi," kata Rina. "Bisa korespondensinya tercatat di sistem lain."
+
+Sabit angguk. "Dokumennya banyak cabangnya."
 
 "Jangan mulai," kata Rina.
 
-Surya memeriksa sistem surat-menyurat lama. Ia menemukan satu lampiran hasil ekspor yang memuat nomor referensi SR-88, tetapi tidak ada isi surat. Ada pula kode penerima internal:
+"Gue cuma bilang cabang."
 
-**PROC-OUT / 88-C**
+Surya periksa sistem surat-menyurat lama. Dia nemu satu lampiran hasil ekspor yang ada nomor referensi SR-88-nya, tapi enggak ada isi suratnya. Ada juga kode penerima internal.
 
-Kode tersebut mengarah ke unit pengiriman dokumen kontrak, bukan ke vendor secara langsung.
+PROC-OUT / 88-C
+
+Kode itu ngarah ke unit pengiriman dokumen kontrak. Bukan ke vendor langsung.
 
 "Berarti kita perlu cari arsip surat keluar," kata Rina.
 
-"Betul," jawab Surya. "Tapi saya perlu minta akses dari pengelola arsip korespondensi. Itu unit terpisah."
+"Betul," kata Surya. "Tapi saya perlu minta akses dari pengelola arsip korespondensi. Itu unit terpisah."
 
-LEAX mengangkat tangan. "Satu pertanyaan. Apakah Central Instrument Service masih ada?"
+Gue angkat tangan. "Satu pertanyaan. Central Instrument Service masih ada enggak?"
 
-Surya mencari nama vendor pada daftar penyedia terbaru. Nama itu tidak muncul sebagai penyedia aktif. Namun arsip kontrak mencatat alamat kantor dan nomor registrasi perusahaan pada saat kontrak berlaku.
+Surya cari nama vendornya di daftar penyedia terbaru. Nama itu enggak muncul sebagai penyedia aktif. Tapi arsip kontraknya nyatat alamat kantor sama nomor registrasi perusahaan waktu kontraknya berlaku.
 
-"Status vendor saat ini belum bisa saya pastikan dari sistem ini," katanya. "Kontraknya sudah berakhir. Kita harus cek arsip registrasi atau dokumen kontrak untuk mengetahui identitas badan usaha secara lengkap."
+"Status vendor saat ini belum bisa saya pastikan dari sistem ini," katanya. "Kontraknya sudah berakhir. Kita harus cek arsip registrasi atau dokumen kontrak buat tahu identitas badan usahanya lengkap."
 
-Rina mencatat bahwa status vendor tidak boleh disimpulkan hanya dari ketiadaan nama pada daftar aktif.
+Rina catat itu. Status vendor enggak boleh disimpulkan cuma karena namanya enggak ada di daftar aktif.
 
-Mereka menutup pemeriksaan dengan salinan terverifikasi dari tiga dokumen pengadaan. Tidak ada bukti bahwa RT-6 pernah dijemput. Tidak ada bukti bahwa vendor pernah menerima alat. Tidak ada hasil diagnosis.
+Pemeriksaannya kami tutup pakai salinan terverifikasi dari tiga dokumen pengadaan itu.
 
-Tetapi kini urutan administrasinya terlihat lebih jelas.
+Enggak ada bukti RT-6 pernah dijemput.
 
-Bagian teknis mengajukan SR-88. Pengadaan menyetujui biaya pemeriksaan. Penjemputan dijadwalkan, lalu vendor meminta jadwal alternatif. Pengadaan membalas, tetapi jejak komunikasi setelah itu belum ditemukan.
+Enggak ada bukti vendor pernah terima alatnya.
 
-"Kalau alatnya tidak pernah dijemput, dia tetap di gudang sampai sekarang," kata LEAX.
+Enggak ada hasil diagnosis.
 
-"Benar," jawab Rina. "Tapi kita harus cek catatan perpindahan aset setelah SR-88. Jangan menganggap status gudang hari ini membuktikan lokasi alat pada tahun itu."
+Tapi urutan administrasinya sekarang kelihatan lebih jelas dari kemarin. Gue enggak bilang jelas banget. Lebih jelas aja.
 
-Surya menyebut ada formulir serah-terima aset yang biasanya dibuat jika barang keluar dari gudang. Nomornya tidak muncul pada daftar SR-88, tetapi bisa dicari melalui nomor aset RT/06/118.
+Bagian teknis ajukan SR-88. Pengadaan setujui biaya pemeriksaan. Penjemputan dijadwalkan, terus vendor minta jadwal alternatif. Pengadaan balas, tapi jejak komunikasi setelah itu belum ketemu.
 
-Rina menuliskan nomor tersebut.
+"Kalau alatnya enggak pernah dijemput, dia tetap di gudang sampai sekarang," kata gue.
 
-"Langkah berikutnya: arsip pengiriman dan serah-terima aset."
+"Benar," kata Rina. "Tapi kita harus cek catatan perpindahan aset setelah SR-88. Jangan anggap status gudang hari ini buktiin lokasi alatnya di tahun itu."
 
-Sabit mengangkat bilahnya. "Akhirnya kita bisa tahu apakah RT-6 pernah naik kendaraan."
+Surya bilang ada formulir serah-terima aset yang biasanya dibuat kalau barang keluar dari gudang. Nomornya enggak muncul di daftar SR-88, tapi bisa dicari pakai nomor aset RT/06/118.
 
-LEAX menepuk gagang sabit. "Arc transportasi."
+Rina tulis nomor itu.
 
-"Gue mau jadi sopir."
+"Langkah berikutnya arsip pengiriman sama serah-terima aset."
 
-"Lu bahkan nggak punya SIM."
+Sabit angkat bilahnya. "Akhirnya kita tahu RT-6 pernah naik kendaraan apa enggak."
+
+Gue tepuk gagangnya pelan. "Lu jangan ngayal jadi sopir lagi."
+
+"Gue enggak bilang mau jadi sopir."
+
+"Lu mau bilang."
+
+"...Iya sih."
+
+"Lu enggak punya SIM."
 
 "Gue punya bilah."
 
-"Bukan syarat mengemudi."
+"Itu bukan syarat mengemudi."
 
-Rina berdiri dan merapikan dokumen. "Kita belum tahu apakah alat itu pernah dikirim. Tapi ada satu hal yang sudah jelas: SR-88 tidak selesai di tahap penjadwalan. Kita perlu menemukan bukti perpindahan fisiknya."
+Rina berdiri, rapikan dokumennya. "Kita belum tahu alat itu pernah dikirim apa enggak. Tapi satu hal sudah jelas. SR-88 enggak selesai di tahap penjadwalan. Kita perlu bukti perpindahan fisiknya."
 
-Mereka meninggalkan bagian pengadaan dengan tiga salinan dokumen dan satu nomor aset.
+Kami pergi dari bagian pengadaan bawa tiga salinan dokumen sama satu nomor aset.
 
-Bukan jawaban akhir.
+Gue lihat nomor asetnya sekali lagi sebelum masukin ke saku. RT/06/118.
 
-Namun untuk pertama kalinya, jalur administratif SR-88 tidak lagi berupa satu baris status yang menggantung. Ada permintaan layanan, persetujuan biaya, jadwal penjemputan yang belum dikonfirmasi, dan korespondensi yang terputus setelah vendor meminta perubahan jadwal.
-
-Pertanyaan berikutnya bukan lagi sekadar siapa yang seharusnya memeriksa RT-6.
-
-Pertanyaannya: apakah RT-6 pernah meninggalkan gudang?
+Besok kami cari formulir serah-terimanya. Kalau formulir itu enggak ada juga, gue enggak tahu harus senang atau kesal.
 
 **Bersambung.**

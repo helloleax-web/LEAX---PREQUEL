@@ -1,170 +1,172 @@
 # Chapter 46 — The Review Without a Result
 
-Arsip mutu teknis memiliki aturan yang berbeda dari gudang.
+Gue enggak suka arsip yang rapi.
 
-Dokumen tidak disusun berdasarkan lokasi barang, tetapi berdasarkan jenis pemeriksaan, unit penanggung jawab, dan status tindak lanjut. Rina menganggap sistem itu masuk akal. LEAX menganggapnya sebagai cara elegan untuk membuat satu dokumen bisa bersembunyi di tujuh tempat sekaligus.
+Bukan karena gue suka berantakan. Arsip rapi itu... kalau dokumennya enggak ada di tempat yang seharusnya, nyarinya jadi lebih susah. Soalnya semua orang yakin sistemnya benar.
 
-"QA-RT6-09," kata petugas arsip, seorang pria bernama Bagas. "Saya menemukan indeksnya. Tapi file utamanya tidak berada di folder hasil pemeriksaan."
+Arsip mutu teknis nyusun dokumen bukan dari lokasi barang. Dari jenis pemeriksaan, unit penanggung jawab, sama status tindak lanjut. Rina bilang itu masuk akal. Gue bilang dalam hati aja, satu dokumen bisa sembunyi di banyak tempat kalau begini.
 
-"Di mana?" tanya Rina.
+Petugasnya namanya Bagas. Dia cari QA-RT6-09 di indeks.
+
+"Ketemu indeksnya," katanya. "Tapi file utamanya tidak di folder hasil pemeriksaan."
+
+Rina angkat kepala. "Di mana?"
 
 "Folder tinjauan penyimpangan."
 
-LEAX menatap sabitnya. "Kedengarannya kayak folder tempat semua masalah masuk, terus nggak keluar lagi."
+Gue lihat sabit. "Folder masalah masuk terus enggak keluar lagi itu."
 
-"Seperti inventory lu," kata sabit.
+"Kayak inventory lu."
 
 "Inventory gue rapi."
 
-"Lu pernah nyimpen tiga bungkus keripik di dalam satu bungkus keripik."
+"Lu pernah simpan tiga bungkus keripik di dalam satu bungkus keripik."
 
-"Itu efisiensi ruang."
+"Itu biar hemat tempat."
 
-Bagas mengantar mereka ke meja pemeriksaan dokumen. Ia menampilkan indeks QA-RT6-09 dan mencocokkan nomor aset RT/06/118. Judul dokumen terbaca:
+Bagas antar kami ke meja pemeriksaan dokumen. Dia tampilin indeks QA-RT6-09, cocokkan nomor aset RT/06/118. Judul dokumennya:
 
-**INTERNAL QUALITY REVIEW — RT-6 / SR-88**
+INTERNAL QUALITY REVIEW — RT-6 / SR-88
 
-Rina membuka file tersebut.
+Rina buka filenya. Halaman pertama isinya alasan tinjauan. Layanan eksternal SR-88 enggak terlaksana, RT-6 tetap HOLD, unit mutu diminta mutusin alatnya perlu diuji ulang internal, dipertahankan enggak layak pakai, atau diajukan penghapusan.
 
-Halaman pertama menjelaskan alasan tinjauan: layanan eksternal SR-88 tidak terlaksana, sementara RT-6 tetap berstatus HOLD. Unit mutu diminta menentukan apakah alat perlu diuji ulang secara internal, dipertahankan dalam status tidak layak pakai, atau diajukan untuk penghapusan.
+"Jadi ini tinjauan administratif, sekaligus keputusan teknis soal status alat," kata Rina.
 
-"Jadi ini memang tinjauan administratif sekaligus keputusan teknis soal status alat," kata Rina.
+"Sejauh halaman pertama, Bu," kata Bagas. "Lampiran-nya perlu dibaca juga."
 
-"Sejauh halaman pertama," jawab Bagas. "Kita perlu baca lampirannya."
+Lampiran A ringkasan riwayat inventaris. Isinya sama kayak yang sudah kami lihat. RT-6 dipakai di MO-17, gagal dua tes kalibrasi, enggak pernah tercatat keluar lewat SR-88. Gue baca sekilas aja, bagian ini gue sudah hafal di luar kepala, sayangnya.
 
-Lampiran A adalah ringkasan riwayat inventaris. Isinya sama dengan dokumen yang sudah mereka lihat: RT-6 digunakan pada MO-17, gagal dalam dua tes kalibrasi, dan tidak pernah tercatat keluar melalui SR-88.
+Lampiran B daftar pemeriksaan visual. Casing, tombol, layar, konektor, semuanya dinyatakan enggak menunjukkan kerusakan fisik yang jelas. Tapi pengujian fungsi enggak ada di lampiran itu.
 
-Lampiran B berisi daftar pemeriksaan visual. Casing, tombol, layar, dan konektor dinyatakan tidak menunjukkan kerusakan fisik yang jelas. Namun tidak ada pengujian fungsi pada lampiran itu.
+Lampiran C yang kami cari.
 
-Lampiran C adalah bagian yang mereka cari.
+REVIEW DECISION
 
-**REVIEW DECISION**
+External service: not completed.
+Internal functional retest: not authorized.
+Unit status: HOLD.
+Further action: preserve unit and retrieve original field-test records.
 
-- External service: not completed.
-- Internal functional retest: not authorized.
-- Unit status: HOLD.
-- Further action: preserve unit and retrieve original field-test records.
-
-Rina membaca baris kedua dua kali.
+Rina baca baris kedua dua kali.
 
 "Pengujian fungsi internal tidak diizinkan."
 
-"Kenapa?" tanya LEAX.
+Gue garuk kepala. "Kenapa?"
 
-Bagas membuka catatan alasan keputusan. Di sana tertulis bahwa metode pengujian kalibrasi sebelumnya belum berhasil mengisolasi sumber indikator return. Mengulang tes tanpa prosedur diagnostik yang disetujui berisiko menghasilkan data yang sama-sama tidak dapat ditafsirkan.
+Bagas buka catatan alasan keputusannya. Di situ tertulis metode pengujian kalibrasi sebelumnya belum berhasil mengisolasi sumber indikator return. Ngulang tes tanpa prosedur diagnostik yang disetujui risikonya hasilnya sama-sama enggak bisa ditafsirkan.
 
 "Jadi mereka tidak mau mengulang tes dengan cara yang sama," kata Rina.
 
-"Betul," jawab Bagas. "Mereka memilih menahan unit sampai metode pemeriksaan yang sesuai tersedia."
+"Betul, Bu. Unitnya ditahan sampai metode pemeriksaan yang sesuai tersedia."
 
-Sabit mengangguk. "Itu keputusan yang masuk akal."
+Sabit angguk-angguk. "Masuk akal sih itu."
 
-LEAX menatapnya. "Lo setuju sama dokumen?"
+Gue lihat dia. "Lu setuju sama dokumen sekarang?"
 
-"Gue setuju sama prinsipnya. Kalau alatnya ngasih hasil yang nggak bisa dipercaya, jangan dipakai buat mengambil kesimpulan."
+"Gue setuju prinsipnya. Alatnya ngasih hasil yang enggak bisa dipercaya, ya jangan dipakai buat kesimpulan."
 
-Rina mencatat bahwa keputusan tersebut bukan bukti bahwa RT-6 memiliki fenomena di luar kerusakan teknis. Justru dokumen itu menunjukkan unit mutu memilih tidak membuat klaim tanpa metode pengujian yang memadai.
+"Hmm."
 
-Namun ada satu bagian yang belum terjawab.
+"Kenapa, lu enggak setuju?"
 
-Lampiran D berjudul **ORIGINAL FIELD-TEST RECORDS — REQUESTED**.
+"Enggak, gue... enggak tahu. Lanjut aja."
 
-Kolom penerimaan dokumen kosong. Kolom tanggal kosong. Kolom petugas penerima juga kosong.
+Rina catat sesuatu. Dia bilang keputusan itu bukan bukti RT-6 punya fenomena apa-apa di luar kerusakan teknis. Unit mutu cuma milih enggak bikin klaim tanpa metode pengujian yang cukup.
 
-"Catatan lapangan asli," kata Rina. "Mereka meminta dokumen yang kita cari dari Nadia."
+Iya sih. Gue juga enggak bilang sebaliknya. Gue cuma... ya sudah, gue memang kepikiran sebaliknya dikit.
 
-Bagas mengangguk. "Lampiran ini menunjukkan permintaan dibuat, bukan bahwa dokumen diterima."
+Terus ada Lampiran D.
 
-"Apakah ada tindak lanjut permintaan?" tanya Rina.
+ORIGINAL FIELD-TEST RECORDS — REQUESTED
 
-Bagas membuka halaman riwayat. Ada satu entri:
+Kolom penerimaan dokumennya kosong. Tanggal kosong. Petugas penerima kosong juga.
 
-**FOLLOW-UP: TECHNICAL OPERATIONS — REFER TO FIELD LOG ARCHIVE.**
+Rina tunjuk kolom-kolom itu. "Catatan lapangan asli. Mereka meminta dokumen yang kita cari dari Nadia."
 
-Tidak ada nomor surat. Tidak ada nama penerima. Tidak ada bukti bahwa arsip lapangan mengirim dokumen.
+Bagas angguk. "Lampiran ini menunjukkan permintaannya dibuat, Bu. Bukan dokumennya diterima."
 
-Rina menelusuri daftar lampiran sekali lagi. Di bagian paling akhir, ada catatan yang tidak masuk ke daftar isi utama:
+"Ada tindak lanjutnya?"
 
-**Review remains open pending original field-test record and operator statement.**
+Bagas buka halaman riwayat. Ada satu entri.
 
-LEAX bersandar.
+FOLLOW-UP: TECHNICAL OPERATIONS — REFER TO FIELD LOG ARCHIVE.
 
-"Jadi mereka juga belum bisa menutup kasusnya."
+Enggak ada nomor surat. Enggak ada nama penerima. Enggak ada bukti arsip lapangan ngirim dokumen apa pun.
 
-"Benar," kata Rina. "Mereka menahan alat dan menunggu catatan lapangan. Kita sekarang tahu alasannya."
+Rina telusuri daftar lampirannya sekali lagi dari atas. Di bagian paling akhir ada catatan yang enggak masuk daftar isi utama.
 
-Sabit mengangkat bilahnya. "Mereka butuh catatan Nadia."
+Review remains open pending original field-test record and operator statement.
 
-"Dan pernyataan operator," tambah Rina.
+Gue sandaran ke kursi. "Jadi mereka juga belum bisa nutup kasusnya."
 
-"Operator yang mana?" tanya LEAX.
+"Benar," kata Rina. "Alatnya ditahan, catatan lapangannya ditunggu. Sekarang kita tahu alasannya."
 
-Rina menunjuk bagian lampiran D. Tidak ada nama. Hanya istilah *operator statement*.
+Sabit angkat bilahnya. "Mereka butuh catatan Nadia."
 
-Bagas memeriksa metadata dokumen. Ia menemukan nomor referensi untuk permintaan pernyataan tersebut:
+"Dan pernyataan operator," kata Rina.
 
-**OPS-STAT-14**
+"Operator yang mana?" kata gue.
 
-"Ini mungkin permintaan ke unit operasi," katanya. "Bukan identitas orang. Dokumen pernyataannya mungkin disimpan di arsip operasi, bukan arsip mutu."
+Rina tunjuk Lampiran D lagi. Di situ enggak ada nama. Cuma tulisan operator statement.
 
-Rina mencatat nomor tersebut.
+Bagas periksa metadata dokumennya. Dia nemu nomor referensi buat permintaan pernyataan itu.
 
-Sebelum mereka melanjutkan, LEAX menerima pesan masuk.
+OPS-STAT-14
 
-Nomor tak dikenal.
+"Ini mungkin permintaan ke unit operasi," katanya. "Bukan identitas orang. Dokumen pernyataannya mungkin disimpan di arsip operasi, bukan di sini."
 
-**Mereka tidak menolak menguji alat itu. Mereka menolak menguji tanpa catatan yang benar. Cari salinan yang diminta, bukan salinan yang diberikan.**
+Rina catat nomornya. Gue ikut catat di HP, terus gue hapus lagi soalnya Rina sudah catat. Buat apa dua-duanya.
 
-LEAX membaca pesan itu keras-keras.
+HP gue bunyi. Pesan masuk.
 
-Sabit terdiam sejenak. "Kalimatnya lumayan bagus."
+Nomor tak dikenal. Lagi.
 
-Rina tidak ikut menilai. Ia memeriksa waktu pesan dan mencatatnya sebagai komunikasi tak terverifikasi.
+Mereka tidak menolak menguji alat itu. Mereka menolak menguji tanpa catatan yang benar. Cari salinan yang diminta, bukan salinan yang diberikan.
 
-"'Salinan yang diminta, bukan salinan yang diberikan'," kata LEAX. "Maksudnya apa?"
+Gue baca keras-keras, soalnya Rina lagi lihat ke arah lain.
 
-"Belum tahu," jawab Rina. "Tapi dokumen QA-RT6-09 memang meminta original field-test records. Kita punya catatan pribadi Nadia, tetapi belum tahu apakah itu salinan yang dimaksud oleh unit mutu."
+Sabit diam sebentar. "Kalimatnya lumayan juga."
 
-"Bisa jadi mereka meminta salinan resmi dari arsip lapangan."
+Rina enggak ikut nilai kalimatnya. Dia periksa jam pesannya, catat sebagai komunikasi tak terverifikasi. Seperti biasa.
 
-"Bisa. Atau mereka meminta dokumen lain yang belum kita temukan."
+"'Salinan yang diminta, bukan salinan yang diberikan'," kata gue. "Maksudnya apa coba."
 
-Bagas menunjukkan bahwa arsip mutu memiliki satu nomor rujukan tambahan untuk lokasi penyimpanan dokumen lapangan: **FIELD-LOG / MO SERIES**. Folder itu dikelola oleh unit operasi teknis.
+"Belum tahu," kata Rina. "Dokumen QA-RT6-09 memang meminta original field-test records. Kita punya catatan pribadi Nadia. Itu salinan yang dimaksud unit mutu atau bukan, kita belum tahu."
 
-"Kalau kalian punya akses ke nomor OPS-STAT-14, unit operasi mungkin bisa menemukan siapa operator yang dimaksud," katanya.
+"Atau mereka minta salinan resmi dari arsip lapangan."
 
-Rina berterima kasih dan meminta salinan terverifikasi QA-RT6-09, termasuk seluruh lampiran dan riwayat tindak lanjut. Bagas memproses permintaan tersebut.
+"Bisa. Atau dokumen lain yang belum kita temukan."
 
-Mereka keluar dari ruang arsip dengan satu kesimpulan yang lebih terukur.
+Bagas kasih tahu satu nomor rujukan tambahan buat lokasi penyimpanan dokumen lapangan.
 
-QA-RT6-09 bukan laporan yang membuktikan penyebab indikator return. Itu adalah keputusan untuk mempertahankan RT-6 dalam status HOLD karena pengujian ulang belum dapat dilakukan dengan metode yang dapat dipertanggungjawabkan.
+FIELD-LOG / MO SERIES
 
-Unit mutu menunggu dua hal: catatan pengujian lapangan asli dan pernyataan operator.
+Folder itu dikelola unit operasi teknis.
 
-Mereka sudah punya catatan pribadi Nadia, tetapi belum tahu apakah itu dokumen yang diminta. Mereka juga belum tahu siapa operator yang harus memberikan pernyataan.
+"Kalau punya akses ke OPS-STAT-14, unit operasi mungkin bisa menemukan siapa operator yang dimaksud," katanya.
 
-Rina membuka daftar tindak lanjut.
+Rina bilang terima kasih, minta salinan terverifikasi QA-RT6-09 sekalian, semua lampiran sama riwayat tindak lanjutnya. Bagas proses permintaannya. Kami nunggu di meja itu, enggak ngapa-ngapain. Sabit lihat-lihat rak. Gue lihat jam dinding, terus lupa jam berapa yang gue lihat.
+
+Keluar dari ruang arsip, Rina buka daftar tindak lanjutnya.
 
 "Selanjutnya kita cari OPS-STAT-14 dan arsip field log MO."
 
-LEAX mengangguk. "Terus kalau ternyata dokumennya nggak ada?"
+"Terus kalau dokumennya enggak ada?" kata gue.
 
-Sabit menjawab, "Kita cari siapa yang terakhir melihatnya."
+Sabit jawab duluan. "Cari siapa yang terakhir lihat."
 
-"Kalau orangnya nggak ada?"
+"Kalau orangnya enggak ada?"
 
-"Cari siapa yang terakhir melihat orangnya."
+"Cari siapa yang terakhir lihat orangnya."
 
-LEAX tersenyum. "Ini baru investigasi."
+Gue ketawa dikit. "Oke, itu... oke."
 
-Rina menutup buku catatan. "Kita mulai dari arsip operasi. Jangan melompat terlalu jauh."
+Rina tutup buku catatannya. "Kita mulai dari arsip operasi. Jangan melompat terlalu jauh."
 
-Mereka belum menemukan jawaban tentang indikator yang menyala setelah test lead dibuka.
+QA-RT6-09 itu bukan laporan yang buktiin penyebab indikator return. Isinya keputusan nahan RT-6 tetap HOLD, soalnya pengujian ulang belum bisa dilakukan pakai metode yang bisa dipertanggungjawabkan. Unit mutu nunggu dua hal, catatan pengujian lapangan asli sama pernyataan operator.
 
-Namun sekarang mereka tahu bahwa unit mutu pernah melihat masalah yang sama, menolak mengulang pengujian tanpa dasar yang memadai, dan secara khusus meminta catatan lapangan asli serta pernyataan operator.
+Catatan pribadi Nadia sudah ada di tangan kami. Itu yang diminta atau bukan, belum jelas. Operatornya siapa, juga belum.
 
-Dokumen itu tidak menutup penyelidikan.
-
-Dokumen itu menunjukkan bahwa penyelidikan lama pun pernah berhenti di titik yang sama.
+Penyelidikan lama ternyata berhenti di titik yang sama kayak kami sekarang.
 
 **Bersambung.**

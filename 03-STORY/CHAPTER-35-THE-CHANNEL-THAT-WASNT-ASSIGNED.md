@@ -1,163 +1,205 @@
 # Chapter 35 — The Channel That Wasn't Assigned
 
-Rina sudah menyiapkan hasil pemeriksaan arsip sebelum LEAX datang. Itu salah satu hal yang membuat LEAX diam-diam takut padanya — Rina selalu siap duluan.
+Rina sudah siap sebelum gue datang.
+
+Bukan siap yang biasa. Dokumennya sudah kebuka, urut, ada penanda di beberapa halaman. Gue baru duduk, dia sudah geser layar ke arah gue.
 
 "Daftar operator pos malam itu akhirnya ditemukan," katanya. "Tapi ada masalah."
 
-Sabit itu melayang di samping layar. "Masalah yang bisa diselesaikan dengan uang?"
+Sabit di sebelah gue langsung nengok. "Masalahnya bisa dibayar nggak?"
 
-"Tidak."
+"Apa?"
 
-"Dengan kekerasan?"
+"Kalau nggak bisa, ya udah. Gue cuma nanya."
 
-"Juga tidak."
+Rina lihat dia sebentar, terus balik ke gue. "Kanal tiganya."
 
-"Investigasi macam apa ini?"
+"Oke."
 
-LEAX menarik kursi. "Lanjut."
+"Di lembar konfigurasi radio periode itu, kanal tiga bukan kanal khusus petugas kebersihan."
 
-Rina menunjukkan dua dokumen. Yang pertama jadwal petugas pos komunikasi. Yang kedua lembar konfigurasi radio yang dipakai pada periode tersebut.
+Gue baca dokumen yang dia tunjuk. Ada jadwal petugas pos komunikasi di satu sisi, lembar konfigurasi radionya di sisi lain. Gue baca pelan-pelan. Sebagian istilahnya gue ngerti, sebagian gue lewatin dulu.
 
-Di lembar konfigurasi itu, kanal tiga tidak tercatat sebagai kanal khusus petugas kebersihan. Kanal itu termasuk kanal operasional bersama yang bisa dipakai beberapa kelompok lapangan.
+"Kanal operasional bersama," kata Rina. "Beberapa kelompok lapangan bisa memakainya."
 
-"Jadi suara yang didengar Aini belum tentu berasal dari operator pos," kata LEAX.
+"Jadi yang ngomong ke Aini belum tentu operator pos."
 
-"Benar," jawab Rina. "Operator pos bisa memantau atau meneruskan komunikasi, tetapi petugas lapangan juga bisa berbicara langsung di kanal yang sama."
+"Belum tentu. Operator pos bisa memantau atau meneruskan. Petugas lapangan juga bisa bicara langsung di kanal yang sama."
 
-Sabit itu mengangguk. "Berarti semua orang bisa bicara."
+Sabit ngangguk. "Berarti gue juga bisa—"
 
-"Tidak semua orang," kata Rina. "Hanya perangkat yang punya akses ke jaringan itu."
+"Enggak," kata gue.
 
-Sabit itu memiringkan gagangnya. "Gue mau mengajukan akses."
+"Belum selesai ngomong."
 
-"Ditolak," jawab LEAX.
+"Perangkatnya harus punya akses ke jaringan itu," kata Rina.
 
-"Belum ngisi formulir."
+"Oh. Ya udah."
 
-"Justru itu."
+Dia diam. Tumben cepat menyerahnya. Mungkin lagi mikir cara lain, gue enggak mau nanya.
 
-Jadwal resmi menunjukkan tiga petugas yang punya tanggung jawab komunikasi pada malam tersebut: seorang operator pos utama, seorang petugas pengawas area, dan seorang teknisi yang menangani gangguan radio dan telepon internal.
+Jadwal resminya nunjukin tiga orang yang tanggung jawab komunikasinya malam itu. Operator pos utama, petugas pengawas area, sama teknisi yang ngurus gangguan radio dan telepon internal.
 
-Nama-nama mereka cocok dengan daftar personel dan jam kerja. Tapi jadwal hanya menunjukkan siapa yang bertugas, bukan siapa yang benar-benar berbicara lewat kanal tiga. Bedanya tipis di kertas, besar sekali di kenyataan.
+Nama mereka cocok sama daftar personel dan jam kerja. Itu aja. Jadwalnya enggak bilang siapa yang megang perangkat pas Aini dengar suara itu, enggak bilang siapa yang ngomong juga.
 
-Rina menjelaskan operator pos utama, Dedi Prasetya, masih bekerja di perusahaan pengelola. Ia bersedia diwawancarai lewat jalur resmi.
+"Operator pos utamanya Dedi Prasetya," kata Rina. "Masih bekerja di perusahaan pengelola. Bersedia diwawancarai lewat jalur resmi."
 
-LEAX tidak langsung menunjuk Dedi sebagai suara di radio. "Jadwal bukan rekaman suara."
+"Jadwal bukan rekaman suara," kata gue.
 
-"Dan jabatan bukan bukti bahwa dia mengirim instruksi," tambah Rina.
+"Jabatannya juga bukan bukti dia yang mengirim instruksi."
 
-Sabit itu berputar. "Bagus. Kita sepakat nggak nuduh orang cuma karena dia kebetulan lagi kerja."
+"Iya. Itu maksud gue. Kurang lebih."
 
-"Lu baru aja ngulang kalimat gue."
+Sabit muter dikit. "Kita sepakat nggak nuduh orang karena dia lagi kerja malam itu."
 
-"Karena kalimat lu bagus."
+"Lu ngulang omongan gue."
 
-Dedi datang pada jadwal yang sudah disepakati. Ia membawa buku catatan pribadi, tapi tidak mengklaim masih mengingat kejadian secara utuh — kejujuran yang, sejauh ini, adalah pola semua saksi mereka. Tidak ada yang berpura-pura ingat semuanya. Menyebalkan untuk investigasi, bagus untuk kemanusiaan.
+"Omongan lu memang... ya. Gitu."
 
-Rina menjelaskan konteks wawancara dan menunjukkan ringkasan kesaksian Aini. "Apakah Bapak ingat komunikasi tentang garis di dekat tangga servis?"
+Dedi datang sesuai jadwal yang disepakati. Dia bawa buku catatan pribadi. Pas duduk, bukunya ditaruh di meja tapi enggak langsung dibuka.
 
-Dedi membaca ringkasan itu. "Tidak ingat garisnya. Tapi saya ingat ada komunikasi soal koridor servis. Waktu itu beberapa petugas melaporkan hal yang tidak biasa."
+Rina jelasin dulu kami lagi memeriksa apa. Dia tunjukin ringkasan kesaksian Aini. Enggak semuanya, yang perlu aja.
 
-"Apa yang dilaporkan?" tanya LEAX.
+"Apakah Bapak ingat komunikasi tentang garis di dekat tangga servis?" tanya Rina.
 
-"Awalnya saya kira masalah kebersihan atau pantulan lampu. Saya tidak melihat langsung."
+Dedi baca ringkasannya. Lama juga. Gue kira dia mau jawab enggak ingat semuanya, ternyata enggak.
 
-"Bapak ngasih instruksi lampu portabel jangan dinyalain?"
+"Garisnya saya tidak ingat," katanya. "Tapi komunikasi soal koridor servis, ada. Beberapa petugas melaporkan hal yang tidak biasa malam itu."
 
-Dedi berpikir sebentar. "Saya pernah meneruskan instruksi semacam itu. Tapi saya tidak bisa memastikan itu malam yang sama."
+"Yang dilaporkan apa?" tanya gue.
 
-"Bapak kenal suara yang didengar Aini?"
+"Saya awalnya kira masalah kebersihan. Atau pantulan lampu. Saya tidak lihat langsung, jadi..."
 
-"Tidak. Di kanal bersama, suara petugas bisa terdengar tanpa saya tahu siapa yang memegang perangkat."
+Dia berhenti di situ. Tangannya megang pinggir buku catatan.
 
-Sabit itu mengangkat gagangnya. "Jadi Bapak mungkin nerusin pesan, tapi belum tentu orang yang ngirim."
+"Bapak pernah ngasih instruksi lampu portabel jangan dinyalain?" tanya gue.
+
+Dedi mikir. "Pernah meneruskan instruksi seperti itu. Tapi malam yang sama atau bukan, saya tidak bisa memastikan."
+
+"Suara yang didengar Aini, Bapak kenal?"
+
+"Tidak. Di kanal bersama itu suara petugas bisa terdengar, tapi saya belum tentu tahu siapa yang memegang perangkatnya."
+
+Sabit angkat gagangnya dikit. "Jadi Bapak mungkin nerusin, mungkin juga enggak."
 
 "Betul."
 
-"Dan Bapak nggak ingat garisnya."
+"Dan garisnya Bapak enggak lihat."
 
 "Betul."
 
-Sabit itu menoleh ke LEAX. "Wawancara ini sangat hemat kesimpulan."
+"Terus Bapak ingat apa lagi, Pak? Apa aja. Makan malamnya apa, misalnya."
 
-"Bagus," kata LEAX. "Berarti kita nggak ngarang."
+"Sabit," kata gue.
 
-Dedi mengizinkan tim memeriksa satu buku catatan operasional yang memang tersimpan dalam arsip kerja dan relevan dengan jadwalnya. Rina menemukan entri singkat pada halaman tanggal yang sama.
+"Apa. Kan nanya."
 
-Tulisan itu mencatat gangguan komunikasi kanal tiga selama beberapa menit. Ada pula keterangan kanal tersebut sempat dialihkan lewat **meja teknisi internal**.
+Dedi senyum kecil, kayaknya enggak tersinggung. "Makan malamnya juga tidak ingat."
 
-Tidak ada isi percakapan yang tersimpan. Tentu saja tidak.
+"Ya udah. Sama kayak gue."
 
-Dedi menjelaskan pengalihan seperti itu dipakai ketika komunikasi dari area tertentu sulit diterima langsung oleh pos utama. Meja teknisi bisa membantu meneruskan panggilan, tapi tidak berarti teknisi adalah orang yang memulai pesan.
+Wawancara itu memang enggak ngasih banyak. Gue sempat mikir kami datang cuma buat dengar orang bilang tidak ingat berkali-kali. Tapi Dedi ngizinin kami periksa satu buku catatan operasional yang memang tersimpan di arsip kerja, yang nyambung sama jadwalnya.
 
-LEAX menunjuk entri itu. "Pengalihan ini terjadi sebelum atau sesudah Aini nerima instruksi?"
+Rina buka halaman tanggal yang sama.
 
-Dedi memeriksa jam yang tercatat. "Catatan ini menunjukkan pengalihan aktif sebelum waktu yang Aini ingat. Tapi jamnya tidak cukup presisi untuk memastikan urutan sampai menit."
+Ada entri singkat. Gangguan komunikasi kanal tiga selama beberapa menit. Terus keterangan lain: kanal itu sempat dialihkan lewat meja teknisi internal.
 
-Rina menuliskan batasnya. Yang pasti: catatan operasional mencatat kanal tiga pernah dialihkan lewat meja teknisi internal pada malam tersebut. Yang belum pasti: apakah pesan yang didengar Aini melewati pengalihan itu. Dan yang masih gelap sama sekali: siapa yang berbicara, dan dari perangkat mana pesan itu berasal.
+Isi percakapannya enggak ada. Ya memang enggak ada.
 
-Sabit itu memandang catatan itu. "Jadi sekarang kita punya meja."
+"Pengalihan itu buat apa?" tanya gue.
 
-"Meja teknisi," kata LEAX.
+"Kalau komunikasi dari area tertentu sulit diterima langsung oleh pos utama," kata Dedi. "Meja teknisi bisa membantu meneruskan panggilan."
 
-"Mejanya punya mulut?"
+"Berarti teknisi yang ngomong?"
 
-"Kalau lu terus ngomong, gue yang bikin meja punya mulut."
+"Belum tentu. Meneruskan itu beda dengan memulai pesan."
 
-Pengelola fasilitas mengonfirmasi meja teknisi internal dijaga oleh petugas yang menangani komunikasi gangguan, termasuk radio dan telepon servis. Daftar penugasan menunjukkan satu teknisi berada di sana pada jam yang relevan: **Bima Santoso**.
+Gue tunjuk entri itu. "Ini sebelum atau sesudah Aini terima instruksi?"
 
-Tapi nama Bima belum membuktikan ia berbicara dengan Aini. Ia bisa saja hanya mengatur sambungan, menerima laporan dari orang lain, atau bahkan tidak terlibat dalam komunikasi yang diingat Aini.
+Dedi lihat jam yang tercatat. Dia bandingin sama ringkasan Aini, terus geleng pelan.
 
-Rina meminta persetujuan pengelola untuk menghubunginya.
+"Catatannya menunjukkan pengalihan sudah aktif sebelum waktu yang Aini ingat. Tapi jamnya tidak cukup presisi. Urutan sampai menitnya saya tidak berani pastikan."
 
-"Jangan langsung tanya dia lihat garis atau nggak," kata LEAX. "Mulai dari prosedur pengalihan kanal. Kita perlu tahu apa yang sebenarnya bisa dilakukan meja itu."
+Rina nulis itu. Dia memang selalu nulis batasnya sekalian, mana yang ada di catatan, mana yang belum ketahuan. Gue baca tulisannya dari samping. Kanal tiga pernah dialihkan lewat meja teknisi internal malam itu. Pesan yang didengar Aini lewat jalur itu atau enggak, belum ada buktinya. Siapa yang bicara juga belum.
 
-"Setuju," jawab Rina.
+"Jadi sekarang ada meja," kata Sabit.
 
-Sabit itu tampak berpikir. "Kalau Bima ternyata cuma teknisi yang benerin radio rusak?"
+"Meja teknisi."
 
-"Ya kita catat sebagai teknisi yang benerin radio rusak."
+"Mejanya bisa ditanya?"
 
-"Nggak ada plot twist?"
+"Orangnya yang ditanya, Sabit."
 
-"Nggak semua orang harus punya rahasia."
+"Oh iya."
 
-Sabit itu menghela napas. "Dunia ini kurang menghargai karakter sampingan."
+Pengelola fasilitas kami hubungi sesudah itu. Mereka konfirmasi meja teknisi internal dijaga petugas yang menangani gangguan komunikasi, termasuk radio dan telepon servis. Daftar penugasannya nunjukin satu teknisi ada di sana pada jam yang relevan.
 
-Pesan anonim tiba ketika mereka sedang menutup dokumen.
+Namanya Bima Santoso.
 
-**"Jangan anggap meja teknisi sebagai sumber suara."**
+Gue baca nama itu dua kali. Bukan karena kenal. Cuma... ya, akhirnya ada nama lagi. Masalahnya nama doang enggak ngasih tahu apa-apa. Bima bisa aja cuma ngatur sambungan. Bisa terima laporan dari orang lain. Bisa juga sama sekali enggak terlibat sama komunikasi yang diingat Aini.
 
-LEAX membaca pesan itu.
+Rina minta persetujuan pengelola buat menghubunginya.
 
-Sabit itu mendekat. "Berarti mereka tahu kita nemu catatan pengalihan."
+"Jangan langsung tanya dia lihat garis atau enggak," kata gue.
 
-"Ya."
+Rina nengok. "Maksudnya?"
 
-Pesan kedua muncul.
+"Mulai dari prosedurnya aja. Pengalihan kanal itu sebenarnya bisa ngapain. Meja itu bisa apa, enggak bisa apa."
 
-**"Meja itu hanya tempat pesan melewati."**
+"Setuju."
 
-Tidak ada nama. Tidak ada penjelasan siapa yang mengirim pesan, siapa yang menerima, atau bagaimana pengirim mengetahui temuan mereka. Seperti biasa. Pengirim itu konsisten dalam satu hal: muncul tepat setelah mereka menemukan sesuatu, lalu pergi sebelum bisa ditanya.
+Sabit diam sebentar. "Kalau Bima ternyata cuma teknisi yang benerin radio rusak gimana?"
 
-Rina membaca dari layar panggilan. "Ini sejalan dengan kemungkinan bahwa meja teknisi hanya meneruskan komunikasi."
+"Ya dicatat gitu."
 
-"Bisa juga pengirim lagi ngarahin kita ke sana," kata LEAX. "Kita tetap periksa prosedurnya."
+"Nggak ada rahasia-rahasiaan?"
 
-Sabit itu berputar sekali. "Jadi target berikutnya Bima?"
+"Enggak semua orang punya rahasia, Sabit."
 
-"Target wawancara berikutnya adalah prosedur meja teknisi. Bima salah satu orang yang bisa jelasin."
+Dia menghela napas. Entah gimana caranya, dia bisa. "Sayang banget."
 
-"Lu selalu bisa bikin kalimat sederhana terdengar kayak dokumen administrasi."
+Kami lagi nutup dokumen pas pesan anonim itu masuk.
+
+"Jangan anggap meja teknisi sebagai sumber suara."
+
+Gue baca. Sabit mendekat ke layar.
+
+"Itu... mereka tahu kita nemu catatan pengalihan?"
+
+"Kayaknya."
+
+Pesan kedua muncul enggak lama sesudahnya.
+
+"Meja itu hanya tempat pesan melewati."
+
+Enggak ada nama. Enggak ada penjelasan. Gue tunggu sebentar, siapa tahu ada pesan ketiga. Enggak ada.
+
+Rina baca dari layar panggilan. "Ini sejalan dengan kemungkinan meja teknisi hanya meneruskan komunikasi."
+
+"Bisa juga dia lagi ngarahin kita," kata gue. "Ke meja itu. Atau menjauh dari situ, enggak tahu."
+
+"Kita tetap periksa prosedurnya."
+
+"Iya."
+
+Sabit muter sekali, pelan. "Jadi berikutnya Bima?"
+
+"Berikutnya prosedur meja teknisi. Bima salah satu orang yang bisa jelasin."
+
+"Lu ngomongnya selalu kayak dokumen."
 
 "Makasih."
 
-"Itu bukan pujian."
+"Bukan pujian itu."
 
-LEAX menyimpan salinan catatan pengalihan dan menambahkan satu baris ke kronologi: kanal tiga pernah dialihkan lewat meja teknisi internal sebelum waktu yang diingat Aini, tapi belum ada bukti pesan yang ia dengar melewati jalur tersebut.
+"Oh."
 
-Untuk pertama kalinya, mereka tidak cuma mencari siapa yang berbicara.
+Salinan catatan pengalihannya gue simpan. Ke kronologi gue tambah satu baris: kanal tiga pernah dialihkan lewat meja teknisi internal sebelum waktu yang diingat Aini, tapi belum ada bukti pesan yang dia dengar lewat jalur tersebut.
 
-Mereka mulai memetakan bagaimana sebuah suara bisa sampai ke radio Aini.
+Gue baca baris itu sekali lagi sebelum nutup file.
 
-**Bersambung.**
+Kemarin-kemarin kami cuma nyari siapa yang bicara. Sekarang jalurnya juga harus dipetakan, suara itu bisa sampai ke radio Aini lewat mana aja.
+
+Ribet juga ternyata.
+
+Bersambung.

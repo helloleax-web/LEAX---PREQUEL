@@ -1,175 +1,233 @@
 # Chapter 37 — The Line Before the Relay
 
-Rina mengirimkan dua halaman hasil pemindaian arsip pemeliharaan.
+Gue enggak bisa baca diagram teknis.
 
-"Ini yang kita cari," katanya saat panggilan dimulai.
+Bukan enggak bisa sama sekali sih. Kotak-kotaknya gue ngerti. Garisnya yang... garisnya ke mana-mana. Ada yang lurus, ada yang belok, ada yang nyebrang garis lain tapi katanya enggak nyambung. Terus gue harus ingat yang mana nyambung ke mana.
 
-LEAX membuka halaman pertama. Diagram itu memperlihatkan jalur S-2, panel panggil servis di landing tangga, dan koneksi menuju meja teknisi.
+Biasanya gue angguk-angguk dulu. Nanti baru nanya.
 
-Di halaman kedua, ada jalur lain yang masuk ke panel tersebut.
+Malam itu Rina ngirim dua halaman hasil pindai arsip pemeliharaan. Di panggilan dia langsung bilang, "Ini yang kita cari."
 
-**U-1 — INTERKOM PEMELIHARAAN, LANDING ATAS.**
+"Yang mana?" kata gue.
 
-Sabit itu melayang mendekat. "U satu. Kayak unit pertama."
+"Halaman pertama."
 
-"Bukan unit tempur," kata LEAX.
+Gue buka. Ada jalur S-2 di situ. Panel panggil servis di landing tangga. Terus garisnya jalan ke meja teknisi.
 
-"Belum tentu. Kita belum lihat bentuknya."
+Oke. Itu gue masih bisa ikuti.
 
-Rina memperbesar diagram. "U-1 terhubung ke S-2 melalui jalur internal. Artinya, seseorang yang menggunakan interkom di landing atas bisa masuk ke jaringan yang sama."
+"Halaman kedua," kata Rina.
 
-"U-1 masih ada?" tanya LEAX.
+Gue pindah halaman. Ada jalur lain yang masuk ke panel yang sama. Di ujungnya ada tulisan U-1, interkom pemeliharaan, landing atas.
 
-"Belum tahu. Diagram ini berasal dari arsip sebelum renovasi."
+Sabit gue melayang mendekat ke layar. "U satu."
 
-Sabit itu berputar. "Jadi suara yang didengar Aini mungkin berasal dari interkom, bukan radio lain."
+"Iya."
 
-"Mungkin," kata LEAX. "Tapi kita belum punya bukti U-1 dipakai malam itu."
+"Kayak unit pertama."
 
-Rina mengangguk. "Yang kita punya sekarang hanya jalur yang memungkinkan."
+"Bukan unit tempur."
 
-LEAX menambahkan catatan itu apa adanya: di arsip, U-1 tercatat sebagai interkom pemeliharaan di landing atas dan terhubung ke S-2. Apakah U-1 aktif pada malam kejadian, dan apakah komunikasi Aini melewati jalur itu — belum diketahui.
+"Belum tentu. Bentuknya aja kita belum lihat."
 
-Sebelum mereka melanjutkan pemeriksaan, notifikasi darurat masuk ke saluran koordinasi lapangan.
+Rina memperbesar diagramnya. "U-1 terhubung ke S-2 lewat jalur internal. Jadi kalau ada orang pakai interkom di landing atas, dia masuk ke jaringan yang sama."
 
-Sebuah Threshold baru terbuka di pusat perbelanjaan yang sedang direnovasi. Pintu masuknya muncul di area loading dock. Dua pekerja terjebak di koridor servis, sementara tim pengamanan menahan orang-orang agar tidak mendekat.
+Gue lihat garisnya lagi. "U-1-nya masih ada enggak?"
 
-LEAX menutup diagram. "Lokasinya?"
+"Belum tahu. Diagram ini dari arsip sebelum renovasi."
 
-Rina mengirim koordinat dan denah bangunan.
+"Oh."
 
-Sabit itu langsung tegak. "Dungeon break."
+Sabit gue muter dikit. "Berarti suara yang didengar Aini bisa dari interkom itu. Bukan radio lain."
 
-"Threshold," koreksi LEAX.
+"Bisa," kata gue. "Tapi malam itu dipakai atau enggak, kita belum tahu."
 
-"Kalau ada monster keluar, gue bakal nyebutnya break."
+"Yang kita punya baru jalurnya," kata Rina. "Jalur yang memungkinkan."
 
-Mereka tiba ketika tim lapangan sedang mengamankan perimeter. LEAX melihat dua pekerja berada di balik pintu gulung yang macet. Dari celahnya terdengar suara benda diseret.
+Gue ngetik catatan seadanya di file kami. U-1, landing atas, nyambung S-2. Aktif malam kejadian atau enggak: belum tahu. Udah, segitu. Gue enggak nulis lebih dari itu karena memang belum ada lebihnya.
 
-Sabit itu memiringkan gagangnya. "Suara itu bukan suara orang."
+Belum selesai gue ngetik, notifikasi darurat masuk ke saluran koordinasi lapangan.
 
-"Gue tahu."
+Threshold baru. Di pusat perbelanjaan yang lagi direnovasi. Pintunya muncul di area loading dock. Dua pekerja terjebak di koridor servis, tim pengamanan lagi nahan orang-orang biar enggak mendekat.
 
-LEAX membuka ruang di antara mereka dan pintu. Tanpa menyentuh struktur bangunan, ia memindahkan kedua pekerja ke area aman. Setelah memastikan tidak ada orang lain di koridor, ia membuka jalur pandang ke Threshold.
+Diagramnya gue tutup. "Lokasinya mana?"
 
-Dari dalam, sesuatu bergerak seperti tumpukan rangka kursi yang dipaksa berjalan. Beberapa bagian tubuhnya saling bergeser, tapi tidak pernah benar-benar terpisah. Pemandangan yang akan membuat siapa pun yang pernah merakit furnitur sendirian merasa tidak nyaman.
+Rina ngirim koordinat sama denah bangunannya.
 
-Sabit itu tertawa kecil. "Desainnya kayak furnitur yang gagal dirakit."
+Sabit gue langsung tegak. "Break nih."
 
-"Jangan menghina monster sebelum tahu kemampuannya."
+"Threshold."
 
-"Gue menghina desainnya."
+"Kalau ada yang keluar gue sebut break."
 
-LEAX membentuk penghalang di sekitar pintu Threshold agar makhluk itu tidak keluar ke area pekerja. Ia kemudian memindahkan monster tersebut ke ruang kosong di dalam dungeon, jauh dari jalur evakuasi, dan menutup akses sementara setelah tim memastikan perimeter bersih.
+"Ya terserah lu lah, ayo."
 
-Tidak ada korban jiwa. Dua pekerja diperiksa tim medis.
+Pas kami sampai, tim lapangan lagi masang perimeter. Orang-orang renovasi sudah digeser menjauh dari loading dock. Dua pekerja yang terjebak itu ada di balik pintu gulung yang macet. Dari celah bawahnya kedengaran suara benda diseret di lantai.
 
-Seorang petugas meminta LEAX menjelaskan jenis monster tersebut untuk laporan.
+Sabit gue miring dikit. "Itu bukan suara orang."
 
-"Belum bisa diklasifikasikan," jawabnya. "Kita baru punya pengamatan singkat. Jangan nulis kelemahannya sebelum diuji."
+"Iya, gue dengar."
 
-Sabit itu mendekat ke LEAX. "Judul video?"
+Gue buka ruang di antara posisi kami sama pintu gulung itu. Dua pekerjanya gue pindahkan ke area aman. Pintunya enggak gue sentuh, bangunannya juga enggak. Mereka muncul di dekat tim medis, salah satunya masih megang... apa itu, obeng? Kunci pas? Gue enggak sempat lihat jelas. Dia sendiri kayaknya baru sadar masih megang itu.
 
-"Belum ada."
+Koridornya gue periksa lagi. Enggak ada orang lain.
 
-"'Kursi-Kursi yang Tidak Punya Etika'?"
+Baru sesudah itu gue buka jalur pandang ke Threshold-nya.
 
-"Nggak."
+Di dalam ada sesuatu yang bergerak. Bentuknya tumpukan rangka kursi. Bukan kursi utuh, rangkanya doang, banyak, nempel satu sama lain, terus dipaksa jalan. Bagian-bagiannya geser-geser sendiri tapi enggak pernah benar-benar lepas. Kakinya nyeret lantai. Itu suara yang tadi kedengaran.
 
-"'Furniture Has Fallen'?"
+Sabit gue ketawa kecil. "Desainnya—"
 
-"...Mungkin nanti."
+"Jangan."
 
-Setelah situasi terkendali, Rina mendapat balasan dari pengelola gedung lama. Mereka menemukan daftar perubahan instalasi yang sesuai dengan diagram U-1.
+"Gue belum ngomong."
 
-Interkom itu pernah dinonaktifkan dalam pekerjaan pemeliharaan sebelum renovasi besar. Alasannya bukan kerusakan misterius, melainkan perubahan sistem komunikasi internal. Yang, untuk sekali ini, adalah penjelasan paling membosankan dan paling masuk akal.
+"Lu mau ngatain desainnya kan."
 
-Namun tanggal penonaktifan pada ringkasan tidak cukup rinci untuk memastikan apakah U-1 masih aktif pada malam kejadian.
+"...iya sih."
 
-"Ada lembar pekerjaan aslinya?" tanya LEAX.
+"Jangan hina dulu sebelum tahu dia bisa apa."
 
-"Ada nomor perintah kerja," jawab Rina. "Tapi dokumen detailnya belum ditemukan."
+"Gue hina desainnya doang. Kemampuannya gue hormati."
 
-Sabit itu mengangguk. "Jadi perangkatnya pernah ada, lalu dimatikan."
+Gue bikin penghalang di sekitar pintu Threshold biar dia enggak keluar ke area pekerja. Terus makhluknya gue pindahkan ke ruang kosong di dalam, jauh dari jalur evakuasi. Aksesnya gue tutup sementara sesudah tim memastikan perimeternya bersih.
 
-"Betul," kata LEAX.
+Enggak ada yang meninggal. Dua pekerja tadi diperiksa tim medis. Yang satu masih megang alatnya sampai disuruh duduk.
 
-"Kalau malam itu udah mati, dia bukan jalurnya."
+Seorang petugas datang ke gue, bawa papan catatan. "Jenis monsternya apa, buat laporan?"
 
-"Kalau udah mati dan nggak ada jalur alternatif. Kita belum tahu kapan tepatnya."
+"Belum bisa diklasifikasikan."
 
-Sabit itu terdiam. "Gue benci kalau jawaban paling benar adalah 'belum tahu'."
+"Perkiraan aja?"
+
+"Jangan. Kita baru lihat sebentar. Kelemahannya juga jangan ditulis, belum ada yang ngetes."
+
+Dia nulis sesuatu. Mungkin nulis belum bisa diklasifikasikan. Semoga.
+
+Sabit gue mendekat. "Judul videonya apa?"
+
+"Belum ada video."
+
+"Yang kursi-kursi itu—"
+
+"Enggak."
+
+"Gue belum selesai ngomong judulnya."
+
+"Enggak usah selesai."
+
+Situasinya sudah terkendali waktu Rina dapat balasan dari pengelola gedung lama. Bukan gedung pusat perbelanjaan ini, gedung yang arsipnya kami periksa tadi. Dia baca balasannya di panggilan, gue dengerin sambil lihat petugas mulai ngerapihin perimeter.
+
+Pengelola nemu daftar perubahan instalasi yang cocok sama diagram U-1.
+
+Interkom itu pernah dinonaktifkan. Pekerjaan pemeliharaan, sebelum renovasi besar. Alasannya ganti sistem komunikasi internal.
+
+Udah. Itu doang alasannya.
+
+"Enggak ada yang aneh-aneh?" kata sabit gue.
+
+"Tidak," kata Rina. "Perubahan sistem."
+
+"Kecewa gue."
+
+Tapi tanggal penonaktifannya di ringkasan itu enggak rinci. Cuma rentang pekerjaan, enggak ada hari pastinya. Jadi malam kejadian U-1 masih aktif atau sudah mati, dari daftar ini enggak bisa dipastikan.
+
+"Lembar pekerjaan aslinya ada?" kata gue.
+
+"Ada nomor perintah kerjanya. Dokumen detailnya belum ditemukan."
+
+Sabit gue angguk-angguk. "Jadi alatnya pernah ada, terus dimatikan."
+
+"Iya."
+
+"Kalau malam itu udah mati, bukan dia jalurnya."
+
+"Kalau udah mati. Dan kalau enggak ada jalur lain. Kapan matinya kita belum tahu."
+
+Dia diam sebentar. "Gue enggak suka jawaban belum tahu."
 
 "Biasakan."
 
-Rina mengirim nomor perintah kerja yang tercantum pada daftar perubahan instalasi.
+"Udah sering. Tetap enggak suka."
 
-LEAX membandingkannya dengan arsip yang sudah mereka punya. Nomor itu muncul lagi pada satu daftar pemeliharaan bulanan, tapi bukan sebagai laporan gangguan. Ia tercantum sebagai pekerjaan **pemeriksaan jalur komunikasi servis**.
+Rina ngirim nomor perintah kerjanya. Gue bandingkan sama arsip yang sudah kami punya.
 
-Tanggal pemeriksaan berada beberapa hari sebelum catatan awal tentang garis di lantai.
+Nomor itu muncul lagi. Di daftar pemeliharaan bulanan. Tapi bukan sebagai laporan gangguan. Di situ dia tercatat sebagai pemeriksaan jalur komunikasi servis.
+
+Tanggal pemeriksaannya beberapa hari sebelum catatan awal soal garis di lantai.
 
 "Ini bisa berarti U-1 diperiksa sebelum kejadian," kata Rina.
 
-"Bisa juga cuma pemeriksaan rutin," jawab LEAX.
+"Bisa juga pemeriksaan rutin," kata gue.
 
-Sabit itu menunjuk layar. "Ada nama teknisinya?"
+Sabit gue nunjuk layar pakai gagangnya. "Nama teknisinya ada?"
 
-"Tidak pada daftar ringkas."
+"Tidak di daftar ringkas ini," kata Rina.
 
-"Nomor pekerjaannya sama. Berarti ada dokumen lengkap."
+"Nomor pekerjaannya sama kan. Berarti dokumen lengkapnya ada di suatu tempat."
 
-"Seharusnya."
+"Seharusnya ada," kata gue.
 
-LEAX memperbesar bagian bawah halaman. Ada satu keterangan pendek:
+Gue perbesar bagian bawah halamannya. Ada keterangan pendek di situ, tulisannya kecil:
 
-**U-1: TEST TRANSMIT / RECEIVE — RESULT ATTACHED.**
+U-1: TEST TRANSMIT / RECEIVE — RESULT ATTACHED.
 
-"Lampirannya nggak ada?" tanya LEAX.
+"Lampirannya?" kata gue.
 
-"Belum ditemukan," jawab Rina.
+"Belum ditemukan," kata Rina.
 
-Itu bukan bukti interkom digunakan pada malam kejadian. Tapi sekarang mereka tahu pernah ada pengujian kirim dan terima pada U-1, dan hasil pengujian itu seharusnya punya lampiran. Satu lampiran. Kecil. Mungkin cuma selembar kertas yang entah disimpan di mana oleh seseorang bertahun-tahun lalu, tanpa tahu kertas itu akan jadi penting.
+Gue baca lagi keterangan itu. Tes kirim, tes terima, hasil terlampir. Lampirannya enggak ada di file yang kami pegang.
 
-Sabit itu berputar. "Loot berikutnya."
+Itu bukan bukti U-1 dipakai malam kejadian. Gue tahu. Tapi tesnya pernah dilakukan, dan hasilnya pernah ditulis di kertas yang seharusnya masih disimpan seseorang.
 
-"Dokumen berikutnya," kata LEAX.
+Sabit gue muter. "Jadi sekarang kita nyari kertas."
 
-"Buat gue sama aja."
+"Dokumen."
 
-Sebelum mereka mengakhiri hari, LEAX membuka kembali diagram itu.
+"Kertas."
 
-Ada dua hal yang kini tidak boleh dicampur. S-2 adalah jalur yang membawa panggilan masuk ke jaringan. U-1 adalah salah satu perangkat yang terhubung ke S-2. Seseorang bisa memakai U-1 untuk memulai panggilan, tapi belum ada bukti perangkat itu aktif saat Aini mendengar instruksi. Bisa juga panggilan berasal dari perangkat lain yang belum terpetakan.
+"Dokumen, tolong."
 
-Pesan anonim masuk.
+Sebelum hari itu selesai, gue buka lagi diagramnya. Garis S-2, panel di landing, garis lain masuk dari U-1 di atas.
 
-**"Jangan cari suara di S-2."**
+Sabit gue lihat dari samping. "Jadi yang mana yang—"
 
-Sabit itu menatap layar. "Sudah jelas."
+"S-2 itu jalurnya. U-1 alat yang nyambung ke situ."
 
-Pesan berikutnya muncul.
+"Terus yang ngomong ke Aini—"
 
-**"Lampiran hasil uji U-1 masih lebih penting daripada diagramnya."**
+"Belum tahu. Bisa dari U-1, bisa dari alat lain yang belum kepetakan. Makanya jangan—"
 
-LEAX tidak langsung menjawab.
+HP gue bunyi. Pesan anonim.
 
-Rina membaca pesan itu. "Pengirim tahu lampiran tersebut belum ditemukan."
+"Jangan cari suara di S-2."
 
-"Ya."
+Gue diam.
 
-"Berarti dia tahu nomor pekerjaan atau isi arsip?"
+Pesan kedua masuk.
 
-"Belum tentu. Bisa saja dia tahu U-1 dari sumber lain."
+"Lampiran hasil uji U-1 masih lebih penting daripada diagramnya."
 
-Sabit itu mengayunkan gagangnya. "Setidaknya sekarang kita punya satu benda yang bisa dicari, bukan cuma orang yang mungkin bicara."
+Rina ikut baca dari layar bersama. "Pengirimnya tahu lampiran itu belum ditemukan."
 
-LEAX menyimpan nomor pekerjaan itu.
+"Iya."
 
-Di luar, tim lapangan mengirim foto perimeter Threshold pusat perbelanjaan. Tidak ada pergerakan baru. Monster yang ditemukan masih belum punya klasifikasi resmi.
+"Berarti dia tahu nomor pekerjaannya? Atau isi arsipnya?"
 
-LEAX menutup berkas dungeon dan kembali ke arsip lama.
+"Belum tentu. Bisa aja dia tahu U-1 dari tempat lain."
 
-Dua pekerjaan berbeda. Satu menyelamatkan orang dari sesuatu yang berada di balik pintu. Yang lain mencoba memahami suara yang pernah datang dari sebuah perangkat yang mungkin sudah tidak aktif.
+Sabit gue ayun-ayunkan gagangnya pelan. "Setidaknya sekarang yang dicari benda. Kertas. Bukan orang yang mungkin ngomong, mungkin enggak."
 
-Dan kali ini, jawaban berikutnya mungkin tersimpan dalam satu lampiran yang hilang.
+"Dokumen," kata gue, otomatis.
+
+"Iya iya. Dokumen."
+
+Nomor perintah kerjanya gue simpan.
+
+Di saluran lapangan, tim pusat perbelanjaan ngirim foto perimeter. Enggak ada gerakan baru. Makhluk rangka kursi itu masih belum punya klasifikasi resmi, dan petugas tadi semoga enggak ngarang sendiri di laporannya.
+
+Berkas Threshold-nya gue tutup. Diagram U-1 gue buka lagi.
+
+Lampiran hasil ujinya masih belum ketemu.
 
 **Bersambung.**

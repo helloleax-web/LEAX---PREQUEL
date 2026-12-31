@@ -1,173 +1,195 @@
 # Chapter 45 — The Asset That Never Left
 
-Rina datang ke bagian logistik dengan tiga nomor yang sudah ditulis di halaman pertama buku catatannya.
+Gue ini kalau sudah pegang satu nomor dokumen, maunya nomor itu langsung jawab semua.
 
-RT/06/118.
+Enggak bisa ternyata.
 
-SR-88.
+Rina bawa tiga hal di halaman pertama buku catatannya. RT/06/118. SR-88. Sama tanggal penjemputan yang enggak pernah dikonfirmasi siapa-siapa.
 
-Dan tanggal penjemputan yang tidak pernah dikonfirmasi.
+Gue lihat catatannya sambil jalan. "Kalau hari ini ketemu formulir serah-terima, gue traktir."
 
-"Kalau hari ini kita menemukan formulir serah-terima," kata LEAX, "gue traktir kalian."
-
-"Pakai apa?" tanya sabit hidup.
+Sabit di samping gue langsung nengok. "Pakai apa."
 
 "Snack."
 
-"Snack yang lu simpan di dimensi itu?"
+"Yang di ruang lu itu?"
 
 "Iya."
 
-"Berarti gratis."
+Dia diam sebentar. "Itu kan udah ada."
 
-"Secara ekonomi, benar."
+"Ya makanya gue berani bilang traktir."
 
-Rina tidak mengangkat kepala dari dokumen permintaan akses. "Kalau kalian selesai membahas ekonomi snack, kita bisa mulai."
+Rina enggak angkat kepala dari kertas permintaan aksesnya. "Kalau sudah selesai, kita mulai."
 
-Bagian logistik berada di gedung yang sama dengan gudang teknis, tetapi catatan keluar-masuk aset dikelola oleh unit berbeda. Petugas bernama Siska menerima permintaan mereka dan memeriksa nomor aset RT/06/118.
+Bagian logistik itu gedungnya sama kayak gudang teknis. Cuma catatan keluar-masuk aset dipegang unit lain. Jadi kami enggak balik ke orang yang kemarin, kami ke meja lain, petugas lain.
 
-"Untuk aset yang dikirim keluar, biasanya ada tiga jejak," jelas Siska. "Formulir pelepasan dari gudang, bukti serah-terima kepada kurir atau vendor, dan pembaruan status inventaris. Kalau pengiriman dibatalkan, harus ada catatan pembatalan atau pengembalian ke penyimpanan."
+Namanya Siska. Rina kasih nomor asetnya.
 
-"Kalau cuma ada jadwal penjemputan?" tanya Rina.
+Siska ketik-ketik dulu. "Untuk aset yang dikirim keluar biasanya ada tiga jejak, Bu. Formulir pelepasan dari gudang, bukti serah-terima ke kurir atau vendor, sama pembaruan status inventaris."
 
-"Itu belum cukup untuk menyatakan barang keluar."
+Rina angguk. "Kalau pengirimannya batal?"
 
-Siska mencari nomor aset pada sistem lama. Hasilnya memunculkan satu catatan yang tidak muncul di indeks pengadaan:
+"Harus ada catatan pembatalan. Atau pengembalian ke penyimpanan."
 
-**ASSET MOVEMENT — RT/06/118**
-**Movement status: PREPARED**
-**Release authorization: NOT ISSUED**
+"Kalau yang ada cuma jadwal penjemputan?"
 
-Rina membaca dua baris itu.
+Siska geleng. "Itu belum cukup buat bilang barangnya keluar."
 
-"Jadi formulir perpindahan disiapkan, tapi izin pelepasan tidak diterbitkan?"
+Gue sandaran ke meja. Sebenarnya gue pengen bilang ya sudah, berarti enggak keluar. Tapi Rina pasti— ya, dia memang belum bilang apa-apa. Dia nunggu Siska cari di sistem lama.
 
-"Begitu yang tercatat."
+Hasilnya muncul satu catatan. Yang ini enggak ada di indeks pengadaan kemarin.
 
-Siska membuka detail transaksi. Permintaan penjemputan SR-88 memang pernah dimasukkan ke jadwal logistik. Namun pada tanggal yang sama, status pelepasan aset masih tertahan karena vendor belum mengonfirmasi waktu kedatangan.
+ASSET MOVEMENT — RT/06/118
+Movement status: PREPARED
+Release authorization: NOT ISSUED
 
-Tidak ada tanda tangan petugas gudang pada kolom pelepasan.
+Gue baca dua kali. Bahasa Inggrisnya sih gue ngerti. Maksudnya yang gue... oke, maksudnya juga ngerti.
 
-Tidak ada nama kurir.
+"Formulir perpindahannya disiapkan," kata Rina. "Izin pelepasannya tidak diterbitkan."
 
-Tidak ada nomor kendaraan.
+"Begitu yang tercatat, Bu."
 
-Tidak ada bukti serah-terima.
+Siska buka detailnya. Permintaan penjemputan SR-88 memang pernah masuk jadwal logistik. Tanggalnya sama. Tapi status pelepasan asetnya masih tertahan, soalnya vendor belum konfirmasi jam kedatangan.
 
-LEAX menunjuk layar. "Berarti RT-6 nggak pernah pergi."
+Kolom pelepasan kosong. Enggak ada tanda tangan petugas gudang.
 
-"Yang bisa kita katakan adalah tidak ada catatan resmi bahwa RT-6 dilepas melalui transaksi ini," kata Rina. "Kita belum bisa menyimpulkan semua kemungkinan perpindahan tanpa memeriksa riwayat aset setelahnya."
+Nama kurir enggak ada.
 
-Siska mengangguk. "Betul. Saya akan cari apakah ada movement lain setelah SR-88."
+Nomor kendaraan enggak ada.
 
-Hasil pencarian menunjukkan RT-6 tetap tercatat berada di Technical Warehouse, Bay 2, selama beberapa bulan berikutnya. Lalu, ketika gudang lama dikonsolidasikan, unit tersebut dipindahkan ke gudang teknis baru.
+Bukti serah-terima juga enggak ada.
 
-Ada dua dokumen pendukung. Formulir pemindahan internal dan daftar inventaris penerimaan. Keduanya mencantumkan nomor aset yang sama.
+Gue tunjuk layar. "Berarti RT-6 enggak pernah pergi."
 
-"Ini cocok dengan lokasi alat yang kalian lihat kemarin," kata Siska. "RT-6 dipindahkan antar-gudang, bukan dikirim ke vendor."
+Rina langsung— ya, seperti biasa. "Yang bisa kita katakan, tidak ada catatan resmi RT-6 dilepas lewat transaksi ini. Riwayat setelahnya belum kita periksa."
 
-Rina mencatatnya.
+"Iya iya. Maksud gue itu."
 
-"Jadi permintaan diagnostik tidak pernah menjadi pengiriman."
+Padahal maksud gue bukan itu. Maksud gue persis yang gue bilang tadi. Tapi ya sudah.
 
-"Setidaknya, SR-88 tidak menghasilkan pelepasan aset," jawab Siska. "Tidak ada dokumen yang menunjukkan RT-6 meninggalkan penguasaan organisasi."
+Siska angguk-angguk. "Saya cari movement lain setelah SR-88 ya."
 
-LEAX menyilangkan tangan. "Kita udah nemu barang bukti yang nggak pernah pergi dari tempatnya."
+Dia cari lagi. Lama juga. Sabit mulai lihat-lihat meja orang, tangan transparannya muncul sebentar terus hilang lagi. Gue senggol gagangnya pelan.
 
-Sabit mengangguk. "Barang bukti staycation."
+"Jangan pegang barang orang."
 
-"Jangan kasih nama."
+"Gue cuma lihat."
 
-Siska kemudian membuka riwayat status inventaris. Setelah pemindahan gudang, RT-6 tetap berstatus HOLD. Namun ada satu perubahan kecil yang muncul beberapa minggu setelah konsolidasi:
+"Lihat pakai apa, lu enggak punya mata."
 
-**DIAGNOSTIC REVIEW — INTERNAL**
+Dia enggak jawab. Mungkin lagi mikir jawaban, mungkin memang enggak mau jawab. Susah bedainnya.
 
-Tidak ada nomor laporan diagnostik yang terhubung. Hanya kode unit yang memproses perubahan: **TECH-QA**.
+Hasil pencariannya keluar. RT-6 tetap tercatat di Technical Warehouse, Bay 2, berbulan-bulan sesudahnya. Terus pas gudang lama digabung-gabung itu, konsolidasi, unitnya dipindah ke gudang teknis baru.
 
-Rina meminta detail perubahan status.
+Dokumennya ada dua. Formulir pemindahan internal, sama daftar inventaris penerimaan. Nomor asetnya sama dua-duanya.
 
-Siska menemukan catatan bahwa status HOLD diperiksa ulang oleh unit Quality Assurance teknis. Pemeriksaan itu tidak mengubah status alat menjadi layak pakai. Tidak ada hasil pengukuran baru yang tercantum. Catatan hanya menyebut:
+"Ini cocok sama lokasi alat yang Bapak Ibu lihat kemarin," kata Siska. "RT-6 dipindahkan antar-gudang. Bukan dikirim ke vendor."
 
-**External service not completed. Internal review requested.**
+Rina catat. "Jadi permintaan diagnostiknya tidak pernah jadi pengiriman."
 
-"Ini menarik," kata Rina. "Setelah pengiriman eksternal tidak terlaksana, ada permintaan pemeriksaan internal."
+"Setidaknya SR-88 tidak menghasilkan pelepasan aset. Tidak ada dokumen yang menunjukkan RT-6 keluar dari penguasaan organisasi."
 
-"Apakah pemeriksaan internal itu dilakukan?" tanya LEAX.
+Gue lipat tangan. "Barang buktinya enggak pernah pergi dari tempatnya."
 
-Siska membuka daftar dokumen terkait. Ada referensi ke **QA-RT6-09**, tetapi file hasilnya tidak tersedia di sistem logistik. Lokasi dokumen tercatat di arsip mutu teknis.
+Sabit ngomong pelan. "Staycation."
+
+"Jangan dikasih nama."
+
+"Gue cuma bilang satu kata."
+
+"Iya, kata itu."
+
+Siska buka riwayat status inventarisnya sekalian. Habis pindah gudang, RT-6 tetap HOLD. Enggak berubah. Tapi beberapa minggu sesudah konsolidasi ada satu perubahan kecil yang muncul.
+
+DIAGNOSTIC REVIEW — INTERNAL
+
+Gue dekatin badan ke layar. "Nah ini apa."
+
+Enggak ada nomor laporan diagnostik yang nyambung ke situ. Cuma kode unit yang memproses perubahannya.
+
+TECH-QA.
+
+Rina minta detailnya. Siska klik lagi, buka catatan perubahan statusnya. Status HOLD itu pernah diperiksa ulang sama unit Quality Assurance teknis. Pemeriksaannya enggak bikin alatnya jadi layak pakai. Hasil pengukuran baru juga enggak ada di catatan itu.
+
+Isinya cuma satu baris.
+
+External service not completed. Internal review requested.
+
+Rina baca baris itu, terus catat. "Layanan eksternal tidak terlaksana, lalu ada permintaan pemeriksaan internal."
+
+"Pemeriksaan internalnya dilakukan enggak?" kata gue.
+
+Siska buka daftar dokumen terkait. Ada referensi ke QA-RT6-09. Tapi file hasilnya enggak ada di sistem logistik. Lokasi dokumennya tercatat di arsip mutu teknis.
 
 "Jadi ada satu pemeriksaan lagi yang belum kita lihat," kata Rina.
 
-"Bisa jadi cuma pemeriksaan administrasi," kata Siska. "Statusnya tidak berubah."
+"Bisa juga cuma pemeriksaan administrasi, Bu," kata Siska. "Statusnya tidak berubah soalnya."
 
-"Bisa," jawab Rina. "Kita tidak akan menganggapnya pemeriksaan alat sampai melihat isi dokumennya."
+"Bisa. Kita tidak anggap itu pemeriksaan alat sebelum lihat isinya."
 
-Siska mencetak ringkasan riwayat aset dan memberikan salinan yang sudah diverifikasi. Ia juga menuliskan jalur permintaan akses ke arsip mutu teknis.
+Gue masih lihat kode QA-RT6-09 di layar. "Gue suka kode ini."
 
-LEAX memperhatikan kode QA-RT6-09.
+Sabit nengok. "Kenapa."
 
-"Gue suka kode ini."
+"Kedengarannya kayak... nama unit gitu. Di game."
 
-"Kenapa?" tanya sabit.
+"Elemen apa."
 
-"Karena kedengarannya kayak nama unit di game."
+"Listrik kali."
 
-"QA-RT6-09, elemen listrik."
+"Terus skill-nya?"
 
-"Ultimate skill-nya: Audit of Doom."
+Gue mikir sebentar. "Audit—" Terus gue berhenti, soalnya Rina sudah lihat gue.
 
-Rina memasukkan salinan ke map. "Kalian berdua seharusnya dilarang memberi nama dokumen."
+Dia masukin salinan ke map. "Kalian berdua sebaiknya tidak memberi nama dokumen."
 
-Mereka berterima kasih kepada Siska dan meninggalkan bagian logistik. Di koridor, Rina berhenti untuk merapikan urutan kronologi.
+Siska cetak ringkasan riwayat asetnya, kasih salinan yang sudah diverifikasi ke Rina. Dia juga tulisin jalur permintaan akses ke arsip mutu teknis di kertas kecil. Rina terima, bilang terima kasih. Gue juga bilang terima kasih, agak telat, orangnya sudah mau balik ke mejanya.
 
-"Sekarang kita punya kepastian yang lebih baik," katanya. "SR-88 tidak menghasilkan pelepasan aset. RT-6 tetap di gudang, lalu dipindahkan secara internal saat konsolidasi."
+Di koridor Rina berhenti. Dia rapiin urutan kronologi di catatannya, halaman-halamannya dibalik-balik.
 
-"Dan setelah itu ada internal review," kata LEAX.
+"Sekarang lebih pasti," katanya. "SR-88 tidak menghasilkan pelepasan aset. RT-6 tetap di gudang, lalu dipindah internal waktu konsolidasi."
 
-"Ya. Tapi kita belum tahu apakah QA-RT6-09 memeriksa alat secara teknis atau hanya meninjau status administrasinya."
+"Terus habis itu ada internal review."
 
-Sabit menyandarkan bilahnya ke bahu LEAX. "Kalau mereka benar-benar menguji alatnya, kita mungkin punya hasil yang paling dekat dengan kondisi setelah MO-17."
+"Ya. Tapi QA-RT6-09 itu memeriksa alatnya atau cuma meninjau status administrasinya, kita belum tahu."
 
-"Kalau mereka tidak mengujinya?" tanya LEAX.
+Sabit sandarin bilahnya ke bahu gue. Berat juga lama-lama. "Kalau mereka beneran uji alatnya, itu hasil paling dekat sama kondisi habis MO-17."
 
-"Setidaknya kita tahu satu dokumen lagi yang harus dicari."
+"Kalau enggak diuji?" kata gue.
 
-LEAX mengangguk. "Progress tetap progress."
+"Ya kita tahu ada satu dokumen lagi yang harus dicari."
 
-Rina mengirim permintaan akses untuk QA-RT6-09 sebelum mereka meninggalkan gedung. Sistem memberi nomor antrean dan perkiraan waktu pemrosesan. Tidak ada hasil instan, tetapi permintaan sudah tercatat.
+"Itu mah dari tadi."
 
-Ponsel LEAX bergetar.
+Rina kirim permintaan akses buat QA-RT6-09 sebelum kami keluar gedung. Sistemnya kasih nomor antrean sama perkiraan waktu proses. Enggak langsung keluar hasilnya. Ya memang enggak pernah langsung sih, dokumen-dokumen ini.
 
-Sebuah pesan dari nomor tak dikenal muncul di layar.
+HP gue getar di saku.
 
-**Kalian sudah memastikan alat itu tidak pernah dijemput. Jangan berhenti pada status gudang. Periksa apa yang dilakukan unit mutu setelahnya.**
+Nomor tak dikenal lagi.
 
-LEAX memperlihatkannya kepada Rina.
+Kalian sudah memastikan alat itu tidak pernah dijemput. Jangan berhenti pada status gudang. Periksa apa yang dilakukan unit mutu setelahnya.
 
-Rina membaca pesan itu tanpa mengubah ekspresi.
+Gue kasih HP-nya ke Rina. Dia baca, mukanya enggak berubah.
 
 "Pesan ini menyebut pemeriksaan unit mutu," katanya.
 
-"Dan kita baru saja menemukan QA-RT6-09," kata LEAX.
+"Kita baru aja nemu QA-RT6-09."
 
-"Benar. Tapi kita tidak tahu kapan pengirim mengirim pesan ini berdasarkan apa. Bisa jadi ada jalur informasi yang belum kita petakan. Kita catat sebagai komunikasi tak terverifikasi."
+"Benar. Tapi pengirimnya tahu dari mana, kita belum tahu. Ada jalur informasi yang belum kita petakan mungkin. Kita catat sebagai komunikasi tak terverifikasi."
 
-Sabit mengangkat bilahnya. "Orang ini punya kalender investigasi kita."
+Sabit angkat bilahnya dikit. "Orang ini tahu jadwal kita."
 
 "Jangan berasumsi," kata Rina.
 
-LEAX memasukkan ponsel ke saku. "Gue nggak berasumsi. Gue cuma bilang dia rajin."
+Gue masukin HP ke saku lagi. "Gue enggak berasumsi. Gue cuma bilang dia rajin."
 
-Mereka berjalan menuju pintu keluar. Di belakang mereka, RT-6 tetap berada di gudang teknis, masih berstatus HOLD.
+Kami jalan ke pintu keluar. Di belakang, RT-6 masih di gudang teknis, masih HOLD. Enggak pernah tercatat dijemput Central Instrument Service. Permintaan diagnostik eksternalnya berhenti sebelum pelepasan aset, terus unit mutu minta peninjauan internal yang hasilnya belum ketemu.
 
-Alat itu tidak pernah tercatat dijemput oleh Central Instrument Service. Permintaan diagnostik eksternal berhenti sebelum pelepasan aset. Setelahnya, unit mutu teknis meminta peninjauan internal, tetapi hasilnya belum ditemukan.
+Satu kemungkinan bisa ditutup hari ini. SR-88 enggak bawa RT-6 keluar gudang.
 
-Untuk pertama kalinya, satu kemungkinan dapat ditutup dengan dasar dokumen yang cukup kuat: SR-88 tidak membawa RT-6 keluar dari gudang.
+Sisanya masih nunggu di arsip mutu.
 
-Namun jalur pemeriksaan alat belum berakhir.
-
-Ada satu catatan internal yang masih menunggu dibuka.
-
-**QA-RT6-09.**
+QA-RT6-09.
 
 **Bersambung.**
